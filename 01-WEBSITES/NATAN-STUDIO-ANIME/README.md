@@ -1,0 +1,83 @@
+# NATAN STUDIO ANIME
+
+Cinematic anime production-studio portfolio for **NATAN STUDIO ANIME** — showcasing original anime created with Google Flow, centered on the flagship series **NATAN: THE HIDDEN WARRIOR**.
+
+Static website: HTML5 + CSS3 + vanilla JavaScript + JSON content. No build tools, no backend, no database.
+
+## Quick start
+
+The site loads `content/content.json` with `fetch()`, so it must be served over HTTP (opening `index.html` via `file://` shows a built-in fallback copy instead).
+
+From the **repository root**:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open: <http://localhost:8000/01-WEBSITES/NATAN-STUDIO-ANIME/>
+
+(An equivalent local server, e.g. `npx serve`, works too.)
+
+## Features
+
+- Full-screen cinematic hero with muted background video, particles and letterbox mode
+- Featured project panel (NATAN: THE HIDDEN WARRIOR)
+- Video portfolio with 6 category filters (TRAILERS / EPISODES / ACTION SCENES / CHARACTER SCENES / CINEMATIC MOMENTS / BEHIND THE SCENES) and a cinematic modal player (keyboard: `Esc` closes, `Space` play/pause)
+- Character showcase, episodes (marked **IN PRODUCTION**), about, footer
+- **DESIGN STUDIO** (button, bottom-right): 8 genuinely different layouts × 6 color themes = **48 combinations**
+  - Live preview toggle, RESET DESIGN, SAVE MY DESIGN
+  - Selection persisted in `localStorage` (survives refresh), no page reload on switch
+  - Defaults: layout `cinematic-movie`, theme `midnight-blue`
+- All visible text editable in `content/content.json` (see `content/EDITING-GUIDE.txt`, in Polish)
+- Respects `prefers-reduced-motion`; lazy-loaded videos; no autoplay with sound; responsive down to 320 px
+
+## File structure
+
+```
+01-WEBSITES/NATAN-STUDIO-ANIME/
+├── index.html
+├── README.md
+├── assets/
+│   ├── images/        placeholder.svg
+│   ├── thumbnails/    (reserved for video posters you add)
+│   ├── backgrounds/   (reserved for background artwork)
+│   ├── logos/         logo.svg
+│   └── icons/         play.svg, close.svg, fullscreen.svg, arrow-down.svg
+├── content/
+│   ├── content.json        all editable text & data
+│   ├── design-config.json  layouts, themes, defaults
+│   └── EDITING-GUIDE.txt   Polish editing guide
+├── css/               style.css · animations.css · layouts.css · responsive.css
+└── js/                main.js · gallery.js · video-player.js · content-loader.js · design-studio.js
+```
+
+## Asset policy
+
+Large source videos in `03-ANIMATION/NatanAnime001/` are **referenced, not copied**, via relative paths (`../../03-ANIMATION/NatanAnime001/...`). Works when the whole repository is served (e.g. GitHub Pages from the repo root). See "Publishing with GitHub Pages" below.
+
+Placeholders used and why they exist:
+
+| Placeholder | Location | Replace with |
+|---|---|---|
+| `assets/images/placeholder.svg` | Character "New Character" card | Official artwork for the new character (PNG/JPG) |
+| No poster images | Video cards | Optional: drop poster JPGs in `assets/thumbnails/` and set `poster` per video in `content.json` |
+| No logo file in source project | `assets/logos/logo.svg` | Official NATAN STUDIO ANIME logo (keep the same filename) |
+
+## Publishing with GitHub Pages
+
+1. In the GitHub repo go to **Settings → Pages**.
+2. **Source: Deploy from a branch**, branch `main` (or your working branch), folder **`/ (root)`** — because the site references `../../03-ANIMATION/...`.
+3. Save. The site will be available at `https://<user>.github.io/<repo>/01-WEBSITES/NATAN-STUDIO-ANIME/`.
+
+If you prefer the website to be served from the folder itself (root of Pages), copy — never move — the media into the site folder, e.g. `assets/media/`, and rewrite the `src`/`poster`/`image` paths in `content.json` accordingly. Do **not** duplicate the large videos into git unless you accept the repo growing by ~13 MB per copy; referencing the shared source keeps one copy.
+
+## Editing content
+
+See `content/EDITING-GUIDE.txt` (Polish): how to change texts, add a video, add a character, add an episode, change thumbnails, update project descriptions.
+
+## Tech notes
+
+- Relative paths only → safe to host under a subdirectory.
+- Videos: MP4/WebM supported by the modal player; thumbnails lazy-load first frames.
+- Only one video plays at a time; hover previews are muted; hero background is muted.
+- `prefers-reduced-motion` disables particles, parallax and transitions.

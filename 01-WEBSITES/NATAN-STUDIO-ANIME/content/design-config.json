@@ -1,0 +1,22 @@
+{
+  "defaultLayout": "cinematic-movie",
+  "defaultTheme": "midnight-blue",
+  "layouts": [
+    { "id": "cinematic-movie", "name": "CINEMATIC MOVIE", "description": "Full-screen film experience, letterbox bars, huge movie-poster typography." },
+    { "id": "anime-studio", "name": "ANIME STUDIO", "description": "Classic production-studio layout: featured project, grids, character cards." },
+    { "id": "dark-neon", "name": "DARK NEON", "description": "Futuristic HUD interface, neon frames, scanlines and glowing corners." },
+    { "id": "manga-experience", "name": "MANGA EXPERIENCE", "description": "Comic panels, thick ink borders, halftone dots and dynamic typography." },
+    { "id": "video-showcase", "name": "VIDEO SHOWCASE", "description": "Video-first portfolio: giant hero video and horizontal cinematic rails." },
+    { "id": "minimal-premium", "name": "MINIMAL PREMIUM", "description": "Elegant restraint: generous space, thin type, quiet transitions." },
+    { "id": "immersive-story", "name": "IMMERSIVE STORY", "description": "The series told as chapters — full-screen scenes with chapter numbers." },
+    { "id": "creative-grid", "name": "CREATIVE GRID", "description": "Asymmetric masonry composition with oversized visual cards." }
+  ],
+  "themes": [
+    { "id": "midnight-blue", "name": "MIDNIGHT BLUE", "description": "Deep navy, electric blue and cyan.", "colors": { "background": "#05070f", "surface": "#0d1428", "text": "#e8eefc", "accent": "#4da3ff", "accent2": "#22d3ee" } },
+    { "id": "neon-purple", "name": "NEON PURPLE", "description": "Deep purple, violet and magenta.", "colors": { "background": "#0a0512", "surface": "#1a0b2e", "text": "#f3e8ff", "accent": "#a855f7", "accent2": "#ec4899" } },
+    { "id": "blood-red", "name": "BLOOD RED", "description": "Black, crimson and bright red.", "colors": { "background": "#0d0305", "surface": "#22060c", "text": "#ffe9e9", "accent": "#ef4444", "accent2": "#ff7a59" } },
+    { "id": "cyber-cyan", "name": "CYBER CYAN", "description": "Graphite, turquoise and electric cyan.", "colors": { "background": "#04090a", "surface": "#0a1a1c", "text": "#e6fffb", "accent": "#22d3ee", "accent2": "#2dd4bf" } },
+    { "id": "japanese-sunset", "name": "JAPANESE SUNSET", "description": "Charcoal, orange, red and warm gold.", "colors": { "background": "#0f0805", "surface": "#241209", "text": "#fff3e0", "accent": "#f97316", "accent2": "#fbbf24" } },
+    { "id": "pure-monochrome", "name": "PURE MONOCHROME", "description": "Black, white, grey and silver.", "colors": { "background": "#0a0a0a", "surface": "#171717", "text": "#f5f5f5", "accent": "#ffffff", "accent2": "#a3a3a3" } }
+  ]
+}

@@ -1,0 +1,60 @@
+/* ============================================================
+   NATAN STUDIO ANIME — responsive (mobile-first refinements)
+   ============================================================ */
+@media (max-width: 1024px) {
+  .featured-panel { grid-template-columns: 1fr; }
+  .featured-visual { min-height: 300px; }
+  .featured-visual::after { background: linear-gradient(180deg, transparent 50%, var(--surface) 100%) !important; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  body[data-layout="anime-studio"] .char-grid,
+  body[data-layout="anime-studio"] .ep-grid { grid-template-columns: repeat(2, 1fr); }
+  body[data-layout="creative-grid"] .char-card:nth-child(1),
+  body[data-layout="creative-grid"] .char-card:nth-child(2),
+  body[data-layout="creative-grid"] .ep-card:nth-child(1),
+  body[data-layout="creative-grid"] .ep-card:nth-child(2) { grid-column: span 6; }
+}
+
+@media (max-width: 768px) {
+  section { padding: 4rem 0; }
+  .nav-links {
+    position: fixed; top: var(--nav-h); right: 0; left: 0;
+    flex-direction: column; align-items: stretch; gap: 0; margin: 0;
+    background: var(--bg-2); border-bottom: 1px solid var(--border);
+    padding: .6rem 1.2rem 1rem; display: none;
+  }
+  .nav-links.open { display: flex; }
+  .nav-links a { padding: .8rem .2rem; border-bottom: 1px solid var(--border); }
+  .nav-toggle { display: block; }
+  .hero { padding-top: calc(var(--nav-h) + 2rem); }
+  .hero-logo { width: 60px; height: 60px; }
+  .hero-actions .btn { width: 100%; justify-content: center; }
+  .meta-grid { grid-template-columns: 1fr; }
+  .gallery { grid-template-columns: 1fr; }
+  body[data-layout="cinematic-movie"] .gallery { grid-template-columns: 1fr; }
+  body[data-layout="cinematic-movie"] .video-card:first-child { grid-column: span 1; }
+  body[data-layout="manga-experience"] .gallery { grid-template-columns: 1fr; }
+  body[data-layout="manga-experience"] .video-card:nth-child(n) { grid-column: span 1; }
+  body[data-layout="creative-grid"] .gallery { grid-template-columns: 1fr; }
+  body[data-layout="creative-grid"] .video-card:nth-child(n) { grid-column: span 1; }
+  body[data-layout="creative-grid"] .char-grid,
+  body[data-layout="creative-grid"] .ep-grid { grid-template-columns: 1fr; }
+  body[data-layout="creative-grid"] .char-card:nth-child(n),
+  body[data-layout="creative-grid"] .ep-card:nth-child(n) { grid-column: span 1; }
+  body[data-layout="anime-studio"] .char-grid,
+  body[data-layout="anime-studio"] .ep-grid { grid-template-columns: 1fr; }
+  .char-grid, .ep-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .modal-head h3 { font-size: 1rem; }
+  .studio-btn { right: .8rem; bottom: .8rem; padding: .7rem 1.1rem; font-size: .7rem; }
+  .layout-grid, .theme-grid { grid-template-columns: 1fr; }
+  body[data-layout="creative-grid"] .hero-content { text-align: left; }
+  body[data-layout="creative-grid"] .hero-actions { justify-content: flex-start; }
+  body[data-layout="dark-neon"] .hero-content { clip-path: none; }
+}
+
+@media (max-width: 420px) {
+  .wrap { width: calc(100% - 2rem); }
+  .btn { padding: .85rem 1.4rem; font-size: .78rem; }
+  .filters { gap: .4rem; }
+  .filter-btn { padding: .5rem .85rem; font-size: .66rem; }
+}

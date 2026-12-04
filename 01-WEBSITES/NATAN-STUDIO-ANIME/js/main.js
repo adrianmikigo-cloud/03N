@@ -453,7 +453,7 @@
       renderHero();
       renderFeatured();
       window.Gallery.render(content);
-      renderCharacters();
+      // renderCharacters() disabled: cast grid is rendered + wired by js/characters.js (content/characters.json)
       renderEpisodes();
       renderAbout();
       renderFooter();

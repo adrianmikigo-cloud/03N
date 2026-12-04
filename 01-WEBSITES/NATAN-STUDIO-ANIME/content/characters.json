@@ -1,0 +1,290 @@
+{
+  "section": {
+    "kicker": "CHARACTER DATABASE",
+    "title": "MEET THE CAST",
+    "description": "Cztery filary Season 1. Kliknij postać, aby otworzyć pełny profil produkcyjny — biografię, zdolności i galerię sztuki koncepcyjnej."
+  },
+  "characters": [
+    {
+      "id": "natan",
+      "name": "NATAN",
+      "role": "THE HIDDEN WARRIOR — PROTAGONIST",
+      "tagline": "Calm. Intelligent. Protective. The boy behind the mask.",
+      "portrait": "assets/characters/natan/expressions/NATAN-EXPRESSION-NEUTRAL.jpg",
+      "imageFit": "contain",
+      "unapproved": false,
+      "artworkPending": false,
+      "bio": "16–17 lat. Na co dzień: spokojny, bystry, pomocny uczeń (messy dark-brown hair, brown eyes). Nocami — masked warrior z niebieską energią, chroniący miasto przed supernaturalnymi zagrożeniami. Ukrywa emocje nawet przed najbliższymi. W Season 1 odkrywa prawdę o swoim pochodzeniu.",
+      "personality": "Calm · intelligent · helpful · protective · hides his emotions · dry humour · quiet intensity",
+      "abilities": "Blue energy bursts · super strength & speed · masked identity · growing flare power (EP3+) · true power (EP5)",
+      "appearance": "Messy dark-brown hair, brown eyes. Everyday: black T-shirt ('natan' print) + grey trousers + white sneakers. Warrior: black combat costume + mask + blue energy.",
+      "voice": "Soft, low, measured — quiet intensity; never shouts unless cornered.",
+      "galleries": [
+        {
+          "id": "expressions",
+          "label": "EXPRESSIONS",
+          "files": [
+            {
+              "title": "Neutral",
+              "image": "assets/characters/natan/expressions/NATAN-EXPRESSION-NEUTRAL.jpg"
+            },
+            {
+              "title": "Happy",
+              "image": "assets/characters/natan/expressions/NATAN-EXPRESSION-HAPPY.jpg"
+            },
+            {
+              "title": "Sad",
+              "image": "assets/characters/natan/expressions/NATAN-EXPRESSION-SAD.jpg"
+            },
+            {
+              "title": "Angry",
+              "image": "assets/characters/natan/expressions/NATAN-EXPRESSION-ANGRY.jpg"
+            },
+            {
+              "title": "Surprised",
+              "image": "assets/characters/natan/expressions/NATAN-EXPRESSION-SURPRISED.jpg"
+            },
+            {
+              "title": "Embarrassed",
+              "image": "assets/characters/natan/expressions/NATAN-EXPRESSION-EMBARRASSED.jpg"
+            },
+            {
+              "title": "Confused",
+              "image": "assets/characters/natan/expressions/NATAN-EXPRESSION-CONFUSED.jpg"
+            },
+            {
+              "title": "Tired",
+              "image": "assets/characters/natan/expressions/NATAN-EXPRESSION-TIRED.jpg"
+            },
+            {
+              "title": "Determined",
+              "image": "assets/characters/natan/expressions/NATAN-EXPRESSION-DETERMINED.jpg"
+            },
+            {
+              "title": "Smiling",
+              "image": "assets/characters/natan/expressions/NATAN-EXPRESSION-SMILING.jpg"
+            },
+            {
+              "title": "Serious",
+              "image": "assets/characters/natan/expressions/NATAN-EXPRESSION-SERIOUS.jpg"
+            },
+            {
+              "title": "Scared",
+              "image": "assets/characters/natan/expressions/NATAN-EXPRESSION-SCARED.jpg"
+            }
+          ]
+        },
+        {
+          "id": "head-angles",
+          "label": "HEAD ANGLES",
+          "files": [
+            {
+              "title": "Front view",
+              "image": "assets/characters/natan/head-angles/NATAN-HEAD-FRONT.jpg"
+            },
+            {
+              "title": "Side view",
+              "image": "assets/characters/natan/head-angles/NATAN-HEAD-SIDE.jpg"
+            },
+            {
+              "title": "Three-quarter view",
+              "image": "assets/characters/natan/head-angles/NATAN-HEAD-THREE-QUARTER.jpg"
+            },
+            {
+              "title": "Looking up",
+              "image": "assets/characters/natan/head-angles/NATAN-HEAD-UP.jpg"
+            },
+            {
+              "title": "Looking down",
+              "image": "assets/characters/natan/head-angles/NATAN-HEAD-DOWN.jpg"
+            },
+            {
+              "title": "Looking left",
+              "image": "assets/characters/natan/head-angles/NATAN-HEAD-LOOKING-LEFT.jpg"
+            },
+            {
+              "title": "Looking right",
+              "image": "assets/characters/natan/head-angles/NATAN-HEAD-LOOKING-RIGHT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "body-poses",
+          "label": "BODY POSES",
+          "files": [
+            {
+              "title": "Full body — front",
+              "image": "assets/characters/natan/body-poses/NATAN-BODY-FRONT.jpg"
+            },
+            {
+              "title": "Full body — side",
+              "image": "assets/characters/natan/body-poses/NATAN-BODY-SIDE.jpg"
+            },
+            {
+              "title": "Full body — back",
+              "image": "assets/characters/natan/body-poses/NATAN-BODY-BACK.jpg"
+            },
+            {
+              "title": "Relaxed — hand behind head",
+              "image": "assets/characters/natan/body-poses/NATAN-POSE-RELAXED-HAND-BEHIND-HEAD.jpg"
+            },
+            {
+              "title": "Standing — peace sign",
+              "image": "assets/characters/natan/body-poses/NATAN-POSE-PEACE-SIGN.jpg"
+            },
+            {
+              "title": "Walking",
+              "image": "assets/characters/natan/body-poses/NATAN-POSE-WALKING.jpg"
+            },
+            {
+              "title": "Action",
+              "image": "assets/characters/natan/body-poses/NATAN-POSE-ACTION.jpg"
+            },
+            {
+              "title": "Dynamic hero pose",
+              "image": "assets/characters/natan/body-poses/NATAN-POSE-HERO.jpg"
+            }
+          ]
+        },
+        {
+          "id": "details",
+          "label": "DETAILS",
+          "files": [
+            {
+              "title": "Eyes",
+              "image": "assets/characters/natan/details/NATAN-DETAIL-EYES.jpg"
+            },
+            {
+              "title": "Hair",
+              "image": "assets/characters/natan/details/NATAN-DETAIL-HAIR.jpg"
+            },
+            {
+              "title": "Clothing — shirt print",
+              "image": "assets/characters/natan/details/NATAN-DETAIL-SHIRT-LOGO.jpg"
+            },
+            {
+              "title": "Face structure",
+              "image": "assets/characters/natan/details/NATAN-DETAIL-FACE.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lena",
+      "name": "LENA",
+      "role": "CLOSE FRIEND — WITS & HEART",
+      "tagline": "The girl who notices everything.",
+      "portrait": "assets/images/placeholder.svg",
+      "imageFit": "contain",
+      "unapproved": true,
+      "artworkPending": true,
+      "bio": "Najbliższa przyjaciółka Natana. Zauważa detale inni ignorują — notatnik z obserwacjami, spostrzega rany, tropi niespójności. Dowiaduje się sekretu w EP5. Odważna, wspierająca, emocjonalna — most między Natanem a normalnym życiem.",
+      "personality": "Kind · intelligent · emotional · brave · supportive · detail-oriented",
+      "abilities": "Photographic memory of details · investigative intuition · unshakeable loyalty",
+      "appearance": "Szkolny look; sweter (Kolory EP1 żółty / EP2 zielony / EP3–5 szary); notatnik zawsze przy sobie.",
+      "voice": "Warm, quick, expressive — questions come faster than answers.",
+      "galleries": [
+        {
+          "id": "expressions",
+          "label": "EXPRESSIONS",
+          "files": []
+        },
+        {
+          "id": "head-angles",
+          "label": "HEAD ANGLES",
+          "files": []
+        },
+        {
+          "id": "body-poses",
+          "label": "BODY POSES",
+          "files": []
+        },
+        {
+          "id": "details",
+          "label": "DETAILS",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "kael",
+      "name": "KAEL",
+      "role": "ANTAGONIST — THE HUNTER",
+      "tagline": "He was waiting longer than you think.",
+      "portrait": "assets/images/placeholder.svg",
+      "imageFit": "contain",
+      "unapproved": true,
+      "artworkPending": true,
+      "bio": "Łowca o długiej pamięci. Zna historię rodziny Natana — wie, czym jest medalion i dziedziczna moc. Chce Natanowej energii; Lenę traktuje jako kartę przetargową. Od EP4 jeden cel: kontrola.",
+      "personality": "Cold · patient · manipulative · strategic · quiet obsession",
+      "abilities": "Enhanced reflexes · tracker training · medallion synchronization (EP5 attempt) · ice-cold strategy",
+      "appearance": "Ciemne ubrania, długi czarny płaszcz, medalion; sylwetka od EP1, pełna twarz od EP4.",
+      "voice": "Low, deliberate, unhurried — every word measured like a blade.",
+      "galleries": [
+        {
+          "id": "expressions",
+          "label": "EXPRESSIONS",
+          "files": []
+        },
+        {
+          "id": "head-angles",
+          "label": "HEAD ANGLES",
+          "files": []
+        },
+        {
+          "id": "body-poses",
+          "label": "BODY POSES",
+          "files": []
+        },
+        {
+          "id": "details",
+          "label": "DETAILS",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "noah",
+      "name": "NOAH",
+      "role": "??? — THE WATCHER",
+      "tagline": "He has seen this before.",
+      "portrait": "assets/images/placeholder.svg",
+      "imageFit": "contain",
+      "unapproved": true,
+      "artworkPending": true,
+      "bio": "Pojawia się późno w Season 1. Zna starożytnych wojowników i rozpoznaje energię Natana z historii. Nagrywa i odtwarza nagranie z finału. Intencje niejasne. „The awakening was only the beginning.”",
+      "personality": "Mysterious · quiet · unreadable · ancient memory · calm menace",
+      "abilities": "Ancient knowledge · energy sensing · master of observation",
+      "appearance": "Minimalist dark coat; spokojna sylwetka obserwatora; zero ekspresji.",
+      "voice": "Quiet, resonant, unreadable — speaks once, and it lands.",
+      "galleries": [
+        {
+          "id": "expressions",
+          "label": "EXPRESSIONS",
+          "files": []
+        },
+        {
+          "id": "head-angles",
+          "label": "HEAD ANGLES",
+          "files": []
+        },
+        {
+          "id": "body-poses",
+          "label": "BODY POSES",
+          "files": []
+        },
+        {
+          "id": "details",
+          "label": "DETAILS",
+          "files": []
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "natan": "31 sztuk wyciągniętych/wygenerowanych z zatwierdzonego Character Reference Sheet.",
+    "pending": "Oficjalne arkusze LENY / KAELA / NOAHA nie istnieją w repo. Placeholdery oznaczone jako not-canon.",
+    "source": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/ (master); web: assets/characters/<id>/"
+  }
+}

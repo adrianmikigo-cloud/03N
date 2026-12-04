@@ -1,7 +1,9 @@
 # NATAN STUDIO ANIME — NEW SEASON TRAILER CAMPAIGN
-**Date:** 2026-12-04 · **Branch:** arena/31a42ecc-03n · **Status:** 6/6 trailers rendered & verified, site integrated, Pages deploy green (see final note)
+**Date:** 2026-12-04 · **Branch:** arena/31a42ecc-03n · **Status:** 6/6 trailers rendered & verified, site merged via PR #15, Pages build for merge commit `5c1dd06` = **built**
 
 ## 0. TL;DR
+
+> Deploy: PR #15 merged 2026-12-04 · GitHub Pages build status `built` · live at https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/
 
 All six NEW SEASON trailers were **actually rendered** from the real project footage
 (`NATAN_STUDIO_ANIME/08_FINAL_RENDERS/`) — no stock, no invented characters, NATAN's

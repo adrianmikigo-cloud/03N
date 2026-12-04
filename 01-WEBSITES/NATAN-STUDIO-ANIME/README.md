@@ -37,6 +37,11 @@ Then open: <http://localhost:8000/01-WEBSITES/NATAN-STUDIO-ANIME/>
 01-WEBSITES/NATAN-STUDIO-ANIME/
 ├── index.html         the site itself
 ├── admin.html         Studio Treści — reorder sections/lists, pick hero background, export final content.json (Polish UI)
+├── assets/video/             natan-rooftop-mask-reveal.mp4 (MAIN HERO — dash + zdejmowanie maski) · natan-cinematic-showcase · natan-discovered · natan-bedroom · warrior-rescue (MP4, 1280×720)
+├── assets/images/posters/    5 klatek-plakatów 16:9 (poster fallback + gallery thumbs)
+├── assets/images/natan/      reference-sheet.png (zatwierdzony arkusz NATANA)
+├── assets/images/screenshots/ 100 klatek z sekwencji AI + screenshots.json (BTS gallery)
+├── assets/images/series/     key-visual.jpg · school.jpg · industrial-building.jpg · ancient-room.jpg (concept arts)
 ├── series/natan-the-hidden-warrior/
 │   ├── index.html         official series page (Season 1 hub, adapts to all 8 layouts × 6 themes)
 │   └── screenplay.html    interactive screenplay viewer (search, copy prompts, print)

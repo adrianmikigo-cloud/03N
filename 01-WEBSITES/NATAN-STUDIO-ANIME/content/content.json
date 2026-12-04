@@ -50,13 +50,16 @@
     }
   ],
   "hero": {
-    "headline": "ENTER THE WORLD OF ANIME",
-    "description": "Original stories. Cinematic worlds. Extraordinary characters.",
-    "primaryButton": "WATCH THE ANIME",
-    "secondaryButton": "EXPLORE PROJECTS",
+    "kicker": "NATAN STUDIO ANIME",
+    "headline": "NATAN: THE HIDDEN WARRIOR",
+    "description": "Every hero has a secret. Every secret has a price.",
+    "primaryButton": "WATCH THE SERIES",
+    "primaryButtonHref": "series/natan-the-hidden-warrior/",
+    "secondaryButton": "EXPLORE CHARACTERS",
+    "secondaryHref": "#characters",
     "scrollHint": "SCROLL",
-    "backgroundVideo": "../../03-ANIMATION/NatanAnime001/Cinematic_anime_animation_featuring_this_197c8fde.mp4",
-    "backgroundPoster": "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png"
+    "backgroundVideo": "assets/video/natan-rooftop-mask-reveal.mp4",
+    "backgroundPoster": "assets/images/posters/natan-rooftop-mask-reveal.jpg"
   },
   "featured": {
     "kicker": "FEATURED ANIME",
@@ -71,7 +74,7 @@
     "trailerButton": "WATCH TRAILER",
     "seriesButton": "EXPLORE SERIES",
     "trailerVideoId": "cinematic-showcase",
-    "keyVisual": "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png",
+    "keyVisual": "assets/images/series/key-visual.jpg",
     "screenshots": {
       "label": "SEZON 1 — KLATKI Z SEKWENCJI",
       "countLabel": "100",
@@ -129,116 +132,192 @@
   "videos": [
     {
       "id": "cinematic-showcase",
-      "title": "Cinematic Anime Showcase",
-      "description": "A cinematic anime animation — the official showcase of NATAN: THE HIDDEN WARRIOR.",
+      "title": "Cinematic Showcase — SEASON 1",
+      "description": "Cinematic anime animation — the official showcase of NATAN: THE HIDDEN WARRIOR.",
       "category": "cinematic-moments",
       "trailer": true,
-      "src": "../../03-ANIMATION/NatanAnime001/Cinematic_anime_animation_featuring_this_197c8fde.mp4",
-      "poster": "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png"
+      "src": "assets/video/natan-cinematic-showcase.mp4",
+      "poster": "assets/images/posters/cinematic-showcase.jpg"
     },
     {
       "id": "masked-warrior",
-      "title": "Masked Warrior Removes Face Mask",
-      "description": "The masked warrior removes his face mask — a key character moment from the series.",
+      "title": "Rooftop — Mask Off",
+      "description": "On a Tokyo rooftop at night, Natan removes his mask and looks at the illuminated city.",
       "category": "character-scenes",
       "trailer": false,
-      "src": "../../03-ANIMATION/NatanAnime001/Masked_warrior_removes_face_mask_53e763e3.mp4",
-      "poster": "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png"
+      "src": "assets/video/natan-rooftop-mask-reveal.mp4",
+      "poster": "assets/images/posters/natan-rooftop-mask-reveal.jpg"
     },
     {
       "id": "natan-discovered",
-      "title": "Natan Discovered by Mysterious Ones",
-      "description": "Natan is discovered by mysterious figures — the tension rises.",
+      "title": "Natan Discovered",
+      "description": "The observer on the rooftop — Natan realizes he has been found.",
       "category": "action-scenes",
       "trailer": false,
-      "src": "../../03-ANIMATION/NatanAnime001/Natan_discovered_by_mysterious_o%E2%80%A6_1ab20a85.mp4",
-      "poster": "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png"
+      "src": "assets/video/natan-discovered.mp4",
+      "poster": "assets/images/posters/natan-discovered.jpg"
     },
     {
       "id": "natan-bedroom",
-      "title": "Natan Sitting in Bedroom",
-      "description": "A quiet character scene — Natan in his bedroom, before the storm.",
+      "title": "Before the Storm",
+      "description": "A quiet room, a boy with a secret — the silence before Season 1 begins.",
       "category": "character-scenes",
       "trailer": false,
-      "src": "../../03-ANIMATION/NatanAnime001/Natan_sitting_in_bedroom_452ed965.mp4",
-      "poster": "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png"
+      "src": "assets/video/natan-bedroom.mp4",
+      "poster": "assets/images/posters/natan-bedroom.jpg"
     },
     {
       "id": "warrior-rescue",
-      "title": "Warrior Rescuing Civilian in City",
-      "description": "The warrior rescues a civilian in the city — action scene from the hidden war.",
+      "title": "The Rescue — City Incident",
+      "description": "Falling steel over a neon street — the hidden warrior acts.",
       "category": "action-scenes",
       "trailer": false,
-      "src": "../../03-ANIMATION/NatanAnime001/Warrior_rescuing_civilian_in_city_fd2bb9f5.mp4",
-      "poster": "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png"
+      "src": "assets/video/warrior-rescue.mp4",
+      "poster": "assets/images/posters/warrior-rescue.jpg"
     }
   ],
   "charactersSection": {
     "kicker": "CHARACTER SHOWCASE",
     "title": "MEET THE CHARACTERS",
-    "description": "Heroes of the hidden war."
+    "description": "Cztery filary Season 1 — kliknij postać, aby zobaczyć pełny profil."
   },
   "characters": [
     {
       "id": "natan",
-      "name": "Natan",
-      "role": "Main protagonist",
-      "description": "The hidden warrior. His character reference sheet comes straight from the production files of NatanAnime001.",
-      "image": "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png",
-      "imageAlt": "Natan — character reference sheet"
+      "name": "NATAN",
+      "role": "PROTAGONIST — THE HIDDEN WARRIOR",
+      "image": "assets/images/natan/reference-sheet.png",
+      "imageAlt": "Natan — approved character reference sheet",
+      "imageFit": "contain",
+      "description": "Calm, intelligent, protective — 16-17-year-old student carrying a city-saving secret.",
+      "bio": "16–17 lat. Na co dzień: spokojny, bystry, pomocny uczeń z messy dark-brown hair i brązowymi oczami. Nocami zamienia się w masked warrior z niebieską energią. Ukrywa emocje — nawet przed tymi, którzy są mu najbliżsi. W Season 1 dowiaduje się prawdy o swoim pochodzeniu.",
+      "abilities": "Blue energy bursts · super strength & speed · mask (removable only EP1 & EP5) · growing flare power",
+      "appearance": "Messy dark-brown hair, brown eyes. Normal: black T-shirt. Warrior: black combat costume + mask + blue energy.",
+      "voice": "Soft, low, measured — quiet intensity; never shouts unless cornered."
     },
     {
-      "id": "masked-warrior",
-      "name": "The Masked Warrior",
-      "role": "Mysterious figure",
-      "description": "Seen in the footage removing his face mask. His true identity is one of the series' central mysteries.",
-      "image": "../../03-ANIMATION/NatanAnime001/Masked_warrior_removes_face_mask_53e763e3.mp4",
-      "imageAlt": "The Masked Warrior — video still"
-    },
-    {
-      "id": "new-character",
-      "name": "New Character",
-      "role": "IN DEVELOPMENT",
-      "description": "A new character is being designed for the series. Artwork coming soon.",
+      "id": "lena",
+      "name": "LENA",
+      "role": "CLOSE FRIEND — WITS & HEART",
       "image": "assets/images/placeholder.svg",
-      "imageAlt": "Placeholder — new character artwork coming soon"
+      "imageAlt": "Lena — oficjalny projekt postaci w przygotowaniu (placeholder)",
+      "imageFit": "contain",
+      "description": "Kind, intelligent, emotional and brave — the first person to notice the details.",
+      "bio": "Najbliższa przyjaciółka Natana. Zauważa detale inni ignorują — notztatnik z obserwacjami, spostrzega rany, tropi niespójności. Uczy się jego sekretu w EP5. Odważna, wspierająca, emocjonalna — most między Natanem a normalnym życiem.",
+      "abilities": "Photographic memory of details · investigative intuition · unshakeable loyalty",
+      "appearance": "Projektowany look: casual szkolny, sweter (Kolory EP1 żółty / EP2 zielony / EP3–5 szary), notatnik zawsze przy sobie.",
+      "voice": "Warm, quick, expressive — questions come faster than answers.",
+      "placeholder": true
+    },
+    {
+      "id": "kael",
+      "name": "KAEL",
+      "role": "ANTAGONIST — THE HUNTER",
+      "image": "assets/images/placeholder.svg",
+      "imageAlt": "Kael — oficjalny projekt postaci w przygotowaniu (placeholder)",
+      "imageFit": "contain",
+      "description": "Cold, patient, manipulative — a hunter who knows more about Natan's family than he admits.",
+      "bio": "Lowca o długiej pamięci i czarnej skórze serca. Zna historię rodziny Natana — wie, czym jest medalion i dziedziczna moc. Chce Natanowej energii; Lenę traktuje jako kartę przetargową. Od EP4 ma jeden cel: kontrolę.",
+      "abilities": "Enhanced reflexes · tracker training · medallion synchronization (EP5 attempt) · ice-cold strategy",
+      "appearance": "Ciemne ubrania, długi czarny płaszcz, medalion; sylwetka od EP1, pełna twarz od EP4.",
+      "voice": "Low, deliberate, unhurried — every word measured like a blade.",
+      "placeholder": true
+    },
+    {
+      "id": "noah",
+      "name": "NOAH",
+      "role": "??? — THE WATCHER",
+      "image": "assets/images/placeholder.svg",
+      "imageAlt": "Noah — oficjalny projekt postaci w przygotowaniu (placeholder)",
+      "imageFit": "contain",
+      "description": "Mysterious figure from the end of Season 1 — knows the ancient warriors and Natan's energy.",
+      "bio": "Pojawia się późno w Season 1. Intencje niejasne. Zna starożytnych wojowników i rozpoznaje energię Natana z historii. Nagrywa i odtwarza nagranie z finału — próbując zrozumieć, co naprawdę się obudziło. „The awakening was only the beginning.”",
+      "abilities": "Ancient knowledge · energy sensing · master of observation",
+      "appearance": "Projektowany look: minimalist dark coat, spokojna sylwetka obserwatora, zero ekspresji.",
+      "voice": "Quiet, resonant, unreadable — speaks once, and it lands.",
+      "placeholder": true
     }
   ],
   "episodesSection": {
-    "kicker": "EPISODES",
-    "title": "THE SERIES",
-    "description": "Episode artwork and full episodes are in production."
+    "kicker": "SEASON 1 — OFFICIAL ANIME",
+    "title": "NATAN: THE HIDDEN WARRIOR",
+    "description": "Pięć odcinków × ~5 minut (~25 minut). Premiera Season 1 — IN PRODUCTION. Kliknij odcinek, aby zobaczyć szczegóły i scenariusze."
   },
   "episodes": [
     {
       "id": "ep-01",
-      "number": "01",
-      "title": "The Hidden Warrior",
+      "number": "1",
+      "title": "THE SECRET OF NATAN",
+      "description": "Poranek, szkoła i dźwig, który przechylił się nad tłumem. Natan musi odsłonić prawdę — przynajmniej przed sobą.",
+      "synopsis": "Poranek, szkoła i dźwig, który przechylił się nad tłumem. Natan musi odsłonić prawdę — przynajmniej przed sobą.",
+      "runtime": "~5:00",
       "status": "IN PRODUCTION",
-      "description": "The warrior behind the mask. First episode of NATAN: THE HIDDEN WARRIOR.",
-      "artwork": "../../03-ANIMATION/NatanAnime001/Masked_warrior_removes_face_mask_53e763e3.mp4",
+      "artwork": "assets/images/posters/warrior-rescue.jpg",
+      "artworkNote": "klatka z sekwencji AI",
+      "scenes": "Rooftop ambush · Lena notices the details · School day · Neon alley",
       "videoId": "masked-warrior",
-      "watchLabel": "WATCH SCENE"
+      "watchLabel": "WATCH SCENE",
+      "screenplayPath": "series/natan-the-hidden-warrior/screenplay.html?ep=1"
     },
     {
       "id": "ep-02",
-      "number": "02",
-      "title": "Discovered",
+      "number": "2",
+      "title": "THE HUNTER",
+      "description": "Sny o czarnej masce. Ktoś znał jego nazwisko, zanim się urodził — i właśnie go znalazł.",
+      "synopsis": "Sny o czarnej masce. Ktoś znał jego nazwisko, zanim się urodził — i właśnie go znalazł.",
+      "runtime": "~5:00",
       "status": "IN PRODUCTION",
-      "description": "Natan is discovered by mysterious figures. The hidden war begins.",
-      "artwork": "../../03-ANIMATION/NatanAnime001/Natan_discovered_by_mysterious_o%E2%80%A6_1ab20a85.mp4",
+      "artwork": "assets/images/posters/natan-discovered.jpg",
+      "artworkNote": "klatka z sekwencji AI",
+      "scenes": "Night dreams · Blue energy surge · Kael's first full kadr · Family photo",
       "videoId": "natan-discovered",
-      "watchLabel": "WATCH SCENE"
+      "watchLabel": "WATCH SCENE",
+      "screenplayPath": "series/natan-the-hidden-warrior/screenplay.html?ep=2"
     },
     {
       "id": "ep-03",
-      "number": "03",
-      "title": "The Rescue",
+      "number": "3",
+      "title": "THE PRICE OF HEROISM",
+      "description": "Bycie bohaterem kosztuje — sen, krew i przyjaźń. Kael wybiera przynętę: Lenę.",
+      "synopsis": "Bycie bohaterem kosztuje — sen, krew i przyjaźń. Kael wybiera przynętę: Lenę.",
+      "runtime": "~5:00",
       "status": "IN PRODUCTION",
-      "description": "A civilian in danger. The warrior strikes in the heart of the city.",
-      "artwork": "../../03-ANIMATION/NatanAnime001/Warrior_rescuing_civilian_in_city_fd2bb9f5.mp4",
+      "artwork": "assets/images/posters/cinematic-showcase.jpg",
+      "artworkNote": "klatka z sekwencji AI",
+      "scenes": "Crash in training · Flare dash awakens · Lena spots the injury · Kael's plan",
       "videoId": "warrior-rescue",
-      "watchLabel": "WATCH SCENE"
+      "watchLabel": "WATCH SCENE",
+      "screenplayPath": "series/natan-the-hidden-warrior/screenplay.html?ep=3"
+    },
+    {
+      "id": "ep-04",
+      "number": "4",
+      "title": "THE TRAP",
+      "description": "Wiadomość od nieznanego numeru. O 19:40 wszystko się zmienia. Budynek przemysłowy. Symbol się aktywuje.",
+      "synopsis": "Wiadomość od nieznanego numeru. O 19:40 wszystko się zmienia. Budynek przemysłowy. Symbol się aktywuje.",
+      "runtime": "~5:00",
+      "status": "IN PRODUCTION",
+      "artwork": "assets/images/series/industrial-building.jpg",
+      "artworkNote": "klatka / wizualizacja koncepcyjna",
+      "scenes": "The message · Lena disappears · Industrial building · Symbol activates",
+      "videoId": "natan-discovered",
+      "watchLabel": "WATCH SCENE",
+      "screenplayPath": "series/natan-the-hidden-warrior/screenplay.html?ep=4"
+    },
+    {
+      "id": "ep-05",
+      "number": "5",
+      "title": "THE TRUE POWER",
+      "description": "Prawda, portal, finałowa walka i przebudzenie true power. Powrót do normalności — i Noah na koniec.",
+      "synopsis": "Prawda, portal, finałowa walka i przebudzenie true power. Powrót do normalności — i Noah na koniec.",
+      "runtime": "~5:00",
+      "status": "IN PRODUCTION",
+      "artwork": "assets/images/series/ancient-room.jpg",
+      "artworkNote": "klatka / wizualizacja koncepcyjna",
+      "scenes": "The truth · Portal opens · Final battle · True power · Epilogue",
+      "videoId": "cinematic-showcase",
+      "watchLabel": "WATCH SCENE",
+      "screenplayPath": "series/natan-the-hidden-warrior/screenplay.html?ep=5"
     }
   ],
   "about": {

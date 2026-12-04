@@ -79,7 +79,7 @@
         <li><b>Wszystkie teksty, listy, tło hero</b> — <code class="path">content/content.json</code> (jedno źródło prawdy; strona renderuje się z tego pliku). Kolejność sekcji to lista <code class="path">page.sectionOrder</code>.</li>
         <li><b>Kolejność wideo / postaci / odcinków</b> — kolejność wpisów w listach <code class="path">"videos"</code>, <code class="path">"characters"</code>, <code class="path">"episodes"</code>.</li>
         <li><b>Układ strony i motyw kolorystyczny</b> — domyślne: <code class="path">content/design-config.json</code>; wybór użytkownika zapisany w jego przeglądarce (<code class="path">localStorage</code>, klucz <code class="path">natan-studio-design</code>).</li>
-        <li><b>Pliki wideo i obrazy</b> — <code class="path">03-ANIMATION/NatanAnime001/</code> (nie kopiowane, odczytywane ścieżkami względnymi) oraz <code class="path">assets/</code>.</li>
+        <li><b>Pliki wideo i obrazy</b> — <code class="path">assets/</code> (wideo w <code class="path">assets/video/</code>, plakaty w <code class="path">assets/images/posters/</code> — wszystko serwowane z wnętrza serwisu).</li>
         <li><b>Wersja robocza (szkic) z tego narzędzia</b> — <code class="path">localStorage</code> w Twojej przeglądarce; strona w trybie podglądu (<code class="path">?draft=1</code>) renderuje szkic. <b>Nikt inny go nie widzi</b> — żeby był publiczny, trzeba pobrać <code class="path">content.json</code> i zapisać go do repozytorium.</li>
       </ul>
       <p class="muted" style="margin-top:.6rem">Ta strona niczego sama nie publikuje. Ustawia kolejność i tło, a na końcu <b>generuje ostateczny plik content.json</b> — Ty go podmieniasz w repozytorium (np. przez GitHub) i Pages publikuje nową wersję.</p>
@@ -150,14 +150,20 @@
 
     // ---------- known media discovered in the source project ----------
     var MEDIA = [
-      { path: "../../03-ANIMATION/NatanAnime001/Cinematic_anime_animation_featuring_this_197c8fde.mp4", label: "Cinematic_anime_animation_featuring_this_197c8fde.mp4 (cinematic showcase)" },
-      { path: "../../03-ANIMATION/NatanAnime001/Masked_warrior_removes_face_mask_53e763e3.mp4", label: "Masked_warrior_removes_face_mask_53e763e3.mp4" },
-      { path: "../../03-ANIMATION/NatanAnime001/Natan_discovered_by_mysterious_o%E2%80%A6_1ab20a85.mp4", label: "Natan_discovered_by_mysterious_o…_1ab20a85.mp4" },
-      { path: "../../03-ANIMATION/NatanAnime001/Natan_sitting_in_bedroom_452ed965.mp4", label: "Natan_sitting_in_bedroom_452ed965.mp4" },
-      { path: "../../03-ANIMATION/NatanAnime001/Warrior_rescuing_civilian_in_city_fd2bb9f5.mp4", label: "Warrior_rescuing_civilian_in_city_fd2bb9f5.mp4" }
+      { path: "assets/video/natan-rooftop-mask-reveal.mp4", label: "natan-rooftop-mask-reveal.mp4 (dach · zdjęcie maski — hero)" },
+      { path: "assets/video/natan-cinematic-showcase.mp4", label: "natan-cinematic-showcase.mp4 (cinematic showcase)" },
+      { path: "assets/video/natan-discovered.mp4", label: "natan-discovered.mp4 (odkrycie przez obserwatora)" },
+      { path: "assets/video/natan-bedroom.mp4", label: "natan-bedroom.mp4 (cisza przed burzą)" },
+      { path: "assets/video/warrior-rescue.mp4", label: "warrior-rescue.mp4 (incydent z dźwigiem)" }
     ];
     var POSTERS = [
-      { path: "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png", label: "Anime Character Reference Sheet(1).png (reference sheet)" }
+      { path: "assets/images/posters/natan-rooftop-mask-reveal.jpg", label: "natan-rooftop-mask-reveal.jpg (dach · maska — 16:9)" },
+      { path: "assets/images/posters/cinematic-showcase.jpg", label: "cinematic-showcase.jpg (showcase — 16:9)" },
+      { path: "assets/images/posters/natan-discovered.jpg", label: "natan-discovered.jpg (odkrycie — 16:9)" },
+      { path: "assets/images/posters/natan-bedroom.jpg", label: "natan-bedroom.jpg (pokój — 16:9)" },
+      { path: "assets/images/posters/warrior-rescue.jpg", label: "warrior-rescue.jpg (dźwig · neon — 16:9)" },
+      { path: "assets/images/natan/reference-sheet.png", label: "reference-sheet.png (zatwierdzony arkusz postaci)" },
+      { path: "assets/images/series/key-visual.jpg", label: "key-visual.jpg (key visual serii)" }
     ];
     var SECTIONS = [
       { id: "home",       label: "HERO — pełnoekranowe otwarcie" },

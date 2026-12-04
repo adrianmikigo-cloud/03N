@@ -1,0 +1,149 @@
+{
+  "featured": {
+    "num": "01",
+    "video": "assets/new-season/trailers/official-season.mp4",
+    "poster": "assets/new-season/posters/official-season.jpg",
+    "title": "NATAN — NEW SEASON",
+    "description": "Official New Season announcement for NATAN: THE HIDDEN WARRIOR — slow, mysterious opening, hard-hitting action, and the promise of the returning hidden warrior.",
+    "duration": "0:53"
+  },
+  "trailers": [
+    {
+      "num": "01",
+      "title": "Official Season Announcement",
+      "description": "The official reveal — mystery first, then full force. Ends on NATAN — NEW SEASON.",
+      "video": "assets/new-season/trailers/official-season.mp4",
+      "poster": "assets/new-season/posters/official-season.jpg",
+      "duration": "0:53",
+      "format": "1920×1080 · 16:9 · H.264"
+    },
+    {
+      "num": "02",
+      "title": "Dark Cinematic",
+      "description": "Noir-cold grade, film grain and the shadows over the city. Every secret has a price.",
+      "video": "assets/new-season/trailers/dark-cinematic.mp4",
+      "poster": "assets/new-season/posters/dark-cinematic.jpg",
+      "duration": "0:38",
+      "format": "1920×1080 · 16:9 · H.264"
+    },
+    {
+      "num": "03",
+      "title": "Epic Action",
+      "description": "Impact frames, speed ramps and beat-synced cuts. One name. One legend.",
+      "video": "assets/new-season/trailers/epic-action.mp4",
+      "poster": "assets/new-season/posters/epic-action.jpg",
+      "duration": "0:35",
+      "format": "1920×1080 · 16:9 · H.264"
+    },
+    {
+      "num": "04",
+      "title": "Emotional Story",
+      "description": "The quiet before the storm — warm, human frames, building to the turn. Every warrior has a name.",
+      "video": "assets/new-season/trailers/emotional-story.mp4",
+      "poster": "assets/new-season/posters/emotional-story.jpg",
+      "duration": "0:54",
+      "format": "1920×1080 · 16:9 · H.264"
+    },
+    {
+      "num": "05",
+      "title": "Anime Opening / Next Season",
+      "description": "Fast cuts, dynamic type and studio identity — the next-season opening.",
+      "video": "assets/new-season/trailers/anime-opening.mp4",
+      "poster": "assets/new-season/posters/anime-opening.jpg",
+      "duration": "0:35",
+      "format": "1920×1080 · 16:9 · H.264"
+    },
+    {
+      "num": "06",
+      "title": "Social Promo",
+      "description": "Vertical cut for TikTok / Reels / Shorts — hook in the first two seconds. New Season coming soon.",
+      "video": "assets/new-season/trailers/social-promo.mp4",
+      "poster": "assets/new-season/posters/social-promo.jpg",
+      "duration": "0:16",
+      "format": "1080×1920 · 9:16 · H.264",
+      "portrait": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "SHOT_01",
+      "title": "Eyes Extreme Close-Up",
+      "desc": "Extreme close-up on NATAN's eyes — burnt brown, unmoving, as the mask comes off.",
+      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_01_EYES.jpg",
+      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_01_EYES.jpg",
+      "aspect": "16:9"
+    },
+    {
+      "id": "SHOT_23",
+      "title": "Character Silhouette",
+      "desc": "The silhouette: black coat, rooftop edge, a thousand city lights below.",
+      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_23_CHARACTER_SILHOUETTE.jpg",
+      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_23_CHARACTER_SILHOUETTE.jpg",
+      "aspect": "16:9"
+    },
+    {
+      "id": "SHOT_39",
+      "title": "Backlight",
+      "desc": "Backlit profile — the night panorama carved around the hidden warrior.",
+      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_39_BACKLIGHT.jpg",
+      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_39_BACKLIGHT.jpg",
+      "aspect": "16:9"
+    },
+    {
+      "id": "SHOT_09",
+      "title": "Key Action Moment",
+      "desc": "The key action moment — the flash of the rescue in 1.5 seconds.",
+      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_09_KEY_ACTION_MOMENT.jpg",
+      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_09_KEY_ACTION_MOMENT.jpg",
+      "aspect": "16:9"
+    },
+    {
+      "id": "SHOT_34",
+      "title": "Action Impact",
+      "desc": "Impact frame — the strike frozen for a fraction of a second.",
+      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_34_ACTION_IMPACT.jpg",
+      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_34_ACTION_IMPACT.jpg",
+      "aspect": "16:9"
+    },
+    {
+      "id": "SHOT_32",
+      "title": "Emotional Close-Up",
+      "desc": "Intimate close-up right after the mask comes off.",
+      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
+      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
+      "aspect": "9:16"
+    },
+    {
+      "id": "SHOT_07",
+      "title": "Slow Push-In",
+      "desc": "Slow push-in as NATAN turns on the rooftop.",
+      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_07_SLOW_PUSH_IN.jpg",
+      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_07_SLOW_PUSH_IN.jpg",
+      "aspect": "9:16"
+    },
+    {
+      "id": "SHOT_47",
+      "title": "Radial Zoom",
+      "desc": "Radial zoom pulling perspective toward the eyes.",
+      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_47_RADIAL_ZOOM.jpg",
+      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_47_RADIAL_ZOOM.jpg",
+      "aspect": "9:16"
+    },
+    {
+      "id": "SHOT_30",
+      "title": "Final Pull Back",
+      "desc": "Final pull back — the city swallows the lone figure.",
+      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_30_FINAL_PULL_BACK.jpg",
+      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_30_FINAL_PULL_BACK.jpg",
+      "aspect": "9:16"
+    },
+    {
+      "id": "SHOT_50",
+      "title": "Epic Final Shot",
+      "desc": "Epic final shot — the warrior, waiting.",
+      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg",
+      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg",
+      "aspect": "16:9"
+    }
+  ]
+}

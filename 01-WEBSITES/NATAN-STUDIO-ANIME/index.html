@@ -39,17 +39,130 @@
       <div class="wrap hero-content">
         <img class="hero-logo" src="assets/logos/logo.svg" alt="" />
         <span class="hero-kicker">NATAN STUDIO ANIME</span>
+        <span class="hero-badge"><span class="hero-badge-dot"></span>NEW SEASON · COMING SOON</span>
         <h1><span class="h-part">NATAN: THE</span> <span class="grad">HIDDEN WARRIOR</span></h1>
         <p class="hero-sub">Every hero has a secret. Every secret has a price.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="series/natan-the-hidden-warrior/">WATCH THE SERIES</a>
-          <a class="btn btn-ghost" href="#characters">EXPLORE CHARACTERS</a>
+          <a class="btn btn-primary" href="#trailers" id="hero-trailers-cta">WATCH TRAILERS</a>
+          <a class="btn btn-ghost" href="series/natan-the-hidden-warrior/">WATCH THE SERIES</a>
         </div>
       </div>
       <button class="scroll-hint" type="button" aria-label="Scroll down">
         <span>SCROLL</span>
         <img src="assets/icons/arrow-down.svg" alt="" />
       </button>
+    </section>
+
+    <!-- ============ SECTION A2: FEATURED TRAILER ============ -->
+    <section id="featured-trailer" class="newseason-section" aria-labelledby="ft-title">
+      <div class="wrap">
+        <span class="kicker reveal">NEW SEASON · OFFICIAL TRAILER</span>
+        <div class="ft-panel reveal">
+          <div class="ft-media">
+            <video id="ft-video" controls playsinline preload="metadata" poster="assets/new-season/posters/official-season.jpg" width="1280" height="720">
+              <source src="assets/new-season/trailers/official-season.mp4" type="video/mp4" />
+            </video>
+            <button class="ft-play" id="ft-play" type="button" aria-label="Play official trailer">
+              <span class="ft-play-ring"></span><span class="ft-play-glyph">▶</span>
+            </button>
+          </div>
+          <div class="ft-info">
+            <span class="ft-tag">01 · OFFICIAL SEASON ANNOUNCEMENT</span>
+            <h2 class="ft-title" id="ft-title">NATAN — NEW SEASON</h2>
+            <p class="ft-desc">Wolne, tajemnicze otwarcie. Zbliżenia NATANA. Akcja uderza z pełną mocą. Nowy sezon NATAN: THE HIDDEN WARRIOR — kino anime, które wraca.</p>
+            <dl class="ft-facts">
+              <div><dt>RUNTIME</dt><dd id="ft-runtime">0:53</dd></div>
+              <div><dt>FORMAT</dt><dd>1920×1080 · 16:9</dd></div>
+              <div><dt>SOUND</dt><dd>Original audio + score</dd></div>
+            </dl>
+            <button class="btn btn-primary ft-watch" id="ft-watch" type="button">WATCH TRAILER →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION A3: TRAILER COLLECTION ============ -->
+    <section id="trailers" class="newseason-section" aria-labelledby="tr-title">
+      <div class="wrap">
+        <span class="kicker reveal">TRAILER COLLECTION</span>
+        <h2 class="section-title reveal" id="tr-title" data-chapter="CHAPTER 01">SIX WAYS INTO THE NEW SEASON</h2>
+        <p class="section-desc reveal">Sześć odrębnych zwiastunów tej samej historii — oficjalny, mroczny, akcyjny, emocjonalny, opening oraz social promo. Każdy z pełną zgodnością tożsamości NATANA.</p>
+        <div class="trailer-grid" id="trailer-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION A4: CINEMATIC SHOTS ============ -->
+    <section id="cinematic-shots" class="newseason-section" aria-labelledby="cs-title">
+      <div class="wrap">
+        <div class="cs-head">
+          <div>
+            <span class="kicker reveal">FROM THE 50 SHOT COLLECTION</span>
+            <h2 class="section-title reveal" id="cs-title" data-chapter="GALLERY">CINEMATIC SHOTS</h2>
+          </div>
+          <div class="cs-nav" role="group" aria-label="Przewijanie ujęć">
+            <button class="cs-arrow" id="cs-prev" type="button" aria-label="Przewiń w lewo">←</button>
+            <button class="cs-arrow" id="cs-next" type="button" aria-label="Przewiń w prawo">→</button>
+          </div>
+        </div>
+        <div class="cs-track" id="cs-track" role="list" aria-label="Najlepsze ujęcia"></div>
+        <a class="cs-full" href="shots/">Otwórz pełną kolekcję 50 SHOTS ↗</a>
+      </div>
+    </section>
+
+    <!-- ============ SECTION A5: SEASON PREVIEW ============ -->
+    <section id="season-preview" class="newseason-section" aria-labelledby="sp-title">
+      <div class="wrap">
+        <span class="kicker reveal">SEASON PREVIEW</span>
+        <h2 class="section-title reveal" id="sp-title" data-chapter="COMING SOON">THE NEW SEASON IS LOADING</h2>
+        <p class="section-desc reveal">Bez daty premiery. Bez numerów odcinków. Tylko obietnica: NATAN wraca — z nową misją, nowymi cieniami i nowym sezonem.</p>
+        <div class="sp-grid reveal">
+          <div class="sp-item"><span class="sp-num">01</span><h3>Coming Soon</h3><p>Premiera nowego sezonu zostanie ogłoszona wyłącznie oficjalnym kanałem NATAN STUDIO ANIME.</p></div>
+          <div class="sp-item"><span class="sp-num">02</span><h3>Season Announcement</h3><p>Oficjalny zwiastun powyżej — NATAN wraca, gdy miasto najbardziej go potrzebuje.</p></div>
+          <div class="sp-item"><span class="sp-num">03</span><h3>New Episodes</h3><p>Nowe odcinki pozostają w produkcji. Szczegóły pokażemy wraz z datą premiery.</p></div>
+          <div class="sp-item"><span class="sp-num">04</span><h3>Official Trailer</h3><p>Sześć oficjalnych zwiastunów — każdy buduje napięcie inaczej. Wybierz swój.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION A6: STUDIO COLLECTION ============ -->
+    <section id="studio-collection" class="newseason-section" aria-labelledby="sc-title">
+      <div class="wrap">
+        <span class="kicker reveal">STUDIO COLLECTION</span>
+        <h2 class="section-title reveal" id="sc-title" data-chapter="THE ARCHIVE">EVERYTHING NATAN STUDIO</h2>
+        <p class="section-desc reveal">Cały dorobek studia w jednym miejscu — od sylwetek postaci po pełny dziennik ujęć.</p>
+        <div class="sc-grid reveal">
+          <a class="sc-card" href="#characters">
+            <span class="sc-num">01</span>
+            <h3>Character Showcase</h3>
+            <p>Wizualna prezentacja postaci — NATAN i otoczenie, uchwycone w kluczowych momentach.</p>
+            <span class="sc-cta">Zobacz showcase →</span>
+          </a>
+          <a class="sc-card" href="series/natan-the-hidden-warrior/#characters">
+            <span class="sc-num">02</span>
+            <h3>Meet the Characters</h3>
+            <p>CHARACTER BIBLE — NATAN, Lena, Kael i Noah: sylwetki, role i status produkcyjny.</p>
+            <span class="sc-cta">Poznaj obsadę →</span>
+          </a>
+          <a class="sc-card" href="series/natan-the-hidden-warrior/#episodes">
+            <span class="sc-num">03</span>
+            <h3>Episodes</h3>
+            <p>SEZON 1 — pięć odcinków, pełne opisy i materiały źródłowe każdej produkcji.</p>
+            <span class="sc-cta">Zobacz odcinki →</span>
+          </a>
+          <a class="sc-card" href="series/natan-the-hidden-warrior/screenplay.html">
+            <span class="sc-num">04</span>
+            <h3>Screenplay</h3>
+            <p>Interaktywny viewer scenariuszy EP1–EP5 — sceny, dialogi, lokacje, kamera, prompty Flow.</p>
+            <span class="sc-cta">Otwórz viewer →</span>
+          </a>
+          <a class="sc-card" href="shots/">
+            <span class="sc-num">05</span>
+            <h3>50 Shot Gallery</h3>
+            <p>Pełna kolekcja 45 wyrenderowanych ujęć 16:9 i 9:16 — z galeriami, filtrami i podglądem.</p>
+            <span class="sc-cta">Przeglądaj ujęcia →</span>
+          </a>
+        </div>
+      </div>
     </section>
 
     <!-- ============ SECTION B: FEATURED ANIME ============ -->
@@ -274,6 +387,7 @@
 
   <script src="js/content-loader.js"></script>
   <script src="js/video-player.js"></script>
+  <script src="js/newseason.js"></script>
   <script src="js/gallery.js"></script>
   <script src="js/design-studio.js"></script>
   <script src="js/characters.js"></script>

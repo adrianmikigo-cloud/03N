@@ -7,6 +7,19 @@
  */
 const PROJECTS = [
   {
+    name: "NATAN STUDIO ANIME",
+    category: "Websites",
+    description:
+      "Cinematic anime portfolio with five real NatanAnime001 clips, eight layouts and six color themes.",
+    status: "In Progress",
+    preview: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/thumbnails/scene-05.jpg",
+    tech: ["HTML", "CSS", "JavaScript", "JSON"],
+    folder: "01-WEBSITES/NATAN-STUDIO-ANIME",
+    liveUrl: "",
+    githubUrl:
+      "https://github.com/adrianmikigo-cloud/03N/tree/arena/07e02b06-03n/01-WEBSITES/NATAN-STUDIO-ANIME",
+  },
+  {
     name: "NATAN STUDIO",
     category: "Websites",
     description:

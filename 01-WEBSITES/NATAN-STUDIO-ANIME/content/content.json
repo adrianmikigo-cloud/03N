@@ -1,0 +1,237 @@
+{
+  "site": {
+    "title": "NATAN STUDIO ANIME",
+    "brand": "NATAN",
+    "brandSuffix": "STUDIO ANIME",
+    "description": "Independent anime stories, cinematic worlds and original characters.",
+    "language": "en",
+    "logoAlt": "NATAN STUDIO ANIME"
+  },
+  "nav": [
+    {
+      "target": "home",
+      "label": "HOME"
+    },
+    {
+      "target": "series",
+      "label": "THE ANIME"
+    },
+    {
+      "target": "portfolio",
+      "label": "FILMS"
+    },
+    {
+      "target": "characters",
+      "label": "CHARACTERS"
+    },
+    {
+      "target": "about",
+      "label": "STUDIO"
+    }
+  ],
+  "hero": {
+    "eyebrow": "INDEPENDENT ANIME PRODUCTION",
+    "headline": "ENTER THE WORLD OF ANIME",
+    "description": "Original stories. Cinematic worlds. Extraordinary characters.",
+    "primaryButton": "WATCH THE ANIME",
+    "secondaryButton": "EXPLORE PROJECTS",
+    "videoId": "scene-05",
+    "image": "assets/backgrounds/hero-frame.jpg",
+    "imageAlt": "Warrior rescue in a neon-lit city — frame from the original clip",
+    "backgroundVideo": "../../03-ANIMATION/NatanAnime001/Warrior_rescuing_civilian_in_city_fd2bb9f5.mp4",
+    "backgroundLabel": "Pause background film",
+    "backgroundPlayLabel": "Play background film",
+    "scroll": "SCROLL TO DISCOVER",
+    "sideNote": "A NEW WORLD IS TAKING SHAPE",
+    "chapter": "01 — THE BEGINNING"
+  },
+  "projects": [
+    {
+      "title": "NATAN: THE HIDDEN WARRIOR",
+      "eyebrow": "THE ORIGINAL ANIME PROJECT",
+      "description": "The first collection of Natan anime scenes. Explore character moments, a masked warrior and a rescue in the city — a story still taking shape.",
+      "image": "assets/thumbnails/scene-05.jpg",
+      "imageAlt": "Warrior rescue scene in a neon-lit city",
+      "status": "IN PRODUCTION",
+      "metadata": ["GOOGLE FLOW ANIMATION", "5 SHORT CLIPS", "720P SOURCE"],
+      "trailerLabel": "TRAILER IN PRODUCTION",
+      "exploreLabel": "EXPLORE SERIES",
+      "trailerVideoId": "",
+      "genre": "Action / cinematic anime — editorial presentation",
+      "note": "Project title supplied for this portfolio. Episode count and release date have not been announced."
+    }
+  ],
+  "gallery": {
+    "eyebrow": "THE MOVING IMAGE",
+    "title": "Every frame. A new world.",
+    "description": "A collection of short animations from NatanAnime001. Created with Google Flow.",
+    "play": "PLAY FILM",
+    "empty": "No films in this category yet. New work will appear here when added.",
+    "countLabel": "FILMS",
+    "allLabel": "VIEW ALL FILMS",
+    "categories": [
+      {
+        "id": "all",
+        "label": "ALL FILMS"
+      },
+      {
+        "id": "trailers",
+        "label": "TRAILERS"
+      },
+      {
+        "id": "episodes",
+        "label": "EPISODES"
+      },
+      {
+        "id": "action",
+        "label": "ACTION SCENES"
+      },
+      {
+        "id": "characters",
+        "label": "CHARACTER SCENES"
+      },
+      {
+        "id": "cinematic",
+        "label": "CINEMATIC MOMENTS"
+      },
+      {
+        "id": "bts",
+        "label": "BEHIND THE SCENES"
+      }
+    ]
+  },
+  "videos": [
+    {
+      "id": "scene-01",
+      "title": "A glimpse of Natan",
+      "description": "A short cinematic character clip from the source collection.",
+      "category": "cinematic",
+      "src": "../../03-ANIMATION/NatanAnime001/Cinematic_anime_animation_featuring_this_197c8fde.mp4",
+      "thumbnail": "assets/thumbnails/scene-01.jpg",
+      "duration": "00:08",
+      "format": "1280 × 720 / MP4",
+      "type": "video/mp4"
+    },
+    {
+      "id": "scene-02",
+      "title": "Behind the mask",
+      "description": "A masked warrior removes his face mask.",
+      "category": "characters",
+      "src": "../../03-ANIMATION/NatanAnime001/Masked_warrior_removes_face_mask_53e763e3.mp4",
+      "thumbnail": "assets/thumbnails/scene-02.jpg",
+      "duration": "00:08",
+      "format": "1280 × 720 / MP4",
+      "type": "video/mp4"
+    },
+    {
+      "id": "scene-03",
+      "title": "An unexpected encounter",
+      "description": "Natan is discovered by a mysterious figure, as described by the source filename.",
+      "category": "characters",
+      "src": "../../03-ANIMATION/NatanAnime001/Natan_discovered_by_mysterious_o…_1ab20a85.mp4",
+      "thumbnail": "assets/thumbnails/scene-03.jpg",
+      "duration": "00:08",
+      "format": "1280 × 720 / MP4",
+      "type": "video/mp4"
+    },
+    {
+      "id": "scene-04",
+      "title": "Before the story begins",
+      "description": "A quiet moment: Natan sitting in his bedroom.",
+      "category": "characters",
+      "src": "../../03-ANIMATION/NatanAnime001/Natan_sitting_in_bedroom_452ed965.mp4",
+      "thumbnail": "assets/thumbnails/scene-04.jpg",
+      "duration": "00:08",
+      "format": "1280 × 720 / MP4",
+      "type": "video/mp4"
+    },
+    {
+      "id": "scene-05",
+      "title": "A city in danger",
+      "description": "A warrior rescues a civilian in the city.",
+      "category": "action",
+      "src": "../../03-ANIMATION/NatanAnime001/Warrior_rescuing_civilian_in_city_fd2bb9f5.mp4",
+      "thumbnail": "assets/thumbnails/scene-05.jpg",
+      "duration": "00:08",
+      "format": "1280 × 720 / MP4",
+      "type": "video/mp4"
+    }
+  ],
+  "characterSection": {
+    "eyebrow": "FACES OF THE STORY",
+    "title": "Extraordinary characters.",
+    "description": "Original reference artwork and characters appearing in the source clips."
+  },
+  "characters": [
+    {
+      "name": "Natan",
+      "role": "CHARACTER REFERENCE",
+      "description": "The named character in the source project. Explore the original reference sheet; story details and abilities are not documented yet.",
+      "image": "assets/images/character-reference.jpg",
+      "alt": "Original anime character reference sheet from NatanAnime001"
+    },
+    {
+      "name": "Masked warrior",
+      "role": "APPEARS IN THE SOURCE CLIPS",
+      "description": "A masked figure appears in the animation collection. Identity and abilities have not been confirmed.",
+      "image": "assets/thumbnails/scene-02.jpg",
+      "alt": "Masked warrior from the original short clip"
+    }
+  ],
+  "episodeSection": {
+    "eyebrow": "THE STORY CONTINUES",
+    "title": "A series in the making.",
+    "description": "Completed episodes are not available in the source project.",
+    "emptyTitle": "IN PRODUCTION",
+    "emptyDescription": "Five short clips. The beginning of a larger world. Episode titles, numbers and release dates will be added when confirmed.",
+    "watchLabel": "WATCH EPISODE",
+    "productionLabel": "IN PRODUCTION"
+  },
+  "episodes": [],
+  "about": {
+    "eyebrow": "BEHIND THE WORLDS",
+    "title": "Independent vision.\nCinematic ambition.",
+    "description": "NATAN STUDIO ANIME is an independent creative studio focused on original anime stories, cinematic animation, character design and AI-powered visual production.",
+    "signature": "IMAGINED INDEPENDENTLY. CREATED WITHOUT LIMITS.",
+    "image": "assets/thumbnails/scene-04.jpg",
+    "alt": "Natan in his bedroom — production still"
+  },
+  "footer": {
+    "description": "Original worlds. One frame at a time.",
+    "copyright": "NATAN STUDIO ANIME. All rights reserved.",
+    "contactTitle": "CONTACT",
+    "contactText": "Contact details coming soon.",
+    "contactUrl": "",
+    "backTop": "BACK TO TOP ↑",
+    "workspace": "NATAN STUDIO WORKSPACE",
+    "workspaceUrl": "../../index.html"
+  },
+  "ui": {
+    "designButton": "DESIGN STUDIO",
+    "menu": "Open navigation",
+    "close": "CLOSE",
+    "skip": "Skip to content",
+    "videoClose": "Close video player",
+    "videoError": "This film could not be loaded. Please try again or check the source file.",
+    "mediaMissing": "Artwork unavailable — add the image at the configured path.",
+    "designTitle": "Make this world yours.",
+    "designEyebrow": "DESIGN STUDIO / LIVE CUSTOMIZATION",
+    "layoutLabel": "CHOOSE YOUR COMPOSITION",
+    "colorLabel": "SET THE ATMOSPHERE",
+    "livePreview": "LIVE PREVIEW",
+    "resetDesign": "RESET DESIGN",
+    "saveDesign": "SAVE MY DESIGN",
+    "designHint": "Changes preview instantly and are remembered on this device.",
+    "saved": "Design saved on this device.",
+    "storageUnavailable": "Local storage is unavailable. Your design works for this visit only.",
+    "resetDone": "Default cinematic design restored.",
+    "loading": "Opening the world of Natan…",
+    "fallbackTitle": "The studio is taking a moment.",
+    "fallbackMessage": "We could not load the portfolio content. Please refresh, or serve this directory using a local HTTP server.",
+    "retry": "TRY AGAIN",
+    "episodeNumber": "EPISODE",
+    "settingsClose": "Close Design Studio",
+    "results": "films shown",
+    "placeholder": "IN PRODUCTION"
+  }
+}

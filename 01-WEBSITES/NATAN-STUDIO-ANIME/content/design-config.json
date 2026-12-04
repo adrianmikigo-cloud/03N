@@ -1,0 +1,126 @@
+{
+  "defaultLayout": "cinematic",
+  "defaultTheme": "midnight",
+  "layouts": [
+    {
+      "id": "cinematic",
+      "name": "CINEMATIC MOVIE",
+      "description": "An edge-to-edge opening. A film-poster title. A world to step into."
+    },
+    {
+      "id": "studio",
+      "name": "ANIME STUDIO",
+      "description": "An editorial split cover, production index and paired features."
+    },
+    {
+      "id": "neon",
+      "name": "DARK NEON",
+      "description": "A digital command centre with a side rail and framed screens."
+    },
+    {
+      "id": "manga",
+      "name": "MANGA EXPERIENCE",
+      "description": "Cut-out typography, angled panels and a bold comic rhythm."
+    },
+    {
+      "id": "video",
+      "name": "VIDEO SHOWCASE",
+      "description": "A screening room with horizontal reels and films before the story."
+    },
+    {
+      "id": "minimal",
+      "name": "MINIMAL PREMIUM",
+      "description": "Quiet typography, generous whitespace and single-column artwork."
+    },
+    {
+      "id": "story",
+      "name": "IMMERSIVE STORY",
+      "description": "Chapter navigation and full-height scenes in a scrolling narrative."
+    },
+    {
+      "id": "grid",
+      "name": "CREATIVE GRID",
+      "description": "An asymmetric visual canvas with staggered projects and scenes."
+    }
+  ],
+  "themes": [
+    {
+      "id": "midnight",
+      "name": "MIDNIGHT BLUE",
+      "colors": {
+        "bg": "#060c18",
+        "panel": "#0e1929",
+        "text": "#f2f7ff",
+        "muted": "#b0bfd3",
+        "accent": "#52bfff",
+        "secondary": "#78efe6",
+        "border": "#29405a"
+      }
+    },
+    {
+      "id": "purple",
+      "name": "NEON PURPLE",
+      "colors": {
+        "bg": "#0e0717",
+        "panel": "#1b102c",
+        "text": "#fbf3ff",
+        "muted": "#cbb8d9",
+        "accent": "#c39aff",
+        "secondary": "#ff8cde",
+        "border": "#483058"
+      }
+    },
+    {
+      "id": "red",
+      "name": "BLOOD RED",
+      "colors": {
+        "bg": "#120708",
+        "panel": "#251114",
+        "text": "#fff3f4",
+        "muted": "#d5b9bd",
+        "accent": "#ff7b86",
+        "secondary": "#ffb9a9",
+        "border": "#573039"
+      }
+    },
+    {
+      "id": "cyan",
+      "name": "CYBER CYAN",
+      "colors": {
+        "bg": "#061212",
+        "panel": "#0e2324",
+        "text": "#efffff",
+        "muted": "#afcecd",
+        "accent": "#5fe8d9",
+        "secondary": "#a8fff6",
+        "border": "#2b4c4a"
+      }
+    },
+    {
+      "id": "sunset",
+      "name": "JAPANESE SUNSET",
+      "colors": {
+        "bg": "#140c0a",
+        "panel": "#281b15",
+        "text": "#fff7ec",
+        "muted": "#d9c2aa",
+        "accent": "#ffb36b",
+        "secondary": "#ffdf99",
+        "border": "#584032"
+      }
+    },
+    {
+      "id": "mono",
+      "name": "PURE MONOCHROME",
+      "colors": {
+        "bg": "#090909",
+        "panel": "#1a1a1a",
+        "text": "#fafafa",
+        "muted": "#bcbcbc",
+        "accent": "#eeeeee",
+        "secondary": "#c5c5c5",
+        "border": "#414141"
+      }
+    }
+  ]
+}

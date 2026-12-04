@@ -31,3 +31,6 @@ test-results/
 *.zip
 *.exe
 *.dmg
+
+# Allowlisted GitHub Pages staging output
+_site/

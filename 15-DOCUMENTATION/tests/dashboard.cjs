@@ -48,20 +48,20 @@ for (const id of [
   assert.equal($('nav a[aria-current="page"]').hash, "#" + id);
 }
 route("websites");
-assert.equal(all(".project-card").length, 1);
+assert.equal(all(".project-card").length, 2);
 $("#project-search").value = "no-such-project";
 $("#project-search").dispatchEvent(new w.Event("input"));
 assert.equal(all(".project-card").length, 0);
 assert.ok($(".empty"));
 $("#project-search").value = "natan";
 $("#project-search").dispatchEvent(new w.Event("input"));
-assert.equal(all(".project-card").length, 1);
+assert.equal(all(".project-card").length, 2);
 $("#status-filter").value = "Completed";
 $("#status-filter").dispatchEvent(new w.Event("input"));
 assert.equal(all(".project-card").length, 0);
 $("#status-filter").value = "In Progress";
 $("#status-filter").dispatchEvent(new w.Event("input"));
-assert.equal(all(".project-card").length, 1);
+assert.equal(all(".project-card").length, 2);
 $("#category-filter").value = "Web Apps";
 $("#category-filter").dispatchEvent(new w.Event("input"));
 assert.equal(all(".project-card").length, 0);

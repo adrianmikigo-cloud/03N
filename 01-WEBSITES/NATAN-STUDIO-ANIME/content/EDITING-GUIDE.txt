@@ -1,0 +1,101 @@
+NATAN STUDIO ANIME — JAK EDYTOWAĆ STRONĘ
+
+1. ZMIANA TEKSTÓW
+Otwórz content/content.json w edytorze tekstu lub na GitHubie (ikona ołówka).
+Zmień wartości po prawej stronie dwukropków. Nie usuwaj cudzysłowów, przecinków
+ani nawiasów. Zapisz plik jako UTF-8. Możesz pisać po polsku; ustaw site.language
+na "pl". Wszystkie zwykłe teksty strony, etykiety, opisy, przyciski i komunikaty
+są tutaj. Jedynie awaryjny komunikat przy uszkodzonym JSON oraz ekran startowy
+muszą istnieć w kodzie, aby działać bez pliku JSON.
+
+hero = pierwszy ekran; projects = główny projekt; gallery = galeria i kategorie;
+characters = postacie; episodes = odcinki; about = studio; footer = stopka;
+nav = nawigacja; ui = przyciski panelu i komunikaty. Pola alt opisują obrazy.
+Nazwy/opisy układów, nazwy palet i ich kolory są w content/design-config.json.
+
+2. DODANIE FILMU
+Dodaj prawdziwy plik .mp4 lub .webm do 03-ANIMATION/NatanAnime001/.
+Filmy są domyślnie ignorowane przez repozytorium, aby nie dodawać przypadkiem
+wielkich plików. Dla małego, zatwierdzonego pliku użyj jawnie:
+git add -f "03-ANIMATION/NatanAnime001/nazwa.mp4"
+Duże filmy przechowuj na zewnętrznym hostingu; użyj bezpośredniego adresu HTTPS.
+Nie umieszczaj kluczy API ani prywatnych tokenów w adresach.
+
+W videos dopisz obiekt (oddzielony przecinkiem od poprzedniego):
+{
+  "id": "scene-06",
+  "title": "Rzeczywisty tytuł sceny",
+  "description": "Opis sceny",
+  "category": "action",
+  "src": "../../03-ANIMATION/NatanAnime001/nazwa.mp4",
+  "thumbnail": "assets/thumbnails/moj-kadr.jpg",
+  "duration": "00:08",
+  "format": "1280 × 720 / MP4",
+  "type": "video/mp4"
+}
+Dla WebM wpisz video/webm. Identyfikatory muszą być unikalne. Dostępne kategorie:
+trailers, episodes, action, characters, cinematic, bts. Kategorie można rozszerzać
+w gallery.categories. Galeria działa bez przebudowy kodu i bez przeładowań filtrów.
+Film ładowany jest dopiero po otwarciu odtwarzacza. Dźwięk nie startuje automatycznie.
+
+3. MINIATURA I TŁO
+Dodaj prawdziwy kadr JPG/WebP/PNG do assets/thumbnails/. Wpisz jego ścieżkę w
+thumbnail. Ścieżki liczone są od index.html portfolio, nie od folderu content/.
+Zmiana tła: hero.image i hero.backgroundVideo. Pusty backgroundVideo wyłącza film.
+Używaj małych miniatur i optymalnych obrazów, nie kopii wielkiego materiału wideo.
+
+4. DODANIE POSTACI
+W characters dopisz np.:
+{
+  "name": "Potwierdzone imię",
+  "role": "Udokumentowana rola",
+  "description": "Opis potwierdzony w projekcie",
+  "image": "assets/images/moja-postac.jpg",
+  "alt": "Opis obrazu dla czytnika ekranu"
+}
+Nie dopisuj fikcyjnych mocy ani biografii. Postać bez imienia może mieć nazwę opisową.
+
+5. DODANIE ODCINKA
+Obecnie episodes to pusta lista — nie ma gotowych odcinków. Gdy powstanie:
+{
+  "number": "01",
+  "title": "Potwierdzony tytuł",
+  "description": "Opis odcinka",
+  "image": "assets/images/episode-artwork-PLACEHOLDER.svg",
+  "videoId": ""
+}
+Pusty videoId oznacza IN PRODUCTION. Gdy plik jest gotowy, najpierw dodaj go
+w videos, a następnie wpisz tutaj jego id. Zastąp planszę PLACEHOLDER prawdziwym
+kadrem. Nie twórz pustych plików mp4 ani fikcyjnych odcinków.
+
+6. OPIS PROJEKTU I ZWIASTUN
+Zmień projects[0].title, description, metadata, genre i note.
+Brak zwiastuna: trailerVideoId pozostaje pusty. Po dodaniu prawdziwego zwiastuna
+w videos ustaw jego id w trailerVideoId i zmień trailerLabel na WATCH TRAILER.
+Główne hero.videoId powinno wskazywać istniejący klip.
+
+7. DESIGN STUDIO
+Przycisk DESIGN STUDIO pozwala wybrać 8 kompozycji i 6 palet.
+Kliknięcia od razu zmieniają stronę i zapisują wybór na tym urządzeniu.
+LIVE PREVIEW zamyka panel. RESET DESIGN przywraca cinematic + midnight.
+SAVE MY DESIGN potwierdza zapis. W trybie blokowania pamięci działa tylko podgląd.
+Nie zmienia to domyślnego wyglądu dla innych osób. Domyślne ustawienia są w
+content/design-config.json (defaultLayout i defaultTheme).
+Kolory zapisuj jako sześciocyfrowe HEX, np. #52bfff. Identyfikatory układów są
+powiązane z CSS: nie zmieniaj ich nazw bez odpowiedniej zmiany stylów.
+
+8. KONTAKT
+Zmień footer.contactText i contactUrl. Pusty adres nie tworzy fikcyjnego linku.
+Obsługiwane są adresy HTTP/HTTPS (np. prawdziwa strona kontaktowa).
+
+9. PODGLĄD I PUBLIKACJA
+Uruchom z katalogu głównego repo:
+python3 -m http.server 8080 --bind 0.0.0.0
+Otwórz /01-WEBSITES/NATAN-STUDIO-ANIME/ na tym serwerze.
+Nie otwieraj HTML przez file:// — fetch JSON potrzebuje serwera HTTP.
+Po zapisaniu treści odśwież stronę. W razie błędu JSON pojawi się komunikat awaryjny.
+
+Workflow GitHub Pages publikuje dashboard oraz portfolio i tylko wskazane klipy.
+Po scaleniu zmian do main uruchomi się publikacja. Nie ustawiaj katalogu tego
+portfolio jako jedynego źródła Pages bez skopiowania mediów z zachowaniem ścieżek.
+Pełna instrukcja jest w README.md katalogu strony.

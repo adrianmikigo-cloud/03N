@@ -1,0 +1,588 @@
+@media (min-width: 760px) {
+  .section {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+  .hero h1 {
+    max-width: 850px;
+  }
+  .hero-description {
+    font-size: 14px;
+  }
+  .hero-side {
+    display: block;
+  }
+  .hero-bottom {
+    bottom: 40px;
+  }
+  .section-intro {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 35px;
+  }
+  .section-intro > p {
+    margin-bottom: 3px;
+  }
+  .film-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 45px 28px;
+  }
+  .feature {
+    grid-template-columns: 1.1fr 1fr;
+    gap: 6vw;
+  }
+  .feature-art {
+    aspect-ratio: 4/5;
+  }
+  .character-grid {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+  .character-art {
+    height: 360px;
+  }
+  .about {
+    grid-template-columns: 1fr 0.85fr;
+    gap: 7vw;
+  }
+  .footer-top {
+    grid-template-columns: 1fr 1fr 0.8fr;
+    gap: 35px;
+  }
+  .footer nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .episode-grid:has(.episode-card) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .design-dialog {
+    padding: 0 35px 30px;
+  }
+  .layout-options {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .layout-mini {
+    height: 94px;
+  }
+  .theme-options {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .design-controls .button {
+    padding: 15px 22px;
+    font-size: 9px;
+  }
+  .design-controls [data-save] {
+    margin-left: auto;
+  }
+}
+@media (min-width: 1150px) {
+  .header nav {
+    display: flex;
+  }
+  #menu-button {
+    display: none;
+  }
+  .header {
+    min-height: 100px;
+  }
+  .hero-description {
+    max-width: 450px;
+  }
+  .character-art {
+    height: 440px;
+  }
+  .feature-art {
+    aspect-ratio: 1/1.05;
+  }
+  .character-copy {
+    padding: 35px;
+  }
+  [data-layout="cinematic"] .film-card:first-child:nth-last-child(5) {
+    grid-column: span 2;
+  }
+  [data-layout="cinematic"]
+    .film-card:first-child:nth-last-child(5)
+    .film-thumb {
+    aspect-ratio: 2.15/1;
+  }
+  .film-card:first-child:nth-last-child(5) h3 {
+    font-size: 30px;
+  }
+  [data-layout="neon"] .header {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 40px 22px;
+    background: var(--panel);
+    border-right: 1px solid var(--border);
+  }
+  [data-layout="neon"] .header nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+    margin-top: 70px;
+  }
+  [data-layout="neon"] .header-actions {
+    margin-top: auto;
+  }
+  [data-layout="neon"] main,
+  [data-layout="neon"] .footer {
+    margin-left: 200px;
+  }
+  [data-layout="neon"] .hero {
+    width: calc(100% - 40px);
+    min-height: 94svh;
+  }
+  [data-layout="neon"] .hero h1 {
+    font-size: clamp(60px, 7vw, 110px);
+  }
+  [data-layout="neon"] .film-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  [data-layout="neon"] .film-card:first-child {
+    grid-column: span 2;
+  }
+  [data-layout="neon"] .film-card:first-child .film-thumb {
+    aspect-ratio: 16/9;
+  }
+  [data-layout="studio"] .header {
+    background: var(--panel);
+  }
+  [data-layout="studio"] .header nav {
+    border-left: 1px solid var(--border);
+    padding-left: 35px;
+  }
+  [data-layout="manga"] .header nav a {
+    border-bottom: 2px solid var(--text);
+    padding: 6px 0;
+    font-style: italic;
+  }
+  [data-layout="video"] .header {
+    justify-content: center;
+    gap: 50px;
+  }
+  [data-layout="video"] .header .brand {
+    margin-right: auto;
+  }
+  [data-layout="video"] .film-card:first-child:nth-last-child(5) .film-thumb {
+    aspect-ratio: 16/9;
+  }
+  [data-layout="minimal"] .header {
+    padding-top: 35px;
+    padding-bottom: 35px;
+  }
+  [data-layout="minimal"] .header nav a {
+    font-size: 9px;
+    font-weight: 400;
+    letter-spacing: 2px;
+  }
+  [data-layout="minimal"] .film-card:first-child:nth-last-child(5) .film-thumb {
+    aspect-ratio: 16/9;
+  }
+  [data-layout="story"] .header {
+    position: fixed;
+    inset: 30% auto auto 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    background: color-mix(in srgb, var(--bg) 90%, transparent);
+    border: 1px solid var(--border);
+    width: 150px;
+    align-items: flex-start;
+    gap: 30px;
+  }
+  [data-layout="story"] .header .brand {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+  [data-layout="story"] .header .brand-mark {
+    font-size: 26px;
+  }
+  [data-layout="story"] .header .brand small {
+    font-size: 5px;
+  }
+  [data-layout="story"] .header nav {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    counter-reset: chapter;
+  }
+  [data-layout="story"] .header nav a::before {
+    counter-increment: chapter;
+    content: "0" counter(chapter) " / ";
+    color: var(--accent);
+  }
+  [data-layout="story"] .header nav a {
+    font-size: 8px;
+  }
+  [data-layout="story"] .design-trigger {
+    padding: 9px 5px;
+    font-size: 7px;
+  }
+  [data-layout="story"] .section {
+    padding-left: 210px;
+  }
+  [data-layout="story"] .hero {
+    padding-left: 210px;
+  }
+  [data-layout="story"] .hero-content {
+    max-width: 1100px;
+  }
+  [data-layout="story"] .film-card:first-child:nth-last-child(5) {
+    grid-column: auto;
+  }
+  [data-layout="grid"] .header {
+    background: var(--bg);
+  }
+  [data-layout="grid"] .header nav {
+    gap: 14px;
+  }
+  [data-layout="grid"] .header nav a {
+    border: 1px solid var(--border);
+    padding: 7px 10px;
+    font-size: 8px;
+  }
+  [data-layout="grid"] .film-card:first-child:nth-last-child(5) .film-thumb {
+    aspect-ratio: 4/3;
+  }
+}
+@media (min-width: 1800px) {
+  .section {
+    padding-left: max(var(--gutter), calc((100vw - 1600px) / 2));
+    padding-right: max(var(--gutter), calc((100vw - 1600px) / 2));
+  }
+  .hero-content {
+    max-width: 1000px;
+  }
+}
+@media (max-width: 1149px) {
+  [data-layout="studio"] .film-card {
+    grid-template-columns: 1.3fr 1fr;
+  }
+  [data-layout="grid"] .hero h1 {
+    font-size: 75px;
+  }
+  [data-layout="grid"] .film-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  [data-layout="grid"] .film-card:first-child {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+  [data-layout="grid"] .film-card:nth-child(4) {
+    grid-column: auto;
+  }
+  [data-layout="grid"] .film-card:nth-child(3n) {
+    margin-top: 0;
+  }
+}
+@media (max-width: 759px) {
+  .hero h1 {
+    font-size: clamp(46px, 13vw, 85px);
+    max-width: 600px;
+  }
+  .hero-content {
+    max-width: 100%;
+  }
+  .hero-veil {
+    background:
+      linear-gradient(
+        90deg,
+        color-mix(in srgb, var(--bg) 90%, transparent),
+        color-mix(in srgb, var(--bg) 30%, transparent)
+      ),
+      linear-gradient(0deg, var(--bg), transparent);
+  }
+  .hero-media img,
+  .hero-media video {
+    object-position: 45% center;
+  }
+  .hero {
+    padding-top: 160px;
+  }
+  .hero .eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.6px;
+  }
+  .hero-description {
+    max-width: 260px;
+  }
+  .button {
+    min-height: 46px;
+    padding: 14px 16px;
+    font-size: 8px;
+  }
+  .hero-buttons {
+    gap: 10px;
+  }
+  .section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+  .feature h2 {
+    font-size: 40px;
+  }
+  .feature-art {
+    aspect-ratio: 16/11;
+  }
+  .film-info {
+    font-size: 7px;
+  }
+  .film-card h3 {
+    font-size: 23px;
+  }
+  .hero-coordinate {
+    font-size: 8px;
+  }
+  .scroll-link {
+    letter-spacing: 1.1px;
+    font-size: 7px;
+  }
+  .character-art {
+    height: auto;
+    aspect-ratio: 4/3;
+  }
+  .character-copy h3 {
+    font-size: 30px;
+  }
+  .episode-pending {
+    gap: 20px;
+  }
+  .episode-pending h3 {
+    font-size: 16px;
+  }
+  .pending-symbol {
+    font-size: 45px;
+  }
+  .film-dialog video {
+    max-height: 58svh;
+  }
+  .film-caption {
+    padding: 20px;
+  }
+  .film-caption h2 {
+    font-size: 22px;
+  }
+  .dialog-close {
+    min-height: 46px;
+  }
+  .design-dialog {
+    max-height: 92svh;
+  }
+  .layout-options small {
+    font-size: 8px;
+  }
+  .layout-options strong {
+    font-size: 7px;
+    letter-spacing: 0.5px;
+  }
+  .design-controls {
+    gap: 10px;
+  }
+  .design-controls .button {
+    flex: 1;
+  }
+  .design-controls .text-link {
+    font-size: 8px;
+    order: 2;
+    width: 100%;
+  }
+  .design-dialog h2 {
+    font-size: 32px;
+  }
+  .design-dialog > .eyebrow {
+    font-size: 8px;
+  }
+  /* Mobile-specific compositions retain identity without shrinking desktop canvases. */
+  [data-layout="studio"] .hero {
+    padding-top: 140px;
+    padding-bottom: 250px;
+    min-height: 900px;
+    align-items: flex-start;
+  }
+  [data-layout="studio"] .hero-content {
+    max-width: 100%;
+  }
+  [data-layout="studio"] .hero-media {
+    inset: auto 22px 75px;
+    height: 260px;
+    opacity: 0.85;
+  }
+  [data-layout="studio"] .hero-veil {
+    background: linear-gradient(
+      0deg,
+      var(--panel),
+      transparent 40%,
+      var(--panel) 70%
+    );
+  }
+  [data-layout="studio"] .hero h1 {
+    font-size: 59px;
+    max-width: 500px;
+  }
+  [data-layout="studio"] .film-card {
+    display: block;
+    border-bottom: 1px solid var(--border);
+  }
+  [data-layout="studio"] .film-info {
+    margin-top: 17px;
+  }
+  [data-layout="neon"] .hero {
+    margin: 100px 12px 12px;
+    width: calc(100% - 24px);
+    padding-left: 22px;
+    padding-right: 22px;
+    min-height: 80svh;
+    padding-top: 75px;
+  }
+  [data-layout="neon"] .hero h1 {
+    font-size: clamp(43px, 12vw, 75px);
+  }
+  [data-layout="neon"] .film-card {
+    padding: 10px;
+  }
+  [data-layout="manga"] .hero {
+    margin-top: 100px;
+    min-height: 82svh;
+    padding: 90px 22px 130px;
+  }
+  [data-layout="manga"] .hero h1 {
+    font-size: clamp(55px, 15vw, 90px);
+  }
+  [data-layout="video"] .hero {
+    min-height: 85svh;
+    padding-bottom: 130px;
+  }
+  [data-layout="video"] .hero h1 {
+    font-size: clamp(44px, 12vw, 80px);
+  }
+  [data-layout="video"] .film-card {
+    flex-basis: 92%;
+  }
+  [data-layout="video"] .section-intro {
+    gap: 15px;
+  }
+  [data-layout="minimal"] .hero {
+    padding-top: 30px;
+    padding-bottom: 35px;
+    gap: 25px;
+  }
+  [data-layout="minimal"] .hero h1 {
+    font-size: clamp(40px, 11vw, 70px);
+  }
+  [data-layout="minimal"] .hero-media {
+    aspect-ratio: 4/3;
+  }
+  [data-layout="minimal"] .section {
+    padding: 55px 25px;
+  }
+  [data-layout="story"] .hero h1 {
+    font-size: clamp(48px, 13vw, 85px);
+  }
+  [data-layout="story"] .feature {
+    min-height: 100svh;
+  }
+  [data-layout="story"] .section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  [data-layout="story"] .feature-art img {
+    object-position: 30% center;
+  }
+  [data-layout="story"] .film-card h3 {
+    font-size: 28px;
+  }
+  [data-layout="grid"] .hero {
+    margin: 110px 20px 10px;
+    width: calc(100% - 40px);
+    padding: 30px 20px 340px;
+    display: block;
+    min-height: 850px;
+  }
+  [data-layout="grid"] .hero-content {
+    max-width: 100%;
+  }
+  [data-layout="grid"] .hero-media {
+    inset: auto 8px 70px;
+    height: 250px;
+    transform: rotate(2deg);
+  }
+  [data-layout="grid"] .hero h1 {
+    font-size: clamp(43px, 11vw, 65px);
+  }
+  [data-layout="grid"] .hero-description {
+    padding: 0;
+    background: none;
+  }
+  [data-layout="grid"] .hero-bottom {
+    left: 20px;
+    right: 20px;
+  }
+  [data-layout="grid"] .film-grid {
+    grid-template-columns: 1fr;
+  }
+  [data-layout="grid"] .film-card:first-child,
+  [data-layout="grid"] .film-card:nth-child(4) {
+    grid-column: auto;
+  }
+  [data-layout="grid"] .film-card:nth-child(even) {
+    margin-left: 20px;
+  }
+  [data-layout="grid"] .film-card:nth-child(odd) {
+    margin-right: 20px;
+  }
+  [data-layout="grid"] .film-card:nth-child(3n) {
+    margin-top: 0;
+  }
+  [data-layout="grid"] .feature {
+    grid-template-columns: 1fr;
+  }
+  [data-layout="grid"] .character-grid {
+    grid-template-columns: 1fr;
+  }
+  [data-layout="grid"] .character-card:nth-child(2) {
+    margin-top: 0;
+    margin-left: 20px;
+  }
+}
+@media (max-width: 360px) {
+  .brand {
+    font-size: 15px;
+    gap: 7px;
+  }
+  .brand small {
+    font-size: 6px;
+    letter-spacing: 2px;
+  }
+  .brand-mark {
+    font-size: 30px;
+  }
+  .header {
+    padding: 18px;
+  }
+  .header-actions {
+    gap: 7px;
+  }
+  .design-trigger {
+    font-size: 7px;
+    padding: 10px 7px;
+  }
+  .hero h1 {
+    font-size: 43px;
+  }
+  .hero-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .design-controls .button {
+    font-size: 7px;
+    padding: 12px 9px;
+  }
+}

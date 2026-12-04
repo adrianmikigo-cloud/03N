@@ -220,6 +220,26 @@
     footer.querySelector(".copyright span").textContent = f.copyright;
   }
 
+  // Section order + visibility, driven by content.page.sectionOrder.
+  // Sections missing from the array are hidden.
+  var ALL_SECTIONS = ["home", "featured", "videos", "characters", "episodes", "about"];
+  function applySectionOrder() {
+    var order = (content.page && Array.isArray(content.page.sectionOrder) && content.page.sectionOrder.length)
+      ? content.page.sectionOrder : ALL_SECTIONS;
+    var mainEl = document.getElementById("main");
+    ALL_SECTIONS.forEach(function (id) {
+      var s = document.getElementById(id);
+      if (!s) return;
+      var idx = order.indexOf(id);
+      if (idx === -1) { s.style.display = "none"; return; }
+      s.style.display = "";
+    });
+    order.forEach(function (id) {
+      var s = document.getElementById(id);
+      if (s) mainEl.appendChild(s);
+    });
+  }
+
   function initReveal() {
     if (reducedMotion || !("IntersectionObserver" in window)) {
       document.querySelectorAll(".reveal").forEach(function (e) { e.classList.add("in"); });
@@ -310,7 +330,11 @@
       document.title = content.site.title;
       document.documentElement.lang = content.site.language || "en";
 
-      if (result.usedFallback) {
+      if (result.draft) {
+        var draftNote = el("div", "fallback-note",
+          "DRAFT PREVIEW — this is the unsaved working copy from admin.html (localStorage), not the published version. Save content.json to the repository to publish it.");
+        document.body.insertBefore(draftNote, document.body.firstChild);
+      } else if (result.usedFallback) {
         var note = el("div", "fallback-note",
           "Note: content.json could not be loaded (opened via file://?). Showing the built-in fallback copy. Serve the folder over HTTP for live editing — see README.md.");
         document.body.insertBefore(note, document.body.firstChild);

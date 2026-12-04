@@ -35,7 +35,8 @@ Then open: <http://localhost:8000/01-WEBSITES/NATAN-STUDIO-ANIME/>
 
 ```
 01-WEBSITES/NATAN-STUDIO-ANIME/
-├── index.html
+├── index.html         the site itself
+├── admin.html         Studio Treści — reorder sections/lists, pick hero background, export final content.json (Polish UI)
 ├── README.md
 ├── assets/
 │   ├── images/        placeholder.svg
@@ -74,6 +75,8 @@ If you prefer the website to be served from the folder itself (root of Pages), c
 ## Editing content
 
 See `content/EDITING-GUIDE.txt` (Polish): how to change texts, add a video, add a character, add an episode, change thumbnails, update project descriptions.
+
+For a no-code way to set section order/visibility, reorder videos/characters/episodes, pick the hero background and generate the final `content.json`, open **`admin.html`** (Studio Treści, Polish UI). It never publishes by itself — it exports the file; you commit it to the repo.
 
 ## Tech notes
 

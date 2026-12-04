@@ -9,6 +9,7 @@
 
   var FALLBACK_CONTENT = {
     site: { title: "NATAN STUDIO ANIME", subtitle: "Original stories. Cinematic worlds. Extraordinary characters.", tagline: "Independent anime production studio", language: "en" },
+    page: { sectionOrder: ["home", "featured", "videos", "characters", "episodes", "about"] },
     navigation: [
       { label: "HOME", href: "#home" }, { label: "FEATURED", href: "#featured" },
       { label: "VIDEOS", href: "#videos" }, { label: "CHARACTERS", href: "#characters" },
@@ -103,6 +104,24 @@
 
   function loadAll() {
     var usedFallback = false;
+
+    // Draft/preview mode: index.html?draft=1 renders the working copy
+    // saved by admin.html in this browser's localStorage.
+    var draftMode = /[?&]draft=1/.test(window.location.search);
+    if (draftMode) {
+      try {
+        var draftRaw = window.localStorage.getItem("natan-studio-draft-content");
+        if (draftRaw) {
+          var draftContent = JSON.parse(draftRaw);
+          return fetchJSON("content/design-config.json")
+            .catch(function () { return FALLBACK_DESIGN; })
+            .then(function (cfg) {
+              return { content: draftContent, design: cfg, usedFallback: false, draft: true };
+            });
+        }
+      } catch (e) { /* fall through to the normal load */ }
+    }
+
     return Promise.all([
       fetchJSON("content/content.json").catch(function () { usedFallback = true; return FALLBACK_CONTENT; }),
       fetchJSON("content/design-config.json").catch(function () { usedFallback = true; return FALLBACK_DESIGN; })

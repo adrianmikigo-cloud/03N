@@ -18,6 +18,18 @@ const PROJECTS = [
     liveUrl: "",
     githubUrl: "https://github.com/adrianmikigo-cloud/03N",
   },
+  {
+    name: "NATAN STUDIO ANIME",
+    category: "Websites",
+    description:
+      "Official website for NATAN: THE HIDDEN WARRIOR — cinematic anime series site: rooftop mask-reveal hero video, episodes guide, 100-frame series gallery, fullscreen character profiles with config-driven media gallery, and a Design Studio with 8 layouts × 6 themes.",
+    status: "In Progress",
+    preview: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
+    tech: ["HTML", "CSS", "JavaScript"],
+    folder: "01-WEBSITES/NATAN-STUDIO-ANIME",
+    liveUrl: "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME",
+  },
 ];
 
 const SKILLS = [

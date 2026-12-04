@@ -1,7 +1,7 @@
 /* NATAN STUDIO — dependency-free UI, hash routing, reusable renderers. */
 "use strict";
 const REPO = "https://github.com/adrianmikigo-cloud/03N";
-const BRANCH = "main";
+const BRANCH = "arena/07e02b06-03n";
 const tree = (path) =>
   `${REPO}/tree/${encodeURIComponent(BRANCH)}/${path.split("/").map(encodeURIComponent).join("/")}`;
 const sections = [

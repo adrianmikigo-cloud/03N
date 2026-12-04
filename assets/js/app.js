@@ -254,6 +254,174 @@ function bindShotsGallery() {
     });
   });
 }
+const TODAY_RELEASES = [
+  {
+    badge: "PORTFOLIO · HERO VIDEO",
+    title: "NATAN STUDIO ANIME — Strona główna",
+    desc: "Flagowe portfolio z wideo z dachu w hero, 4 postaciami, 5 odcinkami, galerią Google Flow oraz panelem Design Studio (6 motywów × 8 układów).",
+    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
+    href: "01-WEBSITES/NATAN-STUDIO-ANIME/",
+    cta: "Otwórz portfolio ↗",
+  },
+  {
+    badge: "45 MP4 · 4 SLIDERY",
+    title: "50 Shot Cinematic Gallery",
+    desc: "45 gotowych ujęć Full HD 24 fps (24× 16:9 + 21× 9:16) podzielonych na 4 kategorie ze sliderami, filtrami kolorystyki i odtwarzaczem Lightbox.",
+    thumb: "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg",
+    href: "01-WEBSITES/NATAN-STUDIO-ANIME/shots/",
+    cta: "Otwórz 50 ujęć ↗",
+  },
+  {
+    badge: "20 TEŁ 16:9 · PL / EN / DE",
+    title: "20 Cinematic Anime Environments",
+    desc: "Biblioteka 20 filmowych lokacji anime 16:9 z opisami w 3 językach, notatkami oświetlenia i kopiowaniem promptów Google Flow jednym kliknięciem.",
+    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/preview.png",
+    href: "01-WEBSITES/NATAN-STUDIO-ANIME/environments.html",
+    cta: "Otwórz 20 scenerii ↗",
+  },
+  {
+    badge: "31 GRAFIK · LIGHTBOX",
+    title: "NATAN Character Bible",
+    desc: "Kompletna biblia wizualna bohatera: 12 ekspresji twarzy, 7 kątów głowy, 8 póz ciała oraz 4 detale z pełnoekranowym profilem i galerią.",
+    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/body-poses/NATAN-POSE-HERO.jpg",
+    href: "01-WEBSITES/NATAN-STUDIO-ANIME/#characters",
+    cta: "Otwórz biblię postaci ↗",
+  },
+  {
+    badge: "5 ODCINKÓW · 100 KLATEK BTS",
+    title: "Sezon 1 · Scenariusze & Galeria 100 klatek",
+    desc: "Centrum produkcji NATAN: THE HIDDEN WARRIOR z przeglądarką scenariusza, opisem odcinków i 100 prawdziwymi klatkami z 5 sekwencji AI.",
+    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_04.jpg",
+    href: "01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior/",
+    cta: "Otwórz Sezon 1 ↗",
+  },
+  {
+    badge: "CMS · UKŁAD SEKCJI",
+    title: "Studio Treści (admin.html)",
+    desc: "Interaktywny panel zarządzania treścią JSON, kolejnością sekcji na stronie głównej i konfiguracją wizualną NATAN STUDIO ANIME.",
+    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/cinematic-showcase.jpg",
+    href: "01-WEBSITES/NATAN-STUDIO-ANIME/admin.html",
+    cta: "Otwórz Studio Treści ↗",
+  },
+];
+
+const SHOWCASE_ENVIRONMENTS = [
+  ["ENV_001_BEDROOM", "01 · Japońska Sypialnia", "Ciepłe popołudniowe słońce"],
+  ["ENV_002_LIVING_ROOM", "02 · Nowoczesny Salon", "Światło dzienne i ogród"],
+  ["ENV_003_KITCHEN", "03 · Kuchnia Anime", "Poranne promienie słońca"],
+  ["ENV_004_SCHOOL_CLASS", "04 · Japońska Klasa", "Złote cienie po lekcjach"],
+  ["ENV_005_SCHOOL_CORRIDOR", "05 · Szkolny Korytarz", "Rytmiczne pasy światła"],
+  ["ENV_006_SCHOOL_ROOFTOP", "06 · Dach Szkoły", "Panorama miasta i chmury"],
+  ["ENV_007_LIBRARY", "07 · Biblioteka Anime", "Ciepłe lampki i regały"],
+  ["ENV_008_JAPANESE_STREET", "08 · Japońska Ulica", "Automaty i miejski rytm"],
+  ["ENV_009_SHOPPING_DISTRICT", "09 · Dzielnica Handlowa", "Szyldy i gwar miasta"],
+  ["ENV_010_CAFE", "10 · Kawiarnia Anime", "Przytulne wnętrze i kawa"],
+  ["ENV_011_PARK", "11 · Park Miejski", "Zieleń i alejki spacerowe"],
+  ["ENV_012_CHERRY_GARDEN", "12 · Ogród Sakury", "Opada płatki wiśni"],
+  ["ENV_013_TRAIN_STATION", "13 · Stacja Kolejowa", "Peron i zachód słońca"],
+  ["ENV_014_BEACH", "14 · Plaża i Ocean", "Błękit fal i horyzont"],
+  ["ENV_015_SUMMER_FESTIVAL", "15 · Letni Festiwal", "Lampiony i nocne niebo"],
+  ["ENV_016_RAINY_CITY", "16 · Deszczowe Miasto", "Neony w mokrym asfalcie"],
+  ["ENV_017_NIGHT_BEDROOM", "17 · Nocna Sypialnia", "Blask ekranu i księżyca"],
+  ["ENV_018_CITY_ROOFTOP", "18 · Nocny Dach Miasta", "Nocna panorama metropolii"],
+  ["ENV_019_ART_STUDIO", "19 · Pracownia Artystyczna", "Szkice, płótna i światło"],
+  ["ENV_020_DREAM_WORLD", "20 · Świat Snów", "Surrealistyczne obłoki"],
+];
+
+const SHOWCASE_CHARACTER_ASSETS = [
+  ["body-poses/NATAN-POSE-HERO.jpg", "Poza bohatera", "Body Poses"],
+  ["body-poses/NATAN-POSE-ACTION.jpg", "Poza akcji", "Body Poses"],
+  ["body-poses/NATAN-POSE-WALKING.jpg", "Krok / ruch", "Body Poses"],
+  ["expressions/NATAN-EXPRESSION-DETERMINED.jpg", "Determinacja", "Expressions"],
+  ["expressions/NATAN-EXPRESSION-SERIOUS.jpg", "Powaga", "Expressions"],
+  ["expressions/NATAN-EXPRESSION-SMILING.jpg", "Uśmiech", "Expressions"],
+  ["expressions/NATAN-EXPRESSION-ANGRY.jpg", "Gniew", "Expressions"],
+  ["expressions/NATAN-EXPRESSION-SCARED.jpg", "Niepokój", "Expressions"],
+  ["head-angles/NATAN-HEAD-FRONT.jpg", "Głowa — przód", "Head Angles"],
+  ["head-angles/NATAN-HEAD-THREE-QUARTER.jpg", "Kąt 3/4", "Head Angles"],
+  ["head-angles/NATAN-HEAD-LOOKING-LEFT.jpg", "Spojrzenie w lewo", "Head Angles"],
+  ["details/NATAN-DETAIL-FACE.jpg", "Detal twarzy", "Details"],
+];
+
+function todayShowcaseSection() {
+  return (
+    `<section class="today-hub" aria-label="Wszystkie publikacje NATAN STUDIO ANIME na GitHub Pages">` +
+    `${heading("NATAN STUDIO ANIME · Wszystko na GitHub Pages <span>6 modułów LIVE</span>", "01-WEBSITES/NATAN-STUDIO-ANIME/", "Otwórz portfolio ↗")}` +
+    `<div class="today-grid">${TODAY_RELEASES.map(
+      (item) =>
+        `<a class="today-card" href="${esc(item.href)}">` +
+        `<div class="today-thumb"><img src="${esc(item.thumb)}" alt="${esc(item.title)}" loading="lazy"><span class="today-badge">${esc(item.badge)}</span></div>` +
+        `<div class="today-body"><h3>${esc(item.title)}</h3><p>${esc(item.desc)}</p><span class="today-cta">${esc(item.cta)}</span></div>` +
+        `</a>`,
+    ).join("")}</div></section>`
+  );
+}
+
+function environmentsShowcaseSection() {
+  const cards = SHOWCASE_ENVIRONMENTS.map(
+    ([id, title, note]) =>
+      `<a class="env-slide-card" href="01-WEBSITES/NATAN-STUDIO-ANIME/environments.html">` +
+      `<span class="env-slide-thumb"><img src="01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/${esc(id)}/preview.png" alt="${esc(title)}" loading="lazy"><span class="dash-shot-badge">${esc(id.slice(0, 7))}</span></span>` +
+      `<span class="env-slide-body"><strong>${esc(title)}</strong><small>${esc(note)} · PL / EN / DE + Google Flow</small></span>` +
+      `</a>`,
+  ).join("");
+  return (
+    `<section class="dash-showcase-slider" data-showcase="environments" aria-label="20 Cinematic Anime Environments">` +
+    `${heading("20 Cinematic Anime Environments <span>Biblioteka teł 16:9 · PL / EN / DE</span>", "01-WEBSITES/NATAN-STUDIO-ANIME/environments.html", "Wszystkie 20 scenerii ↗")}` +
+    `<div class="dash-cat-block">` +
+    `<div class="dash-cat-head"><div><div class="eyebrow">NATAN STUDIO · ENVIRONMENTS · 20 LOKACJI</div><h3>Filmowe tła anime gotowe pod Google Flow</h3><p>Każda sceneria ma opis po polsku, angielsku i niemiecku, notatki oświetlenia oraz gotowy prompt do animacji.</p></div>` +
+    `<div class="dash-slider-nav"><button type="button" class="icon-button sc-prev" aria-label="Poprzednie scenerie">←</button><span class="dash-pos sc-pos">01 / 20</span><button type="button" class="icon-button sc-next" aria-label="Następne scenerie">→</button></div></div>` +
+    `<div class="dash-slider-track sc-track">${cards}</div>` +
+    `</div></section>`
+  );
+}
+
+function characterBibleSection() {
+  const cards = SHOWCASE_CHARACTER_ASSETS.map(
+    ([rel, title, group]) =>
+      `<a class="char-slide-card" href="01-WEBSITES/NATAN-STUDIO-ANIME/#characters">` +
+      `<span class="char-slide-thumb"><img src="01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/${esc(rel)}" alt="NATAN — ${esc(title)}" loading="lazy"><span class="dash-shot-badge">${esc(group)}</span></span>` +
+      `<span class="env-slide-body"><strong>NATAN · ${esc(title)}</strong><small>Character Bible · 31 grafik w portfolio</small></span>` +
+      `</a>`,
+  ).join("");
+  return (
+    `<section class="dash-showcase-slider" data-showcase="characters" aria-label="NATAN Character Bible">` +
+    `${heading("NATAN Character Bible <span>31 grafik produkcyjnych</span>", "01-WEBSITES/NATAN-STUDIO-ANIME/#characters", "Pełna galeria postaci ↗")}` +
+    `<div class="dash-cat-block">` +
+    `<div class="dash-cat-head"><div><div class="eyebrow">20-CHARACTER-ASSETS · 12 EKSPRESJI · 7 KĄTÓW · 8 PÓZ · 4 DETALE</div><h3>Spójny kanon wizualny bohatera NATAN</h3><p>Podgląd kluczowych grafik z biblii postaci — kliknij dowolną kartę, aby otworzyć pełnoekranowy profil i lightbox w portfolio.</p></div>` +
+    `<div class="dash-slider-nav"><button type="button" class="icon-button sc-prev" aria-label="Poprzednie grafiki postaci">←</button><span class="dash-pos sc-pos">01 / ${String(SHOWCASE_CHARACTER_ASSETS.length).padStart(2, "0")}</span><button type="button" class="icon-button sc-next" aria-label="Następne grafiki postaci">→</button></div></div>` +
+    `<div class="dash-slider-track sc-track">${cards}</div>` +
+    `</div></section>`
+  );
+}
+
+function bindShowcaseSliders() {
+  document.querySelectorAll(".dash-showcase-slider").forEach((sec) => {
+    const track = sec.querySelector(".sc-track");
+    const prev = sec.querySelector(".sc-prev");
+    const next = sec.querySelector(".sc-next");
+    const pos = sec.querySelector(".sc-pos");
+    if (!track) return;
+    const cards = [...track.children];
+    const total = cards.length;
+    const step = () => {
+      const c = cards[0];
+      return c ? c.getBoundingClientRect().width + 14 : 280;
+    };
+    const update = () => {
+      const maxS = Math.max(0, track.scrollWidth - track.clientWidth);
+      const idx = total ? Math.min(total - 1, Math.max(0, Math.round(track.scrollLeft / step()))) : 0;
+      if (pos) pos.textContent = `${String(idx + 1).padStart(2, "0")} / ${String(total).padStart(2, "0")}`;
+      if (prev) prev.disabled = track.scrollLeft <= 6;
+      if (next) next.disabled = track.scrollLeft >= maxS - 6 || maxS <= 2;
+    };
+    prev?.addEventListener("click", () => track.scrollBy({ left: -step() * 1.4, behavior: "smooth" }));
+    next?.addEventListener("click", () => track.scrollBy({ left: step() * 1.4, behavior: "smooth" }));
+    track.addEventListener("scroll", update, { passive: true });
+    update();
+  });
+}
+
 function areaCard(c) {
   const s = sections.find((s) => s[0] === c.section);
   const count = PROJECTS.filter((p) => p.category === c.name).length;
@@ -280,7 +448,7 @@ function dashboard() {
     )
     .join(
       "",
-    )}</section>${heading("Creative workspaces <span>Find your flow</span>", "#docs", "All 15 directories ↗")}<section class="area-grid" aria-label="Production areas">${CATEGORIES.filter(
+    )}</section>${todayShowcaseSection()}${heading("Creative workspaces <span>Find your flow</span>", "#docs", "All 15 directories ↗")}<section class="area-grid" aria-label="Production areas">${CATEGORIES.filter(
     (c) => ["01", "03", "04", "05", "06", "07"].includes(c.num),
   )
     .map(areaCard)
@@ -294,8 +462,8 @@ function dashboard() {
     ],
     ["Start with a template", "8 reusable starters. No blank-page problem."],
     [
-      "A clean slate",
-      "No fictional client work. Your next project belongs here.",
+      "GitHub Pages LIVE",
+      "Portfolio, 50 Shot Gallery, 20 Environments (PL/EN/DE), Character Bible (31 grafik), Season 1 (100 klatek) i Studio Treści opublikowane na Pages.",
     ],
   ]
     .map(
@@ -304,14 +472,14 @@ function dashboard() {
     )
     .join(
       "",
-    )}<a class="text-link" href="#docs">Read the studio handbook ↗</a></div></section></div>${shotsGallerySection()}`;
+    )}<a class="text-link" href="#docs">Read the studio handbook ↗</a></div></section></div>${shotsGallerySection()}${environmentsShowcaseSection()}${characterBibleSection()}`;
 }
 function filters(categories) {
   return `<div class="filters"><input type="search" id="project-search" placeholder="Search projects…" aria-label="Search projects"><select id="category-filter" aria-label="Filter category"><option value="">All categories</option>${categories.map((c) => `<option>${esc(c)}</option>`).join("")}</select><select id="status-filter" aria-label="Filter status"><option value="">All statuses</option>${["In Progress", "Completed", "Planned", "Experiment"].map((c) => `<option>${c}</option>`).join("")}</select></div><div class="result-count" id="result-count" aria-live="polite"></div><div id="project-results" class="project-grid"></div>`;
 }
 function projectArea(id) {
   const cats = CATEGORIES.filter((c) => c.section === id);
-  return `<div class="notice">${cats.map((c) => external(tree(c.folder), c.folder)).join(" &nbsp; · &nbsp; ")}</div>${filters(cats.map((c) => c.name))}${id === "animation" ? shotsGallerySection() : ""}${id === "portfolio" ? '<p class="small">Only mark a project Completed after delivery. Client work must be cleared for public release.</p>' : ""}`;
+  return `<div class="notice">${cats.map((c) => external(tree(c.folder), c.folder)).join(" &nbsp; · &nbsp; ")}</div>${filters(cats.map((c) => c.name))}${id === "animation" ? shotsGallerySection() : ""}${id === "ai" ? environmentsShowcaseSection() : ""}${id === "design" ? characterBibleSection() : ""}${id === "portfolio" ? '<p class="small">Only mark a project Completed after delivery. Client work must be cleared for public release.</p>' : ""}`;
 }
 function bindProjects(id) {
   const allowed = CATEGORIES.filter((c) => c.section === id).map((c) => c.name);
@@ -418,10 +586,13 @@ function route() {
           ? docsView()
           : projectArea(key);
   if (key === "assets") bindSkills();
-  else if (key === "dashboard") bindShotsGallery();
-  else if (!["dashboard", "docs"].includes(key)) {
+  else if (key === "dashboard") {
+    bindShotsGallery();
+    bindShowcaseSliders();
+  } else if (!["dashboard", "docs"].includes(key)) {
     bindProjects(key);
     if (key === "animation") bindShotsGallery();
+    if (key === "ai" || key === "design") bindShowcaseSliders();
   }
   closeMenu();
   window.scrollTo(0, 0);

@@ -1,0 +1,33 @@
+# Secrets and local environments
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+# Dependencies, caches and generated builds
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.cache/
+coverage/
+playwright-report/
+test-results/
+# Large original media and editable production files (use external storage)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.flac
+*.psd
+*.psb
+*.blend
+*.aep
+*.prproj
+*.zip
+*.exe
+*.dmg

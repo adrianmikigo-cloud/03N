@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pl" data-theme="midnight-blue">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Screenplay Viewer — NATAN: THE HIDDEN WARRIOR · Season 1</title>
+  <link rel="icon" href="../../assets/logos/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/screenplay.css" />
+</head>
+<body data-layout="cinematic-movie">
+
+  <header class="sp-nav">
+    <a class="brand" href="index.html" aria-label="Back to series page">
+      <img src="../../assets/logos/logo.svg" alt="" width="30" height="30" />
+      <span class="brand-name">NATAN: <small>THE HIDDEN WARRIOR</small></span>
+    </a>
+    <span class="spacer"></span>
+    <a class="back-link" href="index.html" style="color:var(--text-dim);font-size:.72rem;font-weight:800;letter-spacing:.18em">← SERIA</a>
+  </header>
+
+  <div class="sp-body">
+    <!-- ============ SIDEBAR: season / episode / search / scene list ============ -->
+    <aside class="sp-sidebar" aria-label="Nawigacja po scenariuszu">
+      <h2>SEZON</h2>
+      <select class="sp-search" id="season-select" aria-label="Wybierz sezon">
+        <option value="1" selected>SEASON 1 — NATAN: THE HIDDEN WARRIOR (dostępny)</option>
+        <option value="2" disabled>SEASON 2 — w przygotowaniu</option>
+      </select>
+      <p class="season-note">Season 1 zawiera kompletne scenariusze 5 odcinków. Sezon 2: zobacz `story-bible.md` (pomysły).</p>
+
+      <h2>ODCINEK</h2>
+      <div class="ep-tabs" id="ep-tabs" role="tablist" aria-label="Wybierz odcinek"></div>
+      <div class="season-note" id="ep-title-note"></div>
+
+      <h2>SZUKAJ W SCENARIUSZU</h2>
+      <input type="search" class="sp-search" id="sp-search" placeholder="np. mask, energy, Lena, rooftop…" aria-label="Szukaj w scenariuszu" />
+
+      <h2>SCENY <span id="scene-count"></span></h2>
+      <nav class="scene-list" id="scene-list" aria-label="Lista scen"></nav>
+    </aside>
+
+    <!-- ============ MAIN: current scene + print-all container ============ -->
+    <main class="sp-main">
+      <div class="sp-ep-head">
+        <h1 id="ep-heading">EPISODE 1 — THE SECRET OF NATAN</h1>
+        <div class="sp-ep-meta">
+          <span id="ep-runtime">~5:00</span>
+          <span id="ep-status">IN PRODUCTION</span>
+          <span id="ep-locations"></span>
+        </div>
+        <div class="sp-toolbar">
+          <button class="btn btn-ghost" id="prev-scene" type="button">← PREV SCENE</button>
+          <button class="btn btn-ghost" id="next-scene" type="button">NEXT SCENE →</button>
+          <button class="btn btn-primary" id="print-episode" type="button">PRINT / PDF</button>
+          <a class="btn btn-ghost" id="download-screenplay" href="#" download>DOWNLOAD .MD</a>
+          <a class="btn btn-ghost" id="open-flow-prompts" href="#" target="_blank" rel="noopener">FLOW PROMPTS ↗</a>
+        </div>
+      </div>
+
+      <div class="screen-content">
+        <article class="scene-card" id="scene-card" aria-live="polite"></article>
+      </div>
+
+      <!-- print-only: full episode screenplay -->
+      <div class="print-only" id="print-container"></div>
+    </main>
+  </div>
+
+  <div class="toast" id="sp-toast" role="status"></div>
+
+  <script src="../../js/screenplay.js"></script>
+</body>
+</html>

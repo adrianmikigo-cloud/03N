@@ -132,7 +132,7 @@
 
     var seriesBtn = panel.querySelector(".btn-ghost");
     seriesBtn.textContent = f.seriesButton;
-    seriesBtn.href = "#episodes";
+    seriesBtn.href = "series/natan-the-hidden-warrior/";
   }
 
   function renderCharacters() {

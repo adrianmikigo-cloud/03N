@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en" data-theme="midnight-blue">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="NATAN STUDIO ANIME — original anime stories, cinematic worlds, extraordinary characters. Portfolio of Google Flow animations." />
+  <meta name="theme-color" content="#05070f" />
+  <title>NATAN STUDIO ANIME</title>
+  <link rel="icon" href="assets/logos/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/layouts.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-layout="cinematic-movie">
+  <a class="skip" href="#main" style="position:absolute;left:-9999px;">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav">
+    <a class="brand" href="#home" aria-label="NATAN STUDIO ANIME — home">
+      <img src="assets/logos/logo.svg" alt="" width="38" height="38" />
+      <span class="brand-name">NATAN <small>STUDIO ANIME</small></span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Main navigation"></nav>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main id="main">
+    <!-- ============ SECTION A: CINEMATIC HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <span class="letterbox top" aria-hidden="true"></span>
+      <span class="letterbox bottom" aria-hidden="true"></span>
+      <div class="wrap hero-content">
+        <img class="hero-logo" src="assets/logos/logo.svg" alt="" />
+        <h1>ENTER THE WORLD OF ANIME</h1>
+        <p class="hero-sub">Original stories. Cinematic worlds. Extraordinary characters.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button">WATCH THE ANIME</button>
+          <a class="btn btn-ghost" href="#videos">EXPLORE PROJECTS</a>
+        </div>
+      </div>
+      <button class="scroll-hint" type="button" aria-label="Scroll down">
+        <span>SCROLL</span>
+        <img src="assets/icons/arrow-down.svg" alt="" />
+      </button>
+    </section>
+
+    <!-- ============ SECTION B: FEATURED ANIME ============ -->
+    <section id="featured">
+      <div class="wrap">
+        <div class="featured-panel reveal" id="featured-panel">
+          <div class="featured-visual" aria-hidden="true"></div>
+          <div class="featured-info">
+            <span class="kicker">FEATURED ANIME</span>
+            <h3>NATAN: THE HIDDEN WARRIOR</h3>
+            <p class="featured-desc"></p>
+            <div class="meta-grid">
+              <div><span>EPISODES</span><strong>IN PRODUCTION</strong></div>
+              <div><span>GENRE</span><strong>Action / Adventure</strong></div>
+              <div><span>PRODUCTION</span><strong>Google Flow</strong></div>
+            </div>
+            <div class="featured-actions">
+              <button class="btn btn-primary" type="button">WATCH TRAILER</button>
+              <a class="btn btn-ghost" href="#episodes">EXPLORE SERIES</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION C: VIDEO PORTFOLIO ============ -->
+    <section id="videos">
+      <div class="wrap">
+        <span class="kicker reveal">VIDEO PORTFOLIO</span>
+        <h2 class="section-title reveal" data-chapter="CHAPTER 01">GOOGLE FLOW ANIMATIONS</h2>
+        <p class="section-desc reveal"></p>
+        <div class="filters" id="video-filters" role="tablist" aria-label="Video categories"></div>
+        <div class="gallery" id="video-gallery"></div>
+        <div class="gallery-empty" id="gallery-empty" style="display:none"></div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION D: CHARACTER SHOWCASE ============ -->
+    <section id="characters">
+      <div class="wrap">
+        <span class="kicker reveal">CHARACTER SHOWCASE</span>
+        <h2 class="section-title reveal" data-chapter="CHAPTER 02">MEET THE CHARACTERS</h2>
+        <p class="section-desc reveal"></p>
+        <div class="char-grid" id="char-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION E: EPISODES ============ -->
+    <section id="episodes">
+      <div class="wrap">
+        <span class="kicker reveal">EPISODES</span>
+        <h2 class="section-title reveal" data-chapter="CHAPTER 03">THE SERIES</h2>
+        <p class="section-desc reveal"></p>
+        <div class="ep-grid" id="ep-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION F: ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="wrap">
+        <span class="kicker reveal">ABOUT NATAN STUDIO</span>
+        <h2 class="section-title reveal" data-chapter="CHAPTER 04">ABOUT NATAN STUDIO</h2>
+        <p class="about-text reveal"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ SECTION G: FOOTER ============ -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand footer-logo" href="#home">
+            <img src="assets/logos/logo.svg" alt="" width="38" height="38" />
+            <span class="brand-name">NATAN STUDIO ANIME</span>
+          </a>
+          <p></p>
+        </div>
+        <div class="footer-portfolio"><h4>PORTFOLIO</h4></div>
+        <div class="footer-projects"><h4>ANIME PROJECTS</h4></div>
+        <div class="footer-contact"><h4>CONTACT</h4></div>
+      </div>
+      <div class="copyright">
+        <span>© NATAN STUDIO ANIME. All rights reserved.</span>
+        <span>Created with Google Flow</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ VIDEO MODAL ============ -->
+  <div class="modal-backdrop" id="video-modal" role="dialog" aria-modal="true" aria-label="Video player">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 class="modal-title"></h3>
+        <button class="modal-fs" type="button" aria-label="Fullscreen">
+          <img src="assets/icons/fullscreen.svg" alt="" />
+        </button>
+        <button class="modal-close" type="button" aria-label="Close player">
+          <img src="assets/icons/close.svg" alt="" />
+        </button>
+      </div>
+      <video controls playsinline preload="metadata"></video>
+      <p class="modal-desc"></p>
+    </div>
+  </div>
+
+  <!-- ============ DESIGN STUDIO PANEL ============ -->
+  <button class="studio-btn" id="studio-open" type="button" aria-controls="studio-panel">
+    <span class="dot" aria-hidden="true"></span> DESIGN STUDIO
+  </button>
+  <aside class="studio-panel" id="studio-panel" aria-label="Design Studio">
+    <div class="studio-head">
+      <h2>DESIGN STUDIO</h2>
+      <button class="modal-close" id="studio-close" type="button" aria-label="Close Design Studio">
+        <img src="assets/icons/close.svg" alt="" />
+      </button>
+    </div>
+    <div class="studio-body">
+      <div class="current-combo" id="current-combo"></div>
+
+      <h3>LAYOUT — 8 DESIGNS</h3>
+      <div class="layout-grid" id="layout-grid"></div>
+
+      <h3>COLOR THEME — 6 PALETTES</h3>
+      <div class="theme-grid" id="theme-grid"></div>
+
+      <h3>OPTIONS</h3>
+      <label class="toggle-row">
+        <span>LIVE PREVIEW<br /><small style="color:var(--text-dim);font-weight:400">Apply changes instantly (off = stage until SAVE)</small></span>
+        <span class="switch">
+          <input type="checkbox" id="live-preview-toggle" checked />
+          <span class="track"></span>
+        </span>
+      </label>
+      <div class="studio-actions">
+        <button class="btn btn-primary" id="studio-save" type="button">SAVE MY DESIGN</button>
+        <button class="btn btn-ghost" id="studio-reset" type="button">RESET DESIGN</button>
+      </div>
+    </div>
+  </aside>
+  <div class="toast" id="studio-toast" role="status"></div>
+
+  <noscript>
+    <div class="fallback-note">This website needs JavaScript enabled to load its content. Please enable JavaScript and reload.</div>
+  </noscript>
+
+  <script src="js/content-loader.js"></script>
+  <script src="js/video-player.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/design-studio.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

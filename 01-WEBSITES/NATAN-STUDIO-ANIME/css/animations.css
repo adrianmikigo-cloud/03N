@@ -1,0 +1,37 @@
+/* ============================================================
+   NATAN STUDIO ANIME — animations & motion
+   ============================================================ */
+@keyframes heroZoom { from { transform: scale(1); } to { transform: scale(1.12); } }
+@keyframes bounce { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+@keyframes cardIn { from { opacity: 0; transform: translateY(16px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+@keyframes glowPulse { 0%,100% { box-shadow: 0 0 18px var(--accent-soft); } 50% { box-shadow: var(--glow); } }
+@keyframes scanline { from { background-position: 0 0; } to { background-position: 0 120px; } }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes spinSlow { to { transform: rotate(360deg); } }
+
+/* scroll reveal */
+.reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+.reveal.in { opacity: 1; transform: none; }
+.reveal[data-delay="1"] { transition-delay: .12s; }
+.reveal[data-delay="2"] { transition-delay: .24s; }
+.reveal[data-delay="3"] { transition-delay: .36s; }
+
+/* hero entrance */
+.hero-content > * { animation: fadeUp .9s var(--ease) both; }
+.hero-content > *:nth-child(2) { animation-delay: .12s; }
+.hero-content > *:nth-child(3) { animation-delay: .24s; }
+.hero-content > *:nth-child(4) { animation-delay: .36s; }
+.hero-content > *:nth-child(5) { animation-delay: .48s; }
+
+/* layout switch transition */
+body.design-switching main, body.design-switching .nav { transition: opacity .25s var(--ease); }
+body.design-switching main { opacity: .35; }
+
+/* reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .001s !important; animation-iteration-count: 1 !important; transition-duration: .001s !important; }
+  .reveal { opacity: 1; transform: none; }
+  .hero-media video, .hero-media img { animation: none; }
+}

@@ -1,0 +1,176 @@
+====================================================================
+  NATAN STUDIO ANIME — PRZEWODNIK EDYCJI STRONY
+  (wszystkie teksty edytujesz w jednym pliku: content/content.json)
+====================================================================
+
+ZASADA NR 1: Nie musisz znać się na kodzie. 99% zmian zrobisz
+w pliku content/content.json. Otwórz go w Notatniku / VS Code,
+zmień tekst, zapisz, odśwież stronę. Koniec.
+
+WAŻNE: Strona musi być serwowana przez HTTP (np. GitHub Pages
+albo lokalny serwer), a nie otwierana dwuklikiem z dysku —
+wtedy przeglądarka zablokuje wczytanie content.json i strona
+pokaże wbudowaną kopię zapasową. Instrukcja publikacji jest
+w pliku README.md w głównym folderze strony.
+
+--------------------------------------------------------------------
+1) JAK ZMIENIĆ TEKSTY NA STRONIE?
+--------------------------------------------------------------------
+Otwórz content/content.json i znajdź odpowiednią sekcję:
+
+  "site"        -> tytuł strony, podtytuł
+  "navigation"  -> napisy w menu (HOME, VIDEOS...)
+  "hero"        -> wielki nagłówek, opis, przyciski na stronie głównej
+  "featured"    -> sekcja NATAN: THE HIDDEN WARRIOR
+  "videos"      -> tytuły i opisy filmów
+  "characters"  -> imiona i opisy postaci
+  "episodes"    -> tytuły i opisy odcinków
+  "about"       -> sekcja O STUDIU
+  "footer"      -> stopka, linki, e-mail kontaktowy
+
+Przykład zmiany nagłówka:
+  "headline": "ENTER THE WORLD OF ANIME",
+zmień tekst w cudzysłowie na własny i zapisz plik.
+
+UWAGA: przecinki po elementach są ważne! Każdy element listy
+(wiersz w [ ... ]) kończy się przecinkiem, OPRÓCZ ostatniego.
+Jeśli po edycji strona pokaże kopię zapasową — prawdopodobnie
+brakuje przecinka albo jest zbędny. Popraw i odśwież.
+
+--------------------------------------------------------------------
+2) JAK DODAĆ NOWY FILM?
+--------------------------------------------------------------------
+a) Skopiuj plik MP4 do folderu:
+   03-ANIMATION/NatanAnime001/
+   (oryginalne pliki zostaw w miejscu — strona je odczytuje
+   przez ścieżkę względną ../../03-ANIMATION/...)
+
+b) W content/content.json, w sekcji "videos", dodaj nowy blok.
+   Najłatwiej: skopiuj istniejący blok i zmień pola:
+
+  {
+    "id": "moj-film",                       <- unikalny, bez spacji
+    "title": "Tytuł filmu",
+    "description": "Krótki opis filmu.",
+    "category": "action-scenes",            <- kategoria (patrz niżej)
+    "trailer": false,                       <- true = pokaże się też w TRAILERS
+    "src": "../../03-ANIMATION/NatanAnime001/TWOJ_PLIK.mp4",
+    "poster": "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png"
+  },
+
+c) Kategorie (pole "category"):
+   "trailers"            -> TRAILERS
+   "episodes"            -> EPISODES
+   "action-scenes"       -> ACTION SCENES
+   "character-scenes"    -> CHARACTER SCENES
+   "cinematic-moments"   -> CINEMATIC MOMENTS
+   "behind-the-scenes"   -> BEHIND THE SCENES
+
+d) Miniaturka: strona automatycznie pokazuje pierwszą klatkę filmu
+   (nie musisz robić obrazka). Pole "poster" to opcjonalny obraz
+   wyświetlany przed startem filmu.
+
+e) Spacje i znaki specjalne w nazwie pliku: spację zamień na %20,
+   np. "Moj Film.mp4" -> "Moj%20Film.mp4". Najprościej: nazywaj
+   pliki bez spacji i polskich znaków (np. moj_film.mp4).
+
+f) Pamiętaj o przecinku po poprzednim bloku filmu!
+
+--------------------------------------------------------------------
+3) JAK DODAĆ NOWĄ POSTAĆ?
+--------------------------------------------------------------------
+W content/content.json, w sekcji "characters", dodaj blok:
+
+  {
+    "id": "nazwa-postaci",
+    "name": "Imię Postaci",
+    "role": "Rola, np. Główny bohater",
+    "description": "Krótki opis postaci.",
+    "image": "assets/images/placeholder.svg",
+    "imageAlt": "Opis obrazka dla czytników ekranu"
+  },
+
+Obrazek postaci:
+- jeśli masz gotowy plik PNG/JPG, wrzuć go do folderu
+  03-ANIMATION/NatanAnime001/ i wpisz ścieżkę
+  "../../03-ANIMATION/NatanAnime001/NAZWA_PLIKU.png"
+- jeśli masz film z postacią, wpisz ścieżkę do MP4 —
+  strona pokaże klatkę z filmu (tak jak u Masked Warrior)
+- jeśli nie masz jeszcze grafiki, zostaw
+  "assets/images/placeholder.svg" (placeholder "coming soon")
+
+--------------------------------------------------------------------
+4) JAK DODAĆ NOWY ODCINEK?
+--------------------------------------------------------------------
+W content/content.json, w sekcji "episodes", dodaj blok:
+
+  {
+    "id": "ep-04",
+    "number": "04",
+    "title": "Tytuł odcinka",
+    "status": "IN PRODUCTION",        <- gdy odcinek gotowy: "AVAILABLE"
+    "description": "Opis odcinka.",
+    "artwork": "../../03-ANIMATION/NatanAnime001/PLIK.mp4",
+    "videoId": "id-filmu-z-sekcji-videos",
+    "watchLabel": "WATCH EPISODE"
+  }
+
+Pole "videoId" łączy odcinek z filmem z sekcji "videos" —
+przycisk otworzy ten film. Jeśli filmu jeszcze nie ma,
+wpisz "videoId": "" — przycisk będzie nieaktywny.
+
+--------------------------------------------------------------------
+5) JAK ZMIENIĆ MINIATURKĘ / OBRAZEK?
+--------------------------------------------------------------------
+- Film: miniaturka = pierwsza klatka filmu. Chcesz inną?
+  Podmień pole "poster" na ścieżkę do własnego obrazka PNG/JPG.
+- Obrazek postaci / odcinka: zmień pole "image" / "artwork"
+  na ścieżkę do pliku (patrz pkt 3).
+- Tło strony głównej: zmień "backgroundVideo" (film MP4)
+  lub "backgroundPoster" (obrazek) w sekcji "hero".
+- Logo: podmień plik assets/logos/logo.svg na własny
+  (zachowaj nazwę pliku).
+
+--------------------------------------------------------------------
+6) JAK ZMIENIĆ OPISY PROJEKTU?
+--------------------------------------------------------------------
+Sekcja "featured" w content/content.json:
+  "title"       -> tytuł projektu
+  "description" -> opis
+  "episodesValue", "genreValue", "productionValue" -> metryki
+  "keyVisual"   -> główny obrazek projektu
+  "trailerVideoId" -> id filmu-zwiastuna z sekcji "videos"
+
+--------------------------------------------------------------------
+7) DESIGN STUDIO (układy i kolory)
+--------------------------------------------------------------------
+Odwiedzający stronę może kliknąć przycisk DESIGN STUDIO
+i przełączać 8 układów oraz 6 motywów kolorów. Wybór zapisuje
+się automatycznie w przeglądarce (localStorage).
+
+Domyślne ustawienia zmienisz w pliku content/design-config.json:
+  "defaultLayout": "cinematic-movie",
+  "defaultTheme": "midnight-blue"
+
+Dostępne układy: cinematic-movie, anime-studio, dark-neon,
+manga-experience, video-showcase, minimal-premium,
+immersive-story, creative-grid.
+
+Dostępne motywy: midnight-blue, neon-purple, blood-red,
+cyber-cyan, japanese-sunset, pure-monochrome.
+
+--------------------------------------------------------------------
+8) NAJCZĘSTSZE PROBLEMY
+--------------------------------------------------------------------
+- Strona pokazuje stare teksty: wyczyść pamięć podręczną
+  (Ctrl+Shift+R) albo odśwież z pominięciem cache.
+- Film się nie odtwarza: sprawdź, czy ścieżka "src" jest
+  poprawna i plik istnieje w 03-ANIMATION/NatanAnime001/.
+  Spacje w nazwie zamień na %20.
+- Strona pokazuje komunikat o kopii zapasowej: otwierasz
+  stronę z dysku (file://). Uruchom serwer HTTP — patrz README.
+- Błąd w JSON: najczęściej brakujący przecinek. Otwórz plik
+  w walidatorze JSON online, żeby znaleźć błąd.
+
+Powodzenia! — NATAN STUDIO ANIME
+====================================================================

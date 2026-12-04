@@ -41,6 +41,10 @@
       "href": "#about"
     },
     {
+      "label": "50 SHOTS",
+      "href": "shots/"
+    },
+    {
       "label": "SERIES",
       "href": "series/natan-the-hidden-warrior/"
     }
@@ -265,6 +269,10 @@
       {
         "label": "NATAN: THE HIDDEN WARRIOR",
         "href": "#featured"
+      },
+      {
+        "label": "50 SHOT CINEMATIC GALLERY",
+        "href": "shots/"
       },
       {
         "label": "SEASON 1 — series & screenplays",

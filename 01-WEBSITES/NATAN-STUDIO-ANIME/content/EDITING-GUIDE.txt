@@ -142,7 +142,26 @@ Sekcja "featured" w content/content.json:
   "trailerVideoId" -> id filmu-zwiastuna z sekcji "videos"
 
 --------------------------------------------------------------------
-7) DESIGN STUDIO (układy i kolory)
+7) STUDIO TREŚCI — admin.html (ustawianie kolejności i tła)
+--------------------------------------------------------------------
+Otwórz w przeglądarce:
+   .../NATAN-STUDIO-ANIME/admin.html
+
+Co tam ustawisz (bez kodu):
+- kolejność i widoczność sekcji (hero / featured / wideo / postacie /
+  odcinki / o studiu),
+- tło strony głównej (film MP4 lub obrazek PNG),
+- kolejność wideo, postaci i odcinków,
+- domyślne układy i motyw dla nowych odwiedzających.
+
+Jak to działa: klikasz "Zapisz szkic" -> "Podgląd roboczy" oglądasz
+stronę ze zmianami -> "Pobierz content.json" -> podmieniasz plik
+content/content.json w repozytorium (GitHub) -> strona aktualizuje
+się publicznie po chwili. Szkic zapisuje się TYLKO w Twojej
+przeglądarce — nikt inny go nie widzi, dopóki nie wypchniesz pliku.
+
+--------------------------------------------------------------------
+8) DESIGN STUDIO (układy i kolory)
 --------------------------------------------------------------------
 Odwiedzający stronę może kliknąć przycisk DESIGN STUDIO
 i przełączać 8 układów oraz 6 motywów kolorów. Wybór zapisuje
@@ -160,7 +179,7 @@ Dostępne motywy: midnight-blue, neon-purple, blood-red,
 cyber-cyan, japanese-sunset, pure-monochrome.
 
 --------------------------------------------------------------------
-8) NAJCZĘSTSZE PROBLEMY
+9) NAJCZĘSTSZE PROBLEMY
 --------------------------------------------------------------------
 - Strona pokazuje stare teksty: wyczyść pamięć podręczną
   (Ctrl+Shift+R) albo odśwież z pominięciem cache.

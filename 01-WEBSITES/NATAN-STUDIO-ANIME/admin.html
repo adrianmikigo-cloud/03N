@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="pl" data-theme="midnight-blue">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>NATAN STUDIO — Studio Treści (admin)</title>
+  <link rel="icon" href="assets/logos/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/layouts.css" />
+  <style>
+    body { padding: 0 0 5rem; }
+    .admin-head {
+      position: sticky; top: 0; z-index: 50; display: flex; align-items: center; gap: 1rem;
+      padding: .8rem clamp(1rem, 4vw, 2rem); background: var(--bg-2);
+      border-bottom: 1px solid var(--border);
+    }
+    .admin-head img { width: 34px; height: 34px; }
+    .admin-head h1 { font-size: 1.1rem; font-family: var(--font-body); font-weight: 800; letter-spacing: .08em; }
+    .admin-head h1 small { display: block; font-size: .68rem; color: var(--accent); letter-spacing: .2em; }
+    .admin-head .spacer { flex: 1; }
+    .admin-wrap { width: min(980px, 100% - 2rem); margin: 1.5rem auto 0; display: grid; gap: 1.2rem; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.2rem 1.4rem; }
+    .card h2 { font-size: 1rem; letter-spacing: .18em; color: var(--accent); font-family: var(--font-body); font-weight: 800; margin-bottom: .3rem; }
+    .card p.muted { color: var(--text-dim); font-size: .85rem; margin: .2rem 0 .9rem; }
+    .storage-list { margin: 0; padding-left: 1.1rem; color: var(--text-dim); font-size: .88rem; }
+    .storage-list b { color: var(--text); }
+    code.path { background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: .1rem .4rem; font-size: .8em; color: var(--accent-2); }
+
+    .rows { display: grid; gap: .45rem; }
+    .row-item {
+      display: flex; align-items: center; gap: .6rem;
+      background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: .45rem .6rem;
+    }
+    .row-item.hidden-sec { opacity: .45; }
+    .row-item .grow { flex: 1; min-width: 0; }
+    .row-item .name { font-weight: 700; font-size: .88rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .row-item .meta { color: var(--text-faint); font-size: .7rem; }
+    .row-item input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); }
+    .mini-btn {
+      border: 1px solid var(--border-strong); background: var(--surface-2); color: var(--text);
+      border-radius: 8px; width: 34px; height: 34px; font-size: 1rem; line-height: 1;
+    }
+    .mini-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .mini-btn:disabled { opacity: .3; cursor: default; }
+
+    label.fld { display: grid; gap: .3rem; font-size: .78rem; font-weight: 700; color: var(--text-dim); margin: .5rem 0; }
+    select.fld-input, input.fld-input {
+      background: var(--bg); border: 1px solid var(--border-strong); color: var(--text);
+      border-radius: 10px; padding: .6rem .7rem; font-size: .9rem; width: 100%;
+    }
+    .btn-row { display: flex; gap: .6rem; flex-wrap: wrap; margin-top: .8rem; }
+    .btn-sm { padding: .65rem 1.1rem; font-size: .72rem; }
+    #status {
+      position: fixed; left: 50%; bottom: 1.2rem; transform: translate(-50%, 12px); z-index: 100;
+      background: var(--surface); border: 1px solid var(--accent); color: var(--text);
+      border-radius: 999px; padding: .55rem 1.2rem; font-size: .82rem; font-weight: 700;
+      opacity: 0; pointer-events: none; transition: .3s var(--ease); max-width: 90vw;
+    }
+    #status.show { opacity: 1; transform: translate(-50%, 0); }
+    .note { border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 8px; padding: .6rem .8rem; font-size: .82rem; color: var(--text-dim); margin-top: .8rem; }
+    @media (max-width: 640px) { .admin-head { flex-wrap: wrap } }
+  </style>
+</head>
+<body>
+  <header class="admin-head">
+    <img src="assets/logos/logo.svg" alt="NATAN STUDIO ANIME logo" />
+    <h1>STUDIO TREŚCI <small>NATAN STUDIO ANIME — GENERATOR WERSJI KOŃCOWEJ</small></h1>
+    <span class="spacer"></span>
+    <a class="btn btn-ghost btn-sm" href="index.html" target="_blank" rel="noopener">Otwórz stronę ↗</a>
+    <button class="btn btn-primary btn-sm" id="btn-preview" type="button">Podgląd roboczy ↗</button>
+  </header>
+
+  <main class="admin-wrap">
+
+    <section class="card">
+      <h2>GDZIE SĄ PRZECHOWYWANE TREŚCI</h2>
+      <ul class="storage-list">
+        <li><b>Wszystkie teksty, listy, tło hero</b> — <code class="path">content/content.json</code> (jedno źródło prawdy; strona renderuje się z tego pliku). Kolejność sekcji to lista <code class="path">page.sectionOrder</code>.</li>
+        <li><b>Kolejność wideo / postaci / odcinków</b> — kolejność wpisów w listach <code class="path">"videos"</code>, <code class="path">"characters"</code>, <code class="path">"episodes"</code>.</li>
+        <li><b>Układ strony i motyw kolorystyczny</b> — domyślne: <code class="path">content/design-config.json</code>; wybór użytkownika zapisany w jego przeglądarce (<code class="path">localStorage</code>, klucz <code class="path">natan-studio-design</code>).</li>
+        <li><b>Pliki wideo i obrazy</b> — <code class="path">03-ANIMATION/NatanAnime001/</code> (nie kopiowane, odczytywane ścieżkami względnymi) oraz <code class="path">assets/</code>.</li>
+        <li><b>Wersja robocza (szkic) z tego narzędzia</b> — <code class="path">localStorage</code> w Twojej przeglądarce; strona w trybie podglądu (<code class="path">?draft=1</code>) renderuje szkic. <b>Nikt inny go nie widzi</b> — żeby był publiczny, trzeba pobrać <code class="path">content.json</code> i zapisać go do repozytorium.</li>
+      </ul>
+      <p class="muted" style="margin-top:.6rem">Ta strona niczego sama nie publikuje. Ustawia kolejność i tło, a na końcu <b>generuje ostateczny plik content.json</b> — Ty go podmieniasz w repozytorium (np. przez GitHub) i Pages publikuje nową wersję.</p>
+    </section>
+
+    <section class="card">
+      <h2>1 · KOLEJNOŚĆ I WIDOCZNOŚĆ SEKCJI</h2>
+      <p class="muted">Zaznacz sekcje, które mają się pokazać, i ustaw ich kolejność strzałkami. Brak zaznaczenia = sekcja ukryta na stronie.</p>
+      <div class="rows" id="section-rows"></div>
+    </section>
+
+    <section class="card">
+      <h2>2 · TŁO STRONY GŁÓWNEJ (HERO)</h2>
+      <p class="muted">Film w tle jest zawsze wyciszony. Jeśli pole zostanie puste — hero pokaże tylko obrazek (poster).</p>
+      <label class="fld">Film w tle (muted, zapętlony)
+        <select class="fld-input" id="hero-bg-video"></select>
+      </label>
+      <label class="fld">Obrazek (poster / fallback)
+        <select class="fld-input" id="hero-bg-poster"></select>
+      </label>
+    </section>
+
+    <section class="card">
+      <h2>3 · KOLEJNOŚĆ WIDEO</h2>
+      <p class="muted">Kolejność wpisów w galerii. ID każdego filmu musi zgadzać się z <code class="path">content.json</code>.</p>
+      <div class="rows" id="video-rows"></div>
+    </section>
+
+    <section class="card">
+      <h2>4 · KOLEJNOŚĆ POSTACI</h2>
+      <div class="rows" id="character-rows"></div>
+    </section>
+
+    <section class="card">
+      <h2>5 · KOLEJNOŚĆ ODCINKÓW</h2>
+      <div class="rows" id="episode-rows"></div>
+    </section>
+
+    <section class="card">
+      <h2>6 · GENEROWANIE WERSJI KOŃCOWEJ</h2>
+      <p class="muted">Kolejność: zapisz szkic → obejrzyj podgląd → pobierz <code class="path">content.json</code> → podmień w repozytorium → wypchnij do <code class="path">main</code> (albo połącz PR). Strona odświeży się sama po buildzie Pages (~1 min).</p>
+      <div class="btn-row">
+        <button class="btn btn-ghost btn-sm" id="btn-save-draft" type="button">Zapisz szkic (localStorage)</button>
+        <button class="btn btn-primary btn-sm" id="btn-download" type="button">Pobierz content.json</button>
+        <button class="btn btn-ghost btn-sm" id="btn-copy" type="button">Kopiuj JSON do schowka</button>
+        <button class="btn btn-ghost btn-sm" id="btn-reload" type="button">Odrzuć szkic, wczytaj z serwera</button>
+      </div>
+      <label class="fld" style="margin-top:1rem">Domyślny layout i motyw dla NOWYCH odwiedzających (Design Studio)
+        <select class="fld-input" id="default-layout"></select>
+      </label>
+      <label class="fld">Domyślny motyw
+        <select class="fld-input" id="default-theme"></select>
+      </label>
+      <div class="btn-row">
+        <button class="btn btn-ghost btn-sm" id="btn-download-design" type="button">Pobierz design-config.json</button>
+      </div>
+      <div class="note">Jak podmienić plik bez kodowania: wejdź na GitHub → <code class="path">01-WEBSITES/NATAN-STUDIO-ANIME/content/content.json</code> → ikona ołówka → wklej albo wgraj pobrany plik → <b>Commit changes</b>. Za ~1 minutę strony się przebuduje.</div>
+    </section>
+
+  </main>
+
+  <div id="status" role="status"></div>
+
+  <script src="js/content-loader.js"></script>
+  <script>
+  (function () {
+    "use strict";
+
+    // ---------- known media discovered in the source project ----------
+    var MEDIA = [
+      { path: "../../03-ANIMATION/NatanAnime001/Cinematic_anime_animation_featuring_this_197c8fde.mp4", label: "Cinematic_anime_animation_featuring_this_197c8fde.mp4 (cinematic showcase)" },
+      { path: "../../03-ANIMATION/NatanAnime001/Masked_warrior_removes_face_mask_53e763e3.mp4", label: "Masked_warrior_removes_face_mask_53e763e3.mp4" },
+      { path: "../../03-ANIMATION/NatanAnime001/Natan_discovered_by_mysterious_o%E2%80%A6_1ab20a85.mp4", label: "Natan_discovered_by_mysterious_o…_1ab20a85.mp4" },
+      { path: "../../03-ANIMATION/NatanAnime001/Natan_sitting_in_bedroom_452ed965.mp4", label: "Natan_sitting_in_bedroom_452ed965.mp4" },
+      { path: "../../03-ANIMATION/NatanAnime001/Warrior_rescuing_civilian_in_city_fd2bb9f5.mp4", label: "Warrior_rescuing_civilian_in_city_fd2bb9f5.mp4" }
+    ];
+    var POSTERS = [
+      { path: "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png", label: "Anime Character Reference Sheet(1).png (reference sheet)" }
+    ];
+    var SECTIONS = [
+      { id: "home",       label: "HERO — pełnoekranowe otwarcie" },
+      { id: "featured",   label: "FEATURED — NATAN: THE HIDDEN WARRIOR" },
+      { id: "videos",     label: "VIDEO PORTFOLIO — galeria z filtrami" },
+      { id: "characters", label: "CHARACTER SHOWCASE — postacie" },
+      { id: "episodes",   label: "EPISODES — odcinki" },
+      { id: "about",      label: "ABOUT — o studiu" }
+    ];
+
+    var state = null;           // working copy of content.json
+    var designState = null;     // working copy of design-config.json
+    var statusTimer = null;
+
+    function status(msg) {
+      var s = document.getElementById("status");
+      s.textContent = msg;
+      s.classList.add("show");
+      clearTimeout(statusTimer);
+      statusTimer = setTimeout(function () { s.classList.remove("show"); }, 3200);
+    }
+
+    function deepClone(o) { return JSON.parse(JSON.stringify(o)); }
+
+    function moveItem(arr, i, dir) {
+      var j = i + dir;
+      if (j < 0 || j >= arr.length) return;
+      var tmp = arr[i]; arr[i] = arr[j]; arr[j] = tmp;
+    }
+
+    function makeUpDown(list, index, rerender) {
+      var up = document.createElement("button");
+      up.type = "button"; up.className = "mini-btn"; up.textContent = "↑";
+      up.setAttribute("aria-label", "Przesuń w górę");
+      up.disabled = index === 0;
+      up.addEventListener("click", function () { moveItem(list, index, -1); rerender(); });
+      var down = document.createElement("button");
+      down.type = "button"; down.className = "mini-btn"; down.textContent = "↓";
+      down.setAttribute("aria-label", "Przesuń w dół");
+      down.disabled = index === list.length - 1;
+      down.addEventListener("click", function () { moveItem(list, index, +1); rerender(); });
+      var frag = document.createDocumentFragment();
+      frag.appendChild(up); frag.appendChild(down);
+      return frag;
+    }
+
+    // ---------- section order / visibility ----------
+    function ensurePage() {
+      state.page = state.page || {};
+      if (!Array.isArray(state.page.sectionOrder)) {
+        state.page.sectionOrder = SECTIONS.map(function (s) { return s.id; });
+      }
+    }
+
+    function renderSections() {
+      ensurePage();
+      var wrap = document.getElementById("section-rows");
+      wrap.innerHTML = "";
+      var order = state.page.sectionOrder;
+      var rows = order.map(function (id) {
+        var def = SECTIONS.find(function (s) { return s.id === id; }) || { id: id, label: id };
+        return { id: id, label: def.label, visible: true };
+      });
+      SECTIONS.forEach(function (s) {
+        if (order.indexOf(s.id) === -1) rows.push({ id: s.id, label: s.label, visible: false });
+      });
+
+      rows.forEach(function (row) {
+        var div = document.createElement("div");
+        div.className = "row-item" + (row.visible ? "" : " hidden-sec");
+
+        var cb = document.createElement("input");
+        cb.type = "checkbox"; cb.checked = row.visible;
+        cb.setAttribute("aria-label", "Pokaż sekcję " + row.label);
+        cb.addEventListener("change", function () {
+          ensurePage();
+          var o = state.page.sectionOrder;
+          var i = o.indexOf(row.id);
+          if (cb.checked && i === -1) o.push(row.id);
+          if (!cb.checked && i !== -1) o.splice(i, 1);
+          renderSections();
+        });
+        div.appendChild(cb);
+
+        var grow = document.createElement("div");
+        grow.className = "grow";
+        var name = document.createElement("div");
+        name.className = "name"; name.textContent = row.label;
+        grow.appendChild(name);
+        div.appendChild(grow);
+
+        // up/down acts on the visible order array only
+        var visibleOrder = state.page.sectionOrder;
+        var idx = visibleOrder.indexOf(row.id);
+        div.appendChild(makeUpDown(visibleOrder, idx === -1 ? 0 : idx, renderSections));
+        if (idx === -1) { div.querySelectorAll(".mini-btn").forEach(function (b) { b.disabled = true; }); }
+
+        wrap.appendChild(div);
+      });
+    }
+
+    // ---------- media dropdowns ----------
+    function fillSelect(sel, options, current, allowEmpty) {
+      sel.innerHTML = "";
+      if (allowEmpty) {
+        var o = document.createElement("option");
+        o.value = ""; o.textContent = "— brak (hero bez tła) —";
+        sel.appendChild(o);
+      }
+      options.forEach(function (opt) {
+        var o = document.createElement("option");
+        o.value = opt.path; o.textContent = opt.label;
+        sel.appendChild(o);
+      });
+      // keep a custom value that isn't in the list
+      if (current && !options.some(function (opt) { return opt.path === current; })) {
+        var o = document.createElement("option");
+        o.value = current; o.textContent = current + " (ścieżka własna)";
+        sel.appendChild(o);
+      }
+      sel.value = current || "";
+    }
+
+    function renderHeroControls() {
+      fillSelect(document.getElementById("hero-bg-video"), MEDIA, state.hero.backgroundVideo, true);
+      fillSelect(document.getElementById("hero-bg-poster"), POSTERS, state.hero.backgroundPoster, true);
+    }
+
+    // ---------- generic list rendering ----------
+    function renderListRows(containerId, items, getTitle, getMeta) {
+      var wrap = document.getElementById(containerId);
+      wrap.innerHTML = "";
+      items.forEach(function (item, i) {
+        var div = document.createElement("div");
+        div.className = "row-item";
+        var grow = document.createElement("div");
+        grow.className = "grow";
+        var name = document.createElement("div");
+        name.className = "name"; name.textContent = getTitle(item);
+        var meta = document.createElement("div");
+        meta.className = "meta"; meta.textContent = getMeta(item);
+        grow.appendChild(name); grow.appendChild(meta);
+        div.appendChild(grow);
+        div.appendChild(makeUpDown(items, i, renderAll));
+        wrap.appendChild(div);
+      });
+    }
+
+    function renderAll() {
+      renderSections();
+      renderHeroControls();
+      renderListRows("video-rows", state.videos,
+        function (v) { return v.title; },
+        function (v) { return v.id + " · " + v.category + (v.trailer ? " · TRAILER" : ""); });
+      renderListRows("character-rows", state.characters,
+        function (c) { return c.name; },
+        function (c) { return c.id + " · " + c.role; });
+      renderListRows("episode-rows", state.episodes,
+        function (e) { return "EP " + e.number + " — " + e.title; },
+        function (e) { return "id: " + e.id + " · " + e.status; });
+      renderDefaults();
+    }
+
+    // ---------- default layout & theme (design-config.json) ----------
+    function renderDefaults() {
+      if (!designState) return;
+      var dl = document.getElementById("default-layout");
+      var dt = document.getElementById("default-theme");
+      dl.innerHTML = ""; dt.innerHTML = "";
+      designState.layouts.forEach(function (l) {
+        var o = document.createElement("option"); o.value = l.id; o.textContent = l.name; dl.appendChild(o);
+      });
+      designState.themes.forEach(function (t) {
+        var o = document.createElement("option"); o.value = t.id; o.textContent = t.name; dt.appendChild(o);
+      });
+      dl.value = designState.defaultLayout;
+      dt.value = designState.defaultTheme;
+    }
+
+    // ---------- generate outputs ----------
+    function finalJSON() { return JSON.stringify(state, null, 2); }
+    function designJSON() { return JSON.stringify(designState, null, 2); }
+
+    function download(filename, text) {
+      var blob = new Blob([text], { type: "application/json" });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url; a.download = filename;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 5000);
+    }
+
+    function bindActions() {
+      document.getElementById("hero-bg-video").addEventListener("change", function (e) {
+        state.hero.backgroundVideo = e.target.value || "";
+      });
+      document.getElementById("hero-bg-poster").addEventListener("change", function (e) {
+        state.hero.backgroundPoster = e.target.value || "";
+      });
+      document.getElementById("default-layout").addEventListener("change", function (e) {
+        if (designState) designState.defaultLayout = e.target.value;
+      });
+      document.getElementById("default-theme").addEventListener("change", function (e) {
+        if (designState) designState.defaultTheme = e.target.value;
+      });
+
+      document.getElementById("btn-save-draft").addEventListener("click", function () {
+        try {
+          localStorage.setItem("natan-studio-draft-content", finalJSON());
+          status("Szkic zapisany w tej przeglądarce (localStorage).");
+        } catch (e) { status("Nie udało się zapisać szkicu: " + e.message); }
+      });
+      document.getElementById("btn-download").addEventListener("click", function () {
+        download("content.json", finalJSON());
+        status("Pobrano content.json — podmień go w repozytorium, aby opublikować.");
+      });
+      document.getElementById("btn-copy").addEventListener("click", function () {
+        var text = finalJSON();
+        var done = function () { status("JSON skopiowany do schowka."); };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+        } else { fallbackCopy(text); done(); }
+      });
+      document.getElementById("btn-reload").addEventListener("click", function () {
+        try { localStorage.removeItem("natan-studio-draft-content"); } catch (e) {}
+        loadFresh().then(function (res) {
+          state = res[0]; designState = res[1]; ensurePage(); renderAll();
+          status("Odrzucono szkic — wczytano wersję z serwera.");
+        });
+      });
+      document.getElementById("btn-download-design").addEventListener("click", function () {
+        if (!designState) { status("Brak design-config.json — pominięto."); return; }
+        download("design-config.json", designJSON());
+        status("Pobrano design-config.json (domyślne: " + designState.defaultLayout + " / " + designState.defaultTheme + ").");
+      });
+      document.getElementById("btn-preview").addEventListener("click", function () {
+        try { localStorage.setItem("natan-studio-draft-content", finalJSON()); } catch (e) {}
+        window.open("index.html?draft=1", "_blank", "noopener");
+      });
+    }
+
+    function fallbackCopy(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.style.cssText = "position:fixed;opacity:0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); } catch (e) {}
+      ta.remove();
+    }
+
+    // straight fetch, bypassing the draft-aware loader, so "Przywróć" shows the repo version
+    function loadFresh() {
+      return Promise.all([
+        fetch("content/content.json", { cache: "no-cache" }).then(function (r) {
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          return r.json();
+        }).catch(function () { return deepClone(window.ContentLoader.FALLBACK_CONTENT); }),
+        fetch("content/design-config.json", { cache: "no-cache" }).then(function (r) {
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          return r.json();
+        }).catch(function () { return deepClone(window.ContentLoader.FALLBACK_DESIGN); })
+      ]);
+    }
+
+    loadFresh().then(function (res) {
+      state = res[0];
+      designState = res[1];
+      ensurePage();
+      bindActions();
+      renderAll();
+      status("Wczytano content.json z serwera. Ustaw kolejność i pobierz wersję końcową.");
+    }).catch(function (err) {
+      state = deepClone(window.ContentLoader.FALLBACK_CONTENT);
+      designState = deepClone(window.ContentLoader.FALLBACK_DESIGN);
+      ensurePage();
+      bindActions();
+      renderAll();
+      status("Nie udało się pobrać plików (otwórz przez HTTP). Używam wbudowanego szablonu. Błąd: " + err.message);
+    });
+  })();
+  </script>
+</body>
+</html>

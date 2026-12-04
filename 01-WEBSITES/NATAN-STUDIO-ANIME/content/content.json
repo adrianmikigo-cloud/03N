@@ -5,6 +5,9 @@
     "tagline": "Independent anime production studio",
     "language": "en"
   },
+  "page": {
+    "sectionOrder": ["home", "featured", "videos", "characters", "episodes", "about"]
+  },
   "navigation": [
     { "label": "HOME", "href": "#home" },
     { "label": "FEATURED", "href": "#featured" },

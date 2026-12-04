@@ -133,6 +133,37 @@
     var seriesBtn = panel.querySelector(".btn-ghost");
     seriesBtn.textContent = f.seriesButton;
     seriesBtn.href = "series/natan-the-hidden-warrior/";
+
+    // Screenshots preview strip (content-driven; skipped silently when absent)
+    var shotsWrap = document.getElementById("featured-shots");
+    if (shotsWrap && f.screenshots && Array.isArray(f.screenshots.images)) {
+      var sc = f.screenshots;
+      shotsWrap.innerHTML = "";
+      var lab = document.createElement("div");
+      lab.className = "fs-label";
+      lab.textContent = sc.label || "KLATKI";
+      shotsWrap.appendChild(lab);
+      var grid = document.createElement("div");
+      grid.className = "fs-grid";
+      sc.images.forEach(function (name) {
+        var a = document.createElement("a");
+        a.href = "series/natan-the-hidden-warrior/#behind-the-scenes";
+        a.setAttribute("aria-label", "Otwórz galerię 100 klatek");
+        var img = document.createElement("img");
+        img.loading = "lazy"; img.decoding = "async";
+        img.width = 320; img.height = 180;
+        img.src = "assets/images/screenshots/" + name;
+        img.alt = "Klatka z sekwencji — " + name.replace(".jpg", "");
+        a.appendChild(img);
+        grid.appendChild(a);
+      });
+      shotsWrap.appendChild(grid);
+      var cta = document.createElement("a");
+      cta.className = "fs-cta";
+      cta.href = sc.href || "series/natan-the-hidden-warrior/#behind-the-scenes";
+      cta.textContent = (sc.cta || "ZOBACZ WIĘCEJ") + " →";
+      shotsWrap.appendChild(cta);
+    }
   }
 
   function renderCharacters() {

@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pl" data-theme="midnight-blue">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="NATAN STUDIO ANIME — 50 Shot Cinematic Collection. Interaktywna galeria 45 ujęć Full HD w 4 kategoriach ze sliderami, opisami reżyserskimi i raportem produkcyjnym." />
+  <meta name="theme-color" content="#05070f" />
+  <title>50 Shot Collection — Galeria Filmowa · NATAN STUDIO ANIME</title>
+  <link rel="icon" href="../assets/logos/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="../css/layouts.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+  <link rel="stylesheet" href="../css/shots.css" />
+</head>
+<body data-layout="cinematic-movie">
+  <a class="skip" href="#main" style="position:absolute;left:-9999px;">Przejdź do treści</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="shots-nav">
+    <a class="brand" href="../" aria-label="NATAN STUDIO ANIME — powrót do portfolio">
+      <img src="../assets/logos/logo.svg" alt="" width="34" height="34" />
+      <span class="brand-name">NATAN <small>STUDIO ANIME</small></span>
+    </a>
+    <span class="nav-sep" aria-hidden="true"></span>
+    <a class="nav-pill" href="../">← PORTFOLIO</a>
+    <a class="nav-pill hide-sm" href="../series/natan-the-hidden-warrior/">SEASON 1</a>
+    <a class="nav-pill active-link" href="#top">50 SHOTS</a>
+    <span class="nav-spacer"></span>
+    <nav class="nav-jump-group" aria-label="Kategorie ujęć">
+      <a class="nav-pill" href="#cat-close-ups">Zbliżenia</a>
+      <a class="nav-pill" href="#cat-action">Akcja</a>
+      <a class="nav-pill" href="#cat-cinematic">Filmowe</a>
+      <a class="nav-pill" href="#cat-transitions">Efekty</a>
+    </nav>
+    <a class="nav-pill hide-sm" href="../../../">STUDIO HUB ↗</a>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="shots-hero" id="top">
+      <div class="hero-media" aria-hidden="true">
+        <video autoplay muted loop playsinline preload="metadata" poster="../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg">
+          <source src="../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_18_MASTER_WIDE.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="wrap shots-hero-inner">
+        <span class="kicker">NATAN STUDIO ANIME · MASTER COLLECTION</span>
+        <h1>50 SHOT <span class="grad">CINEMATIC GALLERY</span></h1>
+        <p class="shots-lead">
+          Kompletna biblioteka ujęć filmowych zmontowana z oryginalnych materiałów projektu <strong>NatanAnime001</strong>.
+          Każdy kadr wyrenderowano w Full HD 24 fps z zachowaniem tożsamości postaci NATANA, spójnego color gradingu, naturalnego ziarna filmowego 4–8 oraz oryginalnych proporcji 16:9 i 9:16 bez rozciągania obrazu.
+        </p>
+        <div class="shots-stats" aria-label="Statystyki kolekcji">
+          <div class="shot-stat-box"><strong>45</strong><span>Gotowych ujęć</span></div>
+          <div class="shot-stat-box"><strong>24</strong><span>Panorama 16:9</span></div>
+          <div class="shot-stat-box"><strong>21</strong><span>Pionowe 9:16</span></div>
+          <div class="shot-stat-box"><strong>04</strong><span>Kategorie ze sliderem</span></div>
+          <div class="shot-stat-box"><strong>05</strong><span>Wymagają źródeł</span></div>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="hero-play-epic" type="button">▶ ODTWÓRZ EPICKI FINAŁ (SHOT_50)</button>
+          <a class="btn btn-ghost" href="#cat-close-ups">PRZEGLĄDAJ KATEGORIE</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STICKY FILTER & NAVIGATION BAR ============ -->
+    <div class="controls-bar" role="region" aria-label="Filtrowanie i nawigacja galerii">
+      <div class="wrap">
+        <div class="controls-row">
+          <div class="filter-group" role="group" aria-label="Filtr proporcji">
+            <span class="filter-label">Format:</span>
+            <button class="chip-btn active" type="button" data-aspect-filter="all">Wszystkie</button>
+            <button class="chip-btn" type="button" data-aspect-filter="16:9">16:9</button>
+            <button class="chip-btn" type="button" data-aspect-filter="9:16">9:16</button>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filtr color gradingu">
+            <span class="filter-label">Grading:</span>
+            <button class="chip-btn active" type="button" data-grade-filter="all">Wszystkie</button>
+            <button class="chip-btn" type="button" data-grade-filter="cine">Cine</button>
+            <button class="chip-btn" type="button" data-grade-filter="noir">Noir</button>
+            <button class="chip-btn" type="button" data-grade-filter="golden">Golden</button>
+            <button class="chip-btn" type="button" data-grade-filter="warm">Warm</button>
+            <button class="chip-btn" type="button" data-grade-filter="cold">Cold</button>
+            <button class="chip-btn" type="button" data-grade-filter="soft">Soft</button>
+          </div>
+          <div class="search-wrap">
+            <input id="shot-search" type="search" placeholder="Szukaj SHOT_01, oczu, speed ramp, noir…" aria-label="Szukaj ujęć" />
+          </div>
+        </div>
+        <div class="controls-meta">
+          <span id="filter-status" aria-live="polite">Ładowanie kolekcji ujęć…</span>
+          <div class="quick-cats" aria-label="Skocz do kategorii">
+            <a href="#cat-close-ups">A. Zbliżenia</a>
+            <a href="#cat-action">B. Akcja</a>
+            <a href="#cat-cinematic">C. Ujęcia Filmowe</a>
+            <a href="#cat-transitions">D. Efekty i Przejścia</a>
+            <a href="#continuity">Spójność i źródła</a>
+            <a href="#needs-source">W produkcji (5)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 4 CATEGORIES WITH INDEPENDENT SLIDERS ============ -->
+    <div id="categories-root"></div>
+
+    <!-- ============ CHARACTER CONTINUITY & SOURCES ============ -->
+    <section class="cat-section" id="continuity">
+      <div class="wrap">
+        <span class="kicker">SPÓJNOŚĆ POSTACI I METODOLOGIA</span>
+        <h2 class="section-title">Tożsamość NATANA i materiały źródłowe</h2>
+        <p class="cat-desc" style="max-width:74ch">
+          Cała kolekcja powstała wyłącznie na bazie 5 autentycznych sekwencji z projektu <code>03-ANIMATION/NatanAnime001/</code> oraz kanonicznego arkusza referencyjnego postaci. Nie generowano przypadkowych nowych bohaterów, nie deformowano rysów twarzy i nie usuwano dźwięku z oryginałów — ujęcia bez audio (<code>SHOT_24</code>–<code>SHOT_27</code>) zapisano jako osobne warianty montażowe.
+        </p>
+        <div class="continuity-grid">
+          <figure class="ref-card" style="margin:0">
+            <img src="../../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png" alt="Kanoniczny arkusz referencyjny postaci NATAN" loading="lazy" />
+            <figcaption class="ref-card-cap">
+              <strong>Kanoniczny arkusz referencyjny — NATAN</strong>
+              Ciemnobrązowe rozczochrane włosy, brązowe oczy, czarny T-shirt z napisem „natan”, szare spodnie dresowe oraz spójna paleta barw zachowana we wszystkich 45 wyrenderowanych ujęciach.
+            </figcaption>
+          </figure>
+          <div class="source-list" id="source-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RULE 5: MISSING SOURCES ============ -->
+    <section class="cat-section" id="needs-source">
+      <div class="wrap">
+        <span class="kicker">ZASADA 5 · TRANSPARENTNOŚĆ PRODUKCJI</span>
+        <h2 class="section-title">Ujęcia wymagające dodatkowych źródeł</h2>
+        <p class="cat-desc" style="max-width:74ch">
+          Zgodnie z zasadą rzetelnego montażu (<em>„Jeżeli nie ma odpowiedniego materiału, nie twórz fałszywej animacji”</em>), poniższych 5 ujęć z 50-elementowej specyfikacji nie zostało sztucznie sfabrykowanych. Czekają na dedykowane klipy źródłowe NATANA, aby zachować pełną spójność sylwetki i wiarygodność obrazu.
+        </p>
+        <div class="missing-grid" id="missing-grid"></div>
+        <div style="margin-top:2rem;display:flex;gap:.8rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="../../../NATAN_STUDIO_ANIME/SHOT_REPORT.md">PEŁNY RAPORT (SHOT_REPORT.md) ↗</a>
+          <a class="btn btn-ghost" href="../../../NATAN_STUDIO_ANIME/SHOT_LIST.csv">TABELA CSV (SHOT_LIST.csv) ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand footer-logo" href="../">
+            <img src="../assets/logos/logo.svg" alt="" width="38" height="38" />
+            <span class="brand-name">NATAN STUDIO ANIME</span>
+          </a>
+          <p>Original stories. Cinematic worlds. Extraordinary characters. 50 Shot Cinematic Collection — Full HD 24 fps.</p>
+        </div>
+        <div>
+          <h4>KATEGORIE</h4>
+          <a href="#cat-close-ups">A. Zbliżenia</a>
+          <a href="#cat-action">B. Akcja</a>
+          <a href="#cat-cinematic">C. Ujęcia Filmowe</a>
+          <a href="#cat-transitions">D. Efekty i Przejścia</a>
+        </div>
+        <div>
+          <h4>EKOSYSTEM NATAN STUDIO</h4>
+          <a href="../">Portfolio NATAN STUDIO ANIME</a>
+          <a href="../series/natan-the-hidden-warrior/">Season 1 — The Hidden Warrior</a>
+          <a href="../series/natan-the-hidden-warrior/screenplay.html">Screenplay Viewer (EP1–EP5)</a>
+          <a href="../../../">NATAN STUDIO Hub</a>
+        </div>
+        <div>
+          <h4>DOKUMENTACJA</h4>
+          <a href="../../../NATAN_STUDIO_ANIME/SHOT_REPORT.md">SHOT_REPORT.md</a>
+          <a href="../../../NATAN_STUDIO_ANIME/SHOT_LIST.csv">SHOT_LIST.csv</a>
+          <a href="https://github.com/adrianmikigo-cloud/03N" target="_blank" rel="noopener">GitHub Repository ↗</a>
+        </div>
+      </div>
+      <div class="copyright">
+        <span>© NATAN STUDIO ANIME. All rights reserved.</span>
+        <span>50 Shot Cinematic Collection · Full HD 1920×1080 &amp; 1080×1920</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ FULL HD VIDEO LIGHTBOX MODAL ============ -->
+  <div class="shot-modal-backdrop" id="shot-modal" role="dialog" aria-modal="true" aria-label="Odtwarzacz ujęcia Full HD">
+    <div class="shot-modal">
+      <div class="shot-modal-head">
+        <span class="modal-id" id="modal-shot-id">SHOT_01</span>
+        <h3 id="modal-shot-title"></h3>
+        <button class="modal-fs" id="modal-fs" type="button" aria-label="Pełny ekran">
+          <img src="../assets/icons/fullscreen.svg" alt="" />
+        </button>
+        <button class="modal-close" id="shot-modal-close" type="button" aria-label="Zamknij odtwarzacz">
+          <img src="../assets/icons/close.svg" alt="" />
+        </button>
+      </div>
+      <div class="shot-modal-stage">
+        <video id="modal-video" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="shot-modal-info">
+        <p class="shot-modal-desc" id="modal-shot-desc"></p>
+        <div class="shot-modal-specs" id="modal-specs"></div>
+        <div class="shot-modal-actions">
+          <div class="modal-nav-btns">
+            <button class="modal-btn" id="modal-prev" type="button">← Poprzednie</button>
+            <span class="slider-counter" id="modal-pos" style="font-size:1.1rem">01 / 09</span>
+            <button class="modal-btn" id="modal-next" type="button">Następne →</button>
+          </div>
+          <a class="modal-btn primary" id="modal-download" href="#" download>⬇ Pobierz MP4</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ DESIGN STUDIO PANEL (shared with main portfolio) ============ -->
+  <button class="studio-btn" id="studio-open" type="button" aria-controls="studio-panel">
+    <span class="dot" aria-hidden="true"></span> DESIGN STUDIO
+  </button>
+  <aside class="studio-panel" id="studio-panel" aria-label="Design Studio">
+    <div class="studio-head">
+      <h2>DESIGN STUDIO</h2>
+      <button class="modal-close" id="studio-close" type="button" aria-label="Close Design Studio">
+        <img src="../assets/icons/close.svg" alt="" />
+      </button>
+    </div>
+    <div class="studio-body">
+      <div class="current-combo" id="current-combo"></div>
+      <h3>LAYOUT — 8 DESIGNS</h3>
+      <div class="layout-grid" id="layout-grid"></div>
+      <h3>COLOR THEME — 6 PALETTES</h3>
+      <div class="theme-grid" id="theme-grid"></div>
+      <h3>OPTIONS</h3>
+      <label class="toggle-row">
+        <span>LIVE PREVIEW</span>
+        <span class="switch">
+          <input type="checkbox" id="live-preview-toggle" checked />
+          <span class="track"></span>
+        </span>
+      </label>
+      <div class="studio-actions">
+        <button class="btn btn-primary" id="studio-save" type="button">SAVE MY DESIGN</button>
+        <button class="btn btn-ghost" id="studio-reset" type="button">RESET DESIGN</button>
+      </div>
+    </div>
+  </aside>
+  <div class="toast" id="studio-toast" role="status"></div>
+
+  <script src="../js/design-studio.js"></script>
+  <script src="../js/shots-data.js"></script>
+  <script src="../js/shots.js"></script>
+</body>
+</html>

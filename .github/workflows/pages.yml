@@ -2,7 +2,14 @@ name: Deploy NATAN STUDIO
 on:
   push:
     branches: [main]
-    paths: [index.html, 'assets/**', '.github/workflows/pages.yml']
+    paths:
+      - index.html
+      - shots.html
+      - 'assets/**'
+      - '01-WEBSITES/NATAN-STUDIO-ANIME/**'
+      - '03-ANIMATION/NatanAnime001/**'
+      - 'NATAN_STUDIO_ANIME/**'
+      - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,11 +27,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - name: Stage public site only
+      - name: Stage public site and NATAN STUDIO ANIME gallery
         run: |
-          mkdir -p _site
-          cp index.html _site/
+          mkdir -p _site/01-WEBSITES _site/03-ANIMATION _site/NATAN_STUDIO_ANIME
+          cp index.html shots.html .nojekyll _site/
           cp -R assets _site/assets
+          cp -R 01-WEBSITES/NATAN-STUDIO-ANIME _site/01-WEBSITES/NATAN-STUDIO-ANIME
+          cp -R 03-ANIMATION/NatanAnime001 _site/03-ANIMATION/NatanAnime001
+          cp -R NATAN_STUDIO_ANIME/08_FINAL_RENDERS _site/NATAN_STUDIO_ANIME/08_FINAL_RENDERS
+          cp -R NATAN_STUDIO_ANIME/09_THUMBNAILS _site/NATAN_STUDIO_ANIME/09_THUMBNAILS
+          cp NATAN_STUDIO_ANIME/SHOT_LIST.csv NATAN_STUDIO_ANIME/SHOT_REPORT.md _site/NATAN_STUDIO_ANIME/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

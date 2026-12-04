@@ -15,6 +15,7 @@
     { "label": "CHARACTERS", "href": "#characters" },
     { "label": "EPISODES", "href": "#episodes" },
     { "label": "ABOUT", "href": "#about" },
+    { "label": "50 SHOTS", "href": "shots/" },
     { "label": "SERIES", "href": "series/natan-the-hidden-warrior/" }
   ],
   "hero": {
@@ -188,6 +189,7 @@
     "projectsTitle": "ANIME PROJECTS",
     "projectsLinks": [
       { "label": "NATAN: THE HIDDEN WARRIOR", "href": "#featured" },
+      { "label": "50 SHOT CINEMATIC GALLERY", "href": "shots/" },
       { "label": "SEASON 1 — series & screenplays", "href": "series/natan-the-hidden-warrior/" }
     ],
     "contactTitle": "CONTACT",

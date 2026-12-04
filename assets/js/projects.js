@@ -18,6 +18,30 @@ const PROJECTS = [
     liveUrl: "",
     githubUrl: "https://github.com/adrianmikigo-cloud/03N",
   },
+  {
+    name: "NATAN STUDIO ANIME — 50 Shot Collection",
+    category: "Animation",
+    description:
+      "Biblioteka 50 ujęć filmowych anime (45 gotowych renderów Full HD 16:9 i 9:16 + 5 w produkcji) z 4 kategoriami i sliderami, kinowym color gradingiem, ziarnem filmowym 4–8 oraz pełną spójnością postaci NATANA.",
+    status: "Completed",
+    preview: "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg",
+    tech: ["Full HD 24fps", "FFmpeg", "Color Grading", "HTML/CSS/JS"],
+    folder: "NATAN_STUDIO_ANIME",
+    liveUrl: "01-WEBSITES/NATAN-STUDIO-ANIME/shots/",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/NATAN_STUDIO_ANIME",
+  },
+  {
+    name: "NATAN: THE HIDDEN WARRIOR — Portfolio & Season 1",
+    category: "Video Production",
+    description:
+      "Oficjalne portfolio NATAN STUDIO ANIME z prezentacją Sezonu 1 (5 odcinków, screenplay viewer, bible postaci i lokacji, 100 klatek BTS oraz galeria 50 ujęć filmowych).",
+    status: "In Progress",
+    preview: "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_18_MASTER_WIDE.jpg",
+    tech: ["Google Flow", "Anime Production", "Design Studio", "HTML/CSS/JS"],
+    folder: "01-WEBSITES/NATAN-STUDIO-ANIME",
+    liveUrl: "01-WEBSITES/NATAN-STUDIO-ANIME/",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME",
+  },
 ];
 
 const SKILLS = [

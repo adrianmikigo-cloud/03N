@@ -13,7 +13,7 @@
     navigation: [
       { label: "HOME", href: "#home" }, { label: "FEATURED", href: "#featured" },
       { label: "VIDEOS", href: "#videos" }, { label: "CHARACTERS", href: "#characters" },
-      { label: "EPISODES", href: "#episodes" }, { label: "ABOUT", href: "#about" }, { label: "SERIES", href: "series/natan-the-hidden-warrior/" }
+      { label: "EPISODES", href: "#episodes" }, { label: "ABOUT", href: "#about" }, { label: "50 SHOTS", href: "shots/" }, { label: "SERIES", href: "series/natan-the-hidden-warrior/" }
     ],
     hero: {
       headline: "ENTER THE WORLD OF ANIME",
@@ -65,7 +65,7 @@
       portfolioTitle: "PORTFOLIO",
       portfolioLinks: [{ label: "Videos", href: "#videos" }, { label: "Characters", href: "#characters" }, { label: "Episodes", href: "#episodes" }],
       projectsTitle: "ANIME PROJECTS",
-      projectsLinks: [{ label: "NATAN: THE HIDDEN WARRIOR", href: "#featured" }, { label: "SEASON 1 — series & screenplays", href: "series/natan-the-hidden-warrior/" }],
+      projectsLinks: [{ label: "NATAN: THE HIDDEN WARRIOR", href: "#featured" }, { label: "50 SHOT CINEMATIC GALLERY", href: "shots/" }, { label: "SEASON 1 — series & screenplays", href: "series/natan-the-hidden-warrior/" }],
       contactTitle: "CONTACT", contactEmail: "studio@natanstudio.anime",
       contactNote: "For collaboration and business inquiries.",
       copyright: "© NATAN STUDIO ANIME. All rights reserved."

@@ -17,6 +17,7 @@ playwright-report/
 test-results/
 # Large original media and editable production files (use external storage)
 *.mp4
+!NATAN_STUDIO_ANIME/08_FINAL_RENDERS/*.mp4
 *.mov
 *.mkv
 *.webm

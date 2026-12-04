@@ -147,27 +147,48 @@
   </footer>
 
   <!-- ============ VIDEO MODAL ============ -->
-  <!-- ============ CHARACTER PROFILE MODAL ============ -->
-  <div class="detail-modal" id="char-modal" role="dialog" aria-modal="true" aria-label="Character profile">
-    <div class="detail-modal-backdrop"></div>
-    <div class="detail-modal-panel">
-      <button class="detail-close" type="button" aria-label="Close character profile">
-        <img src="assets/icons/close.svg" alt="" />
-      </button>
-      <div class="detail-media char-media-box"><img id="char-modal-img" alt="" /></div>
-      <div class="detail-body">
-        <span class="detail-kicker" id="char-modal-role">PROTAGONIST</span>
-        <h3 class="detail-name" id="char-modal-name">NATAN</h3>
-        <p class="detail-bio" id="char-modal-bio"></p>
-        <dl class="detail-facts">
-          <div><dt>ABILITIES</dt><dd id="char-modal-abilities"></dd></div>
-          <div><dt>LOOK / OUTFIT</dt><dd id="char-modal-appearance"></dd></div>
-          <div><dt>VOICE</dt><dd id="char-modal-voice"></dd></div>
-        </dl>
-        <p class="detail-note" id="char-modal-note"></p>
+  <!-- ============ CHARACTER PROFILE (full-screen) ============ -->
+  <div class="char-profile" id="char-profile" role="dialog" aria-modal="true" aria-label="Character profile and gallery">
+    <button class="cp-close" type="button" aria-label="Zamknij profil postaci">
+      <img src="assets/icons/close.svg" alt="" />
+    </button>
+
+    <div class="cp-stage">
+      <div class="cp-tabs" id="cp-tabs" role="tablist" aria-label="Kategorie sztuki"></div>
+      <div class="cp-image-wrap" id="cp-image-wrap">
+        <button class="cp-arrow cp-prev" id="cp-prev" type="button" aria-label="Poprzedni obraz">‹</button>
+        <div class="cp-image-frame">
+          <img class="cp-image" id="cp-image" alt="" width="900" height="900" />
+          <div class="cp-fallback" id="cp-fallback" hidden>
+            <div class="cp-fallback-icon">!</div>
+            <div class="cp-fallback-title">Image unavailable</div>
+            <div class="cp-fallback-path" id="cp-fallback-path"></div>
+            <div class="cp-fallback-hint">Użyj strzałek, aby przejść do kolejnej grafiki.</div>
+          </div>
+        </div>
+        <button class="cp-arrow cp-next" id="cp-next" type="button" aria-label="Następny obraz">›</button>
+        <span class="cp-counter" id="cp-counter">1 / 1</span>
+        <span class="cp-cat" id="cp-cat">EXPRESSIONS</span>
       </div>
+      <h3 class="cp-image-title" id="cp-image-title">Neutral</h3>
+      <div class="cp-thumbs" id="cp-thumbs" role="list" aria-label="Miniatury"></div>
     </div>
+
+    <aside class="cp-info">
+      <span class="cp-role" id="cp-role">PROTAGONIST</span>
+      <h2 class="cp-name" id="cp-name">NATAN</h2>
+      <p class="cp-tagline" id="cp-tagline"></p>
+      <p class="cp-bio" id="cp-bio"></p>
+      <dl class="cp-facts">
+        <div><dt>PERSONALITY</dt><dd id="cp-personality"></dd></div>
+        <div><dt>ABILITIES</dt><dd id="cp-abilities"></dd></div>
+        <div><dt>LOOK / OUTFIT</dt><dd id="cp-appearance"></dd></div>
+        <div><dt>VOICE</dt><dd id="cp-voice"></dd></div>
+      </dl>
+      <p class="cp-note" id="cp-note"></p>
+    </aside>
   </div>
+  <div class="cp-backdrop" id="cp-backdrop" hidden></div>
 
   <!-- ============ EPISODE DETAIL MODAL ============ -->
   <div class="detail-modal" id="ep-modal" role="dialog" aria-modal="true" aria-label="Episode details">
@@ -255,6 +276,7 @@
   <script src="js/video-player.js"></script>
   <script src="js/gallery.js"></script>
   <script src="js/design-studio.js"></script>
+  <script src="js/characters.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

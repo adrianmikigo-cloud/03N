@@ -144,12 +144,12 @@
       "imageAlt": "Natan — oficjalny arkusz referencyjny"
     },
     {
-      "id": "lena",
-      "name": "LENA",
-      "role": "Najbliższa przyjaciółka",
-      "description": "Ciepła, inteligentna i emocjonalna. Zauważa detale, które inni przeoczają — cienie pod oczami, rękaw naciągnięty na dłoń. Nie wie, że jej przyjaciel jest wojownikiem z tajemnicy. Do EP5.",
-      "image": "../../assets/images/placeholder.svg",
-      "imageAlt": "Lena — artwork w produkcji (placeholder)"
+    "id": "lena",
+    "name": "LENA",
+    "role": "Najbliższa przyjaciółka",
+    "description": "Ciepła, inteligentna i emocjonalna. Zauważa detale, które inni przeoczają — cienie pod oczami, rękaw naciągnięty na dłoń. Nie wie, że jej przyjaciel jest wojownikiem z tajemnicy. Do EP5.",
+    "image": "../../assets/characters/lena/LENA-REFERENCE-SHEET.jpg",
+    "imageAlt": "Lena — oficjalny arkusz referencyjny"
     },
     {
       "id": "kael",

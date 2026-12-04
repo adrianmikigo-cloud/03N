@@ -16,6 +16,7 @@ coverage/
 playwright-report/
 test-results/
 # Large original media and editable production files (use external storage)
+NATAN_STUDIO_ANIME/01_SOURCE/
 *.mp4
 !NATAN_STUDIO_ANIME/08_FINAL_RENDERS/*.mp4
 *.mov

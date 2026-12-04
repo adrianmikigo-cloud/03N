@@ -256,12 +256,12 @@ function bindShotsGallery() {
 }
 const TODAY_RELEASES = [
   {
-    badge: "PORTFOLIO · HERO VIDEO",
-    title: "NATAN STUDIO ANIME — Strona główna",
-    desc: "Flagowe portfolio z wideo z dachu w hero, 4 postaciami, 5 odcinkami, galerią Google Flow oraz panelem Design Studio (6 motywów × 8 układów).",
-    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
+    badge: "NEW SEASON · 6 TRAILERS",
+    title: "NATAN STUDIO ANIME — Portfolio & 6 Zwiastunów",
+    desc: "Kampania NEW SEASON (6 zwiastunów Full HD: Official, Dark, Epic Action, Emotional, Opening, Social), wideo na dachu w hero oraz Design Studio.",
+    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/posters/official-season.jpg",
     href: "01-WEBSITES/NATAN-STUDIO-ANIME/",
-    cta: "Otwórz portfolio ↗",
+    cta: "Otwórz portfolio i trailery ↗",
   },
   {
     badge: "45 MP4 · 4 SLIDERY",
@@ -272,25 +272,25 @@ const TODAY_RELEASES = [
     cta: "Otwórz 50 ujęć ↗",
   },
   {
-    badge: "20 TEŁ 16:9 · PL / EN / DE",
-    title: "20 Cinematic Anime Environments",
-    desc: "Biblioteka 20 filmowych lokacji anime 16:9 z opisami w 3 językach, notatkami oświetlenia i kopiowaniem promptów Google Flow jednym kliknięciem.",
-    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/preview.png",
+    badge: "21 TEŁ 16:9 · PL / EN / DE",
+    title: "21 Cinematic Anime Environments",
+    desc: "Biblioteka 21 filmowych lokacji anime 16:9 (w tym nocny salon Tokyo Loft ENV_021) z opisami w 3 językach i promptami Google Flow.",
+    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/preview.png",
     href: "01-WEBSITES/NATAN-STUDIO-ANIME/environments.html",
-    cta: "Otwórz 20 scenerii ↗",
+    cta: "Otwórz 21 scenerii ↗",
   },
   {
-    badge: "31 GRAFIK · LIGHTBOX",
-    title: "NATAN Character Bible",
-    desc: "Kompletna biblia wizualna bohatera: 12 ekspresji twarzy, 7 kątów głowy, 8 póz ciała oraz 4 detale z pełnoekranowym profilem i galerią.",
-    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/body-poses/NATAN-POSE-HERO.jpg",
+    badge: "NATAN 31 · LENA 18 · ANIMALS 10",
+    title: "Character Bible — NATAN, LENA & Zwierzęta",
+    desc: "Uporządkowana baza postaci: 31 grafik NATANA, 18 grafik LENY (8 ekspresji, 3 kąty, 3 pozy, 3 detale + arkusz) oraz 9 gatunków zwierząt.",
+    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/expressions/LENA-EXPRESSION-NEUTRAL.jpg",
     href: "01-WEBSITES/NATAN-STUDIO-ANIME/#characters",
     cta: "Otwórz biblię postaci ↗",
   },
   {
     badge: "5 ODCINKÓW · 100 KLATEK BTS",
     title: "Sezon 1 · Scenariusze & Galeria 100 klatek",
-    desc: "Centrum produkcji NATAN: THE HIDDEN WARRIOR z przeglądarką scenariusza, opisem odcinków i 100 prawdziwymi klatkami z 5 sekwencji AI.",
+    desc: "Centrum produkcji NATAN: THE HIDDEN WARRIOR z przeglądarką scenariusza, oficjalnym arkuszem Leny i 100 prawdziwymi klatkami z 5 sekwencji AI.",
     thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_04.jpg",
     href: "01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior/",
     cta: "Otwórz Sezon 1 ↗",
@@ -317,7 +317,7 @@ const SHOWCASE_ENVIRONMENTS = [
   ["ENV_009_SHOPPING_DISTRICT", "09 · Dzielnica Handlowa", "Szyldy i gwar miasta"],
   ["ENV_010_CAFE", "10 · Kawiarnia Anime", "Przytulne wnętrze i kawa"],
   ["ENV_011_PARK", "11 · Park Miejski", "Zieleń i alejki spacerowe"],
-  ["ENV_012_CHERRY_GARDEN", "12 · Ogród Sakury", "Opada płatki wiśni"],
+  ["ENV_012_CHERRY_GARDEN", "12 · Ogród Sakury", "Opadające płatki wiśni"],
   ["ENV_013_TRAIN_STATION", "13 · Stacja Kolejowa", "Peron i zachód słońca"],
   ["ENV_014_BEACH", "14 · Plaża i Ocean", "Błękit fal i horyzont"],
   ["ENV_015_SUMMER_FESTIVAL", "15 · Letni Festiwal", "Lampiony i nocne niebo"],
@@ -326,21 +326,24 @@ const SHOWCASE_ENVIRONMENTS = [
   ["ENV_018_CITY_ROOFTOP", "18 · Nocny Dach Miasta", "Nocna panorama metropolii"],
   ["ENV_019_ART_STUDIO", "19 · Pracownia Artystyczna", "Szkice, płótna i światło"],
   ["ENV_020_DREAM_WORLD", "20 · Świat Snów", "Surrealistyczne obłoki"],
+  ["ENV_021_NIGHT_LIVING_ROOM", "21 · Nocny Salon (Tokyo Loft)", "Ciepłe LED-y i nocna panorama"],
 ];
 
 const SHOWCASE_CHARACTER_ASSETS = [
-  ["body-poses/NATAN-POSE-HERO.jpg", "Poza bohatera", "Body Poses"],
-  ["body-poses/NATAN-POSE-ACTION.jpg", "Poza akcji", "Body Poses"],
-  ["body-poses/NATAN-POSE-WALKING.jpg", "Krok / ruch", "Body Poses"],
-  ["expressions/NATAN-EXPRESSION-DETERMINED.jpg", "Determinacja", "Expressions"],
-  ["expressions/NATAN-EXPRESSION-SERIOUS.jpg", "Powaga", "Expressions"],
-  ["expressions/NATAN-EXPRESSION-SMILING.jpg", "Uśmiech", "Expressions"],
-  ["expressions/NATAN-EXPRESSION-ANGRY.jpg", "Gniew", "Expressions"],
-  ["expressions/NATAN-EXPRESSION-SCARED.jpg", "Niepokój", "Expressions"],
-  ["head-angles/NATAN-HEAD-FRONT.jpg", "Głowa — przód", "Head Angles"],
-  ["head-angles/NATAN-HEAD-THREE-QUARTER.jpg", "Kąt 3/4", "Head Angles"],
-  ["head-angles/NATAN-HEAD-LOOKING-LEFT.jpg", "Spojrzenie w lewo", "Head Angles"],
-  ["details/NATAN-DETAIL-FACE.jpg", "Detal twarzy", "Details"],
+  ["natan/body-poses/NATAN-POSE-HERO.jpg", "NATAN · Poza bohatera", "NATAN · Body"],
+  ["lena/expressions/LENA-EXPRESSION-NEUTRAL.jpg", "LENA · Neutral", "LENA · Portrait"],
+  ["lena/expressions/LENA-EXPRESSION-HAPPY.jpg", "LENA · Happy", "LENA · Expressions"],
+  ["lena/head-angles/LENA-HEAD-THREE-QUARTER.jpg", "LENA · Kąt 3/4", "LENA · Head"],
+  ["lena/body-poses/LENA-BODY-FRONT.jpg", "LENA · Sylwetka przód", "LENA · Body"],
+  ["lena/expressions/LENA-EXPRESSION-ANGRY.jpg", "LENA · Angry", "LENA · Expressions"],
+  ["natan/body-poses/NATAN-POSE-ACTION.jpg", "NATAN · Poza akcji", "NATAN · Body"],
+  ["natan/expressions/NATAN-EXPRESSION-DETERMINED.jpg", "NATAN · Determinacja", "NATAN · Expressions"],
+  ["natan/expressions/NATAN-EXPRESSION-SERIOUS.jpg", "NATAN · Powaga", "NATAN · Expressions"],
+  ["natan/head-angles/NATAN-HEAD-FRONT.jpg", "NATAN · Głowa przód", "NATAN · Head"],
+  ["animals/ANIMAL-WOLF.jpg", "Wilk · Companion", "Animals · 9 Species"],
+  ["animals/ANIMAL-CAT.jpg", "Czarny Kot · Companion", "Animals · 9 Species"],
+  ["animals/ANIMAL-FOX.jpg", "Lis · Companion", "Animals · 9 Species"],
+  ["animals/ANIMAL-DOG.jpg", "Pies · Companion", "Animals · 9 Species"],
 ];
 
 function todayShowcaseSection() {
@@ -366,11 +369,11 @@ function environmentsShowcaseSection() {
       `</a>`,
   ).join("");
   return (
-    `<section class="dash-showcase-slider" data-showcase="environments" aria-label="20 Cinematic Anime Environments">` +
-    `${heading("20 Cinematic Anime Environments <span>Biblioteka teł 16:9 · PL / EN / DE</span>", "01-WEBSITES/NATAN-STUDIO-ANIME/environments.html", "Wszystkie 20 scenerii ↗")}` +
+    `<section class="dash-showcase-slider" data-showcase="environments" aria-label="21 Cinematic Anime Environments">` +
+    `${heading("21 Cinematic Anime Environments <span>Biblioteka teł 16:9 · PL / EN / DE</span>", "01-WEBSITES/NATAN-STUDIO-ANIME/environments.html", "Wszystkie 21 scenerii ↗")}` +
     `<div class="dash-cat-block">` +
-    `<div class="dash-cat-head"><div><div class="eyebrow">NATAN STUDIO · ENVIRONMENTS · 20 LOKACJI</div><h3>Filmowe tła anime gotowe pod Google Flow</h3><p>Każda sceneria ma opis po polsku, angielsku i niemiecku, notatki oświetlenia oraz gotowy prompt do animacji.</p></div>` +
-    `<div class="dash-slider-nav"><button type="button" class="icon-button sc-prev" aria-label="Poprzednie scenerie">←</button><span class="dash-pos sc-pos">01 / 20</span><button type="button" class="icon-button sc-next" aria-label="Następne scenerie">→</button></div></div>` +
+    `<div class="dash-cat-head"><div><div class="eyebrow">NATAN STUDIO · ENVIRONMENTS · 21 LOKACJI</div><h3>Filmowe tła anime gotowe pod Google Flow</h3><p>Każda sceneria (w tym nowy nocny salon Tokyo Loft ENV_021) ma opis PL/EN/DE, notatki oświetlenia oraz gotowy prompt do animacji.</p></div>` +
+    `<div class="dash-slider-nav"><button type="button" class="icon-button sc-prev" aria-label="Poprzednie scenerie">←</button><span class="dash-pos sc-pos">01 / ${String(SHOWCASE_ENVIRONMENTS.length).padStart(2, "0")}</span><button type="button" class="icon-button sc-next" aria-label="Następne scenerie">→</button></div></div>` +
     `<div class="dash-slider-track sc-track">${cards}</div>` +
     `</div></section>`
   );
@@ -380,15 +383,15 @@ function characterBibleSection() {
   const cards = SHOWCASE_CHARACTER_ASSETS.map(
     ([rel, title, group]) =>
       `<a class="char-slide-card" href="01-WEBSITES/NATAN-STUDIO-ANIME/#characters">` +
-      `<span class="char-slide-thumb"><img src="01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/${esc(rel)}" alt="NATAN — ${esc(title)}" loading="lazy"><span class="dash-shot-badge">${esc(group)}</span></span>` +
-      `<span class="env-slide-body"><strong>NATAN · ${esc(title)}</strong><small>Character Bible · 31 grafik w portfolio</small></span>` +
+      `<span class="char-slide-thumb"><img src="01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/${esc(rel)}" alt="${esc(title)}" loading="lazy"><span class="dash-shot-badge">${esc(group)}</span></span>` +
+      `<span class="env-slide-body"><strong>${esc(title)}</strong><small>Character Bible · NATAN (31) · LENA (18) · Animals (10)</small></span>` +
       `</a>`,
   ).join("");
   return (
-    `<section class="dash-showcase-slider" data-showcase="characters" aria-label="NATAN Character Bible">` +
-    `${heading("NATAN Character Bible <span>31 grafik produkcyjnych</span>", "01-WEBSITES/NATAN-STUDIO-ANIME/#characters", "Pełna galeria postaci ↗")}` +
+    `<section class="dash-showcase-slider" data-showcase="characters" aria-label="Character Bible — NATAN, LENA i Zwierzęta">` +
+    `${heading("Character Bible · NATAN, LENA & Zwierzęta <span>59 uporządkowanych grafik</span>", "01-WEBSITES/NATAN-STUDIO-ANIME/#characters", "Pełna baza postaci ↗")}` +
     `<div class="dash-cat-block">` +
-    `<div class="dash-cat-head"><div><div class="eyebrow">20-CHARACTER-ASSETS · 12 EKSPRESJI · 7 KĄTÓW · 8 PÓZ · 4 DETALE</div><h3>Spójny kanon wizualny bohatera NATAN</h3><p>Podgląd kluczowych grafik z biblii postaci — kliknij dowolną kartę, aby otworzyć pełnoekranowy profil i lightbox w portfolio.</p></div>` +
+    `<div class="dash-cat-head"><div><div class="eyebrow">20-CHARACTER-ASSETS · NATAN (31) · LENA (18) · ANIMALS (10)</div><h3>Spójny kanon wizualny postaci i stworzeń</h3><p>Podgląd oficjalnych kart z biblii postaci — kliknij dowolną kartę, aby otworzyć pełnoekranowy profil i lightbox w portfolio.</p></div>` +
     `<div class="dash-slider-nav"><button type="button" class="icon-button sc-prev" aria-label="Poprzednie grafiki postaci">←</button><span class="dash-pos sc-pos">01 / ${String(SHOWCASE_CHARACTER_ASSETS.length).padStart(2, "0")}</span><button type="button" class="icon-button sc-next" aria-label="Następne grafiki postaci">→</button></div></div>` +
     `<div class="dash-slider-track sc-track">${cards}</div>` +
     `</div></section>`

@@ -141,14 +141,14 @@
       <div class="wrap">
         <span class="kicker reveal">BEHIND THE SCENES</span>
         <h2 class="section-title reveal">Making of</h2>
-        <div class="bts-card reveal">
-          <strong>BEHIND THE SCENES — w produkcji.</strong><br />
-          Nie istnieją jeszcze nagrania BTS ani materiały z planu. Dostępne są <b>prompty produkcyjne Google Flow</b> dla każdej sceny — zobacz dokumentację:
-          <div style="margin-top:.8rem">
-            <a href="../../content/series/season-01/episodes/episode-01/flow-prompts.md">EP1 flow-prompts.md ↗</a> ·
-            <a href="../../content/series/season-01/episodes/episode-05/flow-prompts.md">EP5 flow-prompts.md ↗</a> ·
-            <a href="../../content/series/season-01/production-plan.md">production-plan.md ↗</a>
-          </div>
+        <p class="bts-note reveal">Brak nagrań BTS z planu — ale oto <b>100 prawdziwych klatek</b> wyekstrahowanych z 5 istniejących sekwencji AI (kliknij, aby powiększyć). Pełne wideo: sekcja VIDEOS.</p>
+        <div class="shots-filters reveal" id="shots-filters" role="group" aria-label="Filtr klatek"></div>
+        <div class="shots-grid reveal" id="shots-grid" aria-label="100 klatek z sekwencji"></div>
+        <div class="bts-docs">
+          <span class="bts-docs-label">DOKUMENTACJA:</span>
+          <a href="../../content/series/season-01/episodes/episode-01/flow-prompts.md">EP1 flow-prompts.md ↗</a> ·
+          <a href="../../content/series/season-01/episodes/episode-05/flow-prompts.md">EP5 flow-prompts.md ↗</a> ·
+          <a href="../../content/series/season-01/production-plan.md">production-plan.md ↗</a>
         </div>
       </div>
     </section>
@@ -212,6 +212,13 @@
     </div>
   </aside>
   <div class="toast" id="studio-toast" role="status"></div>
+
+  <!-- Image lightbox (screenshots) -->
+  <div class="shot-lightbox" id="shot-lightbox" role="dialog" aria-modal="true" aria-label="Powiększona klatka">
+    <button class="shot-lightbox-close" type="button" aria-label="Zamknij podgląd">✕</button>
+    <img id="shot-lightbox-img" alt="" />
+    <div class="shot-lightbox-caption" id="shot-lightbox-caption"></div>
+  </div>
 
   <script src="../../js/video-player.js"></script>
   <script src="../../js/design-studio.js"></script>

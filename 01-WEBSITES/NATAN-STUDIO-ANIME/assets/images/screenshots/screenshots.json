@@ -1,0 +1,808 @@
+{
+ "title": "NATAN: THE HIDDEN WARRIOR — klatki z istniejących sekwencji (100)",
+ "note": "Rzeczywiste klatki wyekstrahowane z 5 wygenerowanych sekwencji wideo (03-ANIMATION/NatanAnime001). Pełne klipy w sekcji VIDEOS. Nic tu nie jest stockiem ani materiałem z produkcji celowej — to AI-generowane sekwencje referencyjne.",
+ "width": 1280,
+ "count": 100,
+ "shots": [
+  {
+   "id": "cinematic-showcase_01",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_01.jpg",
+   "time": "00:00.3",
+   "alt": "Cinematic Showcase — główny trailer — klatka 1/20 (00:00.3)"
+  },
+  {
+   "id": "cinematic-showcase_02",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_02.jpg",
+   "time": "00:00.7",
+   "alt": "Cinematic Showcase — główny trailer — klatka 2/20 (00:00.7)"
+  },
+  {
+   "id": "cinematic-showcase_03",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_03.jpg",
+   "time": "00:01.1",
+   "alt": "Cinematic Showcase — główny trailer — klatka 3/20 (00:01.1)"
+  },
+  {
+   "id": "cinematic-showcase_04",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_04.jpg",
+   "time": "00:01.5",
+   "alt": "Cinematic Showcase — główny trailer — klatka 4/20 (00:01.5)"
+  },
+  {
+   "id": "cinematic-showcase_05",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_05.jpg",
+   "time": "00:01.9",
+   "alt": "Cinematic Showcase — główny trailer — klatka 5/20 (00:01.9)"
+  },
+  {
+   "id": "cinematic-showcase_06",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_06.jpg",
+   "time": "00:02.3",
+   "alt": "Cinematic Showcase — główny trailer — klatka 6/20 (00:02.3)"
+  },
+  {
+   "id": "cinematic-showcase_07",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_07.jpg",
+   "time": "00:02.6",
+   "alt": "Cinematic Showcase — główny trailer — klatka 7/20 (00:02.6)"
+  },
+  {
+   "id": "cinematic-showcase_08",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_08.jpg",
+   "time": "00:03.0",
+   "alt": "Cinematic Showcase — główny trailer — klatka 8/20 (00:03.0)"
+  },
+  {
+   "id": "cinematic-showcase_09",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_09.jpg",
+   "time": "00:03.4",
+   "alt": "Cinematic Showcase — główny trailer — klatka 9/20 (00:03.4)"
+  },
+  {
+   "id": "cinematic-showcase_10",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_10.jpg",
+   "time": "00:03.8",
+   "alt": "Cinematic Showcase — główny trailer — klatka 10/20 (00:03.8)"
+  },
+  {
+   "id": "cinematic-showcase_11",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_11.jpg",
+   "time": "00:04.2",
+   "alt": "Cinematic Showcase — główny trailer — klatka 11/20 (00:04.2)"
+  },
+  {
+   "id": "cinematic-showcase_12",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_12.jpg",
+   "time": "00:04.5",
+   "alt": "Cinematic Showcase — główny trailer — klatka 12/20 (00:04.5)"
+  },
+  {
+   "id": "cinematic-showcase_13",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_13.jpg",
+   "time": "00:04.9",
+   "alt": "Cinematic Showcase — główny trailer — klatka 13/20 (00:04.9)"
+  },
+  {
+   "id": "cinematic-showcase_14",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_14.jpg",
+   "time": "00:05.3",
+   "alt": "Cinematic Showcase — główny trailer — klatka 14/20 (00:05.3)"
+  },
+  {
+   "id": "cinematic-showcase_15",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_15.jpg",
+   "time": "00:05.7",
+   "alt": "Cinematic Showcase — główny trailer — klatka 15/20 (00:05.7)"
+  },
+  {
+   "id": "cinematic-showcase_16",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_16.jpg",
+   "time": "00:06.1",
+   "alt": "Cinematic Showcase — główny trailer — klatka 16/20 (00:06.1)"
+  },
+  {
+   "id": "cinematic-showcase_17",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_17.jpg",
+   "time": "00:06.4",
+   "alt": "Cinematic Showcase — główny trailer — klatka 17/20 (00:06.4)"
+  },
+  {
+   "id": "cinematic-showcase_18",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_18.jpg",
+   "time": "00:06.8",
+   "alt": "Cinematic Showcase — główny trailer — klatka 18/20 (00:06.8)"
+  },
+  {
+   "id": "cinematic-showcase_19",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_19.jpg",
+   "time": "00:07.2",
+   "alt": "Cinematic Showcase — główny trailer — klatka 19/20 (00:07.2)"
+  },
+  {
+   "id": "cinematic-showcase_20",
+   "clip": "cinematic-showcase",
+   "clipLabel": "Cinematic Showcase — główny trailer",
+   "file": "cinematic-showcase_20.jpg",
+   "time": "00:07.6",
+   "alt": "Cinematic Showcase — główny trailer — klatka 20/20 (00:07.6)"
+  },
+  {
+   "id": "masked-warrior_01",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_01.jpg",
+   "time": "00:00.3",
+   "alt": "Masked Warrior — mask off — klatka 1/20 (00:00.3)"
+  },
+  {
+   "id": "masked-warrior_02",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_02.jpg",
+   "time": "00:00.7",
+   "alt": "Masked Warrior — mask off — klatka 2/20 (00:00.7)"
+  },
+  {
+   "id": "masked-warrior_03",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_03.jpg",
+   "time": "00:01.1",
+   "alt": "Masked Warrior — mask off — klatka 3/20 (00:01.1)"
+  },
+  {
+   "id": "masked-warrior_04",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_04.jpg",
+   "time": "00:01.5",
+   "alt": "Masked Warrior — mask off — klatka 4/20 (00:01.5)"
+  },
+  {
+   "id": "masked-warrior_05",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_05.jpg",
+   "time": "00:01.9",
+   "alt": "Masked Warrior — mask off — klatka 5/20 (00:01.9)"
+  },
+  {
+   "id": "masked-warrior_06",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_06.jpg",
+   "time": "00:02.3",
+   "alt": "Masked Warrior — mask off — klatka 6/20 (00:02.3)"
+  },
+  {
+   "id": "masked-warrior_07",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_07.jpg",
+   "time": "00:02.6",
+   "alt": "Masked Warrior — mask off — klatka 7/20 (00:02.6)"
+  },
+  {
+   "id": "masked-warrior_08",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_08.jpg",
+   "time": "00:03.0",
+   "alt": "Masked Warrior — mask off — klatka 8/20 (00:03.0)"
+  },
+  {
+   "id": "masked-warrior_09",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_09.jpg",
+   "time": "00:03.4",
+   "alt": "Masked Warrior — mask off — klatka 9/20 (00:03.4)"
+  },
+  {
+   "id": "masked-warrior_10",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_10.jpg",
+   "time": "00:03.8",
+   "alt": "Masked Warrior — mask off — klatka 10/20 (00:03.8)"
+  },
+  {
+   "id": "masked-warrior_11",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_11.jpg",
+   "time": "00:04.2",
+   "alt": "Masked Warrior — mask off — klatka 11/20 (00:04.2)"
+  },
+  {
+   "id": "masked-warrior_12",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_12.jpg",
+   "time": "00:04.5",
+   "alt": "Masked Warrior — mask off — klatka 12/20 (00:04.5)"
+  },
+  {
+   "id": "masked-warrior_13",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_13.jpg",
+   "time": "00:04.9",
+   "alt": "Masked Warrior — mask off — klatka 13/20 (00:04.9)"
+  },
+  {
+   "id": "masked-warrior_14",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_14.jpg",
+   "time": "00:05.3",
+   "alt": "Masked Warrior — mask off — klatka 14/20 (00:05.3)"
+  },
+  {
+   "id": "masked-warrior_15",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_15.jpg",
+   "time": "00:05.7",
+   "alt": "Masked Warrior — mask off — klatka 15/20 (00:05.7)"
+  },
+  {
+   "id": "masked-warrior_16",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_16.jpg",
+   "time": "00:06.1",
+   "alt": "Masked Warrior — mask off — klatka 16/20 (00:06.1)"
+  },
+  {
+   "id": "masked-warrior_17",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_17.jpg",
+   "time": "00:06.4",
+   "alt": "Masked Warrior — mask off — klatka 17/20 (00:06.4)"
+  },
+  {
+   "id": "masked-warrior_18",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_18.jpg",
+   "time": "00:06.8",
+   "alt": "Masked Warrior — mask off — klatka 18/20 (00:06.8)"
+  },
+  {
+   "id": "masked-warrior_19",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_19.jpg",
+   "time": "00:07.2",
+   "alt": "Masked Warrior — mask off — klatka 19/20 (00:07.2)"
+  },
+  {
+   "id": "masked-warrior_20",
+   "clip": "masked-warrior",
+   "clipLabel": "Masked Warrior — mask off",
+   "file": "masked-warrior_20.jpg",
+   "time": "00:07.6",
+   "alt": "Masked Warrior — mask off — klatka 20/20 (00:07.6)"
+  },
+  {
+   "id": "natan-discovered_01",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_01.jpg",
+   "time": "00:00.3",
+   "alt": "Natan Discovered — obserwatorzy — klatka 1/20 (00:00.3)"
+  },
+  {
+   "id": "natan-discovered_02",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_02.jpg",
+   "time": "00:00.7",
+   "alt": "Natan Discovered — obserwatorzy — klatka 2/20 (00:00.7)"
+  },
+  {
+   "id": "natan-discovered_03",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_03.jpg",
+   "time": "00:01.1",
+   "alt": "Natan Discovered — obserwatorzy — klatka 3/20 (00:01.1)"
+  },
+  {
+   "id": "natan-discovered_04",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_04.jpg",
+   "time": "00:01.5",
+   "alt": "Natan Discovered — obserwatorzy — klatka 4/20 (00:01.5)"
+  },
+  {
+   "id": "natan-discovered_05",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_05.jpg",
+   "time": "00:01.9",
+   "alt": "Natan Discovered — obserwatorzy — klatka 5/20 (00:01.9)"
+  },
+  {
+   "id": "natan-discovered_06",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_06.jpg",
+   "time": "00:02.3",
+   "alt": "Natan Discovered — obserwatorzy — klatka 6/20 (00:02.3)"
+  },
+  {
+   "id": "natan-discovered_07",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_07.jpg",
+   "time": "00:02.6",
+   "alt": "Natan Discovered — obserwatorzy — klatka 7/20 (00:02.6)"
+  },
+  {
+   "id": "natan-discovered_08",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_08.jpg",
+   "time": "00:03.0",
+   "alt": "Natan Discovered — obserwatorzy — klatka 8/20 (00:03.0)"
+  },
+  {
+   "id": "natan-discovered_09",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_09.jpg",
+   "time": "00:03.4",
+   "alt": "Natan Discovered — obserwatorzy — klatka 9/20 (00:03.4)"
+  },
+  {
+   "id": "natan-discovered_10",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_10.jpg",
+   "time": "00:03.8",
+   "alt": "Natan Discovered — obserwatorzy — klatka 10/20 (00:03.8)"
+  },
+  {
+   "id": "natan-discovered_11",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_11.jpg",
+   "time": "00:04.2",
+   "alt": "Natan Discovered — obserwatorzy — klatka 11/20 (00:04.2)"
+  },
+  {
+   "id": "natan-discovered_12",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_12.jpg",
+   "time": "00:04.5",
+   "alt": "Natan Discovered — obserwatorzy — klatka 12/20 (00:04.5)"
+  },
+  {
+   "id": "natan-discovered_13",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_13.jpg",
+   "time": "00:04.9",
+   "alt": "Natan Discovered — obserwatorzy — klatka 13/20 (00:04.9)"
+  },
+  {
+   "id": "natan-discovered_14",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_14.jpg",
+   "time": "00:05.3",
+   "alt": "Natan Discovered — obserwatorzy — klatka 14/20 (00:05.3)"
+  },
+  {
+   "id": "natan-discovered_15",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_15.jpg",
+   "time": "00:05.7",
+   "alt": "Natan Discovered — obserwatorzy — klatka 15/20 (00:05.7)"
+  },
+  {
+   "id": "natan-discovered_16",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_16.jpg",
+   "time": "00:06.1",
+   "alt": "Natan Discovered — obserwatorzy — klatka 16/20 (00:06.1)"
+  },
+  {
+   "id": "natan-discovered_17",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_17.jpg",
+   "time": "00:06.4",
+   "alt": "Natan Discovered — obserwatorzy — klatka 17/20 (00:06.4)"
+  },
+  {
+   "id": "natan-discovered_18",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_18.jpg",
+   "time": "00:06.8",
+   "alt": "Natan Discovered — obserwatorzy — klatka 18/20 (00:06.8)"
+  },
+  {
+   "id": "natan-discovered_19",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_19.jpg",
+   "time": "00:07.2",
+   "alt": "Natan Discovered — obserwatorzy — klatka 19/20 (00:07.2)"
+  },
+  {
+   "id": "natan-discovered_20",
+   "clip": "natan-discovered",
+   "clipLabel": "Natan Discovered — obserwatorzy",
+   "file": "natan-discovered_20.jpg",
+   "time": "00:07.6",
+   "alt": "Natan Discovered — obserwatorzy — klatka 20/20 (00:07.6)"
+  },
+  {
+   "id": "natan-bedroom_01",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_01.jpg",
+   "time": "00:00.3",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 1/20 (00:00.3)"
+  },
+  {
+   "id": "natan-bedroom_02",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_02.jpg",
+   "time": "00:00.7",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 2/20 (00:00.7)"
+  },
+  {
+   "id": "natan-bedroom_03",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_03.jpg",
+   "time": "00:01.1",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 3/20 (00:01.1)"
+  },
+  {
+   "id": "natan-bedroom_04",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_04.jpg",
+   "time": "00:01.5",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 4/20 (00:01.5)"
+  },
+  {
+   "id": "natan-bedroom_05",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_05.jpg",
+   "time": "00:01.9",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 5/20 (00:01.9)"
+  },
+  {
+   "id": "natan-bedroom_06",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_06.jpg",
+   "time": "00:02.3",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 6/20 (00:02.3)"
+  },
+  {
+   "id": "natan-bedroom_07",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_07.jpg",
+   "time": "00:02.6",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 7/20 (00:02.6)"
+  },
+  {
+   "id": "natan-bedroom_08",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_08.jpg",
+   "time": "00:03.0",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 8/20 (00:03.0)"
+  },
+  {
+   "id": "natan-bedroom_09",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_09.jpg",
+   "time": "00:03.4",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 9/20 (00:03.4)"
+  },
+  {
+   "id": "natan-bedroom_10",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_10.jpg",
+   "time": "00:03.8",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 10/20 (00:03.8)"
+  },
+  {
+   "id": "natan-bedroom_11",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_11.jpg",
+   "time": "00:04.2",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 11/20 (00:04.2)"
+  },
+  {
+   "id": "natan-bedroom_12",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_12.jpg",
+   "time": "00:04.5",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 12/20 (00:04.5)"
+  },
+  {
+   "id": "natan-bedroom_13",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_13.jpg",
+   "time": "00:04.9",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 13/20 (00:04.9)"
+  },
+  {
+   "id": "natan-bedroom_14",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_14.jpg",
+   "time": "00:05.3",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 14/20 (00:05.3)"
+  },
+  {
+   "id": "natan-bedroom_15",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_15.jpg",
+   "time": "00:05.7",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 15/20 (00:05.7)"
+  },
+  {
+   "id": "natan-bedroom_16",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_16.jpg",
+   "time": "00:06.1",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 16/20 (00:06.1)"
+  },
+  {
+   "id": "natan-bedroom_17",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_17.jpg",
+   "time": "00:06.4",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 17/20 (00:06.4)"
+  },
+  {
+   "id": "natan-bedroom_18",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_18.jpg",
+   "time": "00:06.8",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 18/20 (00:06.8)"
+  },
+  {
+   "id": "natan-bedroom_19",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_19.jpg",
+   "time": "00:07.2",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 19/20 (00:07.2)"
+  },
+  {
+   "id": "natan-bedroom_20",
+   "clip": "natan-bedroom",
+   "clipLabel": "Natan Bedroom — cisza przed burzą",
+   "file": "natan-bedroom_20.jpg",
+   "time": "00:07.6",
+   "alt": "Natan Bedroom — cisza przed burzą — klatka 20/20 (00:07.6)"
+  },
+  {
+   "id": "warrior-rescue_01",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_01.jpg",
+   "time": "00:00.3",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 1/20 (00:00.3)"
+  },
+  {
+   "id": "warrior-rescue_02",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_02.jpg",
+   "time": "00:00.7",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 2/20 (00:00.7)"
+  },
+  {
+   "id": "warrior-rescue_03",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_03.jpg",
+   "time": "00:01.1",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 3/20 (00:01.1)"
+  },
+  {
+   "id": "warrior-rescue_04",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_04.jpg",
+   "time": "00:01.5",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 4/20 (00:01.5)"
+  },
+  {
+   "id": "warrior-rescue_05",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_05.jpg",
+   "time": "00:01.9",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 5/20 (00:01.9)"
+  },
+  {
+   "id": "warrior-rescue_06",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_06.jpg",
+   "time": "00:02.3",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 6/20 (00:02.3)"
+  },
+  {
+   "id": "warrior-rescue_07",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_07.jpg",
+   "time": "00:02.6",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 7/20 (00:02.6)"
+  },
+  {
+   "id": "warrior-rescue_08",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_08.jpg",
+   "time": "00:03.0",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 8/20 (00:03.0)"
+  },
+  {
+   "id": "warrior-rescue_09",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_09.jpg",
+   "time": "00:03.4",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 9/20 (00:03.4)"
+  },
+  {
+   "id": "warrior-rescue_10",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_10.jpg",
+   "time": "00:03.8",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 10/20 (00:03.8)"
+  },
+  {
+   "id": "warrior-rescue_11",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_11.jpg",
+   "time": "00:04.2",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 11/20 (00:04.2)"
+  },
+  {
+   "id": "warrior-rescue_12",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_12.jpg",
+   "time": "00:04.5",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 12/20 (00:04.5)"
+  },
+  {
+   "id": "warrior-rescue_13",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_13.jpg",
+   "time": "00:04.9",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 13/20 (00:04.9)"
+  },
+  {
+   "id": "warrior-rescue_14",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_14.jpg",
+   "time": "00:05.3",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 14/20 (00:05.3)"
+  },
+  {
+   "id": "warrior-rescue_15",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_15.jpg",
+   "time": "00:05.7",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 15/20 (00:05.7)"
+  },
+  {
+   "id": "warrior-rescue_16",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_16.jpg",
+   "time": "00:06.1",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 16/20 (00:06.1)"
+  },
+  {
+   "id": "warrior-rescue_17",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_17.jpg",
+   "time": "00:06.4",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 17/20 (00:06.4)"
+  },
+  {
+   "id": "warrior-rescue_18",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_18.jpg",
+   "time": "00:06.8",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 18/20 (00:06.8)"
+  },
+  {
+   "id": "warrior-rescue_19",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_19.jpg",
+   "time": "00:07.2",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 19/20 (00:07.2)"
+  },
+  {
+   "id": "warrior-rescue_20",
+   "clip": "warrior-rescue",
+   "clipLabel": "Warrior Rescue — ratowanie cywila",
+   "file": "warrior-rescue_20.jpg",
+   "time": "00:07.6",
+   "alt": "Warrior Rescue — ratowanie cywila — klatka 20/20 (00:07.6)"
+  }
+ ]
+}

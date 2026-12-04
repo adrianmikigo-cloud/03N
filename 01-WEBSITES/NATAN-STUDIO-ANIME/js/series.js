@@ -167,6 +167,81 @@
     });
   }
 
+
+  var SHOTS_BASE = "../../assets/images/screenshots/";
+  var shotsState = { all: [], filter: "all" };
+
+  function renderShots(manifest) {
+    var grid = document.getElementById("shots-grid");
+    var filters = document.getElementById("shots-filters");
+    if (!grid || !filters || !manifest) return;
+    shotsState.all = manifest.shots || [];
+
+    var clips = [];
+    shotsState.all.forEach(function (s) { if (clips.indexOf(s.clip) === -1) clips.push(s.clip); });
+    var labels = {};
+    shotsState.all.forEach(function (s) { labels[s.clip] = s.clipLabel; });
+
+    function paintFilters() {
+      filters.innerHTML = "";
+      function mk(id, text) {
+        var b = el("button", "shots-filter" + (shotsState.filter === id ? " active" : ""), text);
+        b.type = "button";
+        b.addEventListener("click", function () { shotsState.filter = id; paintFilters(); paintGrid(); });
+        filters.appendChild(b);
+      }
+      mk("all", "ALL (" + shotsState.all.length + ")");
+      clips.forEach(function (c) { mk(c, c.toUpperCase().replace(/-/g, " ")); });
+    }
+
+    function paintGrid() {
+      grid.innerHTML = "";
+      var list = shotsState.filter === "all" ? shotsState.all : shotsState.all.filter(function (s) { return s.clip === shotsState.filter; });
+      if (!list.length) { grid.appendChild(el("div", "shot-empty", "Brak klatek.")); return; }
+      list.forEach(function (s) {
+        var b = el("button", "shot-item");
+        b.type = "button";
+        b.setAttribute("aria-label", "Powiększ klatkę " + s.time);
+        var img = document.createElement("img");
+        img.loading = "lazy";
+        img.decoding = "async";
+        img.width = 1280; img.height = 720;
+        img.src = SHOTS_BASE + s.file;
+        img.alt = s.alt;
+        b.appendChild(img);
+        var t = el("span", "shot-time", s.time);
+        b.appendChild(t);
+        b.addEventListener("click", function () { openLightbox(s); });
+        grid.appendChild(b);
+      });
+    }
+
+    paintFilters();
+    paintGrid();
+  }
+
+  function openLightbox(shot) {
+    var box = document.getElementById("shot-lightbox");
+    if (!box) return;
+    document.getElementById("shot-lightbox-img").src = SHOTS_BASE + shot.file;
+    document.getElementById("shot-lightbox-img").alt = shot.alt;
+    document.getElementById("shot-lightbox-caption").textContent = shot.clipLabel + " — klatka " + shot.time;
+    box.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+  function closeLightbox() {
+    var box = document.getElementById("shot-lightbox");
+    if (!box) return;
+    box.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+  (function wireLightbox() {
+    var box = document.getElementById("shot-lightbox");
+    if (!box) return;
+    box.addEventListener("click", function (e) { if (e.target === box || e.target.classList.contains("shot-lightbox-close")) closeLightbox(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeLightbox(); });
+  })();
+
   function initReveal() {
     if (reducedMotion || !("IntersectionObserver" in window)) {
       document.querySelectorAll(".reveal").forEach(function (e) { e.classList.add("in"); });
@@ -183,9 +258,10 @@
   Promise.all([
     fetchJSON("../../content/series/season-01/series.json"),
     fetchJSON("../../content/content.json"),
-    fetchJSON("../../content/design-config.json")
+    fetchJSON("../../content/design-config.json"),
+    fetchJSON("../../assets/images/screenshots/screenshots.json")
   ]).then(function (res) {
-    var series = res[0], content = res[1], design = res[2];
+    var series = res[0], content = res[1], design = res[2], shots = res[3];
     (content.videos || []).forEach(function (v) { videosById[v.id] = v; });
 
     renderHero(series);
@@ -195,6 +271,7 @@
     renderLocations(series);
     renderTimeline(series);
     renderDocs(series);
+    renderShots(shots);
 
     window.VideoPlayer.init();
     window.DesignStudio.init(design);

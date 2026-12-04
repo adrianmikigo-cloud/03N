@@ -175,35 +175,57 @@
       "name": "LENA",
       "role": "CLOSE FRIEND — WITS & HEART",
       "tagline": "The girl who notices everything.",
-      "portrait": "assets/images/placeholder.svg",
+      "portrait": "assets/characters/lena/expressions/LENA-EXPRESSION-NEUTRAL.jpg",
       "imageFit": "contain",
-      "unapproved": true,
-      "artworkPending": true,
-      "bio": "Najbliższa przyjaciółka Natana. Zauważa detale inni ignorują — notatnik z obserwacjami, spostrzega rany, tropi niespójności. Dowiaduje się sekretu w EP5. Odważna, wspierająca, emocjonalna — most między Natanem a normalnym życiem.",
+      "unapproved": false,
+      "artworkPending": false,
+      "bio": "Najbliższa przyjaciółka Natana. Zauważa detale, które inni ignorują — notatnik z obserwacjami, spostrzega rany, tropi niespójności. Dowiaduje się sekretu w EP5. Odważna, wspierająca, emocjonalna — most między Natanem a normalnym życiem.",
       "personality": "Kind · intelligent · emotional · brave · supportive · detail-oriented",
       "abilities": "Photographic memory of details · investigative intuition · unshakeable loyalty",
-      "appearance": "Szkolny look; sweter (Kolory EP1 żółty / EP2 zielony / EP3–5 szary); notatnik zawsze przy sobie.",
+      "appearance": "Long wavy dark-brown hair, brown eyes, silver hoop earrings. Casual look: black T-shirt ('natan' print), loose grey sweatpants, white sneakers.",
       "voice": "Warm, quick, expressive — questions come faster than answers.",
       "galleries": [
         {
           "id": "expressions",
           "label": "EXPRESSIONS",
-          "files": []
+          "files": [
+            { "title": "Neutral", "image": "assets/characters/lena/expressions/LENA-EXPRESSION-NEUTRAL.jpg" },
+            { "title": "Happy", "image": "assets/characters/lena/expressions/LENA-EXPRESSION-HAPPY.jpg" },
+            { "title": "Sad", "image": "assets/characters/lena/expressions/LENA-EXPRESSION-SAD.jpg" },
+            { "title": "Angry", "image": "assets/characters/lena/expressions/LENA-EXPRESSION-ANGRY.jpg" },
+            { "title": "Surprised", "image": "assets/characters/lena/expressions/LENA-EXPRESSION-SURPRISED.jpg" },
+            { "title": "Embarrassed", "image": "assets/characters/lena/expressions/LENA-EXPRESSION-EMBARRASSED.jpg" },
+            { "title": "Confused", "image": "assets/characters/lena/expressions/LENA-EXPRESSION-CONFUSED.jpg" },
+            { "title": "Tired", "image": "assets/characters/lena/expressions/LENA-EXPRESSION-TIRED.jpg" }
+          ]
         },
         {
           "id": "head-angles",
           "label": "HEAD ANGLES",
-          "files": []
+          "files": [
+            { "title": "Front view", "image": "assets/characters/lena/head-angles/LENA-HEAD-FRONT.jpg" },
+            { "title": "Three-quarter view", "image": "assets/characters/lena/head-angles/LENA-HEAD-THREE-QUARTER.jpg" },
+            { "title": "Side profile", "image": "assets/characters/lena/head-angles/LENA-HEAD-SIDE.jpg" }
+          ]
         },
         {
           "id": "body-poses",
           "label": "BODY POSES",
-          "files": []
+          "files": [
+            { "title": "Full body — front", "image": "assets/characters/lena/body-poses/LENA-BODY-FRONT.jpg" },
+            { "title": "Full body — side", "image": "assets/characters/lena/body-poses/LENA-BODY-SIDE.jpg" },
+            { "title": "Full body — back", "image": "assets/characters/lena/body-poses/LENA-BODY-BACK.jpg" }
+          ]
         },
         {
           "id": "details",
-          "label": "DETAILS",
-          "files": []
+          "label": "DETAILS & SHEET",
+          "files": [
+            { "title": "Eyes close-up", "image": "assets/characters/lena/details/LENA-DETAIL-EYES.jpg" },
+            { "title": "Hair texture", "image": "assets/characters/lena/details/LENA-DETAIL-HAIR.jpg" },
+            { "title": "Clothing — 'natan' shirt print", "image": "assets/characters/lena/details/LENA-DETAIL-SHIRT-LOGO.jpg" },
+            { "title": "Full Character Reference Sheet", "image": "assets/characters/lena/LENA-REFERENCE-SHEET.jpg" }
+          ]
         }
       ]
     },
@@ -280,11 +302,52 @@
           "files": []
         }
       ]
+    },
+    {
+      "id": "animals",
+      "name": "ANIMAL COMPANIONS",
+      "role": "WORLD CREATURES — 9 SPECIES SHEET",
+      "tagline": "Nine anime animal companions ready for scenes & Google Flow.",
+      "portrait": "assets/characters/animals/ANIMAL-WOLF.jpg",
+      "imageFit": "contain",
+      "unapproved": false,
+      "artworkPending": false,
+      "bio": "Oficjalny arkusz referencyjny 9 zwierząt w spójnym stylu anime NATAN STUDIO: pies, czarny kot, wilk, lis, panda, królik, niedźwiedź, pingwin oraz lew — każde z zestawem póz i ekspresji.",
+      "personality": "Loyal · playful · fierce · expressive · world-building companions",
+      "abilities": "Consistent anime linework · multi-pose expressions · ready for scene integration",
+      "appearance": "Clean anime cel-shading matching NATAN STUDIO ANIME palette; 9 distinct species.",
+      "voice": "Expressive non-verbal reactions and ambient creature foley.",
+      "galleries": [
+        {
+          "id": "species",
+          "label": "9 SPECIES",
+          "files": [
+            { "title": "Dog (Golden Retriever)", "image": "assets/characters/animals/ANIMAL-DOG.jpg" },
+            { "title": "Cat (Black Cat)", "image": "assets/characters/animals/ANIMAL-CAT.jpg" },
+            { "title": "Wolf", "image": "assets/characters/animals/ANIMAL-WOLF.jpg" },
+            { "title": "Fox", "image": "assets/characters/animals/ANIMAL-FOX.jpg" },
+            { "title": "Panda", "image": "assets/characters/animals/ANIMAL-PANDA.jpg" },
+            { "title": "Rabbit", "image": "assets/characters/animals/ANIMAL-RABBIT.jpg" },
+            { "title": "Bear", "image": "assets/characters/animals/ANIMAL-BEAR.jpg" },
+            { "title": "Penguin", "image": "assets/characters/animals/ANIMAL-PENGUIN.jpg" },
+            { "title": "Lion", "image": "assets/characters/animals/ANIMAL-LION.jpg" }
+          ]
+        },
+        {
+          "id": "master-sheet",
+          "label": "MASTER SHEET",
+          "files": [
+            { "title": "Full 9-Species Reference Sheet", "image": "assets/characters/animals/ANIMAL-COMPANIONS-REFERENCE-SHEET.jpg" }
+          ]
+        }
+      ]
     }
   ],
   "meta": {
-    "natan": "31 sztuk wyciągniętych/wygenerowanych z zatwierdzonego Character Reference Sheet.",
-    "pending": "Oficjalne arkusze LENY / KAELA / NOAHA nie istnieją w repo. Placeholdery oznaczone jako not-canon.",
+    "natan": "31 grafik wyciągniętych/wygenerowanych z zatwierdzonego Character Reference Sheet.",
+    "lena": "18 grafik (17 kadrów: 8 ekspresji, 3 kąty głowy, 3 pozy ciała, 3 detale + pełny Reference Sheet) z zatwierdzonego arkusza Leny.",
+    "animals": "10 grafik (9 gatunków zwierząt + zbiorczy Reference Sheet).",
+    "pending": "Oficjalne arkusze KAELA i NOAHA nadal oczekują na wgranie do repo (oznaczone jako artworkPending).",
     "source": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/ (master); web: assets/characters/<id>/"
   }
 }

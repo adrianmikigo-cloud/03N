@@ -9,21 +9,16 @@
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var videosById = {};
 
-  function isVideoFile(src) {
-    return /\.(mp4|webm|mov|ogg)$/i.test(src || "");
-  }
-
   function mediaElement(src, poster, alt) {
-    if (isVideoFile(src)) {
-      var v = document.createElement("video");
-      v.muted = true; v.loop = true; v.playsInline = true;
-      v.preload = "none"; v.setAttribute("data-src", src);
-      if (poster) v.poster = poster;
-      v.setAttribute("aria-label", alt || "");
-      return v;
-    }
+    // Always a static poster <img> — no <video> elements in the grid.
+    // Hover = CSS zoom/glow only; click = cinematic modal.
     var img = document.createElement("img");
-    img.src = src; img.alt = alt || ""; img.loading = "lazy";
+    img.src = poster || src;
+    img.alt = alt || "";
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.width = 640;
+    img.height = 360;
     return img;
   }
 
@@ -99,33 +94,9 @@
 
       card.addEventListener("click", function () { window.VideoPlayer.open(v); });
 
-      if (!reducedMotion && window.matchMedia("(hover: hover)").matches) {
-        card.addEventListener("mouseenter", function () {
-          var vid = card.querySelector("video");
-          if (vid && vid.getAttribute("data-src")) { vid.src = vid.getAttribute("data-src"); var hp = vid.play(); if (hp && hp.catch) hp.catch(function () {}); }
-        });
-        card.addEventListener("mouseleave", function () {
-          var vid = card.querySelector("video");
-          if (vid) vid.pause();
-        });
-      }
       galleryEl.appendChild(card);
     });
 
-    // lazy-load video sources when near viewport
-    if (!("IntersectionObserver" in window)) {
-      galleryEl.querySelectorAll("video[data-src]").forEach(function (vid) { vid.src = vid.getAttribute("data-src"); });
-      return;
-    }
-    var lazyObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (!entry.isIntersecting) return;
-        var vid = entry.target.querySelector("video[data-src]");
-        if (vid) { vid.src = vid.getAttribute("data-src"); vid.preload = "metadata"; }
-        lazyObserver.unobserve(entry.target);
-      });
-    }, { rootMargin: "300px" });
-    galleryEl.querySelectorAll(".video-card").forEach(function (c) { lazyObserver.observe(c); });
   }
 
   function applyFilter(filter) {

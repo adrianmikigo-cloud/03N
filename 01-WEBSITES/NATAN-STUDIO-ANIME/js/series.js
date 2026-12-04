@@ -9,6 +9,14 @@
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var videosById = {};
 
+  var SITE_ROOT = "../../";
+  function rootAsset(p) {
+    if (!p) return p;
+    if (/^(https?:)?\/\//.test(p) || p.indexOf("data:") === 0 || p.charAt(0) === "/") return p;
+    if (p.indexOf("../") === 0) return p; // already relative to this page
+    return SITE_ROOT + p;
+  }
+
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -92,13 +100,14 @@
       row.appendChild(body);
 
       var mediaBox = el("div", "ep-media");
-      if (video) {
-        var mv = document.createElement("video");
-        mv.muted = true; mv.loop = true; mv.playsInline = true; mv.preload = "metadata";
-        mv.src = video.src;
-        if (video.poster) mv.poster = video.poster;
-        mv.setAttribute("aria-label", ep.title);
-        mediaBox.appendChild(mv);
+      var art = ep.artwork || (video && video.poster);
+      if (art) {
+        var ai = document.createElement("img");
+        ai.src = art;
+        ai.alt = ep.title + " — artwork";
+        ai.loading = "lazy"; ai.decoding = "async";
+        ai.width = 640; ai.height = 360;
+        mediaBox.appendChild(ai);
       }
       row.appendChild(mediaBox);
 
@@ -220,14 +229,27 @@
     paintGrid();
   }
 
+  var lightboxState = { index: -1, list: [] };
+
   function openLightbox(shot) {
+    var list = shotsState.filter === "all" ? shotsState.all : shotsState.all.filter(function (x) { return x.clip === shotsState.filter; });
+    lightboxState.list = list;
+    lightboxState.index = list.findIndex(function (x) { return x.id === shot.id; });
+    renderLightbox(shot);
     var box = document.getElementById("shot-lightbox");
     if (!box) return;
-    document.getElementById("shot-lightbox-img").src = SHOTS_BASE + shot.file;
-    document.getElementById("shot-lightbox-img").alt = shot.alt;
-    document.getElementById("shot-lightbox-caption").textContent = shot.clipLabel + " — klatka " + shot.time;
     box.classList.add("open");
     document.body.style.overflow = "hidden";
+  }
+  function stepLightbox(delta) {
+    if (!lightboxState.list.length) return;
+    lightboxState.index = (lightboxState.index + delta + lightboxState.list.length) % lightboxState.list.length;
+    renderLightbox(lightboxState.list[lightboxState.index]);
+  }
+  function renderLightbox(shot) {
+    document.getElementById("shot-lightbox-img").src = SHOTS_BASE + shot.file;
+    document.getElementById("shot-lightbox-img").alt = shot.alt;
+    document.getElementById("shot-lightbox-caption").textContent = shot.clipLabel + " — klatka " + shot.time + "  (" + (lightboxState.index + 1) + "/" + lightboxState.list.length + ")  ·  ← → nawigacja";
   }
   function closeLightbox() {
     var box = document.getElementById("shot-lightbox");
@@ -239,7 +261,12 @@
     var box = document.getElementById("shot-lightbox");
     if (!box) return;
     box.addEventListener("click", function (e) { if (e.target === box || e.target.classList.contains("shot-lightbox-close")) closeLightbox(); });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeLightbox(); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closeLightbox();
+      if (!document.getElementById("shot-lightbox").classList.contains("open")) return;
+      if (e.key === "ArrowLeft") stepLightbox(-1);
+      if (e.key === "ArrowRight") stepLightbox(1);
+    });
   })();
 
   function initReveal() {
@@ -262,7 +289,9 @@
     fetchJSON("../../assets/images/screenshots/screenshots.json")
   ]).then(function (res) {
     var series = res[0], content = res[1], design = res[2], shots = res[3];
-    (content.videos || []).forEach(function (v) { videosById[v.id] = v; });
+    (content.videos || []).forEach(function (v) {
+      videosById[v.id] = Object.assign({}, v, { src: rootAsset(v.src), poster: rootAsset(v.poster) });
+    });
 
     renderHero(series);
     renderTeaser(series);

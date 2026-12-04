@@ -8,6 +8,7 @@
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var content = null;
 
+  function $$(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -69,6 +70,9 @@
       mediaBox.appendChild(img);
     }
 
+    var kickerEl = hero.querySelector(".hero-kicker");
+    if (kickerEl) kickerEl.textContent = h.kicker || "NATAN STUDIO ANIME";
+
     var headline = hero.querySelector("h1");
     var words = h.headline.split(" ");
     var splitAt = Math.max(1, words.length - 2);
@@ -79,20 +83,13 @@
 
     hero.querySelector(".hero-sub").textContent = h.description;
 
-    var primary = hero.querySelector(".btn-primary");
-    primary.innerHTML = "";
-    var playIcon = document.createElement("img");
-    playIcon.src = "assets/icons/play.svg"; playIcon.alt = "";
-    primary.appendChild(playIcon);
-    primary.appendChild(document.createTextNode(h.primaryButton));
-    primary.addEventListener("click", function () {
-      var trailer = content.videos.find(function (v) { return v.id === content.featured.trailerVideoId; });
-      if (trailer) window.VideoPlayer.open(trailer);
-    });
+    var primary = hero.querySelector(".hero-actions .btn-primary");
+    primary.textContent = h.primaryButton || "WATCH THE SERIES";
+    if (h.primaryButtonHref) primary.href = h.primaryButtonHref;
 
-    var secondary = hero.querySelector(".btn-ghost");
-    secondary.textContent = h.secondaryButton;
-    secondary.href = "#videos";
+    var secondary = hero.querySelector(".hero-actions .btn-ghost");
+    secondary.textContent = h.secondaryButton || "EXPLORE CHARACTERS";
+    if (h.secondaryHref) secondary.href = h.secondaryHref;
 
     var hint = hero.querySelector(".scroll-hint");
     hint.querySelector("span").textContent = h.scrollHint;
@@ -174,16 +171,65 @@
 
     var grid = document.getElementById("char-grid");
     content.characters.forEach(function (c) {
-      var card = el("article", "char-card reveal");
+      var card = el("button", "char-card reveal");
+      card.type = "button";
+      card.setAttribute("aria-label", "Otwórz profil: " + c.name);
+
       var m = el("div", "char-media");
-      m.appendChild(media(c.image, null, c.imageAlt || c.name));
+      var img = document.createElement("img");
+      img.src = c.image; img.alt = c.imageAlt || c.name;
+      img.loading = "lazy"; img.decoding = "async";
+      if (c.imageFit === "contain") img.className = "contain";
+      m.appendChild(img);
       card.appendChild(m);
+
       var body = el("div", "char-body");
-      body.appendChild(el("h3", null, c.name));
       body.appendChild(el("div", "char-role", c.role));
+      body.appendChild(el("h3", null, c.name));
       body.appendChild(el("p", null, c.description));
+      body.appendChild(el("span", "char-more", "VIEW PROFILE →"));
       card.appendChild(body);
+      card.addEventListener("click", function () { openCharacterModal(c); });
       grid.appendChild(card);
+    });
+  }
+
+  function openCharacterModal(c) {
+    var modal = document.getElementById("char-modal");
+    if (!modal) return;
+    modal.querySelector("#char-modal-name").textContent = c.name;
+    modal.querySelector("#char-modal-role").textContent = c.role;
+    var img = modal.querySelector("#char-modal-img");
+    img.src = c.image; img.alt = c.imageAlt || c.name;
+    modal.querySelector("#char-modal-bio").textContent = c.bio || c.description || "";
+    modal.querySelector("#char-modal-abilities").textContent = c.abilities || "—";
+    modal.querySelector("#char-modal-appearance").textContent = c.appearance || "—";
+    modal.querySelector("#char-modal-voice").textContent = c.voice || "—";
+    var note = modal.querySelector("#char-modal-note");
+    note.textContent = c.placeholder ? "Oficjalny art postaci w przygotowaniu — placeholder zgodny z bible postaci." : "Art: zatwierdzony Character Reference Sheet (projekt).";
+    openDetailModal(modal);
+  }
+
+  function openDetailModal(modal) {
+    modal.classList.add("open");
+    document.body.style.overflow = "hidden";
+    var closeBtn = modal.querySelector(".detail-close");
+    if (closeBtn) closeBtn.focus();
+  }
+  function closeDetailModal(modal) {
+    modal.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+  function wireDetailModals() {
+    $$(".detail-modal").forEach(function (modal) {
+      modal.addEventListener("click", function (e) {
+        if (e.target.classList.contains("detail-modal-backdrop") || e.target.classList.contains("detail-close")) {
+          closeDetailModal(modal);
+        }
+      });
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") $$(".detail-modal.open").forEach(closeDetailModal);
     });
   }
 
@@ -195,23 +241,55 @@
 
     var grid = document.getElementById("ep-grid");
     content.episodes.forEach(function (ep) {
-      var card = el("article", "ep-card reveal");
-      var m = el("div", "ep-media");
-      m.appendChild(media(ep.artwork, null, ep.title));
-      m.appendChild(el("span", "ep-num", "EP " + ep.number));
-      m.appendChild(el("span", "ep-status", ep.status));
-      card.appendChild(m);
+      var card = el("button", "ep-card reveal");
+      card.type = "button";
+      card.setAttribute("aria-label", "Episode " + ep.number + ": " + ep.title + " — otwórz szczegóły");
+
+      var art = el("div", "ep-art");
+      var img = document.createElement("img");
+      img.src = ep.artwork; img.alt = ep.title + " — kluczowa grafika";
+      img.loading = "lazy"; img.decoding = "async";
+      art.appendChild(img);
+      art.appendChild(el("span", "ep-badge", ep.status || "IN PRODUCTION"));
+      var num = el("span", "ep-num-badge");
+      num.innerHTML = "EP " + escHtml(String(ep.number).padStart(2, "0"));
+      art.appendChild(num);
+      card.appendChild(art);
+
       var body = el("div", "ep-body");
       body.appendChild(el("h3", null, ep.title));
-      body.appendChild(el("p", null, ep.description));
-      var btn = el("button", "btn btn-primary", ep.watchLabel);
-      var video = content.videos.find(function (v) { return v.id === ep.videoId; });
-      if (video) btn.addEventListener("click", function () { window.VideoPlayer.open(video); });
-      else btn.disabled = true;
-      body.appendChild(btn);
+      body.appendChild(el("p", "ep-runtime", (ep.runtime || "~5:00") + "  ·  " + (ep.number === "1" ? "SEASON 1 PREMIERE" : "SEASON 1")));
+      body.appendChild(el("p", "ep-desc", ep.description));
+      body.appendChild(el("span", "ep-more", "DETAILS & SCREENPLAY →"));
       card.appendChild(body);
+      card.addEventListener("click", function () { openEpisodeModal(ep); });
       grid.appendChild(card);
     });
+  }
+
+  function escHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; });
+  }
+
+  function openEpisodeModal(ep) {
+    var modal = document.getElementById("ep-modal");
+    if (!modal) return;
+    var img = modal.querySelector("#ep-modal-img");
+    img.src = ep.artwork; img.alt = ep.title;
+    modal.querySelector("#ep-modal-num").textContent = "EP " + String(ep.number).padStart(2, "0");
+    modal.querySelector("#ep-modal-status").textContent = ep.status || "IN PRODUCTION";
+    modal.querySelector("#ep-modal-title").textContent = ep.title;
+    modal.querySelector("#ep-modal-runtime").textContent = (ep.runtime || "~5:00") + " · Google Flow · 16:9";
+    modal.querySelector("#ep-modal-synopsis").textContent = ep.synopsis || ep.description || "";
+    modal.querySelector("#ep-modal-scenes").textContent = ep.scenes ? "KEY MOMENTS: " + ep.scenes : "";
+    modal.querySelector("#ep-modal-note").textContent = "Art: " + (ep.artworkNote || "klatka / wizualizacja") + ". Epizod w produkcji — to nie finalne ujęcia.";
+    var watch = modal.querySelector("#ep-modal-watch");
+    var video = content.videos.find(function (v) { return v.id === ep.videoId; });
+    watch.style.display = video ? "inline-flex" : "none";
+    watch.onclick = video ? function () { window.VideoPlayer.open(video); } : null;
+    var sp = modal.querySelector("#ep-modal-screenplay");
+    sp.href = ep.screenplayPath || "series/natan-the-hidden-warrior/screenplay.html?ep=" + ep.number;
+    openDetailModal(modal);
   }
 
   function renderAbout() {
@@ -380,7 +458,8 @@
       renderAbout();
       renderFooter();
 
-      window.VideoPlayer.init();
+      wireDetailModals();
+    window.VideoPlayer.init();
       window.DesignStudio.init(result.design);
       initReveal();
       initParticles();

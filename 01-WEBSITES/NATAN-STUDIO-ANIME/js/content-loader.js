@@ -19,8 +19,8 @@
       headline: "ENTER THE WORLD OF ANIME",
       description: "Original stories. Cinematic worlds. Extraordinary characters.",
       primaryButton: "WATCH THE ANIME", secondaryButton: "EXPLORE PROJECTS", scrollHint: "SCROLL",
-      backgroundVideo: "../../03-ANIMATION/NatanAnime001/Cinematic_anime_animation_featuring_this_197c8fde.mp4",
-      backgroundPoster: "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png"
+      backgroundVideo: "assets/video/natan-cinematic-showcase.mp4",
+      backgroundPoster: "assets/images/natan/reference-sheet.png"
     },
     featured: {
       kicker: "FEATURED ANIME", title: "NATAN: THE HIDDEN WARRIOR",
@@ -30,7 +30,7 @@
       productionLabel: "PRODUCTION", productionValue: "Google Flow · AI-powered animation",
       trailerButton: "WATCH TRAILER", seriesButton: "EXPLORE SERIES",
       trailerVideoId: "cinematic-showcase",
-      keyVisual: "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png"
+      keyVisual: "assets/images/natan/reference-sheet.png"
     },
     videoCategories: [
       { id: "all", label: "ALL VIDEOS" }, { id: "trailers", label: "TRAILERS" },
@@ -41,23 +41,23 @@
     ],
     videosSection: { kicker: "VIDEO PORTFOLIO", title: "GOOGLE FLOW ANIMATIONS", description: "Cinematic anime scenes, trailers and character moments — created with Google Flow.", emptyMessage: "Coming soon — new videos are in production." },
     videos: [
-      { id: "cinematic-showcase", title: "Cinematic Anime Showcase", description: "A cinematic anime animation — the official showcase of NATAN: THE HIDDEN WARRIOR.", category: "cinematic-moments", trailer: true, src: "../../03-ANIMATION/NatanAnime001/Cinematic_anime_animation_featuring_this_197c8fde.mp4", poster: "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png" },
-      { id: "masked-warrior", title: "Masked Warrior Removes Face Mask", description: "The masked warrior removes his face mask — a key character moment from the series.", category: "character-scenes", trailer: false, src: "../../03-ANIMATION/NatanAnime001/Masked_warrior_removes_face_mask_53e763e3.mp4", poster: "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png" },
-      { id: "natan-discovered", title: "Natan Discovered by Mysterious Ones", description: "Natan is discovered by mysterious figures — the tension rises.", category: "action-scenes", trailer: false, src: "../../03-ANIMATION/NatanAnime001/Natan_discovered_by_mysterious_o%E2%80%A6_1ab20a85.mp4", poster: "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png" },
-      { id: "natan-bedroom", title: "Natan Sitting in Bedroom", description: "A quiet character scene — Natan in his bedroom, before the storm.", category: "character-scenes", trailer: false, src: "../../03-ANIMATION/NatanAnime001/Natan_sitting_in_bedroom_452ed965.mp4", poster: "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png" },
-      { id: "warrior-rescue", title: "Warrior Rescuing Civilian in City", description: "The warrior rescues a civilian in the city — action scene from the hidden war.", category: "action-scenes", trailer: false, src: "../../03-ANIMATION/NatanAnime001/Warrior_rescuing_civilian_in_city_fd2bb9f5.mp4", poster: "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png" }
+      { id: "cinematic-showcase", title: "Cinematic Anime Showcase", description: "A cinematic anime animation — the official showcase of NATAN: THE HIDDEN WARRIOR.", category: "cinematic-moments", trailer: true, src: "assets/video/natan-cinematic-showcase.mp4", poster: "assets/images/natan/reference-sheet.png" },
+      { id: "masked-warrior", title: "Masked Warrior Removes Face Mask", description: "The masked warrior removes his face mask — a key character moment from the series.", category: "character-scenes", trailer: false, src: "assets/video/natan-rooftop-mask-reveal.mp4", poster: "assets/images/natan/reference-sheet.png" },
+      { id: "natan-discovered", title: "Natan Discovered by Mysterious Ones", description: "Natan is discovered by mysterious figures — the tension rises.", category: "action-scenes", trailer: false, src: "assets/video/natan-discovered.mp4", poster: "assets/images/natan/reference-sheet.png" },
+      { id: "natan-bedroom", title: "Natan Sitting in Bedroom", description: "A quiet character scene — Natan in his bedroom, before the storm.", category: "character-scenes", trailer: false, src: "assets/video/natan-bedroom.mp4", poster: "assets/images/natan/reference-sheet.png" },
+      { id: "warrior-rescue", title: "Warrior Rescuing Civilian in City", description: "The warrior rescues a civilian in the city — action scene from the hidden war.", category: "action-scenes", trailer: false, src: "assets/video/warrior-rescue.mp4", poster: "assets/images/natan/reference-sheet.png" }
     ],
     charactersSection: { kicker: "CHARACTER SHOWCASE", title: "MEET THE CHARACTERS", description: "Heroes of the hidden war." },
     characters: [
-      { id: "natan", name: "Natan", role: "Main protagonist", description: "The hidden warrior. His character reference sheet comes straight from the production files of NatanAnime001.", image: "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png", imageAlt: "Natan — character reference sheet" },
-      { id: "masked-warrior", name: "The Masked Warrior", role: "Mysterious figure", description: "Seen in the footage removing his face mask. His true identity is one of the series' central mysteries.", image: "../../03-ANIMATION/NatanAnime001/Masked_warrior_removes_face_mask_53e763e3.mp4", imageAlt: "The Masked Warrior — video still" },
+      { id: "natan", name: "Natan", role: "Main protagonist", description: "The hidden warrior. His character reference sheet comes straight from the production files of NatanAnime001.", image: "assets/images/natan/reference-sheet.png", imageAlt: "Natan — character reference sheet" },
+      { id: "masked-warrior", name: "The Masked Warrior", role: "Mysterious figure", description: "Seen in the footage removing his face mask. His true identity is one of the series' central mysteries.", image: "assets/video/natan-rooftop-mask-reveal.mp4", imageAlt: "The Masked Warrior — video still" },
       { id: "new-character", name: "New Character", role: "IN DEVELOPMENT", description: "A new character is being designed for the series. Artwork coming soon.", image: "assets/images/placeholder.svg", imageAlt: "Placeholder — new character artwork coming soon" }
     ],
     episodesSection: { kicker: "EPISODES", title: "THE SERIES", description: "Episode artwork and full episodes are in production." },
     episodes: [
-      { id: "ep-01", number: "01", title: "The Hidden Warrior", status: "IN PRODUCTION", description: "The warrior behind the mask. First episode of NATAN: THE HIDDEN WARRIOR.", artwork: "../../03-ANIMATION/NatanAnime001/Masked_warrior_removes_face_mask_53e763e3.mp4", videoId: "masked-warrior", watchLabel: "WATCH SCENE" },
-      { id: "ep-02", number: "02", title: "Discovered", status: "IN PRODUCTION", description: "Natan is discovered by mysterious figures. The hidden war begins.", artwork: "../../03-ANIMATION/NatanAnime001/Natan_discovered_by_mysterious_o%E2%80%A6_1ab20a85.mp4", videoId: "natan-discovered", watchLabel: "WATCH SCENE" },
-      { id: "ep-03", number: "03", title: "The Rescue", status: "IN PRODUCTION", description: "A civilian in danger. The warrior strikes in the heart of the city.", artwork: "../../03-ANIMATION/NatanAnime001/Warrior_rescuing_civilian_in_city_fd2bb9f5.mp4", videoId: "warrior-rescue", watchLabel: "WATCH SCENE" }
+      { id: "ep-01", number: "01", title: "The Hidden Warrior", status: "IN PRODUCTION", description: "The warrior behind the mask. First episode of NATAN: THE HIDDEN WARRIOR.", artwork: "assets/video/natan-rooftop-mask-reveal.mp4", videoId: "masked-warrior", watchLabel: "WATCH SCENE" },
+      { id: "ep-02", number: "02", title: "Discovered", status: "IN PRODUCTION", description: "Natan is discovered by mysterious figures. The hidden war begins.", artwork: "assets/video/natan-discovered.mp4", videoId: "natan-discovered", watchLabel: "WATCH SCENE" },
+      { id: "ep-03", number: "03", title: "The Rescue", status: "IN PRODUCTION", description: "A civilian in danger. The warrior strikes in the heart of the city.", artwork: "assets/video/warrior-rescue.mp4", videoId: "warrior-rescue", watchLabel: "WATCH SCENE" }
     ],
     about: { kicker: "ABOUT NATAN STUDIO", title: "ABOUT NATAN STUDIO", description: "NATAN STUDIO ANIME is an independent creative studio focused on original anime stories, cinematic animation, character design and AI-powered visual production." },
     footer: {

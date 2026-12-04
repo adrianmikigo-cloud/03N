@@ -38,11 +38,12 @@
       <span class="letterbox bottom" aria-hidden="true"></span>
       <div class="wrap hero-content">
         <img class="hero-logo" src="assets/logos/logo.svg" alt="" />
-        <h1>ENTER THE WORLD OF ANIME</h1>
-        <p class="hero-sub">Original stories. Cinematic worlds. Extraordinary characters.</p>
+        <span class="hero-kicker">NATAN STUDIO ANIME</span>
+        <h1><span class="h-part">NATAN: THE</span> <span class="grad">HIDDEN WARRIOR</span></h1>
+        <p class="hero-sub">Every hero has a secret. Every secret has a price.</p>
         <div class="hero-actions">
-          <button class="btn btn-primary" type="button">WATCH THE ANIME</button>
-          <a class="btn btn-ghost" href="#videos">EXPLORE PROJECTS</a>
+          <a class="btn btn-primary" href="series/natan-the-hidden-warrior/">WATCH THE SERIES</a>
+          <a class="btn btn-ghost" href="#characters">EXPLORE CHARACTERS</a>
         </div>
       </div>
       <button class="scroll-hint" type="button" aria-label="Scroll down">
@@ -109,10 +110,16 @@
 
     <!-- ============ SECTION F: ABOUT ============ -->
     <section class="about" id="about">
-      <div class="wrap">
-        <span class="kicker reveal">ABOUT NATAN STUDIO</span>
-        <h2 class="section-title reveal" data-chapter="CHAPTER 04">ABOUT NATAN STUDIO</h2>
-        <p class="about-text reveal"></p>
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <span class="kicker reveal">ABOUT NATAN STUDIO</span>
+          <h2 class="section-title reveal" data-chapter="CHAPTER 04">ABOUT NATAN STUDIO</h2>
+          <p class="about-text reveal"></p>
+        </div>
+        <figure class="about-art reveal">
+          <img src="assets/images/series/key-visual.jpg" alt="NATAN: THE HIDDEN WARRIOR — official key visual (concept)" loading="lazy" decoding="async" width="1280" height="720" />
+          <figcaption>OFFICIAL KEY VISUAL — SEASON 1 · concept art</figcaption>
+        </figure>
       </div>
     </section>
   </main>
@@ -140,6 +147,54 @@
   </footer>
 
   <!-- ============ VIDEO MODAL ============ -->
+  <!-- ============ CHARACTER PROFILE MODAL ============ -->
+  <div class="detail-modal" id="char-modal" role="dialog" aria-modal="true" aria-label="Character profile">
+    <div class="detail-modal-backdrop"></div>
+    <div class="detail-modal-panel">
+      <button class="detail-close" type="button" aria-label="Close character profile">
+        <img src="assets/icons/close.svg" alt="" />
+      </button>
+      <div class="detail-media char-media-box"><img id="char-modal-img" alt="" /></div>
+      <div class="detail-body">
+        <span class="detail-kicker" id="char-modal-role">PROTAGONIST</span>
+        <h3 class="detail-name" id="char-modal-name">NATAN</h3>
+        <p class="detail-bio" id="char-modal-bio"></p>
+        <dl class="detail-facts">
+          <div><dt>ABILITIES</dt><dd id="char-modal-abilities"></dd></div>
+          <div><dt>LOOK / OUTFIT</dt><dd id="char-modal-appearance"></dd></div>
+          <div><dt>VOICE</dt><dd id="char-modal-voice"></dd></div>
+        </dl>
+        <p class="detail-note" id="char-modal-note"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ EPISODE DETAIL MODAL ============ -->
+  <div class="detail-modal" id="ep-modal" role="dialog" aria-modal="true" aria-label="Episode details">
+    <div class="detail-modal-backdrop"></div>
+    <div class="detail-modal-panel">
+      <button class="detail-close" type="button" aria-label="Close episode details">
+        <img src="assets/icons/close.svg" alt="" />
+      </button>
+      <div class="detail-media ep-modal-media">
+        <img id="ep-modal-img" alt="" />
+        <span class="ep-num-badge ep-num-badge-lg" id="ep-modal-num">EP 01</span>
+      </div>
+      <div class="detail-body">
+        <span class="detail-kicker" id="ep-modal-status">IN PRODUCTION</span>
+        <h3 class="detail-name" id="ep-modal-title">THE SECRET OF NATAN</h3>
+        <p class="detail-runtime" id="ep-modal-runtime">~5:00 · Google Flow · 16:9</p>
+        <p class="detail-bio" id="ep-modal-synopsis"></p>
+        <p class="detail-scenes" id="ep-modal-scenes"></p>
+        <p class="detail-note" id="ep-modal-note"></p>
+        <div class="ep-modal-actions">
+          <button class="btn btn-primary" id="ep-modal-watch" type="button">WATCH SCENE</button>
+          <a class="btn btn-ghost" id="ep-modal-screenplay" href="series/natan-the-hidden-warrior/screenplay.html?ep=1">READ SCREENPLAY</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="modal-backdrop" id="video-modal" role="dialog" aria-modal="true" aria-label="Video player">
     <div class="modal">
       <div class="modal-head">

@@ -6,17 +6,48 @@
     "language": "en"
   },
   "page": {
-    "sectionOrder": ["home", "featured", "videos", "characters", "episodes", "about"]
+    "sectionOrder": [
+      "home",
+      "featured",
+      "videos",
+      "characters",
+      "episodes",
+      "about"
+    ]
   },
   "navigation": [
-    { "label": "HOME", "href": "#home" },
-    { "label": "FEATURED", "href": "#featured" },
-    { "label": "VIDEOS", "href": "#videos" },
-    { "label": "CHARACTERS", "href": "#characters" },
-    { "label": "EPISODES", "href": "#episodes" },
-    { "label": "ABOUT", "href": "#about" },
-    { "label": "50 SHOTS", "href": "shots/" },
-    { "label": "SERIES", "href": "series/natan-the-hidden-warrior/" }
+    {
+      "label": "HOME",
+      "href": "#home"
+    },
+    {
+      "label": "FEATURED",
+      "href": "#featured"
+    },
+    {
+      "label": "VIDEOS",
+      "href": "#videos"
+    },
+    {
+      "label": "CHARACTERS",
+      "href": "#characters"
+    },
+    {
+      "label": "EPISODES",
+      "href": "#episodes"
+    },
+    {
+      "label": "ABOUT",
+      "href": "#about"
+    },
+    {
+      "label": "50 SHOTS",
+      "href": "shots/"
+    },
+    {
+      "label": "SERIES",
+      "href": "series/natan-the-hidden-warrior/"
+    }
   ],
   "hero": {
     "headline": "ENTER THE WORLD OF ANIME",
@@ -40,16 +71,54 @@
     "trailerButton": "WATCH TRAILER",
     "seriesButton": "EXPLORE SERIES",
     "trailerVideoId": "cinematic-showcase",
-    "keyVisual": "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png"
+    "keyVisual": "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png",
+    "screenshots": {
+      "label": "SEZON 1 — KLATKI Z SEKWENCJI",
+      "countLabel": "100",
+      "note": "prawdziwe klatki z 5 sekwencji AI — nie stocki",
+      "cta": "ZOBACZ GALERIĘ 100 KLATEK",
+      "href": "series/natan-the-hidden-warrior/#behind-the-scenes",
+      "images": [
+        "warrior-rescue_04.jpg",
+        "masked-warrior_03.jpg",
+        "cinematic-showcase_10.jpg",
+        "natan-discovered_13.jpg",
+        "warrior-rescue_01.jpg",
+        "masked-warrior_01.jpg",
+        "natan-bedroom_10.jpg",
+        "cinematic-showcase_02.jpg"
+      ]
+    }
   },
   "videoCategories": [
-    { "id": "all", "label": "ALL VIDEOS" },
-    { "id": "trailers", "label": "TRAILERS" },
-    { "id": "episodes", "label": "EPISODES" },
-    { "id": "action-scenes", "label": "ACTION SCENES" },
-    { "id": "character-scenes", "label": "CHARACTER SCENES" },
-    { "id": "cinematic-moments", "label": "CINEMATIC MOMENTS" },
-    { "id": "behind-the-scenes", "label": "BEHIND THE SCENES" }
+    {
+      "id": "all",
+      "label": "ALL VIDEOS"
+    },
+    {
+      "id": "trailers",
+      "label": "TRAILERS"
+    },
+    {
+      "id": "episodes",
+      "label": "EPISODES"
+    },
+    {
+      "id": "action-scenes",
+      "label": "ACTION SCENES"
+    },
+    {
+      "id": "character-scenes",
+      "label": "CHARACTER SCENES"
+    },
+    {
+      "id": "cinematic-moments",
+      "label": "CINEMATIC MOMENTS"
+    },
+    {
+      "id": "behind-the-scenes",
+      "label": "BEHIND THE SCENES"
+    }
   ],
   "videosSection": {
     "kicker": "VIDEO PORTFOLIO",
@@ -182,15 +251,33 @@
     "tagline": "Original stories. Cinematic worlds. Extraordinary characters.",
     "portfolioTitle": "PORTFOLIO",
     "portfolioLinks": [
-      { "label": "Videos", "href": "#videos" },
-      { "label": "Characters", "href": "#characters" },
-      { "label": "Episodes", "href": "#episodes" }
+      {
+        "label": "Videos",
+        "href": "#videos"
+      },
+      {
+        "label": "Characters",
+        "href": "#characters"
+      },
+      {
+        "label": "Episodes",
+        "href": "#episodes"
+      }
     ],
     "projectsTitle": "ANIME PROJECTS",
     "projectsLinks": [
-      { "label": "NATAN: THE HIDDEN WARRIOR", "href": "#featured" },
-      { "label": "50 SHOT CINEMATIC GALLERY", "href": "shots/" },
-      { "label": "SEASON 1 — series & screenplays", "href": "series/natan-the-hidden-warrior/" }
+      {
+        "label": "NATAN: THE HIDDEN WARRIOR",
+        "href": "#featured"
+      },
+      {
+        "label": "50 SHOT CINEMATIC GALLERY",
+        "href": "shots/"
+      },
+      {
+        "label": "SEASON 1 — series & screenplays",
+        "href": "series/natan-the-hidden-warrior/"
+      }
     ],
     "contactTitle": "CONTACT",
     "contactEmail": "studio@natanstudio.anime",

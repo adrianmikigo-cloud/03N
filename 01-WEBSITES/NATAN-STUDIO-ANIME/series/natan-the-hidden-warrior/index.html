@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pl" data-theme="midnight-blue">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="NATAN: THE HIDDEN WARRIOR — oficjalne centrum produkcji Sezonu 1. Pięć odcinków, kompletny screenplay, bible postaci i lokacji. Tworzone w Google Flow." />
+  <meta name="theme-color" content="#05070f" />
+  <title>NATAN: THE HIDDEN WARRIOR — Season 1 · NATAN STUDIO ANIME</title>
+  <link rel="icon" href="../../assets/logos/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+  <link rel="stylesheet" href="../../css/animations.css" />
+  <link rel="stylesheet" href="../../css/layouts.css" />
+  <link rel="stylesheet" href="../../css/responsive.css" />
+  <link rel="stylesheet" href="../../css/series.css" />
+</head>
+<body data-layout="cinematic-movie">
+  <a class="skip" href="#main" style="position:absolute;left:-9999px;">Przejdź do treści</a>
+
+  <!-- ============ SERIES NAV ============ -->
+  <header class="series-nav">
+    <a class="brand" href="../../" aria-label="NATAN STUDIO ANIME — back to portfolio">
+      <img src="../../assets/logos/logo.svg" alt="" width="34" height="34" />
+      <span class="brand-name">NATAN <small>STUDIO ANIME</small></span>
+    </a>
+    <a class="back-link" href="../../">← PORTFOLIO</a>
+    <span class="spacer"></span>
+    <a class="back-link" href="screenplay.html">SCREENPLAY ↗</a>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="series-hero" id="home">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="wrap hero-content">
+        <div class="status-pill" id="series-status">IN PRODUCTION</div>
+        <span class="kicker">NATAN STUDIO ANIME PRESENTS</span>
+        <h1>NATAN:<br /><span class="grad" style="background:linear-gradient(100deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent">THE HIDDEN WARRIOR</span></h1>
+        <p class="tagline" id="series-tagline">Every hero has a secret. Every secret has a price.</p>
+        <p class="hero-sub" id="series-format" style="margin-top:-.6rem;margin-bottom:1.6rem"></p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="watch-trailer" type="button">
+            <img src="../../assets/icons/play.svg" alt="" style="filter:none" /> WATCH TRAILER
+          </button>
+          <a class="btn btn-ghost" href="screenplay.html">READ SCREENPLAY</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TEASER ============ -->
+    <section id="teaser">
+      <div class="wrap">
+        <span class="kicker reveal">OFICJALNA ZAJAWKA</span>
+        <h2 class="section-title reveal">The series teaser</h2>
+        <p class="teaser-block reveal" id="series-teaser"></p>
+        <div class="tagline-chips reveal" id="tagline-chips"></div>
+        <div class="narration reveal" id="trailer-narration"></div>
+      </div>
+    </section>
+
+    <!-- ============ SYNOPSIS ============ -->
+    <section id="synopsis" style="background:var(--bg-2)">
+      <div class="wrap">
+        <span class="kicker reveal">SEZON 1</span>
+        <h2 class="section-title reveal">Story so far</h2>
+        <div class="two-col reveal">
+          <div class="panel"><h3>PEŁNY SYNOPSIS</h3><p id="series-synopsis"></p></div>
+          <div class="panel"><h3>INTRO SEZONU 1</h3><p id="season-intro"></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EPISODES ============ -->
+    <section id="episodes">
+      <div class="wrap">
+        <span class="kicker reveal">SEASON 1 · 5 ODCINKÓW</span>
+        <h2 class="section-title reveal">Episodes</h2>
+        <p class="section-desc reveal">Wszystkie odcinki są w produkcji. Przyciski „WATCH SCENE” otwierają ukończone sceny referencyjne; „READ SCREENPLAY” — kompletny scenariusz odcinka.</p>
+        <div class="episode-list" id="episode-list"></div>
+      </div>
+    </section>
+
+    <!-- ============ CHARACTERS ============ -->
+    <section id="characters" style="background:var(--bg-2)">
+      <div class="wrap">
+        <span class="kicker reveal">CHARACTER BIBLE</span>
+        <h2 class="section-title reveal">Meet the cast</h2>
+        <p class="section-desc reveal">Natan i spółka. Artworki Leny, Kaela i Noaha są w produkcji — placeholdery do czasu akceptacji projektów postaci.</p>
+        <div class="char-grid-4" id="series-characters"></div>
+      </div>
+    </section>
+
+    <!-- ============ LOCATIONS ============ -->
+    <section id="locations">
+      <div class="wrap">
+        <span class="kicker reveal">LOCATION BIBLE</span>
+        <h2 class="section-title reveal">World of the hidden warrior</h2>
+        <p class="section-desc reveal">Wygenerowane concept arty lokacji (AI) — pełna lista w <code>location-bible.md</code>.</p>
+        <div class="loc-grid" id="series-locations"></div>
+      </div>
+    </section>
+
+    <!-- ============ TIMELINE ============ -->
+    <section id="timeline" style="background:var(--bg-2)">
+      <div class="wrap">
+        <span class="kicker reveal">CHRONOLOGIA SEZONU</span>
+        <h2 class="section-title reveal">Nine days of a hidden war</h2>
+        <div class="timeline" id="series-timeline"></div>
+      </div>
+    </section>
+
+    <!-- ============ SCREENPLAY CTA / PRODUCTION DOCS ============ -->
+    <section id="screenplay">
+      <div class="wrap">
+        <span class="kicker reveal">PEŁNA DOKUMENTACJA</span>
+        <h2 class="section-title reveal">Screenplay &amp; production bible</h2>
+        <div class="two-col reveal" style="margin-top:2rem">
+          <div class="panel">
+            <h3>INTERAKTYWNY VIEWER SCREENPLAYÓW</h3>
+            <p>Wszystkie 5 kompletnych scenariuszy (EP1–EP5): pełne sceny, dialogi, lokacje, kamera, dźwięk, prompty Google Flow, wyszukiwarka, kopiowanie, wersja do druku.</p>
+            <div class="btn-row" style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem">
+              <a class="btn btn-primary" href="screenplay.html">
+                <img src="../../assets/icons/fullscreen.svg" alt="" /> OPEN SCREENPLAY VIEWER
+              </a>
+              <a class="btn btn-ghost" href="../../content/series/season-01/README.md">README (docs) ↗</a>
+            </div>
+          </div>
+          <div class="panel">
+            <h3>PRODUCTION DOCS</h3>
+            <div class="docs-list" id="docs-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BEHIND THE SCENES ============ -->
+    <section id="behind-the-scenes" style="background:var(--bg-2)">
+      <div class="wrap">
+        <span class="kicker reveal">BEHIND THE SCENES</span>
+        <h2 class="section-title reveal">Making of</h2>
+        <div class="bts-card reveal">
+          <strong>BEHIND THE SCENES — w produkcji.</strong><br />
+          Nie istnieją jeszcze nagrania BTS ani materiały z planu. Dostępne są <b>prompty produkcyjne Google Flow</b> dla każdej sceny — zobacz dokumentację:
+          <div style="margin-top:.8rem">
+            <a href="../../content/series/season-01/episodes/episode-01/flow-prompts.md">EP1 flow-prompts.md ↗</a> ·
+            <a href="../../content/series/season-01/episodes/episode-05/flow-prompts.md">EP5 flow-prompts.md ↗</a> ·
+            <a href="../../content/series/season-01/production-plan.md">production-plan.md ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="copyright" style="border:none;margin:0;padding:1.2rem 0 0">
+        <span>© NATAN STUDIO ANIME. All rights reserved. NATAN: THE HIDDEN WARRIOR — Season 1.</span>
+        <a href="../../" style="color:var(--text-faint)">← Back to portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ VIDEO MODAL (same ids as main site) ============ -->
+  <div class="modal-backdrop" id="video-modal" role="dialog" aria-modal="true" aria-label="Video player">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 class="modal-title"></h3>
+        <button class="modal-fs" type="button" aria-label="Fullscreen">
+          <img src="../../assets/icons/fullscreen.svg" alt="" />
+        </button>
+        <button class="modal-close" type="button" aria-label="Close player">
+          <img src="../../assets/icons/close.svg" alt="" />
+        </button>
+      </div>
+      <video controls playsinline preload="metadata"></video>
+      <p class="modal-desc"></p>
+    </div>
+  </div>
+
+  <!-- ============ DESIGN STUDIO (identical panel to main site) ============ -->
+  <button class="studio-btn" id="studio-open" type="button" aria-controls="studio-panel">
+    <span class="dot" aria-hidden="true"></span> DESIGN STUDIO
+  </button>
+  <aside class="studio-panel" id="studio-panel" aria-label="Design Studio">
+    <div class="studio-head">
+      <h2>DESIGN STUDIO</h2>
+      <button class="modal-close" id="studio-close" type="button" aria-label="Close Design Studio">
+        <img src="../../assets/icons/close.svg" alt="" />
+      </button>
+    </div>
+    <div class="studio-body">
+      <div class="current-combo" id="current-combo"></div>
+      <h3>LAYOUT — 8 DESIGNS</h3>
+      <div class="layout-grid" id="layout-grid"></div>
+      <h3>COLOR THEME — 6 PALETTES</h3>
+      <div class="theme-grid" id="theme-grid"></div>
+      <h3>OPTIONS</h3>
+      <label class="toggle-row">
+        <span>LIVE PREVIEW</span>
+        <span class="switch">
+          <input type="checkbox" id="live-preview-toggle" checked />
+          <span class="track"></span>
+        </span>
+      </label>
+      <div class="studio-actions">
+        <button class="btn btn-primary" id="studio-save" type="button">SAVE MY DESIGN</button>
+        <button class="btn btn-ghost" id="studio-reset" type="button">RESET DESIGN</button>
+      </div>
+    </div>
+  </aside>
+  <div class="toast" id="studio-toast" role="status"></div>
+
+  <script src="../../js/video-player.js"></script>
+  <script src="../../js/design-studio.js"></script>
+  <script src="../../js/series.js"></script>
+</body>
+</html>

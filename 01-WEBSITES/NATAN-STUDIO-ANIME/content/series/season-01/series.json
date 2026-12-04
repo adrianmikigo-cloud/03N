@@ -1,0 +1,122 @@
+{
+  "series": {
+    "title": "NATAN: THE HIDDEN WARRIOR",
+    "season": "SEASON 1",
+    "tagline": "Every hero has a secret. Every secret has a price.",
+    "alternateTaglines": [
+      "The city sleeps. He doesn't.",
+      "Born ordinary. Forged in blue fire."
+    ],
+    "genre": "Action / Adventure / Supernatural / Mystery",
+    "format": "5 episodes · ~5:00 each · ~25:00 total · 1920×1080 · 16:9",
+    "status": "IN PRODUCTION",
+    "heroVideo": "../../../../03-ANIMATION/NatanAnime001/Cinematic_anime_animation_featuring_this_197c8fde.mp4",
+    "heroPoster": "../../assets/images/series/key-visual.jpg"
+  },
+  "teaser": "Natan jest zwykłym szesnastolatkiem. W szkole żartuje z przyjaciółmi, pomaga ludziom i próbuje zrozumieć otaczający go świat. Ale nikt nie zna jego sekretu.\n\nGdy zapada ciemność, Natan staje się tajemniczym zakapturzonym wojownikiem, który chroni miasto przed nadnaturalnymi zagrożeniami. Ma nadludzką siłę, szybkość i tajemniczą niebieską energię. Każdy ratunek zbliża go do prawdy o jego rodzinie i mocy ukrytej w jego wnętrzu.\n\nAle ktoś odkrył jego tożsamość. Ktoś, kto szuka go od bardzo dawna.",
+  "trailerNarration": "City sleeps. He doesn't.\nThey call him nothing — because nobody knows his name.\nA mask. A promise. A fire passed down like blood.\nEvery hero has a secret. Every secret has a price.\nNATAN: THE HIDDEN WARRIOR. Season One.",
+  "synopsis": "Natan Alvarez wydaje się nikim wyjątkowym: szesnastoletni uczeń, który w dzień pomaga sąsiadom i poprawia oceny, a wieczorami znika na długo przed północą. W rzeczywistości Natan jest nosicielem mocy, którą jego rodzina — strażnicy niebieskiego płomienia — przekazywała z pokolenia na pokolenie. Gdy w mieście pojawiają się nadnaturalne istoty ciągnione do \"cichego światła\", Natan musi wychodzić nocą jako wojownik w czarnej masce: silniejszy, szybszy, ostrzejszy niż ktokolwiek, kogo zna.\n\nJednak każdy ratunek zostawia ślad. Lena — jego najbliższa przyjaciółka — zaczyna zauważać zmęczenie, zadrapania i nieobecności. Łowca zwany Kaelem, który zna historię rodziny Natana lepiej niż sam Natan, podąża zimnym tropem. Gdy moc w Natanie zaczyna się budzić na dobre, miasto przestaje być jedynym miejscem, które musi chronić.",
+  "seasonIntro": "Sezon pierwszy to opowieść o przebudzeniu. Zaczyna się od poranka jak każdy inny — płatków śniadaniowych, spóźnionego dzwonka i śmiechu Leny na korytarzu. Kończy się nocą, w której starożytny symbol zapala się nad miastem, a Natan po raz pierwszy czuje, że moc w nim nie jest tylko darem — jest obietnicą. Między jednym a drugim: pięć odcinków o tym, co ukrywamy, co tracimy i co w końcu przyjmujemy.",
+  "episodes": [
+    {
+      "number": 1, "title": "THE SECRET OF NATAN",
+      "teaser": "Poranek, szkoła i dźwig, który przechylił się nad tłumem.",
+      "synopsis": "Incydent w mieście zmusza Natana do odsłonięcia prawdy przed lustrem: jest kimś więcej niż nastolatkiem.",
+      "runtime": "~5:00", "status": "IN PRODUCTION",
+      "characters": ["Natan", "Lena", "Kael (głos)"],
+      "locations": ["Sypialnia Natana", "Szkoła", "Plac budowy", "Boczna uliczka", "Rooftop"],
+      "videoId": "masked-warrior",
+      "screenplayPath": "../../content/series/season-01/episodes/episode-01/screenplay.md"
+    },
+    {
+      "number": 2, "title": "THE HUNTER",
+      "teaser": "Sny o czarnej masce. I ktoś, kto znał jego nazwisko, zanim się urodził.",
+      "synopsis": "Sny, dziwna energia i pierwszy pełny kadr Kaela. Stary polaroid i nagranie głosu ojca zmieniają wszystko.",
+      "runtime": "~5:00", "status": "IN PRODUCTION",
+      "characters": ["Natan", "Lena", "Kael", "Istota (shade-hound)"],
+      "locations": ["Sypialnia Natana", "Neonowa aleja", "Plac budowy (noc)"],
+      "videoId": "natan-discovered",
+      "screenplayPath": "../../content/series/season-01/episodes/episode-02/screenplay.md"
+    },
+    {
+      "number": 3, "title": "THE PRICE OF HEROISM",
+      "teaser": "Bycie bohaterem kosztuje — sen, krew i przyjaźń.",
+      "synopsis": "Wyczerpanie, kłótnia z Leną, potężny wróg i przebudzenie flare dash. Kael wybiera przynętę: Lenę.",
+      "runtime": "~5:00", "status": "IN PRODUCTION",
+      "characters": ["Natan", "Lena", "Brute", "Kael"],
+      "locations": ["Szkoła", "Boczna uliczka", "Dom Natana", "Samochód Kaela"],
+      "videoId": "warrior-rescue",
+      "screenplayPath": "../../content/series/season-01/episodes/episode-03/screenplay.md"
+    },
+    {
+      "number": 4, "title": "THE TRAP",
+      "teaser": "Wiadomość od nieznanego numeru. O 19:40 wszystko się zmieniło.",
+      "synopsis": "Lena znika. Budynek przemysłowy: prawda o strażnikach, walka i wybór — Kael czy Lena. Symbol się aktywuje.",
+      "runtime": "~5:00", "status": "IN PRODUCTION",
+      "characters": ["Natan", "Lena", "Kael"],
+      "locations": ["Miasto (noc)", "Budynek przemysłowy"],
+      "videoId": "natan-discovered",
+      "screenplayPath": "../../content/series/season-01/episodes/episode-04/screenplay.md"
+    },
+    {
+      "number": 5, "title": "THE TRUE POWER",
+      "teaser": "Ogień nie wybiera. Dziedziczy.",
+      "synopsis": "Prawda, portal, finałowa walka i przebudzenie true power. Powrót do normalności — i Noah na koniec.",
+      "runtime": "~5:00", "status": "IN PRODUCTION",
+      "characters": ["Natan", "Lena", "Kael", "Noah"],
+      "locations": ["Dom Natana", "Ancient Energy Chamber", "Pokój obserwacyjny Noaha"],
+      "videoId": "cinematic-showcase",
+      "screenplayPath": "../../content/series/season-01/episodes/episode-05/screenplay.md"
+    }
+  ],
+  "characters": [
+    {
+      "id": "natan", "name": "NATAN", "role": "THE HIDDEN WARRIOR — główny bohater",
+      "description": "Szesnastolatek o ciepłym uśmiechu i oczach, które widziały za dużo. W dzień pomaga sąsiadom i chodzi do szkoły; w nocy — ostatnia linia obrony miasta. Posiada nadludzką siłę, szybkość i niebieską energię, której nie rozumie.",
+      "image": "../../../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png",
+      "imageAlt": "Natan — oficjalny arkusz referencyjny"
+    },
+    {
+      "id": "lena", "name": "LENA", "role": "Najbliższa przyjaciółka",
+      "description": "Ciepła, inteligentna i emocjonalna. Zauważa detale, które inni przeoczają — cienie pod oczami, rękaw naciągnięty na dłoń. Nie wie, że jej przyjaciel jest wojownikiem z tajemnicy. Do EP5.",
+      "image": "../../assets/images/placeholder.svg",
+      "imageAlt": "Lena — artwork w produkcji (placeholder)"
+    },
+    {
+      "id": "kael", "name": "KAEL", "role": "Łowca — antagonista",
+      "description": "Długi czarny płaszcz, srebrny medalion i uśmiech, który nigdy nie dociera do oczu. Zna historię rodziny Natana lepiej niż sam Natan. Chce nie zniszczyć ogień — chce nim rządzić.",
+      "image": "../../assets/images/placeholder.svg",
+      "imageAlt": "Kael — artwork w produkcji (placeholder)"
+    },
+    {
+      "id": "noah", "name": "NOAH", "role": "Tajemniczy obserwator — wprowadzony w EP5",
+      "description": "Mówi wolno i nigdy nie podnosi głosu. Zna starożytnych wojowników i energię ukrytą w Natanie. Ogląda nagranie walki raz jeszcze — nie po to, żeby go ocenić. Po to, żeby go zapamiętać. „The awakening was only the beginning.”",
+      "image": "../../assets/images/placeholder.svg",
+      "imageAlt": "Noah — artwork w produkcji (placeholder)"
+    }
+  ],
+  "locations": [
+    { "name": "Rooftop — noc", "image": "../../assets/images/series/key-visual.jpg", "description": "Miejsce, gdzie Natan zdejmuje maskę. Neonowe miasto poniżej, księżyc za chmury." },
+    { "name": "Szkoła", "image": "../../assets/images/series/school.jpg", "description": "3-piętrowa szkoła lat 70. Dzwonek, korytarze, dziedziniec — i plac budowy za oknem." },
+    { "name": "Budynek przemysłowy", "image": "../../assets/images/series/industrial-building.jpg", "description": "Porzucony magazyn przy rzece. Kael wybrał go celowo — nikt nie usłyszy krzyku." },
+    { "name": "Komnata starożytnej energii", "image": "../../assets/images/series/ancient-room.jpg", "description": "Pod budynkiem przemysłowym, pod symbolem. Pierścień portalu czeka od pokoleń." }
+  ],
+  "timeline": [
+    { "step": "Dzień 1", "label": "The Secret", "description": "Incydent z dźwigiem. Natan ratuje robotnika w tajemnicy. Rooftop — maska zdejmuje." },
+    { "step": "Dzień 2–4", "label": "The Hunter", "description": "Sny o czarnej masce. Potwór w alei. Kael — „A name with a storm in it.” Polaroid i kaseta." },
+    { "step": "Dzień 5–7", "label": "The Price", "description": "Wyczerpanie, rana dłoni, kłótnia z Leną. Brute. flare dash. Kael wybiera przynętę." },
+    { "step": "Dzień 8", "label": "The Trap", "description": "Wiadomość o 19:40. Budynek przemysłowy. Prawda o strażnikach. Symbol się budzi." },
+    { "step": "Dzień 9", "label": "The True Power", "description": "Prawda. Portal. Finałowa walka. true power. Powrót — i Noah." }
+  ],
+  "productionDocs": [
+    { "label": "Season overview", "path": "../../content/series/season-01/season-overview.md" },
+    { "label": "Teaser & synopses", "path": "../../content/series/season-01/teaser.md" },
+    { "label": "Story bible", "path": "../../content/series/season-01/story-bible.md" },
+    { "label": "Character bible", "path": "../../content/series/season-01/character-bible.md" },
+    { "label": "Location bible", "path": "../../content/series/season-01/location-bible.md" },
+    { "label": "Visual & sound style guide", "path": "../../content/series/season-01/visual-style-guide.md" },
+    { "label": "Continuity guide", "path": "../../content/series/season-01/continuity-guide.md" },
+    { "label": "Production plan", "path": "../../content/series/season-01/production-plan.md" },
+    { "label": "Editing guide (Polish)", "path": "../../content/EDITING-GUIDE.txt" }
+  ]
+}

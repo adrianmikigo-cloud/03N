@@ -37,6 +37,14 @@ Then open: <http://localhost:8000/01-WEBSITES/NATAN-STUDIO-ANIME/>
 01-WEBSITES/NATAN-STUDIO-ANIME/
 ├── index.html         the site itself
 ├── admin.html         Studio Treści — reorder sections/lists, pick hero background, export final content.json (Polish UI)
+├── series/natan-the-hidden-warrior/
+│   ├── index.html         official series page (Season 1 hub, adapts to all 8 layouts × 6 themes)
+│   └── screenplay.html    interactive screenplay viewer (search, copy prompts, print)
+├── content/series/season-01/
+│   ├── series.json        all series-page copy (teaser, synopsis, episodes, characters, locations, timeline)
+│   ├── season-overview.md · teaser.md · story-bible.md · character-bible.md · location-bible.md
+│   ├── visual-style-guide.md · continuity-guide.md · production-plan.md
+│   └── episodes/episode-01…05/  screenplay.md + scene-list.json + flow-prompts.md
 ├── README.md
 ├── assets/
 │   ├── images/        placeholder.svg

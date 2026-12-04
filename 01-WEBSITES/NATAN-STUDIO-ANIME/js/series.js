@@ -1,0 +1,208 @@
+/* ============================================================
+   NATAN STUDIO ANIME — series page (series/natan-the-hidden-warrior)
+   Loads all copy from content/series/season-01/series.json.
+   Videos reuse content.json. Renders into existing section shells.
+   ============================================================ */
+(function () {
+  "use strict";
+
+  var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var videosById = {};
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function fetchJSON(url) {
+    return fetch(url, { cache: "no-cache" }).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status + " for " + url);
+      return r.json();
+    });
+  }
+  function isVideoFile(src) { return /\.(mp4|webm|mov|ogg)$/i.test(src || ""); }
+
+  function renderHero(s) {
+    var hero = document.getElementById("home");
+    var media = hero.querySelector(".hero-media");
+    if (s.series.heroVideo) {
+      var v = document.createElement("video");
+      v.autoplay = true; v.muted = true; v.loop = true; v.playsInline = true;
+      v.src = s.series.heroVideo;
+      if (s.series.heroPoster) v.poster = s.series.heroPoster;
+      media.appendChild(v);
+    } else if (s.series.heroPoster) {
+      var img = document.createElement("img");
+      img.src = s.series.heroPoster; img.alt = s.series.title + " key visual";
+      media.appendChild(img);
+    }
+    document.getElementById("series-tagline").textContent = s.series.tagline;
+    document.getElementById("series-format").textContent = s.series.format + "  ·  " + s.series.genre;
+    document.getElementById("series-status").textContent = s.series.status;
+    document.getElementById("watch-trailer").addEventListener("click", function () {
+      var trailer = videosById["cinematic-showcase"] || videosById[Object.keys(videosById)[0]];
+      if (trailer) window.VideoPlayer.open(trailer);
+    });
+  }
+
+  function renderTeaser(s) {
+    document.getElementById("series-teaser").textContent = s.teaser;
+    document.getElementById("trailer-narration").textContent = s.trailerNarration;
+    var chips = document.getElementById("tagline-chips");
+    [s.series.tagline].concat(s.series.alternateTaglines).forEach(function (t) {
+      chips.appendChild(el("span", null, t));
+    });
+    document.getElementById("series-synopsis").textContent = s.synopsis;
+    document.getElementById("season-intro").textContent = s.seasonIntro;
+  }
+
+  function renderEpisodes(s) {
+    var list = document.getElementById("episode-list");
+    s.episodes.forEach(function (ep) {
+      var row = el("article", "ep-row reveal");
+
+      var num = el("div", "ep-num");
+      num.appendChild(el("div", "n", String(ep.number).padStart(2, "0")));
+      num.appendChild(el("div", "s", "EPISODE"));
+      row.appendChild(num);
+
+      var body = el("div", "ep-body");
+      body.appendChild(el("h3", null, ep.title));
+      body.appendChild(el("div", "ep-teaser", ep.teaser));
+      body.appendChild(el("p", "ep-synopsis", ep.synopsis));
+      var meta = el("div", "ep-meta");
+      meta.appendChild(el("span", null, "⏱ " + ep.runtime));
+      meta.appendChild(el("span", null, "● " + ep.status));
+      meta.appendChild(el("span", null, "Cast: " + ep.characters.join(", ")));
+      meta.appendChild(el("span", null, "Loc: " + ep.locations.join(" · ")));
+      body.appendChild(meta);
+      var actions = el("div", "ep-actions");
+      var video = videosById[ep.videoId];
+      if (video) {
+        var watch = el("button", "btn btn-primary", "WATCH SCENE");
+        watch.type = "button";
+        watch.addEventListener("click", function () { window.VideoPlayer.open(video); });
+        actions.appendChild(watch);
+      }
+      var read = el("a", "btn btn-ghost", "READ SCREENPLAY");
+      read.href = "screenplay.html?ep=" + ep.number;
+      actions.appendChild(read);
+      body.appendChild(actions);
+      row.appendChild(body);
+
+      var mediaBox = el("div", "ep-media");
+      if (video) {
+        var mv = document.createElement("video");
+        mv.muted = true; mv.loop = true; mv.playsInline = true; mv.preload = "metadata";
+        mv.src = video.src;
+        if (video.poster) mv.poster = video.poster;
+        mv.setAttribute("aria-label", ep.title);
+        mediaBox.appendChild(mv);
+      }
+      row.appendChild(mediaBox);
+
+      list.appendChild(row);
+    });
+  }
+
+  function renderCharacters(s) {
+    var grid = document.getElementById("series-characters");
+    s.characters.forEach(function (c) {
+      var card = el("article", "char-card reveal");
+      var m = el("div", "char-media");
+      if (isVideoFile(c.image)) {
+        var v = document.createElement("video");
+        v.muted = true; v.loop = true; v.playsInline = true; v.preload = "metadata"; v.src = c.image;
+        m.appendChild(v);
+      } else {
+        var img = document.createElement("img");
+        img.src = c.image; img.alt = c.imageAlt || c.name; img.loading = "lazy";
+        m.appendChild(img);
+      }
+      card.appendChild(m);
+      var body = el("div", "char-body");
+      body.appendChild(el("h3", null, c.name));
+      body.appendChild(el("div", "char-role", c.role));
+      body.appendChild(el("p", null, c.description));
+      card.appendChild(body);
+      grid.appendChild(card);
+    });
+  }
+
+  function renderLocations(s) {
+    var grid = document.getElementById("series-locations");
+    s.locations.forEach(function (loc) {
+      var fig = el("figure", "loc-card reveal");
+      var img = document.createElement("img");
+      img.src = loc.image; img.alt = loc.name; img.loading = "lazy";
+      fig.appendChild(img);
+      var cap = el("figcaption");
+      cap.appendChild(el("strong", null, loc.name));
+      cap.appendChild(el("span", null, loc.description));
+      fig.appendChild(cap);
+      grid.appendChild(fig);
+    });
+  }
+
+  function renderTimeline(s) {
+    var tl = document.getElementById("series-timeline");
+    s.timeline.forEach(function (step) {
+      var div = el("div", "timeline-step reveal");
+      div.appendChild(el("div", "day", step.step));
+      div.appendChild(el("h3", null, step.label));
+      div.appendChild(el("p", null, step.description));
+      tl.appendChild(div);
+    });
+  }
+
+  function renderDocs(s) {
+    var list = document.getElementById("docs-list");
+    s.productionDocs.forEach(function (doc) {
+      var a = el("a");
+      a.href = doc.path;
+      a.appendChild(el("span", null, doc.label));
+      a.appendChild(el("small", null, (doc.path.split("/").pop())));
+      list.appendChild(a);
+    });
+  }
+
+  function initReveal() {
+    if (reducedMotion || !("IntersectionObserver" in window)) {
+      document.querySelectorAll(".reveal").forEach(function (e) { e.classList.add("in"); });
+      return;
+    }
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { entry.target.classList.add("in"); obs.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(function (e) { obs.observe(e); });
+  }
+
+  Promise.all([
+    fetchJSON("../../content/series/season-01/series.json"),
+    fetchJSON("../../content/content.json"),
+    fetchJSON("../../content/design-config.json")
+  ]).then(function (res) {
+    var series = res[0], content = res[1], design = res[2];
+    (content.videos || []).forEach(function (v) { videosById[v.id] = v; });
+
+    renderHero(series);
+    renderTeaser(series);
+    renderEpisodes(series);
+    renderCharacters(series);
+    renderLocations(series);
+    renderTimeline(series);
+    renderDocs(series);
+
+    window.VideoPlayer.init();
+    window.DesignStudio.init(design);
+    initReveal();
+  }).catch(function (err) {
+    console.error("Series page failed to load content:", err);
+    var note = el("div", "fallback-note",
+      "Nie udało się wczytać danych serii. Otwórz stronę przez serwer HTTP (zobacz README.md) lub sprawdź konsolę przeglądarki.");
+    document.body.insertBefore(note, document.body.firstChild);
+  });
+})();

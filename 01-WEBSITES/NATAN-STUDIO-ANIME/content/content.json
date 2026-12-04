@@ -14,7 +14,8 @@
     { "label": "VIDEOS", "href": "#videos" },
     { "label": "CHARACTERS", "href": "#characters" },
     { "label": "EPISODES", "href": "#episodes" },
-    { "label": "ABOUT", "href": "#about" }
+    { "label": "ABOUT", "href": "#about" },
+    { "label": "SERIES", "href": "series/natan-the-hidden-warrior/" }
   ],
   "hero": {
     "headline": "ENTER THE WORLD OF ANIME",
@@ -186,7 +187,8 @@
     ],
     "projectsTitle": "ANIME PROJECTS",
     "projectsLinks": [
-      { "label": "NATAN: THE HIDDEN WARRIOR", "href": "#featured" }
+      { "label": "NATAN: THE HIDDEN WARRIOR", "href": "#featured" },
+      { "label": "SEASON 1 — series & screenplays", "href": "series/natan-the-hidden-warrior/" }
     ],
     "contactTitle": "CONTACT",
     "contactEmail": "studio@natanstudio.anime",

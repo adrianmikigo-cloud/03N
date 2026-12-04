@@ -18,6 +18,66 @@ const PROJECTS = [
     liveUrl: "",
     githubUrl: "https://github.com/adrianmikigo-cloud/03N",
   },
+  {
+    name: "NATAN STUDIO ANIME — 50 Shot Collection",
+    category: "Animation",
+    description:
+      "Biblioteka 50 ujęć filmowych anime (45 gotowych renderów Full HD 16:9 i 9:16 + 5 w produkcji) z 4 kategoriami i sliderami, kinowym color gradingiem, ziarnem filmowym 4–8 oraz pełną spójnością postaci NATANA.",
+    status: "Completed",
+    preview: "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg",
+    tech: ["Full HD 24fps", "FFmpeg", "Color Grading", "HTML/CSS/JS"],
+    folder: "NATAN_STUDIO_ANIME",
+    liveUrl: "01-WEBSITES/NATAN-STUDIO-ANIME/shots/",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/NATAN_STUDIO_ANIME",
+  },
+  {
+    name: "NATAN: THE HIDDEN WARRIOR — Portfolio, Season 1 & 100 Frames",
+    category: "Video Production",
+    description:
+      "Oficjalne portfolio NATAN STUDIO ANIME z wideo na dachu w hero, prezentacją Sezonu 1 (5 odcinków, screenplay viewer, bible postaci i lokacji) oraz galerią 100 prawdziwych klatek BTS.",
+    status: "In Progress",
+    preview: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
+    tech: ["Google Flow", "Anime Production", "Design Studio", "HTML/CSS/JS"],
+    folder: "01-WEBSITES/NATAN-STUDIO-ANIME",
+    liveUrl: "01-WEBSITES/NATAN-STUDIO-ANIME/",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME",
+  },
+  {
+    name: "20 Cinematic Anime Environments (PL/EN/DE)",
+    category: "AI Generation",
+    description:
+      "Kompletna biblioteka 20 filmowych teł anime 16:9 (od sypialni i dachu szkoły po deszczowe miasto i świat snów) z opisami PL/EN/DE, notatkami oświetlenia i gotowymi promptami Google Flow.",
+    status: "Completed",
+    preview: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/preview.png",
+    tech: ["16:9 Environments", "Google Flow Prompts", "PL / EN / DE"],
+    folder: "NATAN_STUDIO/ENVIRONMENTS",
+    liveUrl: "01-WEBSITES/NATAN-STUDIO-ANIME/environments.html",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/NATAN_STUDIO/ENVIRONMENTS",
+  },
+  {
+    name: "NATAN Character Bible — 31 Artworks",
+    category: "Graphic Design",
+    description:
+      "Oficjalna biblia postaci NATANA: 31 indywidualnych grafik produkcyjnych (12 ekspresji twarzy, 7 kątów głowy, 8 póz ciała, 4 zbliżenia detali) z pełnoekranowym lightboxem w portfolio.",
+    status: "Completed",
+    preview: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/body-poses/NATAN-POSE-HERO.jpg",
+    tech: ["Character Bible", "31 Artworks", "Lightbox Gallery"],
+    folder: "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
+    liveUrl: "01-WEBSITES/NATAN-STUDIO-ANIME/#characters",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
+  },
+  {
+    name: "Studio Treści — Anime CMS & Layout Manager",
+    category: "Tools & Software",
+    description:
+      "Panel zarządzania treścią (admin.html) dla strony NATAN STUDIO ANIME z edycją JSON, zmianą kolejności sekcji oraz integracją z 6 motywami Design Studio.",
+    status: "Completed",
+    preview: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/cinematic-showcase.jpg",
+    tech: ["JSON CMS", "Section Order", "Design Studio"],
+    folder: "01-WEBSITES/NATAN-STUDIO-ANIME",
+    liveUrl: "01-WEBSITES/NATAN-STUDIO-ANIME/admin.html",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/admin.html",
+  },
 ];
 
 const SKILLS = [

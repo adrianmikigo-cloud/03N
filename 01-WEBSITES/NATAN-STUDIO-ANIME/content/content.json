@@ -41,6 +41,14 @@
       "href": "#about"
     },
     {
+      "label": "50 SHOTS",
+      "href": "shots/"
+    },
+    {
+      "label": "ENVIRONMENTS",
+      "href": "environments.html"
+    },
+    {
       "label": "SERIES",
       "href": "series/natan-the-hidden-warrior/"
     }
@@ -346,8 +354,20 @@
         "href": "#featured"
       },
       {
+        "label": "50 SHOT CINEMATIC GALLERY",
+        "href": "shots/"
+      },
+      {
+        "label": "20 CINEMATIC ENVIRONMENTS (PL/EN/DE)",
+        "href": "environments.html"
+      },
+      {
         "label": "SEASON 1 — series & screenplays",
         "href": "series/natan-the-hidden-warrior/"
+      },
+      {
+        "label": "STUDIO TREŚCI — CMS",
+        "href": "admin.html"
       }
     ],
     "contactTitle": "CONTACT",

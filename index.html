@@ -12,6 +12,7 @@
     <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="assets/css/studio.css" />
     <script defer src="assets/js/projects.js"></script>
+    <script defer src="assets/js/shots-data.js"></script>
     <script defer src="assets/js/app.js"></script>
   </head>
   <body>
@@ -99,6 +100,21 @@
       <p class="small" id="copy-status" role="status">
         Commands run locally; this static dashboard does not modify GitHub.
       </p>
+    </dialog>
+    <dialog id="shot-player-dialog" aria-label="Odtwarzacz ujęcia Full HD">
+      <form method="dialog">
+        <button class="close icon-button" aria-label="Zamknij odtwarzacz">×</button>
+      </form>
+      <div class="eyebrow" id="dash-shot-meta">NATAN STUDIO ANIME</div>
+      <h2 id="dash-shot-title"></h2>
+      <div class="dash-shot-video-wrap">
+        <video id="dash-shot-video" controls playsinline preload="metadata"></video>
+      </div>
+      <p id="dash-shot-desc"></p>
+      <div class="dash-shot-footer">
+        <span class="small" id="dash-shot-specs"></span>
+        <a class="text-link" href="01-WEBSITES/NATAN-STUDIO-ANIME/shots/">Otwórz pełną galerię 50 ujęć ↗</a>
+      </div>
     </dialog>
     <noscript
       ><p class="noscript">

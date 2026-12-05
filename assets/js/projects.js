@@ -126,6 +126,18 @@ const PROJECTS = [
     liveUrl: "01-WEBSITES/NATAN-STUDIO-ANIME/admin.html",
     githubUrl: "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/admin.html",
   },
+  {
+    name: "Kawaii Dollhouse — 4K 2D Game Asset Pack",
+    category: "Assets Library",
+    description:
+      "Oryginalny pakiet 348 assetów do gry life-sim w stylu dollhouse: 14 kategorii, 14 atlasów PNG 3840×2160, przezroczyste sprite'y, manifest JSON z geometrią komórek i galeria do przeglądania. Cała grafika generowana proceduralnie z kodu SVG.",
+    status: "Completed",
+    preview: "06-GAMES/KAWAII-DOLLHOUSE-PACK/exports/contact_sheet.png",
+    tech: ["SVG", "Python", "resvg", "Pillow", "PNG atlas", "JSON manifest"],
+    folder: "06-GAMES/KAWAII-DOLLHOUSE-PACK",
+    liveUrl: "06-GAMES/KAWAII-DOLLHOUSE-PACK/",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/06-GAMES/KAWAII-DOLLHOUSE-PACK",
+  },
 ];
 
 const SKILLS = [

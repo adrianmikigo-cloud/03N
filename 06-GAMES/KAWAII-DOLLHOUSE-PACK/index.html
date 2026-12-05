@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kawaii Dollhouse — 4K Game Asset Pack</title>
+<meta name="description" content="Oryginalny pakiet assetów 2D do gry life-sim w stylu dollhouse: 348 przezroczystych PNG, 14 atlasów 3840×2160, manifest JSON, kod źródłowy SVG." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23FF9EC4'/><circle cx='50' cy='46' r='26' fill='%23FFE3C9' stroke='%232E2440' stroke-width='6'/><circle cx='41' cy='44' r='5' fill='%232E2440'/><circle cx='59' cy='44' r='5' fill='%232E2440'/></svg>" />
+<style>
+  :root {
+    --bg: #FFF7FB; --bg2: #FFFFFF; --ink: #2E2440; --muted: #6B6180;
+    --pink: #FF6FA5; --lilac: #A98BF0; --mint: #4FD1A5; --sun: #FFC93C;
+    --sky: #6BB9EE; --card: #FFFFFF; --line: rgba(46,36,64,.12);
+    --shadow: 0 10px 30px -18px rgba(46,36,64,.55);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: radial-gradient(1200px 600px at 15% -10%, #FFE3F1 0%, transparent 60%),
+                radial-gradient(900px 500px at 95% 0%, #E7F0FF 0%, transparent 55%), var(--bg);
+    color: var(--ink); line-height: 1.55;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1500px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
+  header.top {
+    position: sticky; top: 0; z-index: 30; backdrop-filter: blur(14px);
+    background: rgba(255,255,255,.86); border-bottom: 1px solid var(--line);
+  }
+  .top-in { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 12px 0; }
+  .logo { width: 40px; height: 40px; flex: 0 0 auto; }
+  .top h1 { font-size: 1.05rem; margin: 0; letter-spacing: .02em; }
+  .top h1 small { display: block; font-size: .7rem; letter-spacing: .18em; color: var(--pink); font-weight: 800; }
+  .spacer { flex: 1 1 auto; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px;
+    background: var(--bg2); border: 1px solid var(--line); font-size: .78rem; font-weight: 700;
+    color: var(--muted); white-space: nowrap;
+  }
+  .pill b { color: var(--ink); }
+  .hero { padding: clamp(28px, 5vw, 64px) 0 24px; }
+  .hero h2 {
+    margin: 0 0 12px; font-size: clamp(1.9rem, 4.4vw, 3.4rem); line-height: 1.08;
+    letter-spacing: -.02em; max-width: 20ch;
+  }
+  .hero h2 span {
+    background: linear-gradient(92deg, var(--pink), var(--lilac) 45%, var(--sky));
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .hero p.lead { margin: 0 0 20px; max-width: 62ch; color: var(--muted); font-size: clamp(.95rem, 1.3vw, 1.06rem); }
+  .stats { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+  .stat { background: var(--bg2); border: 1px solid var(--line); border-radius: 16px; padding: 10px 16px; box-shadow: var(--shadow); }
+  .stat strong { display: block; font-size: 1.35rem; line-height: 1.1; }
+  .stat small { color: var(--muted); font-size: .74rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+  .toolbar {
+    display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
+    margin: 22px 0 10px; padding: 12px; border-radius: 18px; background: rgba(255,255,255,.72);
+    border: 1px solid var(--line);
+  }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; flex: 1 1 auto; }
+  .chip {
+    border: 1px solid var(--line); background: #fff; color: var(--ink); border-radius: 999px;
+    padding: 8px 14px; font: inherit; font-size: .82rem; font-weight: 800; cursor: pointer;
+    min-height: 40px; transition: transform .12s ease, background .15s ease, color .15s;
+  }
+  .chip:hover { transform: translateY(-1px); }
+  .chip[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .chip .n { opacity: .6; font-weight: 700; margin-left: 6px; font-size: .74rem; }
+  input[type="search"] {
+    flex: 1 1 220px; min-width: 180px; border: 1px solid var(--line); border-radius: 12px;
+    padding: 10px 14px; font: inherit; font-size: .9rem; background: #fff; color: var(--ink); min-height: 44px;
+  }
+  input[type="search"]::placeholder { color: #9A90AE; }
+  .results { color: var(--muted); font-size: .82rem; font-weight: 700; padding: 0 4px 8px; }
+  .grid {
+    display: grid; gap: 14px; padding: 6px 0 40px;
+    grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  }
+  .card {
+    position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    padding: 10px 10px 12px; box-shadow: var(--shadow); display: flex; flex-direction: column;
+    transition: transform .14s ease, box-shadow .14s ease; overflow: hidden;
+  }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 18px 36px -22px rgba(46,36,64,.6); }
+  .thumb {
+    aspect-ratio: 1 / 1; display: grid; place-items: center; border-radius: 12px;
+    background:
+      linear-gradient(45deg, #F3EDF8 25%, transparent 25%) 0 0/16px 16px,
+      linear-gradient(-45deg, #F3EDF8 25%, transparent 25%) 0 8px/16px 16px,
+      linear-gradient(45deg, transparent 75%, #F3EDF8 75%) 8px -8px/16px 16px,
+      linear-gradient(-45deg, transparent 75%, #F3EDF8 75%) -8px 0/16px 16px,
+      #fff;
+  }
+  .thumb img { max-width: 88%; max-height: 88%; image-rendering: auto; }
+  .card h3 { font-size: .8rem; margin: 8px 2px 2px; line-height: 1.3; }
+  .card .meta { font-size: .68rem; color: var(--muted); margin: 0 2px; font-weight: 700; letter-spacing: .04em; }
+  .card .dl {
+    margin-top: 8px; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    border-radius: 10px; border: 1px solid var(--line); background: #FAF7FF; color: var(--ink);
+    text-decoration: none; font-size: .72rem; font-weight: 800; padding: 7px 8px; min-height: 36px;
+  }
+  .card .dl:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .room-card .thumb { aspect-ratio: 16 / 9; }
+  section.atlases { padding: 28px 0 10px; }
+  .section-head { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; }
+  .section-head h2 { margin: 0; font-size: clamp(1.3rem, 2.4vw, 1.9rem); letter-spacing: -.01em; }
+  .section-head p { margin: 0; color: var(--muted); font-size: .88rem; }
+  .atlas-list { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); padding-bottom: 32px; }
+  .atlas {
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden;
+    box-shadow: var(--shadow); display: flex; flex-direction: column;
+  }
+  .atlas img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; background: #fff; }
+  .atlas .body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 6px; }
+  .atlas h3 { margin: 0; font-size: .96rem; }
+  .atlas p { margin: 0; color: var(--muted); font-size: .76rem; }
+  .atlas .row { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 6px; text-decoration: none; border-radius: 10px;
+    padding: 8px 12px; font-size: .76rem; font-weight: 800; border: 1px solid var(--line);
+    background: #fff; color: var(--ink); min-height: 38px;
+  }
+  .btn.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .btn:hover { transform: translateY(-1px); }
+  .how {
+    background: var(--bg2); border: 1px solid var(--line); border-radius: 20px; padding: 20px clamp(16px, 3vw, 26px);
+    margin: 6px 0 40px; box-shadow: var(--shadow);
+  }
+  .how h2 { margin: 0 0 10px; font-size: 1.15rem; }
+  .how ol { margin: 0; padding-left: 20px; color: var(--muted); font-size: .9rem; }
+  .how code { background: #F3EDFF; border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: .84em; color: #5B3FA8; }
+  footer { border-top: 1px solid var(--line); padding: 22px 0 40px; color: var(--muted); font-size: .82rem; }
+  .empty { grid-column: 1 / -1; text-align: center; padding: 48px 12px; color: var(--muted); }
+  :focus-visible { outline: 3px solid var(--lilac); outline-offset: 2px; border-radius: 8px; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } .card:hover { transform: none; } }
+  dialog.lightbox { border: 0; border-radius: 22px; padding: 0; max-width: min(92vw, 1100px); box-shadow: 0 40px 80px -30px #00000066; background: #fff; }
+  dialog.lightbox::backdrop { background: #2E244080; backdrop-filter: blur(4px); }
+  dialog.lightbox img { display: block; width: 100%; height: auto; }
+  dialog.lightbox .lb-foot { display: flex; gap: 10px; align-items: center; padding: 12px 16px; flex-wrap: wrap; }
+  dialog.lightbox .lb-foot strong { flex: 1 1 auto; font-size: .9rem; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+      <rect width="100" height="100" rx="24" fill="#FF9EC4" stroke="#2E2440" stroke-width="5"/>
+      <circle cx="50" cy="48" r="26" fill="#FFE3C9" stroke="#2E2440" stroke-width="5"/>
+      <circle cx="41" cy="46" r="6" fill="#2E2440"/><circle cx="59" cy="46" r="6" fill="#2E2440"/>
+      <circle cx="43" cy="43" r="2" fill="#fff"/><circle cx="61" cy="43" r="2" fill="#fff"/>
+      <path d="M44 58 q6 5 12 0" stroke="#2E2440" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    </svg>
+    <h1>KAWAII DOLLHOUSE<small>4K GAME ASSET PACK · NATAN STUDIO</small></h1>
+    <div class="spacer"></div>
+    <span class="pill"><b id="pill-assets">348</b> assetów</span>
+    <span class="pill"><b>14</b> atlasów 4K</span>
+    <span class="pill">PNG + SVG</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h2>Oryginalny pakiet assetów do gry life-sim w stylu <span>dollhouse</span></h2>
+    <p class="lead">
+      Każdy element to osobny, przycięty plik PNG z przezroczystym tłem — gotowy do importu
+      w silniku gry lub edytorze animacji. Do tego 14 arkuszy atlasów w rozdzielczości 4K UHD
+      (3840×2160) i manifest JSON z dokładną geometrią każdej komórki.
+    </p>
+    <div class="stats">
+      <div class="stat"><strong id="s-assets">348</strong><small>przezroczystych PNG</small></div>
+      <div class="stat"><strong>14</strong><small>atlasów 3840×2160</small></div>
+      <div class="stat"><strong>9</strong><small>postaci × 14 emocji</small></div>
+      <div class="stat"><strong>100%</strong><small>oryginalna grafika (kod SVG)</small></div>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <div class="chips" id="chips" role="group" aria-label="Filtruj kategorię"></div>
+    <input id="q" type="search" placeholder="Szukaj: „łóżko”, „pies”, „noc”…" aria-label="Szukaj assetu" />
+  </div>
+  <div class="results" id="results" role="status" aria-live="polite"></div>
+  <div class="grid" id="grid"></div>
+
+  <section class="atlases" id="atlases">
+    <div class="section-head">
+      <h2>Atlasy 4K</h2>
+      <p>Po jednym arkuszu na kategorię — siatka z etykietami, bez przycinania obiektów.</p>
+    </div>
+    <div class="atlas-list" id="atlas-list"></div>
+  </section>
+
+  <section class="how">
+    <h2>Jak użyć w grze</h2>
+    <ol>
+      <li>Wrzuć <code>assets/png/&lt;kategoria&gt;/*.png</code> do projektu (każdy plik ma przezroczyste tło).</li>
+      <li>Albo importuj atlas: <code>exports/atlas_&lt;kategoria&gt;.png</code> + komórki z <code>exports/atlas_manifest.json</code> (<code>atlas_rect</code> zawiera x, y, w, h komórki oraz x, y, w, h sprite'a w niej).</li>
+      <li>Chcesz inne kolory/postacie? Edytuj kod SVG w <code>source/kawaii/</code> i uruchom <code>python3 source/build_atlas.py</code>.</li>
+      <li>Skala: każdy asset narysowany w siatce 100×100 (pokoje 160×90) i wyrenderowany z 2× nadpróbkowaniem — ostre krawędzie przy każdym powiększeniu.</li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+
+  <div class="wrap">
+    Kawaii Dollhouse 1.0 · 348 assetów · grafika w 100% oryginalna (generowana proceduralnie z kodu SVG) ·
+    <a href="exports/atlas_manifest.json">manifest JSON</a> ·
+    <a href="exports/contact_sheet.png">contact sheet</a> ·
+    <a href="LICENSE.md">licencja</a>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Podgląd assetu">
+  <img id="lb-img" alt="" />
+  <div class="lb-foot"><strong id="lb-title"></strong>
+    <a class="btn primary" id="lb-dl" download>Pobierz PNG</a>
+    <button class="btn" id="lb-close" type="button">Zamknij</button>
+  </div>
+</dialog>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

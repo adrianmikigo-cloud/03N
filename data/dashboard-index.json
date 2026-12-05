@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T21:53:35Z",
+  "generatedAt": "2026-12-05T22:34:36Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
   "branch": "main",
   "pagesBase": "https://adrianmikigo-cloud.github.io/03N",
   "githubBase": "https://github.com/adrianmikigo-cloud/03N",
   "latestCommit": {
-    "sha": "7f48bfa",
-    "fullSha": "7f48bfa5f5e7f604cdf489244c4ab724b4944d6a",
-    "date": "2026-12-05T21:53:02Z",
+    "sha": "62d1027",
+    "fullSha": "62d102743e9b2f8c6a25d3d11d74603d9589889d",
+    "date": "2026-12-05T22:34:02Z",
     "author": "Miki",
-    "message": "Merge pull request #36 from adrianmikigo-cloud/arena/41d483c8-03n",
+    "message": "Merge pull request #37 from adrianmikigo-cloud/arena/41d483c8-03n",
     "filesCount": 0,
     "addedFiles": [],
     "modifiedFiles": [],
-    "url": "https://github.com/adrianmikigo-cloud/03N/commit/7f48bfa5f5e7f604cdf489244c4ab724b4944d6a"
+    "url": "https://github.com/adrianmikigo-cloud/03N/commit/62d102743e9b2f8c6a25d3d11d74603d9589889d"
   },
   "stats": {
     "totalProjects": 34,
     "websites": 11,
     "githubPages": 20,
     "repositories": 14,
-    "videos": 68,
+    "videos": 72,
     "images": 262,
     "animations": 0,
     "audio": 7,
@@ -30,24 +30,41 @@
     "googleFlow": 31,
     "games": 1,
     "tools": 12,
-    "totalFiles": 727,
+    "totalFiles": 737,
     "totalLinks": 52,
     "totalDirectories": 537
   },
   "mediaCategoryCounts": {
     "DOCUMENTS": 176,
-    "ANIME": 423,
-    "VIDEOS": 68,
+    "ANIME": 427,
+    "PROMOTIONAL": 9,
+    "VIDEOS": 72,
     "IMAGES": 262,
     "POSTERS": 41,
     "CHARACTERS": 66,
     "AUDIO": 7,
     "SCENES": 284,
     "GOOGLE FLOW": 31,
-    "LOGOS": 8,
-    "PROMOTIONAL": 9
+    "LOGOS": 8
   },
   "repositories": [
+    {
+      "name": "03N",
+      "fullName": "adrianmikigo-cloud/03N",
+      "description": "",
+      "htmlUrl": "https://github.com/adrianmikigo-cloud/03N",
+      "homepage": "",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/",
+      "hasPages": true,
+      "defaultBranch": "main",
+      "language": "Python",
+      "sizeKb": 367691,
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-05T22:34:02Z",
+      "updatedAt": "2026-12-05T22:22:00Z",
+      "topics": []
+    },
     {
       "name": "04",
       "fullName": "adrianmikigo-cloud/04",
@@ -58,7 +75,7 @@
       "hasPages": true,
       "defaultBranch": "main",
       "language": "JavaScript",
-      "sizeKb": 482081,
+      "sizeKb": 561737,
       "stars": 0,
       "forks": 0,
       "pushedAt": "2026-12-05T21:50:08Z",
@@ -80,23 +97,6 @@
       "forks": 0,
       "pushedAt": "2026-12-05T19:35:11Z",
       "updatedAt": "2026-12-05T00:45:25Z",
-      "topics": []
-    },
-    {
-      "name": "03N",
-      "fullName": "adrianmikigo-cloud/03N",
-      "description": "",
-      "htmlUrl": "https://github.com/adrianmikigo-cloud/03N",
-      "homepage": "",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/",
-      "hasPages": true,
-      "defaultBranch": "main",
-      "language": "JavaScript",
-      "sizeKb": 306905,
-      "stars": 0,
-      "forks": 0,
-      "pushedAt": "2026-12-05T21:53:02Z",
-      "updatedAt": "2026-12-04T21:20:33Z",
       "topics": []
     },
     {
@@ -288,6 +288,60 @@
     }
   ],
   "recentCommits": [
+    {
+      "sha": "62d1027",
+      "fullSha": "62d102743e9b2f8c6a25d3d11d74603d9589889d",
+      "date": "2026-12-05T22:34:02Z",
+      "author": "Miki",
+      "message": "Merge pull request #37 from adrianmikigo-cloud/arena/41d483c8-03n",
+      "filesCount": 0,
+      "addedFiles": [],
+      "modifiedFiles": [],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/62d102743e9b2f8c6a25d3d11d74603d9589889d"
+    },
+    {
+      "sha": "2453d68",
+      "fullSha": "2453d687d4ed36228f79603ccf92ba3a4b6356c3",
+      "date": "2026-12-05T22:33:46Z",
+      "author": "adrianmikigo-cloud",
+      "message": "feat(FX): 10 nowych efektow (czasteczki/swiatlo/optyka) na 4 sceneriach — 960x540, 15 s",
+      "filesCount": 6,
+      "addedFiles": [
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/012_cherry_garden-10-efektow.mp4",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/015_summer_festival-10-efektow.mp4",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/016_rainy_city-10-efektow.mp4",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/020_dream_world-10-efektow.mp4",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/fx-test2.report.json",
+        "05-AI-GENERATION/fx-reel/build_fx_test2.py"
+      ],
+      "modifiedFiles": [],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/2453d687d4ed36228f79603ccf92ba3a4b6356c3"
+    },
+    {
+      "sha": "ce43af3",
+      "fullSha": "ce43af38c524d17b51d01b708315db5f2d65baa2",
+      "date": "2026-12-05T21:53:36Z",
+      "author": "github-actions[bot]",
+      "message": "chore(media-index): auto-update media & command center indexes [skip ci]",
+      "filesCount": 12,
+      "addedFiles": [
+        "assets/media-thumbs/40ee3bda945d.jpg",
+        "assets/media-thumbs/5231e01e680c.jpg",
+        "assets/media-thumbs/563de87d72f2.jpg",
+        "assets/media-thumbs/5d04d3a846dd.jpg",
+        "assets/media-thumbs/8a9c515a642f.jpg"
+      ],
+      "modifiedFiles": [
+        "data/dashboard-index.json",
+        "data/files-index.json",
+        "data/links-index.json",
+        "data/media-index.json",
+        "data/projects-index.json",
+        "data/websites-index.json",
+        "media-index.json"
+      ],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/ce43af38c524d17b51d01b708315db5f2d65baa2"
+    },
     {
       "sha": "7f48bfa",
       "fullSha": "7f48bfa5f5e7f604cdf489244c4ab724b4944d6a",
@@ -698,61 +752,76 @@
         "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/README.md"
       ],
       "url": "https://github.com/adrianmikigo-cloud/03N/commit/37ec343508e7f5baf992a58e54bff50bcd58718d"
-    },
-    {
-      "sha": "7fba921",
-      "fullSha": "7fba9214ec63409ac2b33b2192dd08d0ac76f449",
-      "date": "2026-12-05T09:50:17Z",
-      "author": "adrianmikigo-cloud",
-      "message": "docs(arena-flow): drop unsupported gov skill reference from router",
-      "filesCount": 1,
-      "addedFiles": [],
-      "modifiedFiles": [
-        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/SKILL-ROUTER.md"
-      ],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/7fba9214ec63409ac2b33b2192dd08d0ac76f449"
-    },
-    {
-      "sha": "2728276",
-      "fullSha": "27282765bd4cac644d5308617e5d06666d9bd557",
-      "date": "2026-12-05T09:50:02Z",
-      "author": "adrianmikigo-cloud",
-      "message": "docs(arena-flow): add Arena AI GitHub flow prompt pack with skill router",
-      "filesCount": 7,
-      "addedFiles": [
-        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GOOGLE-FLOW-BRIEF.md",
-        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GUARDRAILS.md",
-        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-MASTER.md",
-        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-VARIANTS.md",
-        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/README.md",
-        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/SKILL-ROUTER.md"
-      ],
-      "modifiedFiles": [
-        "15-DOCUMENTATION/README.md"
-      ],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/27282765bd4cac644d5308617e5d06666d9bd557"
-    },
-    {
-      "sha": "3233dd8",
-      "fullSha": "3233dd8a7931e47ff71e59fe466c2ef9381d435e",
-      "date": "2026-12-05T02:19:14Z",
-      "author": "github-actions[bot]",
-      "message": "chore(media-index): auto-update media & command center indexes [skip ci]",
-      "filesCount": 7,
-      "addedFiles": [],
-      "modifiedFiles": [
-        "data/dashboard-index.json",
-        "data/files-index.json",
-        "data/links-index.json",
-        "data/media-index.json",
-        "data/projects-index.json",
-        "data/websites-index.json",
-        "media-index.json"
-      ],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/3233dd8a7931e47ff71e59fe466c2ef9381d435e"
     }
   ],
   "recentActivity": [
+    {
+      "id": "d0a39b477e4c",
+      "type": "commit",
+      "title": "Merge pull request #37 from adrianmikigo-cloud/arena/41d483c8-03n",
+      "detail": "Miki · 0 plików · 62d1027",
+      "date": "2026-12-05T22:34:02Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/62d102743e9b2f8c6a25d3d11d74603d9589889d",
+      "path": ""
+    },
+    {
+      "id": "e2de5d8b67ea",
+      "type": "video",
+      "title": "feat(FX): 10 nowych efektow (czasteczki/swiatlo/optyka) na 4 sceneriach — 960x540, 15 s",
+      "detail": "adrianmikigo-cloud · 6 plików · 2453d68",
+      "date": "2026-12-05T22:33:46Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/2453d687d4ed36228f79603ccf92ba3a4b6356c3",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/012_cherry_garden-10-efektow.mp4"
+    },
+    {
+      "id": "f1ea66599e9d",
+      "type": "video",
+      "title": "Wideo: 020 dream world 10 efektow",
+      "detail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx · MP4 · 2.03 MB",
+      "date": "2026-12-05T22:33:46Z",
+      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/020_dream_world-10-efektow.mp4",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/020_dream_world-10-efektow.mp4",
+      "thumbnail": "assets/media-thumbs/446494bf00e9.jpg"
+    },
+    {
+      "id": "d2031fd3f228",
+      "type": "video",
+      "title": "Wideo: 016 rainy city 10 efektow",
+      "detail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx · MP4 · 2.55 MB",
+      "date": "2026-12-05T22:33:46Z",
+      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/016_rainy_city-10-efektow.mp4",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/016_rainy_city-10-efektow.mp4",
+      "thumbnail": "assets/media-thumbs/46aea1994c13.jpg"
+    },
+    {
+      "id": "c2ddf3ee2acc",
+      "type": "video",
+      "title": "Wideo: 015 summer festival 10 efektow",
+      "detail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx · MP4 · 2.7 MB",
+      "date": "2026-12-05T22:33:46Z",
+      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/015_summer_festival-10-efektow.mp4",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/015_summer_festival-10-efektow.mp4",
+      "thumbnail": "assets/media-thumbs/27473a527a0a.jpg"
+    },
+    {
+      "id": "1c9b2852934e",
+      "type": "video",
+      "title": "Wideo: 012 cherry garden 10 efektow",
+      "detail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx · MP4 · 2.63 MB",
+      "date": "2026-12-05T22:33:46Z",
+      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/012_cherry_garden-10-efektow.mp4",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/012_cherry_garden-10-efektow.mp4",
+      "thumbnail": "assets/media-thumbs/b311ad91de35.jpg"
+    },
+    {
+      "id": "6bf2431a620d",
+      "type": "image",
+      "title": "chore(media-index): auto-update media & command center indexes [skip ci]",
+      "detail": "github-actions[bot] · 12 plików · ce43af3",
+      "date": "2026-12-05T21:53:36Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/ce43af38c524d17b51d01b708315db5f2d65baa2",
+      "path": "assets/media-thumbs/40ee3bda945d.jpg"
+    },
     {
       "id": "88d93088d2b5",
       "type": "commit",
@@ -996,46 +1065,6 @@
       "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/renders/SHOT_01_EYES.mp4"
     },
     {
-      "id": "116abf1df937",
-      "type": "video",
-      "title": "Wideo: Natan the hidden warrior observer",
-      "detail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips · MP4 · 2.79 MB",
-      "date": "2026-12-05T18:22:14Z",
-      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Natan_the_hidden_warrior_observer_f1546876.mp4",
-      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Natan_the_hidden_warrior_observer_f1546876.mp4",
-      "thumbnail": "assets/media-thumbs/5afd87ef1e14.jpg"
-    },
-    {
-      "id": "54e0f414c62d",
-      "type": "video",
-      "title": "Wideo: Natan and Laura working together",
-      "detail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips · MP4 · 2.09 MB",
-      "date": "2026-12-05T18:22:14Z",
-      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Natan_and_Laura_working_together_0c93fb25.mp4",
-      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Natan_and_Laura_working_together_0c93fb25.mp4",
-      "thumbnail": "assets/media-thumbs/57139857b93c.jpg"
-    },
-    {
-      "id": "40c8a4a2a3f2",
-      "type": "video",
-      "title": "Wideo: Natan and Laura discovered",
-      "detail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips · MP4 · 1.86 MB",
-      "date": "2026-12-05T18:22:14Z",
-      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Natan_and_Laura_discovered_7ba37003.mp4",
-      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Natan_and_Laura_discovered_7ba37003.mp4",
-      "thumbnail": "assets/media-thumbs/d155e00eec08.jpg"
-    },
-    {
-      "id": "617a4d3a9646",
-      "type": "video",
-      "title": "Wideo: Characters walking on Japanese s…",
-      "detail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips · MP4 · 6.72 MB",
-      "date": "2026-12-05T18:22:14Z",
-      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Characters_walking_on_Japanese_s…_24ea3d30.mp4",
-      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Characters_walking_on_Japanese_s…_24ea3d30.mp4",
-      "thumbnail": "assets/media-thumbs/0549ae45d497.jpg"
-    },
-    {
       "id": "faca96a1c698",
       "type": "commit",
       "title": "chore(media-index): auto-update media & command center indexes [skip ci]",
@@ -1160,33 +1189,6 @@
       "date": "2026-12-05T01:50:00Z",
       "url": "https://github.com/adrianmikigo-cloud/03N/commit/1ff55947d256e4e7d567213b92dec952a9746e14",
       "path": "media-index.json"
-    },
-    {
-      "id": "05fac527482d",
-      "type": "commit",
-      "title": "Merge pull request #25 from adrianmikigo-cloud/arena/1f80e94b-03n",
-      "detail": "Miki · 0 plików · 618c730",
-      "date": "2026-12-05T01:49:36Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/618c73069c8cbfa7015190675de504fcbb6ddd4a",
-      "path": ""
-    },
-    {
-      "id": "cb7d9417ad79",
-      "type": "commit",
-      "title": "fix(auto-media): normalize timestamps to UTC so newly uploaded videos always sort #1 in LATEST",
-      "detail": "adrianmikigo-cloud · 2 plików · e470bb4",
-      "date": "2026-12-05T01:49:27Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/e470bb4b76887cac27437a47c33e971bafcfc4f2",
-      "path": "gallery/app.js"
-    },
-    {
-      "id": "05d1a07b84a6",
-      "type": "commit",
-      "title": "chore(media-index): auto-update media gallery index [skip ci]",
-      "detail": "github-actions[bot] · 2 plików · af4746f",
-      "date": "2026-12-05T01:47:43Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/af4746fdfde2bd5d159f516fadcb2fb59f6d4b03",
-      "path": "assets/media-thumbs/d639f5be74d4.jpg"
     }
   ]
 }

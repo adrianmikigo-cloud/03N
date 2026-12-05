@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T02:17:56Z",
+  "owner": "adrianmikigo-cloud",
+  "repo": "03N",
+  "count": 46,
+  "items": [
+    {
+      "id": "35212f26c3d4",
+      "name": "03N – ULTIMATE COMMAND CENTER · Master Dashboard",
+      "description": "03N – ULTIMATE COMMAND CENTER: centralny dashboard zarządzania wszystkimi projektami, stronami GitHub Pages, multimediami Google Flow, repozytoriami, linkami i plikami adrianmikigo-cloud.",
+      "url": "https://adrianmikigo-cloud.github.io/03N/",
+      "category": "TOOLS",
+      "project": "/",
+      "source": "GitHub Pages",
+      "pinned": true
+    },
+    {
+      "id": "b9da38ba96de",
+      "name": "GOOGLE FLOW ORIGINALS — Surowe Wideo Bez Obróbki · NATAN STUDIO",
+      "description": "GOOGLE FLOW ORIGINALS — oryginalne, nieobrobione (RAW) materiały wideo prosto z Google Flow (Veo) bez montażu i filtrów, z opisem o co chodzi i motywami Google Flow.",
+      "url": "https://adrianmikigo-cloud.github.io/03N/google-flow/",
+      "category": "AI PROJECTS",
+      "project": "google-flow",
+      "source": "GitHub Pages",
+      "pinned": true
+    },
+    {
+      "id": "727535a2f7fd",
+      "name": "IMAGE LIBRARY — Complete 03N Repository Image Scanner",
+      "description": "IMAGE LIBRARY — kompletny, automatyczny katalog wszystkich zdjęć z całego repozytorium GitHub adrianmikigo-cloud/03N (Git Trees API recursive=1).",
+      "url": "https://adrianmikigo-cloud.github.io/03N/image-library/",
+      "category": "MEDIA",
+      "project": "image-library",
+      "source": "GitHub Pages",
+      "pinned": true
+    },
+    {
+      "id": "0b521cfed88b",
+      "name": "MASTER MEDIA GALLERY — Auto-Updated Video & Image Hub · NATAN STUDIO ANIME",
+      "description": "MASTER MEDIA GALLERY — automatyczna, zjednoczona galeria wszystkich filmów (Google Flow, Zwiastuny, 50 Shots) i zdjęć NATAN STUDIO ANIME zasilana przez GitHub Actions i media-index.json.",
+      "url": "https://adrianmikigo-cloud.github.io/03N/gallery/",
+      "category": "MEDIA",
+      "project": "gallery",
+      "source": "GitHub Pages",
+      "pinned": true
+    },
+    {
+      "id": "d507a57007f5",
+      "name": "NATAN STUDIO ANIME",
+      "description": "NATAN STUDIO ANIME — original anime stories, cinematic worlds, extraordinary characters. Portfolio of Google Flow animations.",
+      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/",
+      "category": "ANIME",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "source": "GitHub Pages",
+      "pinned": true
+    },
+    {
+      "id": "404019e23ba7",
+      "name": "REPOSITORY EXPLORER 2.0 — GitHub Visual Command Center",
+      "description": "GITHUB VISUAL COMMAND CENTER — centralny panel wszystkich publicznych repozytoriów GitHub konta adrianmikigo-cloud: wizualny eksplorator plików, MEDIA CENTER, WEBSITE GALLERY, PROJECT DISCOVERY, ANALIZA — na żywo przez GitHub REST API.",
+      "url": "https://adrianmikigo-cloud.github.io/03N/repo-explorer/",
+      "category": "TOOLS",
+      "project": "repo-explorer",
+      "source": "GitHub Pages",
+      "pinned": true
+    },
+    {
+      "id": "a91f550cdfac",
+      "name": "50 Shot Collection — Galeria Filmowa · NATAN STUDIO ANIME",
+      "description": "NATAN STUDIO ANIME — 50 Shot Cinematic Collection. Interaktywna galeria 45 ujęć Full HD w 4 kategoriach ze sliderami, opisami reżyserskimi i raportem produkcyjnym.",
+      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/shots/",
+      "category": "ANIME",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME/shots",
+      "source": "GitHub Pages",
+      "pinned": false
+    },
+    {
+      "id": "10bcbebca90a",
+      "name": "NATAN STUDIO ANIME – 21 Cinematic Environments",
+      "description": "Cinematic anime production-studio portfolio for NATAN STUDIO ANIME — showcasing original anime created with Google Flow, centered on the flagship series NATAN: THE HIDDEN WARRIOR.",
+      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/environments.html",
+      "category": "ANIME",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "source": "GitHub Pages",
+      "pinned": false
+    },
+    {
+      "id": "dda103f9d323",
+      "name": "NATAN STUDIO — Studio Treści (admin)",
+      "description": "Cinematic anime production-studio portfolio for NATAN STUDIO ANIME — showcasing original anime created with Google Flow, centered on the flagship series NATAN: THE HIDDEN WARRIOR.",
+      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/admin.html",
+      "category": "TOOLS",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "source": "GitHub Pages",
+      "pinned": false
+    },
+    {
+      "id": "8941ca84e433",
+      "name": "NATAN: THE HIDDEN WARRIOR — Season 1 · NATAN STUDIO ANIME",
+      "description": "NATAN: THE HIDDEN WARRIOR — oficjalne centrum produkcji Sezonu 1. Pięć odcinków, kompletny screenplay, bible postaci i lokacji. Tworzone w Google Flow.",
+      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior/",
+      "category": "ANIME",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior",
+      "source": "GitHub Pages",
+      "pinned": false
+    },
+    {
+      "id": "9e1b9e44f091",
+      "name": "Screenplay Viewer — NATAN: THE HIDDEN WARRIOR · Season 1",
+      "description": "Strona HTML w katalogu 01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior.",
+      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior/screenplay.html",
+      "category": "ANIME",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior",
+      "source": "GitHub Pages",
+      "pinned": false
+    },
+    {
+      "id": "47d05fbe66e8",
+      "name": "01 — GitHub Pages",
+      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/01 (HTML).",
+      "url": "https://adrianmikigo-cloud.github.io/01/",
+      "category": "OTHER",
+      "project": "01",
+      "source": "GitHub Pages (01)",
+      "pinned": false
+    },
+    {
+      "id": "f3ce402d467c",
+      "name": "02Bielon — GitHub Pages",
+      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/02Bielon (JavaScript).",
+      "url": "https://adrianmikigo-cloud.github.io/02Bielon/",
+      "category": "OTHER",
+      "project": "02Bielon",
+      "source": "GitHub Pages (02Bielon)",
+      "pinned": false
+    },
+    {
+      "id": "42d0147b6580",
+      "name": "AKBAU — GitHub Pages",
+      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/AKBAU (HTML).",
+      "url": "https://adrianmikigo-cloud.github.io/AKBAU/",
+      "category": "BUSINESS",
+      "project": "AKBAU",
+      "source": "GitHub Pages (AKBAU)",
+      "pinned": false
+    },
+    {
+      "id": "f3b696fbc9d9",
+      "name": "akbau-group — GitHub Pages",
+      "description": "akbau-group",
+      "url": "https://adrianmikigo-cloud.github.io/akbau-group/",
+      "category": "BUSINESS",
+      "project": "akbau-group",
+      "source": "GitHub Pages (akbau-group)",
+      "pinned": false
+    },
+    {
+      "id": "7e97a8363eb4",
+      "name": "akbau-projekt — GitHub Pages",
+      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/akbau-projekt (HTML).",
+      "url": "https://adrianmikigo-cloud.github.io/akbau-projekt/",
+      "category": "BUSINESS",
+      "project": "akbau-projekt",
+      "source": "GitHub Pages (akbau-projekt)",
+      "pinned": false
+    },
+    {
+      "id": "b09b240be9d4",
+      "name": "AKSOS — GitHub Pages",
+      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/AKSOS (HTML).",
+      "url": "https://adrianmikigo-cloud.github.io/AKSOS/",
+      "category": "BUSINESS",
+      "project": "AKSOS",
+      "source": "GitHub Pages (AKSOS)",
+      "pinned": false
+    },
+    {
+      "id": "6c0fe4876644",
+      "name": "NumiPro — GitHub Pages",
+      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/NumiPro (HTML).",
+      "url": "https://adrianmikigo-cloud.github.io/NumiPro/",
+      "category": "BUSINESS",
+      "project": "NumiPro",
+      "source": "GitHub Pages (NumiPro)",
+      "pinned": false
+    },
+    {
+      "id": "d84df451b56c",
+      "name": "SecureChat — GitHub Pages",
+      "description": "SecureChat",
+      "url": "https://adrianmikigo-cloud.github.io/SecureChat/",
+      "category": "TOOLS",
+      "project": "SecureChat",
+      "source": "GitHub Pages (SecureChat)",
+      "pinned": false
+    },
+    {
+      "id": "442754209263",
+      "name": "03N — GitHub Repository",
+      "description": "Główne repozytorium NATAN STUDIO / 03N Command Center.",
+      "url": "https://github.com/adrianmikigo-cloud/03N",
+      "category": "TOOLS",
+      "project": "03N",
+      "source": "GitHub",
+      "pinned": true
+    },
+    {
+      "id": "b0cf4d6d7cd8",
+      "name": "adrianmikigo-cloud — GitHub Profile",
+      "description": "Profil GitHub ze wszystkimi repozytoriami właściciela.",
+      "url": "https://github.com/adrianmikigo-cloud",
+      "category": "TOOLS",
+      "project": "adrianmikigo-cloud",
+      "source": "GitHub",
+      "pinned": true
+    },
+    {
+      "id": "374804173b88",
+      "name": "03N — media-index.json (Auto-Sync)",
+      "description": "Automatycznie generowany przez GitHub Actions indeks wszystkich multimediów.",
+      "url": "https://adrianmikigo-cloud.github.io/03N/media-index.json",
+      "category": "MEDIA",
+      "project": "gallery",
+      "source": "GitHub Actions JSON",
+      "pinned": false
+    },
+    {
+      "id": "26be7df4e482",
+      "name": "Repo: 01",
+      "description": "Repozytorium GitHub (HTML)",
+      "url": "https://github.com/adrianmikigo-cloud/01",
+      "category": "OTHER",
+      "project": "01",
+      "source": "GitHub API",
+      "pinned": false
+    },
+    {
+      "id": "693d34405b95",
+      "name": "Repo: 02Bielon",
+      "description": "Repozytorium GitHub (JavaScript)",
+      "url": "https://github.com/adrianmikigo-cloud/02Bielon",
+      "category": "OTHER",
+      "project": "02Bielon",
+      "source": "GitHub API",
+      "pinned": false
+    },
+    {
+      "id": "c5854ba1bde4",
+      "name": "Repo: register",
+      "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
+      "url": "https://github.com/adrianmikigo-cloud/register",
+      "category": "OTHER",
+      "project": "register",
+      "source": "GitHub API",
+      "pinned": false
+    },
+    {
+      "id": "047b64385007",
+      "name": "Repo: HypeZone",
+      "description": "HypeZone",
+      "url": "https://github.com/adrianmikigo-cloud/HypeZone",
+      "category": "OTHER",
+      "project": "HypeZone",
+      "source": "GitHub API",
+      "pinned": false
+    },
+    {
+      "id": "87bafa24d888",
+      "name": "Repo: erp",
+      "description": "Repozytorium GitHub (Multi)",
+      "url": "https://github.com/adrianmikigo-cloud/erp",
+      "category": "BUSINESS",
+      "project": "erp",
+      "source": "GitHub API",
+      "pinned": false
+    },
+    {
+      "id": "d5e6aa8c3f16",
+      "name": "Repo: akbau-group",
+      "description": "akbau-group",
+      "url": "https://github.com/adrianmikigo-cloud/akbau-group",
+      "category": "BUSINESS",
+      "project": "akbau-group",
+      "source": "GitHub API",
+      "pinned": false
+    },
+    {
+      "id": "ff1eb51ccb51",
+      "name": "Repo: NumiPro",
+      "description": "Repozytorium GitHub (HTML)",
+      "url": "https://github.com/adrianmikigo-cloud/NumiPro",
+      "category": "BUSINESS",
+      "project": "NumiPro",
+      "source": "GitHub API",
+      "pinned": false
+    },
+    {
+      "id": "59e2570ba244",
+      "name": "Repo: AKSOS",
+      "description": "Repozytorium GitHub (HTML)",
+      "url": "https://github.com/adrianmikigo-cloud/AKSOS",
+      "category": "BUSINESS",
+      "project": "AKSOS",
+      "source": "GitHub API",
+      "pinned": false
+    },
+    {
+      "id": "594fc6764591",
+      "name": "Repo: 1",
+      "description": "Repozytorium GitHub (Multi)",
+      "url": "https://github.com/adrianmikigo-cloud/1",
+      "category": "OTHER",
+      "project": "1",
+      "source": "GitHub API",
+      "pinned": false
+    },
+    {
+      "id": "531a5b8c29de",
+      "name": "Repo: AKBAU",
+      "description": "Repozytorium GitHub (HTML)",
+      "url": "https://github.com/adrianmikigo-cloud/AKBAU",
+      "category": "BUSINESS",
+      "project": "AKBAU",
+      "source": "GitHub API",
+      "pinned": false
+    },
+    {
+      "id": "c4305f4caabf",
+      "name": "Repo: akbau-projekt",
+      "description": "Repozytorium GitHub (HTML)",
+      "url": "https://github.com/adrianmikigo-cloud/akbau-projekt",
+      "category": "BUSINESS",
+      "project": "akbau-projekt",
+      "source": "GitHub API",
+      "pinned": false
+    },
+    {
+      "id": "d94bc9a23adf",
+      "name": "Repo: SecureChat",
+      "description": "SecureChat",
+      "url": "https://github.com/adrianmikigo-cloud/SecureChat",
+      "category": "TOOLS",
+      "project": "SecureChat",
+      "source": "GitHub API",
+      "pinned": false
+    },
+    {
+      "id": "84611fb2bc79",
+      "name": "GOOGLE FLOW ORIGINALS — Surowe Wideo Bez Obróbki · NATAN STUDIO (GitHub Folder)",
+      "description": "GOOGLE FLOW ORIGINALS — oryginalne, nieobrobione (RAW) materiały wideo prosto z Google Flow (Veo) bez montażu i filtrów, z opisem o co chodzi i motywami Google Flow.",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/google-flow",
+      "category": "AI PROJECTS",
+      "project": "google-flow",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "cff2566443bd",
+      "name": "IMAGE LIBRARY — Complete 03N Repository Image Scanner (GitHub Folder)",
+      "description": "IMAGE LIBRARY — kompletny, automatyczny katalog wszystkich zdjęć z całego repozytorium GitHub adrianmikigo-cloud/03N (Git Trees API recursive=1).",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/image-library",
+      "category": "MEDIA",
+      "project": "image-library",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "d309c7b6059d",
+      "name": "MASTER MEDIA GALLERY — Auto-Updated Video & Image Hub · NATAN STUDIO ANIME (GitHub Folder)",
+      "description": "MASTER MEDIA GALLERY — automatyczna, zjednoczona galeria wszystkich filmów (Google Flow, Zwiastuny, 50 Shots) i zdjęć NATAN STUDIO ANIME zasilana przez GitHub Actions i media-index.json.",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/gallery",
+      "category": "MEDIA",
+      "project": "gallery",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "05624e144684",
+      "name": "REPOSITORY EXPLORER 2.0 — GitHub Visual Command Center (GitHub Folder)",
+      "description": "GITHUB VISUAL COMMAND CENTER — centralny panel wszystkich publicznych repozytoriów GitHub konta adrianmikigo-cloud: wizualny eksplorator plików, MEDIA CENTER, WEBSITE GALLERY, PROJECT DISCOVERY, ANALIZA — na żywo przez GitHub REST API.",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/repo-explorer",
+      "category": "TOOLS",
+      "project": "repo-explorer",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "1eba43ce1d4d",
+      "name": "NATAN STUDIO ANIME (GitHub Folder)",
+      "description": "Cinematic anime production-studio portfolio for NATAN STUDIO ANIME — showcasing original anime created with Google Flow, centered on the flagship series NATAN: THE HIDDEN WARRIOR.",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME",
+      "category": "ANIME",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "c3bac28fee0a",
+      "name": "NatanAnime001 (GitHub Folder)",
+      "description": "Katalog 03-ANIMATION/NatanAnime001 (119 plików).",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/03-ANIMATION/NatanAnime001",
+      "category": "ANIME",
+      "project": "03-ANIMATION/NatanAnime001",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "09ad26b08006",
+      "name": "NATAN: THE HIDDEN WARRIOR — Season 1 · NATAN STUDIO ANIME (GitHub Folder)",
+      "description": "NATAN: THE HIDDEN WARRIOR — oficjalne centrum produkcji Sezonu 1. Pięć odcinków, kompletny screenplay, bible postaci i lokacji. Tworzone w Google Flow.",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior",
+      "category": "ANIME",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "74e26ba17ed1",
+      "name": "50 Shot Collection — Galeria Filmowa · NATAN STUDIO ANIME (GitHub Folder)",
+      "description": "NATAN STUDIO ANIME — 50 Shot Cinematic Collection. Interaktywna galeria 45 ujęć Full HD w 4 kategoriach ze sliderami, opisami reżyserskimi i raportem produkcyjnym.",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/shots",
+      "category": "ANIME",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME/shots",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "aa1e4410be53",
+      "name": "20-CHARACTER-ASSETS — NATAN STUDIO ANIME Master Character Library (GitHub Folder)",
+      "description": "Master, high-quality character library for NATAN: THE HIDDEN WARRIOR. Web-ready copies live inside the site (01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/) and are consumed by content/characters.json — never referenced cross-repo at run",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
+      "category": "ANIME",
+      "project": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "925db7f7e4a1",
+      "name": "NATAN STUDIO ANIME (GitHub Folder)",
+      "description": "Katalog NATAN_STUDIO_ANIME (108 plików).",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/NATAN_STUDIO_ANIME",
+      "category": "ANIME",
+      "project": "NATAN_STUDIO_ANIME",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "7afd50447742",
+      "name": "ENVIRONMENTS (GitHub Folder)",
+      "description": "Katalog NATAN_STUDIO/ENVIRONMENTS (105 plików).",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/NATAN_STUDIO/ENVIRONMENTS",
+      "category": "ANIME",
+      "project": "NATAN_STUDIO/ENVIRONMENTS",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "1d5c30fdd7b7",
+      "name": "NATAN STUDIO handbook (GitHub Folder)",
+      "description": "A static creative workspace in the existing 03N root repository. Existing README, skills, lockfile and symlinks remain unchanged. All 15 numbered areas are documented.",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/15-DOCUMENTATION",
+      "category": "TOOLS",
+      "project": "15-DOCUMENTATION",
+      "source": "Project Directory",
+      "pinned": false
+    }
+  ]
+}

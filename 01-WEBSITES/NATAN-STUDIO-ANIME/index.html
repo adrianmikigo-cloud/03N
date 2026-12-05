@@ -81,6 +81,57 @@
       </div>
     </section>
 
+    <!-- ============ SECTION A2.3: 2.5D PARALLAX ============ -->
+    <section id="parallax" class="newseason-section" aria-labelledby="px-title">
+      <div class="wrap">
+        <span class="kicker reveal">STUDIO · 2.5D TECHNIQUE</span>
+        <h2 class="section-title reveal" id="px-title" data-chapter="MOTION">POSTAĆ NA PRZEZROCZU</h2>
+        <p class="section-desc reveal">Sceneria <code>ENV_018_CITY_ROOFTOP</code> rozcięta na trzy warstwy — niebo, miasto, dach — każda przesuwa się z inną prędkością. Postać NATANA wycięta z jednolitego tła bez modelu AI, wklejona między warstwy.</p>
+
+        <div class="px-wrap reveal">
+          <video id="px-video" controls playsinline preload="metadata" poster="assets/25d/poster.png" width="1920" height="1080">
+            <source src="assets/25d/natan-25d-rooftop.mp4" type="video/mp4" />
+          </video>
+          <div class="px-meta">
+            <span class="sa-tag">PARALLAX · 10 s · 1920×1080</span>
+            <h3 class="sa-title">Rooftop — 3 warstwy</h3>
+            <dl class="px-facts">
+              <div><dt>NIEBO</dt><dd>0.25×</dd></div>
+              <div><dt>MIASTO</dt><dd>1.00×</dd></div>
+              <div><dt>DACH</dt><dd>1.90×</dd></div>
+            </dl>
+            <p class="sa-desc">Pomiar przesunięcia między klatką 0 i 240: niebo −60 px, miasto −56 px, dach 0 px. Trzy różne prędkości potwierdzone liczbowo.</p>
+            <a class="sa-dl" href="assets/25d/natan-25d-rooftop.mp4" download>Pobierz MP4 ↓</a>
+          </div>
+        </div>
+
+        <div class="px-grid">
+          <figure class="cm-page reveal">
+            <img src="assets/25d/natan-cutout.png" alt="NATAN wycięty z tła — PNG z kanałem alfa" loading="lazy" />
+            <figcaption><strong>CUTOUT</strong> — alfa 56,5% pełna, 0% pośrednich</figcaption>
+          </figure>
+          <figure class="cm-page reveal">
+            <img src="assets/environments/ENV_018_CITY_ROOFTOP/main.png" alt="Sceneria ENV_018 CITY ROOFTOP 1376x768" loading="lazy" />
+            <figcaption><strong>ENV_018</strong> — 1376×768 → 1920×1080 (1,40×)</figcaption>
+          </figure>
+        </div>
+
+        <details class="sa-details reveal">
+          <summary>Jak zbudowane — bez modelu AI</summary>
+          <table class="sa-table">
+            <thead><tr><th>Etap</th><th>Metoda</th><th>Wynik</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Flood-fill od krawędzi + luminancja</td><td>alfa 255 na 56,5%, 0 pośrednich</td></tr>
+              <tr><td>2</td><td>3 pasma po Y (0–30%, 30–64%, 64–100%)</td><td>sky / city / roof</td></tr>
+              <tr><td>3</td><td>Lanczos 1,40× + UnsharpMask</td><td>1376×768 → 1920×1080</td></tr>
+              <tr><td>4</td><td>Prędkości 0,25 / 1,0 / 1,9 + push-in</td><td>250 klatek, 10 s</td></tr>
+              <tr><td>5</td><td>Iskry, poświata księżyca, grain</td><td>1920×1080 H.264</td></tr>
+            </tbody>
+          </table>
+        </details>
+      </div>
+    </section>
+
     <!-- ============ SECTION A2.4: COMIC PAGES & VIDEO ============ -->
     <section id="comic" class="newseason-section" aria-labelledby="cm-title">
       <div class="wrap">

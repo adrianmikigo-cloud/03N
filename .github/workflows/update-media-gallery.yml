@@ -6,6 +6,7 @@ on:
       - main
     paths-ignore:
       - 'media-index.json'
+      - 'data/**'
       - 'assets/media-thumbs/**'
   workflow_dispatch:
 
@@ -40,21 +41,23 @@ jobs:
           ffmpeg -version | head -n 1
           python3 -c "import PIL" 2>/dev/null || pip3 install --quiet --user Pillow
 
-      - name: Run recursive repository media scanner
-        run: python3 scripts/scan_media.py
+      - name: Run recursive media & Command Center index scanners
+        run: |
+          python3 scripts/scan_media.py
+          python3 scripts/build_command_center.py
 
-      - name: Commit updated media-index.json and thumbnails if changed
+      - name: Commit updated media-index.json, data/* indexes and thumbnails if changed
         id: commit_media
         run: |
-          if [ -z "$(git status --porcelain media-index.json assets/media-thumbs)" ]; then
+          if [ -z "$(git status --porcelain media-index.json data assets/media-thumbs)" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "No media index changes detected."
+            echo "No media or command center index changes detected."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add media-index.json assets/media-thumbs
-          git commit -m "chore(media-index): auto-update media gallery index [skip ci]"
+          git add media-index.json data assets/media-thumbs
+          git commit -m "chore(media-index): auto-update media & command center indexes [skip ci]"
           git pull --rebase origin main
           git push origin main
           echo "changed=true" >> "$GITHUB_OUTPUT"

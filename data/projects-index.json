@@ -1,0 +1,2301 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T02:17:56Z",
+  "owner": "adrianmikigo-cloud",
+  "repo": "03N",
+  "count": 31,
+  "items": [
+    {
+      "id": "c3ff1517cb10",
+      "name": "GOOGLE FLOW ORIGINALS — Surowe Wideo Bez Obróbki · NATAN STUDIO",
+      "description": "GOOGLE FLOW ORIGINALS — oryginalne, nieobrobione (RAW) materiały wideo prosto z Google Flow (Veo) bez montażu i filtrów, z opisem o co chodzi i motywami Google Flow.",
+      "folder": "google-flow",
+      "repo": "03N",
+      "kind": "app",
+      "category": "AI PROJECTS",
+      "status": "LIVE · GitHub Pages",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "thumbnail": "assets/media-thumbs/0f9113f07c7d.jpg",
+      "liveUrl": "https://adrianmikigo-cloud.github.io/03N/google-flow/",
+      "localHref": "google-flow/",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/google-flow",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 3,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 0,
+      "totalSize": 38695,
+      "subfolders": [],
+      "sampleMedia": [],
+      "recentCommits": [
+        {
+          "sha": "0909a0f",
+          "date": "2026-12-05T01:24:11Z",
+          "message": "feat(pages): add REPOSITORY EXPLORER website for live multi-repo & Pages browsing",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/0909a0f794fa7774fffb9f381ec71a997b3af94f"
+        },
+        {
+          "sha": "8ac21ad",
+          "date": "2026-12-05T00:26:55Z",
+          "message": "feat(pages): add automatic GitHub repo IMAGE LIBRARY scanner & GOOGLE FLOW RAW originals site",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/8ac21ad01edb79d5247ac41bd5d3b8d97fa63cfd"
+        }
+      ],
+      "updatedAt": "2026-12-05T01:43:55Z"
+    },
+    {
+      "id": "0fe89c69ddcb",
+      "name": "IMAGE LIBRARY — Complete 03N Repository Image Scanner",
+      "description": "IMAGE LIBRARY — kompletny, automatyczny katalog wszystkich zdjęć z całego repozytorium GitHub adrianmikigo-cloud/03N (Git Trees API recursive=1).",
+      "folder": "image-library",
+      "repo": "03N",
+      "kind": "app",
+      "category": "MEDIA",
+      "status": "LIVE · GitHub Pages",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
+      "liveUrl": "https://adrianmikigo-cloud.github.io/03N/image-library/",
+      "localHref": "image-library/",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/image-library",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 3,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 0,
+      "totalSize": 79382,
+      "subfolders": [],
+      "sampleMedia": [],
+      "recentCommits": [
+        {
+          "sha": "0909a0f",
+          "date": "2026-12-05T01:24:11Z",
+          "message": "feat(pages): add REPOSITORY EXPLORER website for live multi-repo & Pages browsing",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/0909a0f794fa7774fffb9f381ec71a997b3af94f"
+        },
+        {
+          "sha": "8ac21ad",
+          "date": "2026-12-05T00:26:55Z",
+          "message": "feat(pages): add automatic GitHub repo IMAGE LIBRARY scanner & GOOGLE FLOW RAW originals site",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/8ac21ad01edb79d5247ac41bd5d3b8d97fa63cfd"
+        }
+      ],
+      "updatedAt": "2026-12-05T01:24:11Z"
+    },
+    {
+      "id": "2cf4e7418a69",
+      "name": "MASTER MEDIA GALLERY — Auto-Updated Video & Image Hub · NATAN STUDIO ANIME",
+      "description": "MASTER MEDIA GALLERY — automatyczna, zjednoczona galeria wszystkich filmów (Google Flow, Zwiastuny, 50 Shots) i zdjęć NATAN STUDIO ANIME zasilana przez GitHub Actions i media-index.json.",
+      "folder": "gallery",
+      "repo": "03N",
+      "kind": "app",
+      "category": "MEDIA",
+      "status": "LIVE · GitHub Pages",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "thumbnail": "assets/media-thumbs/a42094dc2640.jpg",
+      "liveUrl": "https://adrianmikigo-cloud.github.io/03N/gallery/",
+      "localHref": "gallery/",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/gallery",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 3,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 0,
+      "totalSize": 44198,
+      "subfolders": [],
+      "sampleMedia": [],
+      "recentCommits": [
+        {
+          "sha": "e470bb4",
+          "date": "2026-12-05T01:49:27Z",
+          "message": "fix(auto-media): normalize timestamps to UTC so newly uploaded videos always sort #1 in LATEST",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/e470bb4b76887cac27437a47c33e971bafcfc4f2"
+        }
+      ],
+      "updatedAt": "2026-12-05T01:49:27Z"
+    },
+    {
+      "id": "1fedc6701d5c",
+      "name": "REPOSITORY EXPLORER 2.0 — GitHub Visual Command Center",
+      "description": "GITHUB VISUAL COMMAND CENTER — centralny panel wszystkich publicznych repozytoriów GitHub konta adrianmikigo-cloud: wizualny eksplorator plików, MEDIA CENTER, WEBSITE GALLERY, PROJECT DISCOVERY, ANALIZA — na żywo przez GitHub REST API.",
+      "folder": "repo-explorer",
+      "repo": "03N",
+      "kind": "app",
+      "category": "TOOLS",
+      "status": "LIVE · GitHub Pages",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "https://adrianmikigo-cloud.github.io/03N/repo-explorer/",
+      "localHref": "repo-explorer/",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/repo-explorer",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 3,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 0,
+      "totalSize": 138247,
+      "subfolders": [],
+      "sampleMedia": [],
+      "recentCommits": [
+        {
+          "sha": "bfa857e",
+          "date": "2026-12-05T01:59:44Z",
+          "message": "repo-explorer: folder cards show recursive file/photo/video counts",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/bfa857e25b001119bcbfd1d7f541c68fbb1f8069"
+        },
+        {
+          "sha": "78a3598",
+          "date": "2026-12-05T01:58:13Z",
+          "message": "REPO EXPLORER v2.0: GITHUB VISUAL COMMAND CENTER",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/78a359843a9c417e532a191e076d4ade427ca8fc"
+        },
+        {
+          "sha": "0909a0f",
+          "date": "2026-12-05T01:24:11Z",
+          "message": "feat(pages): add REPOSITORY EXPLORER website for live multi-repo & Pages browsing",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/0909a0f794fa7774fffb9f381ec71a997b3af94f"
+        }
+      ],
+      "updatedAt": "2026-12-05T01:59:44Z"
+    },
+    {
+      "id": "4413b3b212b8",
+      "name": "NATAN STUDIO ANIME",
+      "description": "Cinematic anime production-studio portfolio for NATAN STUDIO ANIME — showcasing original anime created with Google Flow, centered on the flagship series NATAN: THE HIDDEN WARRIOR.",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "repo": "03N",
+      "kind": "project",
+      "category": "ANIME",
+      "status": "LIVE · GitHub Pages",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "JSON",
+        "Video MP4",
+        "Visual Assets"
+      ],
+      "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
+      "liveUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/",
+      "localHref": "01-WEBSITES/NATAN-STUDIO-ANIME/",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME",
+      "readmePath": "01-WEBSITES/NATAN-STUDIO-ANIME/README.md",
+      "readmeExcerpt": "# NATAN STUDIO ANIME\n\nCinematic anime production-studio portfolio for **NATAN STUDIO ANIME** — showcasing original anime created with Google Flow, centered on the flagship series **NATAN: THE HIDDEN WARRIOR**.\n\nStatic website: HTML5 + CSS3 + vanilla JavaScript + JSON content. No build tools, no backend, no database.\n\n## Quick start\n\nThe site loads `content/content.json` with `fetch()`, so it must be served over HTTP (opening `index.html` via `file://` shows a built-in fallback copy instead).\n\nFrom the **repository root**:\n\n```bash\npython3 -m http.server 8000\n```\n\nThen open: <http://localhost:8000/01-WEBSITES/NATAN-STUDIO-ANIME/>\n\n(An equivalent local server, e.g. `npx serve`, works too.)\n\n## Features\n\n- Full-screen cinematic hero with muted background video, particles and letterbox mode\n- Featured project panel (NATAN: THE HIDDEN WARRIOR)\n- Video portfolio with 6 category filters (TRAILERS / EPISODES / ACTION SCENES / CHARACTER SCENES / CINEMATIC MOMENTS / BEHIND THE SCENES) and a cinematic modal player (keyboard: `Esc` closes, `Space` play/pause)\n- Character showcase, episodes (marked **IN PRODUCTION**), about, footer\n- **DESIGN STUDIO** (button, bottom-right): 8 genuinely different layouts × 6 color themes = **48 combinations**\n  - Live preview toggle, RESET DESIGN, SAVE MY DESIGN\n  - Selection persisted in `localStorage` (survives refresh), no page reload on switch\n  - Defaults: layout `cinematic-movie`, theme `midnight-blue`\n- All visible text editable in `content/content.json` (see `content/EDITING-GUIDE.txt`, in Polish)\n- Respects `prefers-reduced-motion`; lazy-loaded videos; no autoplay with sound; responsive down to 320 px\n\n## File structure\n\n```\n01-WEBSITES/NATAN-STUDIO-ANIME/\n├── index.html         the site itself\n├── admin.html         Studio Treści — reorder sections/lists, pick hero background, export final content.json (Polish UI)\n├── assets/video/             natan-rooftop-mask-reveal.mp4 (MAIN HERO — dash + zdejmowanie maski) · natan-cinematic-showcase · natan-discovered · natan-bedroom · warrior-rescue (MP4, 1280×720)\n├── assets/images/posters/    5 klatek-plakatów 16:9 (poster fallback + gallery thumbs)\n├── assets/images/natan/      reference-sheet.png (zatwierdzony arkusz NATANA)\n├── assets/images/screenshots/ 100 klatek z sekwencji AI + screenshots.json (BTS gallery)\n├── assets/images/series/     key-visual.jpg · school.jpg · industrial-building.jpg · ancient-room.jpg (concept arts)\n├── series/natan-the-hidden-warrior/\n│   ├── index.html         official series page (Season 1 hub, adapts to all 8 layouts × 6 themes)\n│   └── screenplay.html    interactive screenplay viewer (search, copy prompts, print)\n├── content/series/season-01/\n│   ├── series.json        all series-page copy (teaser, synopsis, episodes, characters, locations, timeline)\n│   ├── season-overview.md · teaser.md · story-bible.md · character-bible.md · location-bible.md\n│   ├── visual-style-guide.md · continuity-guide.md · production-plan.md\n│   └── episodes/episode-01…05/  screenplay.md + scene-list.json + flow-prompts.md\n├── README.md\n├── assets/\n│   ├── images/        placeholder.svg\n│   ├── thumbnails/    (reserved for video posters you add)\n│   ├── backgrounds/   (reserved for background artwork)\n│   ├── logos/         logo.svg\n│   └── icons/         play.svg, close.svg, fullscreen.svg, arrow-down.svg\n├── content/\n│   ├── content.json        all editable text & data\n│   ├── design-config.json  layouts, themes, defaults\n│   └── EDITING-GUIDE.txt   Polish editing guide\n├── css/               style.css · animations.css · layouts.css · responsive.css\n└── js/                main.js · gallery.js · video-player.js · content-loader.js · design-studio.js\n```\n\n## Asset policy\n\nLarge source videos in `03-ANIMATION/NatanAnime001/` are **referenced, not copied**, via relative paths (`../../03-ANIMATION/NatanAnime001/...`). Works when the whole repository is served (e.g. GitHub Pages from the repo root). See \"Publishing with GitHub Pages\" below.\n\nPlace",
+      "filesCount": 415,
+      "videosCount": 11,
+      "imagesCount": 278,
+      "docsCount": 86,
+      "totalSize": 202234785,
+      "subfolders": [
+        "assets",
+        "content",
+        "css",
+        "js",
+        "series",
+        "shots"
+      ],
+      "sampleMedia": [
+        {
+          "id": "2d3f81f28bb8",
+          "name": "preview.png",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/preview.png",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/preview.png"
+        },
+        {
+          "id": "2e239bf4b172",
+          "name": "main.png",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/main.png",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/main.png"
+        },
+        {
+          "id": "da73741701a3",
+          "name": "lighting_perspective_atmosphere.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "c7da7a634033",
+          "name": "google_flow_prompt.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/google_flow_prompt.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "9a56819e030d",
+          "name": "description.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/description.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "ed85582fbc7e",
+          "name": "LENA-HEAD-THREE-QUARTER.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/head-angles/LENA-HEAD-THREE-QUARTER.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/head-angles/LENA-HEAD-THREE-QUARTER.jpg"
+        },
+        {
+          "id": "f16a9ba7ccc1",
+          "name": "LENA-HEAD-SIDE.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/head-angles/LENA-HEAD-SIDE.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/head-angles/LENA-HEAD-SIDE.jpg"
+        },
+        {
+          "id": "f480db9487ae",
+          "name": "LENA-HEAD-FRONT.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/head-angles/LENA-HEAD-FRONT.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/head-angles/LENA-HEAD-FRONT.jpg"
+        },
+        {
+          "id": "4e802fdbb9b3",
+          "name": "LENA-REFERENCE-SHEET.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-REFERENCE-SHEET.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-REFERENCE-SHEET.jpg"
+        },
+        {
+          "id": "f30fae6cb2fd",
+          "name": "LENA-HEAD-THREE-QUARTER.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-HEAD-THREE-QUARTER.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-HEAD-THREE-QUARTER.jpg"
+        },
+        {
+          "id": "d73057b5f8da",
+          "name": "LENA-HEAD-SIDE.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-HEAD-SIDE.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-HEAD-SIDE.jpg"
+        },
+        {
+          "id": "abd14b713917",
+          "name": "LENA-HEAD-FRONT.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-HEAD-FRONT.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-HEAD-FRONT.jpg"
+        },
+        {
+          "id": "7dc95cf0ccdb",
+          "name": "LENA-EXPRESSION-TIRED.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-TIRED.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-TIRED.jpg"
+        },
+        {
+          "id": "0bc763520ddc",
+          "name": "LENA-EXPRESSION-SURPRISED.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-SURPRISED.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-SURPRISED.jpg"
+        },
+        {
+          "id": "b04195aea40d",
+          "name": "LENA-EXPRESSION-SAD.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-SAD.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-SAD.jpg"
+        },
+        {
+          "id": "3193fb7446be",
+          "name": "LENA-EXPRESSION-NEUTRAL.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-NEUTRAL.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-NEUTRAL.jpg"
+        },
+        {
+          "id": "040c8cc41e97",
+          "name": "LENA-EXPRESSION-HAPPY.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-HAPPY.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-HAPPY.jpg"
+        },
+        {
+          "id": "d513cdd09b2f",
+          "name": "LENA-EXPRESSION-EMBARRASSED.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-EMBARRASSED.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-EMBARRASSED.jpg"
+        }
+      ],
+      "recentCommits": [
+        {
+          "sha": "24a0e08",
+          "date": "2026-12-05T01:43:55Z",
+          "message": "feat(auto-media): add GitHub Actions automatic video detection, media-index.json & MASTER MEDIA GALLERY",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/24a0e0881173b38228b9313d94be277e14e26990"
+        },
+        {
+          "sha": "0909a0f",
+          "date": "2026-12-05T01:24:11Z",
+          "message": "feat(pages): add REPOSITORY EXPLORER website for live multi-repo & Pages browsing",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/0909a0f794fa7774fffb9f381ec71a997b3af94f"
+        },
+        {
+          "sha": "fc212e9",
+          "date": "2026-12-05T00:42:53Z",
+          "message": "feat(pages): add top-nav links to GOOGLE FLOW & IMAGE LIBRARY across site",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/fc212e9a6aa2fdb6b125a7b5f1ab6295b78fb919"
+        },
+        {
+          "sha": "8ac21ad",
+          "date": "2026-12-05T00:26:55Z",
+          "message": "feat(pages): add automatic GitHub repo IMAGE LIBRARY scanner & GOOGLE FLOW RAW originals site",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/8ac21ad01edb79d5247ac41bd5d3b8d97fa63cfd"
+        },
+        {
+          "sha": "6bdb343",
+          "date": "2026-12-04T22:02:31Z",
+          "message": "feat(media): organize Lena reference sheet (18 assets), 9 animal companions & ENV_021 night living room",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/6bdb343ad37f45f8bc458db97ef5b78f1d4935b6"
+        }
+      ],
+      "updatedAt": "2026-12-05T01:43:55Z"
+    },
+    {
+      "id": "e680a6186cca",
+      "name": "NatanAnime001",
+      "description": "Katalog 03-ANIMATION/NatanAnime001 (119 plików).",
+      "folder": "03-ANIMATION/NatanAnime001",
+      "repo": "03N",
+      "kind": "project",
+      "category": "ANIME",
+      "status": "Active Media",
+      "tech": [
+        "Video MP4",
+        "Visual Assets",
+        "Markdown"
+      ],
+      "thumbnail": "assets/media-thumbs/a42094dc2640.jpg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/03-ANIMATION/NatanAnime001",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 119,
+      "videosCount": 9,
+      "imagesCount": 109,
+      "docsCount": 1,
+      "totalSize": 33809808,
+      "subfolders": [
+        "20-CHARACTER-ASSETS"
+      ],
+      "sampleMedia": [
+        {
+          "id": "0f9113f07c7d",
+          "name": "Natan_the_hidden_warrior_observer_f1546876.mp4",
+          "path": "03-ANIMATION/NatanAnime001/Natan_the_hidden_warrior_observer_f1546876.mp4",
+          "type": "video",
+          "thumbnail": "assets/media-thumbs/0f9113f07c7d.jpg"
+        },
+        {
+          "id": "60c47f0334e7",
+          "name": "Natan_and_Laura_working_together_0c93fb25.mp4",
+          "path": "03-ANIMATION/NatanAnime001/Natan_and_Laura_working_together_0c93fb25.mp4",
+          "type": "video",
+          "thumbnail": "assets/media-thumbs/60c47f0334e7.jpg"
+        },
+        {
+          "id": "5ae5026be0ec",
+          "name": "Natan_and_Laura_discovered_7ba37003.mp4",
+          "path": "03-ANIMATION/NatanAnime001/Natan_and_Laura_discovered_7ba37003.mp4",
+          "type": "video",
+          "thumbnail": "assets/media-thumbs/5ae5026be0ec.jpg"
+        },
+        {
+          "id": "a42094dc2640",
+          "name": "Characters_walking_on_Japanese_s…_24ea3d30.mp4",
+          "path": "03-ANIMATION/NatanAnime001/Characters_walking_on_Japanese_s…_24ea3d30.mp4",
+          "type": "video",
+          "thumbnail": "assets/media-thumbs/a42094dc2640.jpg"
+        },
+        {
+          "id": "d3bd91256e51",
+          "name": "README.md",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "426ed32bbd1b",
+          "name": "LENA-REFERENCE-SHEET.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/LENA-REFERENCE-SHEET.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/LENA-REFERENCE-SHEET.jpg"
+        },
+        {
+          "id": "5fcc192fe113",
+          "name": "LENA-REFERENCE-SHEET.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-REFERENCE-SHEET.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-REFERENCE-SHEET.jpg"
+        },
+        {
+          "id": "86797f5e1cfa",
+          "name": "LENA-HEAD-THREE-QUARTER.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-THREE-QUARTER.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-THREE-QUARTER.jpg"
+        },
+        {
+          "id": "f58e703c5aef",
+          "name": "LENA-HEAD-SIDE.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-SIDE.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-SIDE.jpg"
+        },
+        {
+          "id": "d069235ccff1",
+          "name": "LENA-HEAD-FRONT.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-FRONT.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-FRONT.jpg"
+        },
+        {
+          "id": "1521868aac26",
+          "name": "LENA-EXPRESSION-TIRED.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-TIRED.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-TIRED.jpg"
+        },
+        {
+          "id": "204c7813489a",
+          "name": "LENA-EXPRESSION-SURPRISED.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SURPRISED.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SURPRISED.jpg"
+        },
+        {
+          "id": "76cdacb82f7a",
+          "name": "LENA-EXPRESSION-SAD.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SAD.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SAD.jpg"
+        },
+        {
+          "id": "e9f0617a406b",
+          "name": "LENA-EXPRESSION-NEUTRAL.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-NEUTRAL.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-NEUTRAL.jpg"
+        },
+        {
+          "id": "5f3fef66c28e",
+          "name": "LENA-EXPRESSION-HAPPY.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-HAPPY.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-HAPPY.jpg"
+        },
+        {
+          "id": "7f5ce316ed34",
+          "name": "LENA-EXPRESSION-EMBARRASSED.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-EMBARRASSED.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-EMBARRASSED.jpg"
+        },
+        {
+          "id": "2ec2ce2c9315",
+          "name": "LENA-EXPRESSION-CONFUSED.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-CONFUSED.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-CONFUSED.jpg"
+        },
+        {
+          "id": "5c7eb6719e21",
+          "name": "LENA-EXPRESSION-ANGRY.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-ANGRY.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-ANGRY.jpg"
+        }
+      ],
+      "recentCommits": [
+        {
+          "sha": "69cc5ff",
+          "date": "2026-12-05T01:32:04Z",
+          "message": "Add files via upload",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/69cc5ff4197b64f11b2a8d63df4064b1ff6f2955"
+        },
+        {
+          "sha": "2dcaad3",
+          "date": "2026-12-04T19:42:16Z",
+          "message": "Add files via upload",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/2dcaad3da6c9b532b01d3bd6c78dfb40c61eda2b"
+        }
+      ],
+      "updatedAt": "2026-12-05T01:33:21Z"
+    },
+    {
+      "id": "59a5a1607f0c",
+      "name": "NATAN: THE HIDDEN WARRIOR — Season 1 · NATAN STUDIO ANIME",
+      "description": "NATAN: THE HIDDEN WARRIOR — oficjalne centrum produkcji Sezonu 1. Pięć odcinków, kompletny screenplay, bible postaci i lokacji. Tworzone w Google Flow.",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior",
+      "repo": "03N",
+      "kind": "subproject",
+      "category": "ANIME",
+      "status": "LIVE · GitHub Pages",
+      "tech": [
+        "HTML5"
+      ],
+      "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/warrior-rescue.jpg",
+      "liveUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior/",
+      "localHref": "01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior/",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 2,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 0,
+      "totalSize": 14620,
+      "subfolders": [],
+      "sampleMedia": [],
+      "recentCommits": [
+        {
+          "sha": "14e73b5",
+          "date": "2026-12-04T21:08:59Z",
+          "message": "feat(pages): unify all today's NATAN STUDIO ANIME deliverables on GitHub Pages",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/14e73b5b0403f27ecead8c95dc9800b706fe9595"
+        },
+        {
+          "sha": "768e859",
+          "date": "2026-12-04T19:47:30Z",
+          "message": "feat(anime): add 50-shot collection gallery with category sliders and GitHub Pages integration",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/768e859809289bed01ff10d103035a01e80df42c"
+        }
+      ],
+      "updatedAt": "2026-12-04T21:08:59Z"
+    },
+    {
+      "id": "39d8082d96ed",
+      "name": "50 Shot Collection — Galeria Filmowa · NATAN STUDIO ANIME",
+      "description": "NATAN STUDIO ANIME — 50 Shot Cinematic Collection. Interaktywna galeria 45 ujęć Full HD w 4 kategoriach ze sliderami, opisami reżyserskimi i raportem produkcyjnym.",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/shots",
+      "repo": "03N",
+      "kind": "subproject",
+      "category": "ANIME",
+      "status": "LIVE · GitHub Pages",
+      "tech": [
+        "HTML5"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/shots/",
+      "localHref": "01-WEBSITES/NATAN-STUDIO-ANIME/shots/",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/shots",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 1,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 0,
+      "totalSize": 14263,
+      "subfolders": [],
+      "sampleMedia": [],
+      "recentCommits": [
+        {
+          "sha": "fc212e9",
+          "date": "2026-12-05T00:42:53Z",
+          "message": "feat(pages): add top-nav links to GOOGLE FLOW & IMAGE LIBRARY across site",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/fc212e9a6aa2fdb6b125a7b5f1ab6295b78fb919"
+        },
+        {
+          "sha": "14e73b5",
+          "date": "2026-12-04T21:08:59Z",
+          "message": "feat(pages): unify all today's NATAN STUDIO ANIME deliverables on GitHub Pages",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/14e73b5b0403f27ecead8c95dc9800b706fe9595"
+        },
+        {
+          "sha": "768e859",
+          "date": "2026-12-04T19:47:30Z",
+          "message": "feat(anime): add 50-shot collection gallery with category sliders and GitHub Pages integration",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/768e859809289bed01ff10d103035a01e80df42c"
+        }
+      ],
+      "updatedAt": "2026-12-05T00:42:53Z"
+    },
+    {
+      "id": "fa680820118d",
+      "name": "20-CHARACTER-ASSETS — NATAN STUDIO ANIME Master Character Library",
+      "description": "Master, high-quality character library for NATAN: THE HIDDEN WARRIOR. Web-ready copies live inside the site (01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/) and are consumed by content/characters.json — never referenced cross-repo at run",
+      "folder": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
+      "repo": "03N",
+      "kind": "media-library",
+      "category": "ANIME",
+      "status": "Active Media",
+      "tech": [
+        "Visual Assets",
+        "Markdown"
+      ],
+      "thumbnail": "03-ANIMATION/NatanAnime001/Anime Character Reference Sheet(1).png",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
+      "readmePath": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/README.md",
+      "readmeExcerpt": "# 20-CHARACTER-ASSETS — NATAN STUDIO ANIME Master Character Library\n\nMaster, high-quality character library for **NATAN: THE HIDDEN WARRIOR**.\nWeb-ready copies live inside the site (`01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/`) and are\nconsumed by `content/characters.json` — never referenced cross-repo at runtime.\n\n## Status per character / asset group\n| Character / Group | Status | Count |\n|---|---|---|\n| **NATAN** | ✅ Reference sheet approved → extracted + generated | **31** (12 expressions · 7 head angles · 8 body poses · 4 details) |\n| **LENA** | ✅ Reference sheet approved → extracted cleanly from official sheet | **18** (8 expressions · 3 head angles · 3 full-body poses · 3 details · full sheet) |\n| **ANIMALS** | ✅ 9-Species Reference Sheet approved → extracted cleanly | **10** (Dog, Cat, Wolf, Fox, Panda, Rabbit, Bear, Penguin, Lion + master sheet) |\n| **KAEL** | ⏳ Pending approved reference sheet (honest placeholder on site) | 0 |\n| **NOAH** | ⏳ Pending approved reference sheet (honest placeholder on site) | 0 |\n\n## Sources & Cleanup Log (`2026-12-04`)\n- **NATAN**: 21 cells cropped 1:1 from `../Anime Character Reference Sheet(1).png` (original untouched) + 10 identity-matched generated cells.\n- **LENA**: Extracted cleanly from the uploaded official sheet (`WhatsApp Image 2026-12-04 at 18.58.58555.jpeg`), archived cleanly as `LENA/LENA-REFERENCE-SHEET.jpg` (1312×1199) and mirrored to `01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/`.\n- **ANIMALS**: Extracted cleanly from the uploaded 9-species sheet (`WhatsApp Image 2026-12-04 at 18.58.58.jpeg`), archived as `ANIMALS/ANIMAL-COMPANIONS-REFERENCE-SHEET.jpg` (1536×1024) + 9 individual species cards, mirrored to `01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/animals/`.\n- **ENV_021_NIGHT_LIVING_ROOM**: Moved the uploaded night living room artwork (`WhatsApp Image 2026-12-04 at 18.58.57.jpeg`, 1600×900) out of `03-ANIMATION/NatanAnime001/` into `NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/` and `01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/`.\n\n## Folder layout (per character)\n`01-EXPRESSIONS/` · `02-HEAD-ANGLES/` · `03-BODY-POSES/` · `04-DETAILS/` · `05-CHARACTER-GALLERY/` (flat)\n\n## Naming\n`<CHAR>-<CATEGORY>-<ITEM>.jpg` — e.g. `NATAN-EXPRESSION-NEUTRAL.jpg`, `LENA-EXPRESSION-HAPPY.jpg`, `ANIMAL-WOLF.jpg`.\nFile names match web copies in `01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/<id>/` 1:1.\n\n## Rules\n- Never overwrite original MP4 clips or reference sheets.\n- Any new Kael/Noah artwork requires an approved reference sheet first; then it goes to `<CHAR>/0N-…` + `characters.json` + a README status update.\n",
+      "filesCount": 109,
+      "videosCount": 0,
+      "imagesCount": 108,
+      "docsCount": 1,
+      "totalSize": 4035864,
+      "subfolders": [
+        "ANIMALS",
+        "LENA",
+        "NATAN"
+      ],
+      "sampleMedia": [
+        {
+          "id": "d3bd91256e51",
+          "name": "README.md",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "426ed32bbd1b",
+          "name": "LENA-REFERENCE-SHEET.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/LENA-REFERENCE-SHEET.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/LENA-REFERENCE-SHEET.jpg"
+        },
+        {
+          "id": "5fcc192fe113",
+          "name": "LENA-REFERENCE-SHEET.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-REFERENCE-SHEET.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-REFERENCE-SHEET.jpg"
+        },
+        {
+          "id": "86797f5e1cfa",
+          "name": "LENA-HEAD-THREE-QUARTER.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-THREE-QUARTER.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-THREE-QUARTER.jpg"
+        },
+        {
+          "id": "f58e703c5aef",
+          "name": "LENA-HEAD-SIDE.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-SIDE.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-SIDE.jpg"
+        },
+        {
+          "id": "d069235ccff1",
+          "name": "LENA-HEAD-FRONT.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-FRONT.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-FRONT.jpg"
+        },
+        {
+          "id": "1521868aac26",
+          "name": "LENA-EXPRESSION-TIRED.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-TIRED.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-TIRED.jpg"
+        },
+        {
+          "id": "204c7813489a",
+          "name": "LENA-EXPRESSION-SURPRISED.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SURPRISED.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SURPRISED.jpg"
+        },
+        {
+          "id": "76cdacb82f7a",
+          "name": "LENA-EXPRESSION-SAD.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SAD.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SAD.jpg"
+        },
+        {
+          "id": "e9f0617a406b",
+          "name": "LENA-EXPRESSION-NEUTRAL.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-NEUTRAL.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-NEUTRAL.jpg"
+        },
+        {
+          "id": "5f3fef66c28e",
+          "name": "LENA-EXPRESSION-HAPPY.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-HAPPY.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-HAPPY.jpg"
+        },
+        {
+          "id": "7f5ce316ed34",
+          "name": "LENA-EXPRESSION-EMBARRASSED.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-EMBARRASSED.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-EMBARRASSED.jpg"
+        },
+        {
+          "id": "2ec2ce2c9315",
+          "name": "LENA-EXPRESSION-CONFUSED.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-CONFUSED.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-CONFUSED.jpg"
+        },
+        {
+          "id": "5c7eb6719e21",
+          "name": "LENA-EXPRESSION-ANGRY.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-ANGRY.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-ANGRY.jpg"
+        },
+        {
+          "id": "0de6b9c03980",
+          "name": "LENA-DETAIL-SHIRT-LOGO.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-DETAIL-SHIRT-LOGO.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-DETAIL-SHIRT-LOGO.jpg"
+        },
+        {
+          "id": "1e31937f96c1",
+          "name": "LENA-DETAIL-HAIR.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-DETAIL-HAIR.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-DETAIL-HAIR.jpg"
+        },
+        {
+          "id": "c7d90b36a301",
+          "name": "LENA-DETAIL-EYES.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-DETAIL-EYES.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-DETAIL-EYES.jpg"
+        },
+        {
+          "id": "068fb231ea58",
+          "name": "LENA-BODY-SIDE.jpg",
+          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-BODY-SIDE.jpg",
+          "type": "image",
+          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-BODY-SIDE.jpg"
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T22:02:31Z"
+    },
+    {
+      "id": "de7131dda5c8",
+      "name": "NATAN STUDIO ANIME",
+      "description": "Katalog NATAN_STUDIO_ANIME (108 plików).",
+      "folder": "NATAN_STUDIO_ANIME",
+      "repo": "03N",
+      "kind": "media-library",
+      "category": "ANIME",
+      "status": "Active Media",
+      "tech": [
+        "JSON",
+        "Python",
+        "Video MP4",
+        "Visual Assets",
+        "Markdown"
+      ],
+      "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/NATAN_STUDIO_ANIME",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 108,
+      "videosCount": 45,
+      "imagesCount": 45,
+      "docsCount": 3,
+      "totalSize": 87332477,
+      "subfolders": [
+        "01_SOURCE",
+        "02_SHOTS_16_9",
+        "03_SHOTS_9_16",
+        "04_CLOSE_UPS",
+        "05_ACTION",
+        "06_CINEMATIC",
+        "07_TRANSITIONS",
+        "08_FINAL_RENDERS",
+        "09_THUMBNAILS",
+        "10_TRAILER_BUILD",
+        "scripts"
+      ],
+      "sampleMedia": [
+        {
+          "id": "8a6054d7c709",
+          "name": "TRAILER_REPORT.md",
+          "path": "NATAN_STUDIO_ANIME/TRAILER_REPORT.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "4c47cb67159a",
+          "name": "SHOT_REPORT.md",
+          "path": "NATAN_STUDIO_ANIME/SHOT_REPORT.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "54e989b1583c",
+          "name": "SHOT_LIST.csv",
+          "path": "NATAN_STUDIO_ANIME/SHOT_LIST.csv",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "139af0b19b80",
+          "name": "SHOT_50_EPIC_FINAL.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg"
+        },
+        {
+          "id": "e736254d5bf2",
+          "name": "SHOT_49_LIGHT_TO_DARK.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_49_LIGHT_TO_DARK.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_49_LIGHT_TO_DARK.jpg"
+        },
+        {
+          "id": "c3583222a603",
+          "name": "SHOT_48_CINEMATIC_FLASHBACK.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_48_CINEMATIC_FLASHBACK.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_48_CINEMATIC_FLASHBACK.jpg"
+        },
+        {
+          "id": "63a64e0a7499",
+          "name": "SHOT_47_RADIAL_ZOOM.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_47_RADIAL_ZOOM.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_47_RADIAL_ZOOM.jpg"
+        },
+        {
+          "id": "e36f5292e109",
+          "name": "SHOT_46_DOUBLE_EXPOSURE.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_46_DOUBLE_EXPOSURE.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_46_DOUBLE_EXPOSURE.jpg"
+        },
+        {
+          "id": "d442493e1469",
+          "name": "SHOT_45_GLITCH_MOMENT.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_45_GLITCH_MOMENT.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_45_GLITCH_MOMENT.jpg"
+        },
+        {
+          "id": "b84a52c58967",
+          "name": "SHOT_44_LIGHT_LEAK.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_44_LIGHT_LEAK.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_44_LIGHT_LEAK.jpg"
+        },
+        {
+          "id": "c5346affa233",
+          "name": "SHOT_43_FLASH_CUT.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_43_FLASH_CUT.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_43_FLASH_CUT.jpg"
+        },
+        {
+          "id": "74b35626325b",
+          "name": "SHOT_41_SILENT_WIDE_FRAME.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_41_SILENT_WIDE_FRAME.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_41_SILENT_WIDE_FRAME.jpg"
+        },
+        {
+          "id": "b6c00d580647",
+          "name": "SHOT_40_FOREGROUND_DEPTH.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_40_FOREGROUND_DEPTH.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_40_FOREGROUND_DEPTH.jpg"
+        },
+        {
+          "id": "27bc7085622c",
+          "name": "SHOT_39_BACKLIGHT.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_39_BACKLIGHT.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_39_BACKLIGHT.jpg"
+        },
+        {
+          "id": "fc4af95a27bd",
+          "name": "SHOT_38_DUTCH_ANGLE.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_38_DUTCH_ANGLE.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_38_DUTCH_ANGLE.jpg"
+        },
+        {
+          "id": "c4e3d1afefc8",
+          "name": "SHOT_35_OVER_THE_SHOULDER.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_35_OVER_THE_SHOULDER.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_35_OVER_THE_SHOULDER.jpg"
+        },
+        {
+          "id": "345c4770d38e",
+          "name": "SHOT_34_ACTION_IMPACT.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_34_ACTION_IMPACT.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_34_ACTION_IMPACT.jpg"
+        },
+        {
+          "id": "d0de6c867572",
+          "name": "SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
+          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_32_EMOTIONAL_CLOSE_UP.jpg"
+        }
+      ],
+      "recentCommits": [
+        {
+          "sha": "a2a5f9e",
+          "date": "2026-12-04T21:38:16Z",
+          "message": "TRAILER_REPORT: record PR #15 merge + Pages build status",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/a2a5f9e94ff1fd36d4989eda9d186bc73823edf4"
+        },
+        {
+          "sha": "768e859",
+          "date": "2026-12-04T19:47:30Z",
+          "message": "feat(anime): add 50-shot collection gallery with category sliders and GitHub Pages integration",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/768e859809289bed01ff10d103035a01e80df42c"
+        }
+      ],
+      "updatedAt": "2026-12-04T21:38:16Z"
+    },
+    {
+      "id": "8059f42b9653",
+      "name": "ENVIRONMENTS",
+      "description": "Katalog NATAN_STUDIO/ENVIRONMENTS (105 plików).",
+      "folder": "NATAN_STUDIO/ENVIRONMENTS",
+      "repo": "03N",
+      "kind": "media-library",
+      "category": "ANIME",
+      "status": "Active Media",
+      "tech": [
+        "Visual Assets"
+      ],
+      "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_001_BEDROOM/preview.png",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/NATAN_STUDIO/ENVIRONMENTS",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 105,
+      "videosCount": 0,
+      "imagesCount": 42,
+      "docsCount": 63,
+      "totalSize": 112922351,
+      "subfolders": [
+        "ENV_001_BEDROOM",
+        "ENV_002_LIVING_ROOM",
+        "ENV_003_KITCHEN",
+        "ENV_004_SCHOOL_CLASS",
+        "ENV_005_SCHOOL_CORRIDOR",
+        "ENV_006_SCHOOL_ROOFTOP",
+        "ENV_007_LIBRARY",
+        "ENV_008_JAPANESE_STREET",
+        "ENV_009_SHOPPING_DISTRICT",
+        "ENV_010_CAFE",
+        "ENV_011_PARK",
+        "ENV_012_CHERRY_GARDEN",
+        "ENV_013_TRAIN_STATION",
+        "ENV_014_BEACH",
+        "ENV_015_SUMMER_FESTIVAL",
+        "ENV_016_RAINY_CITY",
+        "ENV_017_NIGHT_BEDROOM",
+        "ENV_018_CITY_ROOFTOP",
+        "ENV_019_ART_STUDIO",
+        "ENV_020_DREAM_WORLD"
+      ],
+      "sampleMedia": [
+        {
+          "id": "ff41343bb0a0",
+          "name": "preview.png",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/preview.png",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/preview.png"
+        },
+        {
+          "id": "ad852b43d546",
+          "name": "main.png",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/main.png",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/main.png"
+        },
+        {
+          "id": "14f096866f52",
+          "name": "lighting_perspective_atmosphere.txt",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "70a4f793b79d",
+          "name": "google_flow_prompt.txt",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/google_flow_prompt.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "d05569f753a4",
+          "name": "description.txt",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/description.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "0f930dcd8085",
+          "name": "preview.png",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_020_DREAM_WORLD/preview.png",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_020_DREAM_WORLD/preview.png"
+        },
+        {
+          "id": "64ccafd3d5c2",
+          "name": "main.png",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_020_DREAM_WORLD/main.png",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_020_DREAM_WORLD/main.png"
+        },
+        {
+          "id": "acd084bf42ac",
+          "name": "lighting_perspective_atmosphere.txt",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_020_DREAM_WORLD/lighting_perspective_atmosphere.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "49d14a698be9",
+          "name": "google_flow_prompt.txt",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_020_DREAM_WORLD/google_flow_prompt.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "08e0d3bfd0cc",
+          "name": "description.txt",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_020_DREAM_WORLD/description.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "54d45d38aa11",
+          "name": "preview.png",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_019_ART_STUDIO/preview.png",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_019_ART_STUDIO/preview.png"
+        },
+        {
+          "id": "4699c141ad5b",
+          "name": "main.png",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_019_ART_STUDIO/main.png",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_019_ART_STUDIO/main.png"
+        },
+        {
+          "id": "f84271ddb032",
+          "name": "lighting_perspective_atmosphere.txt",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_019_ART_STUDIO/lighting_perspective_atmosphere.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "cd544d29bf26",
+          "name": "google_flow_prompt.txt",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_019_ART_STUDIO/google_flow_prompt.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "6ec5cfa5c9f6",
+          "name": "description.txt",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_019_ART_STUDIO/description.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "040d511d6ad1",
+          "name": "preview.png",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_018_CITY_ROOFTOP/preview.png",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_018_CITY_ROOFTOP/preview.png"
+        },
+        {
+          "id": "61813babce28",
+          "name": "main.png",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_018_CITY_ROOFTOP/main.png",
+          "type": "image",
+          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_018_CITY_ROOFTOP/main.png"
+        },
+        {
+          "id": "f9d1148ae550",
+          "name": "lighting_perspective_atmosphere.txt",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_018_CITY_ROOFTOP/lighting_perspective_atmosphere.txt",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T22:02:31Z"
+    },
+    {
+      "id": "112dc6d5fb84",
+      "name": "NATAN STUDIO handbook",
+      "description": "A static creative workspace in the existing 03N root repository. Existing README, skills, lockfile and symlinks remain unchanged. All 15 numbered areas are documented.",
+      "folder": "15-DOCUMENTATION",
+      "repo": "03N",
+      "kind": "docs",
+      "category": "TOOLS",
+      "status": "Active",
+      "tech": [
+        "JavaScript",
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/15-DOCUMENTATION",
+      "readmePath": "15-DOCUMENTATION/README.md",
+      "readmeExcerpt": "# NATAN STUDIO handbook\n\nA static creative workspace in the existing 03N root repository. Existing README,\nskills, lockfile and symlinks remain unchanged. All 15 numbered areas are documented.\n\n## Navigation\n\n- [Project registry](PROJECTS.md)\n- [GitHub Pages deployment](DEPLOYMENT.md)\n- [Media and security](MEDIA-AND-SECURITY.md)\n- [Delivery report](DELIVERY-REPORT.md)\n- [Reusable starters](../10-TEMPLATES/README.md)\n\n## Run locally\n\n```sh\npython3 -m http.server 8080 --bind 0.0.0.0\n```\n\nOpen the server URL. No build, npm dependencies, API account or paid service is needed.\nThe application uses relative assets and hash routes, including under `/03N/`.\n\n## Public website architecture\n\n- `index.html`: semantic shell, navigation and starter dialog.\n- `assets/css/studio.css`: design tokens, layout, components and responsive rules.\n- `assets/js/projects.js`: curated project registry, 15 categories and 77 skill references.\n- `assets/js/app.js`: hash routing, reusable cards, filters and clipboard starter helper.\n- `assets/img/mark.svg`: local vector studio favicon.\n\nDashboard, Websites, Animation Studio, Video Production, AI Lab, Game Studio,\nGraphic Design, Software Lab (including audio), Asset Library, Portfolio and\nDocumentation are functional views. The GitHub links refer to the current work branch;\nafter merging, update `BRANCH` in `app.js` to the actual deployment branch.\n\n## Production workflow\n\nBrief → copy starter → create source → review → export → register → publish.\nOnly real projects belong in the registry. Completed status requires actual delivery.\nThe project list is curated source data, not a backend or automatic repository scan.\nUse the repository's normal Git review process to persist edits.\n",
+      "filesCount": 7,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 6,
+      "totalSize": 22071,
+      "subfolders": [
+        "tests"
+      ],
+      "sampleMedia": [
+        {
+          "id": "b3602e0b7608",
+          "name": "README.md",
+          "path": "15-DOCUMENTATION/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "8f93611677d0",
+          "name": "PROJECTS.md",
+          "path": "15-DOCUMENTATION/PROJECTS.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "7cbeb2cea06d",
+          "name": "MEDIA-AND-SECURITY.md",
+          "path": "15-DOCUMENTATION/MEDIA-AND-SECURITY.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "e20d77cfbfda",
+          "name": "DEPLOYMENT.md",
+          "path": "15-DOCUMENTATION/DEPLOYMENT.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "4bb8ebbf3882",
+          "name": "DELIVERY-REPORT.md",
+          "path": "15-DOCUMENTATION/DELIVERY-REPORT.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "4a744d554306",
+          "name": "CREATED-FILES.txt",
+          "path": "15-DOCUMENTATION/CREATED-FILES.txt",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "7cf11c97c749",
+      "name": "AI image, video and audio workflows",
+      "description": "NATAN STUDIO production area. No delivered projects are registered here yet. 1. Copy a suitable starter from ../10-TEMPLATES/ into a named project folder. 2. Fill out its brief, ownership, status and delivery criteria.",
+      "folder": "05-AI-GENERATION",
+      "repo": "03N",
+      "kind": "workspace-area",
+      "category": "AI PROJECTS",
+      "status": "Workspace Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/05-AI-GENERATION",
+      "readmePath": "05-AI-GENERATION/README.md",
+      "readmeExcerpt": "# AI image, video and audio workflows\n\nNATAN STUDIO production area. No delivered projects are registered here yet.\n\n## Workflow\n\n1. Copy a suitable starter from `../10-TEMPLATES/` into a named project folder.\n2. Fill out its brief, ownership, status and delivery criteria.\n3. Keep editable work in `source/` and licensed inputs in `assets/`.\n4. Store only small approved deliverables in Git; use external storage for large media.\n5. Register public projects in `assets/js/projects.js` at the repository root.\n\nDo not upload client secrets, personal information, API keys or unlicensed media.\nSee [the handbook](../15-DOCUMENTATION/README.md).\n",
+      "filesCount": 1,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 1,
+      "totalSize": 644,
+      "subfolders": [],
+      "sampleMedia": [
+        {
+          "id": "46c48b5bf6c7",
+          "name": "README.md",
+          "path": "05-AI-GENERATION/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "d30e9ac0e93f",
+      "name": "Approved public case studies",
+      "description": "NATAN STUDIO production area. No delivered projects are registered here yet. 1. Copy a suitable starter from ../10-TEMPLATES/ into a named project folder. 2. Fill out its brief, ownership, status and delivery criteria.",
+      "folder": "14-PORTFOLIO",
+      "repo": "03N",
+      "kind": "workspace-area",
+      "category": "PORTFOLIO",
+      "status": "Workspace Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/14-PORTFOLIO",
+      "readmePath": "14-PORTFOLIO/README.md",
+      "readmeExcerpt": "# Approved public case studies\n\nNATAN STUDIO production area. No delivered projects are registered here yet.\n\n## Workflow\n\n1. Copy a suitable starter from `../10-TEMPLATES/` into a named project folder.\n2. Fill out its brief, ownership, status and delivery criteria.\n3. Keep editable work in `source/` and licensed inputs in `assets/`.\n4. Store only small approved deliverables in Git; use external storage for large media.\n5. Register public projects in `assets/js/projects.js` at the repository root.\n\nDo not upload client secrets, personal information, API keys or unlicensed media.\nSee [the handbook](../15-DOCUMENTATION/README.md).\n",
+      "filesCount": 1,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 1,
+      "totalSize": 637,
+      "subfolders": [],
+      "sampleMedia": [
+        {
+          "id": "44134f41fb72",
+          "name": "README.md",
+          "path": "14-PORTFOLIO/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "94ba1c65d9d8",
+      "name": "Audio, music and sound design",
+      "description": "NATAN STUDIO production area. No delivered projects are registered here yet. 1. Copy a suitable starter from ../10-TEMPLATES/ into a named project folder. 2. Fill out its brief, ownership, status and delivery criteria.",
+      "folder": "08-AUDIO-STUDIO",
+      "repo": "03N",
+      "kind": "workspace-area",
+      "category": "MEDIA",
+      "status": "Workspace Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/08-AUDIO-STUDIO",
+      "readmePath": "08-AUDIO-STUDIO/README.md",
+      "readmeExcerpt": "# Audio, music and sound design\n\nNATAN STUDIO production area. No delivered projects are registered here yet.\n\n## Workflow\n\n1. Copy a suitable starter from `../10-TEMPLATES/` into a named project folder.\n2. Fill out its brief, ownership, status and delivery criteria.\n3. Keep editable work in `source/` and licensed inputs in `assets/`.\n4. Store only small approved deliverables in Git; use external storage for large media.\n5. Register public projects in `assets/js/projects.js` at the repository root.\n\nDo not upload client secrets, personal information, API keys or unlicensed media.\nSee [the handbook](../15-DOCUMENTATION/README.md).\n",
+      "filesCount": 1,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 1,
+      "totalSize": 638,
+      "subfolders": [],
+      "sampleMedia": [
+        {
+          "id": "9c650b0da4a4",
+          "name": "README.md",
+          "path": "08-AUDIO-STUDIO/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "3a6081cddb1d",
+      "name": "Browser games",
+      "description": "NATAN STUDIO production area. No delivered projects are registered here yet. 1. Copy a suitable starter from ../10-TEMPLATES/ into a named project folder. 2. Fill out its brief, ownership, status and delivery criteria.",
+      "folder": "06-GAMES",
+      "repo": "03N",
+      "kind": "workspace-area",
+      "category": "GAMES",
+      "status": "Workspace Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/06-GAMES",
+      "readmePath": "06-GAMES/README.md",
+      "readmeExcerpt": "# Browser games\n\nNATAN STUDIO production area. No delivered projects are registered here yet.\n\n## Workflow\n\n1. Copy a suitable starter from `../10-TEMPLATES/` into a named project folder.\n2. Fill out its brief, ownership, status and delivery criteria.\n3. Keep editable work in `source/` and licensed inputs in `assets/`.\n4. Store only small approved deliverables in Git; use external storage for large media.\n5. Register public projects in `assets/js/projects.js` at the repository root.\n\nDo not upload client secrets, personal information, API keys or unlicensed media.\nSee [the handbook](../15-DOCUMENTATION/README.md).\n",
+      "filesCount": 1,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 1,
+      "totalSize": 622,
+      "subfolders": [],
+      "sampleMedia": [
+        {
+          "id": "6f005606c2b2",
+          "name": "README.md",
+          "path": "06-GAMES/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "2f6b27ff7fd3",
+      "name": "Client production workspace",
+      "description": "NATAN STUDIO production area. No delivered projects are registered here yet. 1. Copy a suitable starter from ../10-TEMPLATES/ into a named project folder. 2. Fill out its brief, ownership, status and delivery criteria.",
+      "folder": "12-CLIENT-PROJECTS",
+      "repo": "03N",
+      "kind": "workspace-area",
+      "category": "BUSINESS",
+      "status": "Workspace Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/12-CLIENT-PROJECTS",
+      "readmePath": "12-CLIENT-PROJECTS/README.md",
+      "readmeExcerpt": "# Client production workspace\n\nNATAN STUDIO production area. No delivered projects are registered here yet.\n\n## Workflow\n\n1. Copy a suitable starter from `../10-TEMPLATES/` into a named project folder.\n2. Fill out its brief, ownership, status and delivery criteria.\n3. Keep editable work in `source/` and licensed inputs in `assets/`.\n4. Store only small approved deliverables in Git; use external storage for large media.\n5. Register public projects in `assets/js/projects.js` at the repository root.\n\nDo not upload client secrets, personal information, API keys or unlicensed media.\nSee [the handbook](../15-DOCUMENTATION/README.md).\n",
+      "filesCount": 1,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 1,
+      "totalSize": 636,
+      "subfolders": [],
+      "sampleMedia": [
+        {
+          "id": "5c5c1ed7fc32",
+          "name": "README.md",
+          "path": "12-CLIENT-PROJECTS/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "a493f8a8f7d6",
+      "name": "Creative prototypes and experiments",
+      "description": "NATAN STUDIO production area. No delivered projects are registered here yet. 1. Copy a suitable starter from ../10-TEMPLATES/ into a named project folder. 2. Fill out its brief, ownership, status and delivery criteria.",
+      "folder": "13-EXPERIMENTS",
+      "repo": "03N",
+      "kind": "workspace-area",
+      "category": "EXPERIMENTS",
+      "status": "Workspace Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/13-EXPERIMENTS",
+      "readmePath": "13-EXPERIMENTS/README.md",
+      "readmeExcerpt": "# Creative prototypes and experiments\n\nNATAN STUDIO production area. No delivered projects are registered here yet.\n\n## Workflow\n\n1. Copy a suitable starter from `../10-TEMPLATES/` into a named project folder.\n2. Fill out its brief, ownership, status and delivery criteria.\n3. Keep editable work in `source/` and licensed inputs in `assets/`.\n4. Store only small approved deliverables in Git; use external storage for large media.\n5. Register public projects in `assets/js/projects.js` at the repository root.\n\nDo not upload client secrets, personal information, API keys or unlicensed media.\nSee [the handbook](../15-DOCUMENTATION/README.md).\n",
+      "filesCount": 1,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 1,
+      "totalSize": 644,
+      "subfolders": [],
+      "sampleMedia": [
+        {
+          "id": "4f3ba7cd65a0",
+          "name": "README.md",
+          "path": "13-EXPERIMENTS/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "1f1107dc7c9c",
+      "name": "Graphic design and visual identity",
+      "description": "NATAN STUDIO production area. No delivered projects are registered here yet. 1. Copy a suitable starter from ../10-TEMPLATES/ into a named project folder. 2. Fill out its brief, ownership, status and delivery criteria.",
+      "folder": "07-GRAPHIC-DESIGN",
+      "repo": "03N",
+      "kind": "workspace-area",
+      "category": "OTHER",
+      "status": "Workspace Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/07-GRAPHIC-DESIGN",
+      "readmePath": "07-GRAPHIC-DESIGN/README.md",
+      "readmeExcerpt": "# Graphic design and visual identity\n\nNATAN STUDIO production area. No delivered projects are registered here yet.\n\n## Workflow\n\n1. Copy a suitable starter from `../10-TEMPLATES/` into a named project folder.\n2. Fill out its brief, ownership, status and delivery criteria.\n3. Keep editable work in `source/` and licensed inputs in `assets/`.\n4. Store only small approved deliverables in Git; use external storage for large media.\n5. Register public projects in `assets/js/projects.js` at the repository root.\n\nDo not upload client secrets, personal information, API keys or unlicensed media.\nSee [the handbook](../15-DOCUMENTATION/README.md).\n",
+      "filesCount": 1,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 1,
+      "totalSize": 643,
+      "subfolders": [],
+      "sampleMedia": [
+        {
+          "id": "ae85e8632cda",
+          "name": "README.md",
+          "path": "07-GRAPHIC-DESIGN/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "064de2d4ad41",
+      "name": "Interactive web applications",
+      "description": "NATAN STUDIO production area. No delivered projects are registered here yet. 1. Copy a suitable starter from ../10-TEMPLATES/ into a named project folder. 2. Fill out its brief, ownership, status and delivery criteria.",
+      "folder": "02-WEB-APPS",
+      "repo": "03N",
+      "kind": "workspace-area",
+      "category": "TOOLS",
+      "status": "Workspace Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/02-WEB-APPS",
+      "readmePath": "02-WEB-APPS/README.md",
+      "readmeExcerpt": "# Interactive web applications\n\nNATAN STUDIO production area. No delivered projects are registered here yet.\n\n## Workflow\n\n1. Copy a suitable starter from `../10-TEMPLATES/` into a named project folder.\n2. Fill out its brief, ownership, status and delivery criteria.\n3. Keep editable work in `source/` and licensed inputs in `assets/`.\n4. Store only small approved deliverables in Git; use external storage for large media.\n5. Register public projects in `assets/js/projects.js` at the repository root.\n\nDo not upload client secrets, personal information, API keys or unlicensed media.\nSee [the handbook](../15-DOCUMENTATION/README.md).\n",
+      "filesCount": 1,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 1,
+      "totalSize": 637,
+      "subfolders": [],
+      "sampleMedia": [
+        {
+          "id": "6e4bae89d307",
+          "name": "README.md",
+          "path": "02-WEB-APPS/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "2b0d4a45ba5d",
+      "name": "Shared asset catalogue",
+      "description": "NATAN STUDIO production area. No delivered projects are registered here yet. 1. Copy a suitable starter from ../10-TEMPLATES/ into a named project folder. 2. Fill out its brief, ownership, status and delivery criteria.",
+      "folder": "11-ASSETS-LIBRARY",
+      "repo": "03N",
+      "kind": "workspace-area",
+      "category": "OTHER",
+      "status": "Workspace Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/11-ASSETS-LIBRARY",
+      "readmePath": "11-ASSETS-LIBRARY/README.md",
+      "readmeExcerpt": "# Shared asset catalogue\n\nNATAN STUDIO production area. No delivered projects are registered here yet.\n\n## Workflow\n\n1. Copy a suitable starter from `../10-TEMPLATES/` into a named project folder.\n2. Fill out its brief, ownership, status and delivery criteria.\n3. Keep editable work in `source/` and licensed inputs in `assets/`.\n4. Store only small approved deliverables in Git; use external storage for large media.\n5. Register public projects in `assets/js/projects.js` at the repository root.\n\nDo not upload client secrets, personal information, API keys or unlicensed media.\nSee [the handbook](../15-DOCUMENTATION/README.md).\n",
+      "filesCount": 1,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 1,
+      "totalSize": 631,
+      "subfolders": [],
+      "sampleMedia": [
+        {
+          "id": "b80a017c1718",
+          "name": "README.md",
+          "path": "11-ASSETS-LIBRARY/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "9ad797f32465",
+      "name": "Tools and custom software",
+      "description": "NATAN STUDIO production area. No delivered projects are registered here yet. 1. Copy a suitable starter from ../10-TEMPLATES/ into a named project folder. 2. Fill out its brief, ownership, status and delivery criteria.",
+      "folder": "09-TOOLS-AND-SOFTWARE",
+      "repo": "03N",
+      "kind": "workspace-area",
+      "category": "TOOLS",
+      "status": "Workspace Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/09-TOOLS-AND-SOFTWARE",
+      "readmePath": "09-TOOLS-AND-SOFTWARE/README.md",
+      "readmeExcerpt": "# Tools and custom software\n\nNATAN STUDIO production area. No delivered projects are registered here yet.\n\n## Workflow\n\n1. Copy a suitable starter from `../10-TEMPLATES/` into a named project folder.\n2. Fill out its brief, ownership, status and delivery criteria.\n3. Keep editable work in `source/` and licensed inputs in `assets/`.\n4. Store only small approved deliverables in Git; use external storage for large media.\n5. Register public projects in `assets/js/projects.js` at the repository root.\n\nDo not upload client secrets, personal information, API keys or unlicensed media.\nSee [the handbook](../15-DOCUMENTATION/README.md).\n",
+      "filesCount": 1,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 1,
+      "totalSize": 634,
+      "subfolders": [],
+      "sampleMedia": [
+        {
+          "id": "f858c780511e",
+          "name": "README.md",
+          "path": "09-TOOLS-AND-SOFTWARE/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "06c7416353b5",
+      "name": "Video editing and production",
+      "description": "NATAN STUDIO production area. No delivered projects are registered here yet. 1. Copy a suitable starter from ../10-TEMPLATES/ into a named project folder. 2. Fill out its brief, ownership, status and delivery criteria.",
+      "folder": "04-VIDEO-PRODUCTION",
+      "repo": "03N",
+      "kind": "workspace-area",
+      "category": "MEDIA",
+      "status": "Workspace Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/04-VIDEO-PRODUCTION",
+      "readmePath": "04-VIDEO-PRODUCTION/README.md",
+      "readmeExcerpt": "# Video editing and production\n\nNATAN STUDIO production area. No delivered projects are registered here yet.\n\n## Workflow\n\n1. Copy a suitable starter from `../10-TEMPLATES/` into a named project folder.\n2. Fill out its brief, ownership, status and delivery criteria.\n3. Keep editable work in `source/` and licensed inputs in `assets/`.\n4. Store only small approved deliverables in Git; use external storage for large media.\n5. Register public projects in `assets/js/projects.js` at the repository root.\n\nDo not upload client secrets, personal information, API keys or unlicensed media.\nSee [the handbook](../15-DOCUMENTATION/README.md).\n",
+      "filesCount": 1,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 1,
+      "totalSize": 637,
+      "subfolders": [],
+      "sampleMedia": [
+        {
+          "id": "b86f9cad2965",
+          "name": "README.md",
+          "path": "04-VIDEO-PRODUCTION/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "1537ecf898a8",
+      "name": "Project name — ai-generation starter",
+      "description": "Status: Planned (template only; not a completed project).",
+      "folder": "10-TEMPLATES/ai-generation",
+      "repo": "03N",
+      "kind": "template",
+      "category": "TOOLS",
+      "status": "Template Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/10-TEMPLATES/ai-generation",
+      "readmePath": "10-TEMPLATES/ai-generation/README.md",
+      "readmeExcerpt": "# Project name — ai-generation starter\n\nStatus: Planned (template only; not a completed project).\n\n## Brief\n\n- Owner: to be assigned\n- Goal and audience: to be defined\n- Technology / tools: to be selected\n- Deadline and acceptance criteria: to be agreed\n- Live URL: not available\n- Repository URL: not available\n- Rights / client approval: to be documented\n\n## Start\n\nFrom repository root:\n\n```sh\ncp -R 10-TEMPLATES/ai-generation 05-AI-GENERATION/my-project\n```\n\nReplace this brief, work in `source/`, then register the real project in\n`assets/js/projects.js`. Templates do not appear as completed portfolio work.\n\n## Folder contract\n\n- `assets/`: Small licensed references with provenance.\n- `source/`: Workflow graphs and scripts; keys use environment variables.\n- `exports/`: Approved samples and external output manifests.\n- `documentation/`: Model versions, seeds, parameters, rights and evaluation notes.\n- `prompts/`: Positive/negative prompts, seeds and generation settings.\n\n## Definition of done\n\n- Brief and rights confirmed.\n- Source reproducible and reviewed.\n- Accessibility / device checks where applicable.\n- Delivery checked against specification.\n- Export location and actual status recorded.\n",
+      "filesCount": 7,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 7,
+      "totalSize": 2226,
+      "subfolders": [
+        "assets",
+        "documentation",
+        "exports",
+        "prompts",
+        "source"
+      ],
+      "sampleMedia": [
+        {
+          "id": "258e6cbf4238",
+          "name": "README.md",
+          "path": "10-TEMPLATES/ai-generation/source/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "e9e111d5fc53",
+          "name": "README.md",
+          "path": "10-TEMPLATES/ai-generation/prompts/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "82fd100d7591",
+          "name": "README.md",
+          "path": "10-TEMPLATES/ai-generation/exports/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "e2459ee315a2",
+          "name": "README.md",
+          "path": "10-TEMPLATES/ai-generation/documentation/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "cddb5680c03c",
+          "name": "BRIEF.md",
+          "path": "10-TEMPLATES/ai-generation/documentation/BRIEF.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "04ca29b5afd6",
+          "name": "README.md",
+          "path": "10-TEMPLATES/ai-generation/assets/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "ed529e54754d",
+          "name": "README.md",
+          "path": "10-TEMPLATES/ai-generation/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "b8631912307d",
+      "name": "Project name — anime starter",
+      "description": "Status: Planned (template only; not a completed project).",
+      "folder": "10-TEMPLATES/anime",
+      "repo": "03N",
+      "kind": "template",
+      "category": "TOOLS",
+      "status": "Template Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/10-TEMPLATES/anime",
+      "readmePath": "10-TEMPLATES/anime/README.md",
+      "readmeExcerpt": "# Project name — anime starter\n\nStatus: Planned (template only; not a completed project).\n\n## Brief\n\n- Owner: to be assigned\n- Goal and audience: to be defined\n- Technology / tools: to be selected\n- Deadline and acceptance criteria: to be agreed\n- Live URL: not available\n- Repository URL: not available\n- Rights / client approval: to be documented\n\n## Start\n\nFrom repository root:\n\n```sh\ncp -R 10-TEMPLATES/anime 03-ANIMATION/my-project\n```\n\nReplace this brief, work in `source/`, then register the real project in\n`assets/js/projects.js`. Templates do not appear as completed portfolio work.\n\n## Folder contract\n\n- `assets/`: Licensed character references, backgrounds and palettes.\n- `source/`: Scene files, storyboards, rigs and animation timelines.\n- `exports/`: Small review proxies; full renders belong in external storage.\n- `documentation/`: Script, shot list, cast and production schedule.\n- `prompts/`: Character consistency and scene generation prompts.\n\n## Definition of done\n\n- Brief and rights confirmed.\n- Source reproducible and reviewed.\n- Accessibility / device checks where applicable.\n- Delivery checked against specification.\n- Export location and actual status recorded.\n",
+      "filesCount": 7,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 7,
+      "totalSize": 2212,
+      "subfolders": [
+        "assets",
+        "documentation",
+        "exports",
+        "prompts",
+        "source"
+      ],
+      "sampleMedia": [
+        {
+          "id": "5998eb261bc7",
+          "name": "README.md",
+          "path": "10-TEMPLATES/anime/source/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "9becc19b7675",
+          "name": "README.md",
+          "path": "10-TEMPLATES/anime/prompts/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "7395288a4127",
+          "name": "README.md",
+          "path": "10-TEMPLATES/anime/exports/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "8eb168f11975",
+          "name": "README.md",
+          "path": "10-TEMPLATES/anime/documentation/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "560c61bbd10e",
+          "name": "BRIEF.md",
+          "path": "10-TEMPLATES/anime/documentation/BRIEF.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "759fd64fd7a8",
+          "name": "README.md",
+          "path": "10-TEMPLATES/anime/assets/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "7cca8eff7de6",
+          "name": "README.md",
+          "path": "10-TEMPLATES/anime/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "0f7bfddbe6c0",
+      "name": "Project name — browser-game starter",
+      "description": "Status: Planned (template only; not a completed project).",
+      "folder": "10-TEMPLATES/browser-game",
+      "repo": "03N",
+      "kind": "template",
+      "category": "TOOLS",
+      "status": "Template Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/10-TEMPLATES/browser-game",
+      "readmePath": "10-TEMPLATES/browser-game/README.md",
+      "readmeExcerpt": "# Project name — browser-game starter\n\nStatus: Planned (template only; not a completed project).\n\n## Brief\n\n- Owner: to be assigned\n- Goal and audience: to be defined\n- Technology / tools: to be selected\n- Deadline and acceptance criteria: to be agreed\n- Live URL: not available\n- Repository URL: not available\n- Rights / client approval: to be documented\n\n## Start\n\nFrom repository root:\n\n```sh\ncp -R 10-TEMPLATES/browser-game 06-GAMES/my-project\n```\n\nReplace this brief, work in `source/`, then register the real project in\n`assets/js/projects.js`. Templates do not appear as completed portfolio work.\n\n## Folder contract\n\n- `assets/`: Sprites, sound effects and licence records.\n- `source/`: Game loop, controls, scenes and tests.\n- `exports/`: Playable static release or release manifest.\n- `documentation/`: Mechanics, keyboard/touch controls and performance budget.\n- `prompts/`: Level, narrative and asset production prompts.\n\n## Definition of done\n\n- Brief and rights confirmed.\n- Source reproducible and reviewed.\n- Accessibility / device checks where applicable.\n- Delivery checked against specification.\n- Export location and actual status recorded.\n",
+      "filesCount": 7,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 7,
+      "totalSize": 2136,
+      "subfolders": [
+        "assets",
+        "documentation",
+        "exports",
+        "prompts",
+        "source"
+      ],
+      "sampleMedia": [
+        {
+          "id": "a3a3b0b59906",
+          "name": "README.md",
+          "path": "10-TEMPLATES/browser-game/source/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "790fad0f1931",
+          "name": "README.md",
+          "path": "10-TEMPLATES/browser-game/prompts/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "45b0a7e9f3c5",
+          "name": "README.md",
+          "path": "10-TEMPLATES/browser-game/exports/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "35a1fde8bffe",
+          "name": "README.md",
+          "path": "10-TEMPLATES/browser-game/documentation/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "91458bf3bdc3",
+          "name": "BRIEF.md",
+          "path": "10-TEMPLATES/browser-game/documentation/BRIEF.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "5b96c592a85e",
+          "name": "README.md",
+          "path": "10-TEMPLATES/browser-game/assets/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "616c8b0c6966",
+          "name": "README.md",
+          "path": "10-TEMPLATES/browser-game/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "8bd27feb17d2",
+      "name": "Project name — desktop-software starter",
+      "description": "Status: Planned (template only; not a completed project).",
+      "folder": "10-TEMPLATES/desktop-software",
+      "repo": "03N",
+      "kind": "template",
+      "category": "TOOLS",
+      "status": "Template Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/10-TEMPLATES/desktop-software",
+      "readmePath": "10-TEMPLATES/desktop-software/README.md",
+      "readmeExcerpt": "# Project name — desktop-software starter\n\nStatus: Planned (template only; not a completed project).\n\n## Brief\n\n- Owner: to be assigned\n- Goal and audience: to be defined\n- Technology / tools: to be selected\n- Deadline and acceptance criteria: to be agreed\n- Live URL: not available\n- Repository URL: not available\n- Rights / client approval: to be documented\n\n## Start\n\nFrom repository root:\n\n```sh\ncp -R 10-TEMPLATES/desktop-software 09-TOOLS-AND-SOFTWARE/my-project\n```\n\nReplace this brief, work in `source/`, then register the real project in\n`assets/js/projects.js`. Templates do not appear as completed portfolio work.\n\n## Folder contract\n\n- `assets/`: Application icons and sample data.\n- `source/`: Application code, build configuration and tests.\n- `exports/`: Release manifests; distribute installers via GitHub Releases.\n- `documentation/`: Supported operating systems, installation and security model.\n- `prompts/`: Engineering prompts and reproducibility notes.\n\n## Definition of done\n\n- Brief and rights confirmed.\n- Source reproducible and reviewed.\n- Accessibility / device checks where applicable.\n- Delivery checked against specification.\n- Export location and actual status recorded.\n",
+      "filesCount": 7,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 7,
+      "totalSize": 2199,
+      "subfolders": [
+        "assets",
+        "documentation",
+        "exports",
+        "prompts",
+        "source"
+      ],
+      "sampleMedia": [
+        {
+          "id": "f60a285793f7",
+          "name": "README.md",
+          "path": "10-TEMPLATES/desktop-software/source/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "84708e7d6357",
+          "name": "README.md",
+          "path": "10-TEMPLATES/desktop-software/prompts/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "61fa36b6184a",
+          "name": "README.md",
+          "path": "10-TEMPLATES/desktop-software/exports/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "876ed2b476cd",
+          "name": "README.md",
+          "path": "10-TEMPLATES/desktop-software/documentation/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "be4bdf168650",
+          "name": "BRIEF.md",
+          "path": "10-TEMPLATES/desktop-software/documentation/BRIEF.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "70604737b269",
+          "name": "README.md",
+          "path": "10-TEMPLATES/desktop-software/assets/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "6074554696c4",
+          "name": "README.md",
+          "path": "10-TEMPLATES/desktop-software/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "871f3b8c11f5",
+      "name": "Project name — graphic-design starter",
+      "description": "Status: Planned (template only; not a completed project).",
+      "folder": "10-TEMPLATES/graphic-design",
+      "repo": "03N",
+      "kind": "template",
+      "category": "TOOLS",
+      "status": "Template Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/10-TEMPLATES/graphic-design",
+      "readmePath": "10-TEMPLATES/graphic-design/README.md",
+      "readmeExcerpt": "# Project name — graphic-design starter\n\nStatus: Planned (template only; not a completed project).\n\n## Brief\n\n- Owner: to be assigned\n- Goal and audience: to be defined\n- Technology / tools: to be selected\n- Deadline and acceptance criteria: to be agreed\n- Live URL: not available\n- Repository URL: not available\n- Rights / client approval: to be documented\n\n## Start\n\nFrom repository root:\n\n```sh\ncp -R 10-TEMPLATES/graphic-design 07-GRAPHIC-DESIGN/my-project\n```\n\nReplace this brief, work in `source/`, then register the real project in\n`assets/js/projects.js`. Templates do not appear as completed portfolio work.\n\n## Folder contract\n\n- `assets/`: Licensed fonts, reference boards and brand inputs.\n- `source/`: Editable vector and layout documents.\n- `exports/`: Small approved SVG, PNG and PDF deliveries.\n- `documentation/`: Dimensions, colour profiles, bleed and usage guidelines.\n- `prompts/`: Art direction, composition and variation prompts.\n\n## Definition of done\n\n- Brief and rights confirmed.\n- Source reproducible and reviewed.\n- Accessibility / device checks where applicable.\n- Delivery checked against specification.\n- Export location and actual status recorded.\n",
+      "filesCount": 7,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 7,
+      "totalSize": 2161,
+      "subfolders": [
+        "assets",
+        "documentation",
+        "exports",
+        "prompts",
+        "source"
+      ],
+      "sampleMedia": [
+        {
+          "id": "360a3fcf1a7f",
+          "name": "README.md",
+          "path": "10-TEMPLATES/graphic-design/source/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "f981636a77d6",
+          "name": "README.md",
+          "path": "10-TEMPLATES/graphic-design/prompts/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "0fdfd4722ed0",
+          "name": "README.md",
+          "path": "10-TEMPLATES/graphic-design/exports/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "bb92b2a2da42",
+          "name": "README.md",
+          "path": "10-TEMPLATES/graphic-design/documentation/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "102ac9f768fb",
+          "name": "BRIEF.md",
+          "path": "10-TEMPLATES/graphic-design/documentation/BRIEF.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "f69d1489355e",
+          "name": "README.md",
+          "path": "10-TEMPLATES/graphic-design/assets/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "e4d37a3b6557",
+          "name": "README.md",
+          "path": "10-TEMPLATES/graphic-design/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "8b50af38fc09",
+      "name": "Project name — video-production starter",
+      "description": "Status: Planned (template only; not a completed project).",
+      "folder": "10-TEMPLATES/video-production",
+      "repo": "03N",
+      "kind": "template",
+      "category": "TOOLS",
+      "status": "Template Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/10-TEMPLATES/video-production",
+      "readmePath": "10-TEMPLATES/video-production/README.md",
+      "readmeExcerpt": "# Project name — video-production starter\n\nStatus: Planned (template only; not a completed project).\n\n## Brief\n\n- Owner: to be assigned\n- Goal and audience: to be defined\n- Technology / tools: to be selected\n- Deadline and acceptance criteria: to be agreed\n- Live URL: not available\n- Repository URL: not available\n- Rights / client approval: to be documented\n\n## Start\n\nFrom repository root:\n\n```sh\ncp -R 10-TEMPLATES/video-production 04-VIDEO-PRODUCTION/my-project\n```\n\nReplace this brief, work in `source/`, then register the real project in\n`assets/js/projects.js`. Templates do not appear as completed portfolio work.\n\n## Folder contract\n\n- `assets/`: Footage manifests, music licences and graphics. Raw video stays external.\n- `source/`: Edit timelines, subtitles and compositing projects.\n- `exports/`: Delivery manifests and small review files.\n- `documentation/`: Brief, shot list, edit notes and delivery specifications.\n- `prompts/`: Script, storyboard and production prompts.\n\n## Definition of done\n\n- Brief and rights confirmed.\n- Source reproducible and reviewed.\n- Accessibility / device checks where applicable.\n- Delivery checked against specification.\n- Export location and actual status recorded.\n",
+      "filesCount": 7,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 7,
+      "totalSize": 2227,
+      "subfolders": [
+        "assets",
+        "documentation",
+        "exports",
+        "prompts",
+        "source"
+      ],
+      "sampleMedia": [
+        {
+          "id": "e3cf41fcaa22",
+          "name": "README.md",
+          "path": "10-TEMPLATES/video-production/source/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "ae2eb7c0a496",
+          "name": "README.md",
+          "path": "10-TEMPLATES/video-production/prompts/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "6c0b4a974d42",
+          "name": "README.md",
+          "path": "10-TEMPLATES/video-production/exports/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "e9617d47004c",
+          "name": "README.md",
+          "path": "10-TEMPLATES/video-production/documentation/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "205e869f33b4",
+          "name": "BRIEF.md",
+          "path": "10-TEMPLATES/video-production/documentation/BRIEF.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "33128499a2e8",
+          "name": "README.md",
+          "path": "10-TEMPLATES/video-production/assets/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "4da5c07ff7c9",
+          "name": "README.md",
+          "path": "10-TEMPLATES/video-production/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "c4a9443433a1",
+      "name": "Project name — web-app starter",
+      "description": "Status: Planned (template only; not a completed project).",
+      "folder": "10-TEMPLATES/web-app",
+      "repo": "03N",
+      "kind": "template",
+      "category": "TOOLS",
+      "status": "Template Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/10-TEMPLATES/web-app",
+      "readmePath": "10-TEMPLATES/web-app/README.md",
+      "readmeExcerpt": "# Project name — web-app starter\n\nStatus: Planned (template only; not a completed project).\n\n## Brief\n\n- Owner: to be assigned\n- Goal and audience: to be defined\n- Technology / tools: to be selected\n- Deadline and acceptance criteria: to be agreed\n- Live URL: not available\n- Repository URL: not available\n- Rights / client approval: to be documented\n\n## Start\n\nFrom repository root:\n\n```sh\ncp -R 10-TEMPLATES/web-app 02-WEB-APPS/my-project\n```\n\nReplace this brief, work in `source/`, then register the real project in\n`assets/js/projects.js`. Templates do not appear as completed portfolio work.\n\n## Folder contract\n\n- `assets/`: UI assets and fixtures without private data.\n- `source/`: Application modules and tests.\n- `exports/`: Release packages or build manifests.\n- `documentation/`: Architecture, API contracts and test plan.\n- `prompts/`: Implementation prompts and constraints.\n\n## Definition of done\n\n- Brief and rights confirmed.\n- Source reproducible and reviewed.\n- Accessibility / device checks where applicable.\n- Delivery checked against specification.\n- Export location and actual status recorded.\n",
+      "filesCount": 7,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 7,
+      "totalSize": 2053,
+      "subfolders": [
+        "assets",
+        "documentation",
+        "exports",
+        "prompts",
+        "source"
+      ],
+      "sampleMedia": [
+        {
+          "id": "f802d7d760ad",
+          "name": "README.md",
+          "path": "10-TEMPLATES/web-app/source/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "42f7d4385911",
+          "name": "README.md",
+          "path": "10-TEMPLATES/web-app/prompts/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "ca7d237a3f85",
+          "name": "README.md",
+          "path": "10-TEMPLATES/web-app/exports/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "877c65987d76",
+          "name": "README.md",
+          "path": "10-TEMPLATES/web-app/documentation/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "dded1b0d982f",
+          "name": "BRIEF.md",
+          "path": "10-TEMPLATES/web-app/documentation/BRIEF.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "888e697d0cf2",
+          "name": "README.md",
+          "path": "10-TEMPLATES/web-app/assets/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "2e828a50b42d",
+          "name": "README.md",
+          "path": "10-TEMPLATES/web-app/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    },
+    {
+      "id": "8f69b882181c",
+      "name": "Project name — website starter",
+      "description": "Status: Planned (template only; not a completed project).",
+      "folder": "10-TEMPLATES/website",
+      "repo": "03N",
+      "kind": "template",
+      "category": "TOOLS",
+      "status": "Template Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/10-TEMPLATES/website",
+      "readmePath": "10-TEMPLATES/website/README.md",
+      "readmeExcerpt": "# Project name — website starter\n\nStatus: Planned (template only; not a completed project).\n\n## Brief\n\n- Owner: to be assigned\n- Goal and audience: to be defined\n- Technology / tools: to be selected\n- Deadline and acceptance criteria: to be agreed\n- Live URL: not available\n- Repository URL: not available\n- Rights / client approval: to be documented\n\n## Start\n\nFrom repository root:\n\n```sh\ncp -R 10-TEMPLATES/website 01-WEBSITES/my-project\n```\n\nReplace this brief, work in `source/`, then register the real project in\n`assets/js/projects.js`. Templates do not appear as completed portfolio work.\n\n## Folder contract\n\n- `assets/`: Optimized images, icons and licensed fonts.\n- `source/`: HTML, CSS and JavaScript.\n- `exports/`: Approved static build, if separate from source.\n- `documentation/`: Page map, accessibility and SEO acceptance criteria.\n- `prompts/`: Versioned design and copy prompts; no credentials.\n\n## Definition of done\n\n- Brief and rights confirmed.\n- Source reproducible and reviewed.\n- Accessibility / device checks where applicable.\n- Delivery checked against specification.\n- Export location and actual status recorded.\n",
+      "filesCount": 7,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 7,
+      "totalSize": 2105,
+      "subfolders": [
+        "assets",
+        "documentation",
+        "exports",
+        "prompts",
+        "source"
+      ],
+      "sampleMedia": [
+        {
+          "id": "eaabdb6a8f59",
+          "name": "README.md",
+          "path": "10-TEMPLATES/website/source/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "e9249469555e",
+          "name": "README.md",
+          "path": "10-TEMPLATES/website/prompts/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "1dd3e6fd09a8",
+          "name": "README.md",
+          "path": "10-TEMPLATES/website/exports/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "f53810bf968a",
+          "name": "README.md",
+          "path": "10-TEMPLATES/website/documentation/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "4a775268c2ce",
+          "name": "BRIEF.md",
+          "path": "10-TEMPLATES/website/documentation/BRIEF.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "666fc66f3dbd",
+          "name": "README.md",
+          "path": "10-TEMPLATES/website/assets/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "d29212a75197",
+          "name": "README.md",
+          "path": "10-TEMPLATES/website/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-04T18:29:15Z"
+    }
+  ]
+}

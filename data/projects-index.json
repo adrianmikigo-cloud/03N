@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:07:03Z",
+  "generatedAt": "2026-12-05T19:35:22Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
   "count": 31,
@@ -200,11 +200,11 @@
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME",
       "readmePath": "01-WEBSITES/NATAN-STUDIO-ANIME/README.md",
       "readmeExcerpt": "# NATAN STUDIO ANIME\n\nCinematic anime production-studio portfolio for **NATAN STUDIO ANIME** — showcasing original anime created with Google Flow, centered on the flagship series **NATAN: THE HIDDEN WARRIOR**.\n\nStatic website: HTML5 + CSS3 + vanilla JavaScript + JSON content. No build tools, no backend, no database.\n\n## Quick start\n\nThe site loads `content/content.json` with `fetch()`, so it must be served over HTTP (opening `index.html` via `file://` shows a built-in fallback copy instead).\n\nFrom the **repository root**:\n\n```bash\npython3 -m http.server 8000\n```\n\nThen open: <http://localhost:8000/01-WEBSITES/NATAN-STUDIO-ANIME/>\n\n(An equivalent local server, e.g. `npx serve`, works too.)\n\n## Features\n\n- Full-screen cinematic hero with muted background video, particles and letterbox mode\n- Featured project panel (NATAN: THE HIDDEN WARRIOR)\n- Video portfolio with 6 category filters (TRAILERS / EPISODES / ACTION SCENES / CHARACTER SCENES / CINEMATIC MOMENTS / BEHIND THE SCENES) and a cinematic modal player (keyboard: `Esc` closes, `Space` play/pause)\n- Character showcase, episodes (marked **IN PRODUCTION**), about, footer\n- **DESIGN STUDIO** (button, bottom-right): 8 genuinely different layouts × 6 color themes = **48 combinations**\n  - Live preview toggle, RESET DESIGN, SAVE MY DESIGN\n  - Selection persisted in `localStorage` (survives refresh), no page reload on switch\n  - Defaults: layout `cinematic-movie`, theme `midnight-blue`\n- All visible text editable in `content/content.json` (see `content/EDITING-GUIDE.txt`, in Polish)\n- Respects `prefers-reduced-motion`; lazy-loaded videos; no autoplay with sound; responsive down to 320 px\n\n## File structure\n\n```\n01-WEBSITES/NATAN-STUDIO-ANIME/\n├── index.html         the site itself\n├── admin.html         Studio Treści — reorder sections/lists, pick hero background, export final content.json (Polish UI)\n├── assets/video/             natan-rooftop-mask-reveal.mp4 (MAIN HERO — dash + zdejmowanie maski) · natan-cinematic-showcase · natan-discovered · natan-bedroom · warrior-rescue (MP4, 1280×720)\n├── assets/images/posters/    5 klatek-plakatów 16:9 (poster fallback + gallery thumbs)\n├── assets/images/natan/      reference-sheet.png (zatwierdzony arkusz NATANA)\n├── assets/images/screenshots/ 100 klatek z sekwencji AI + screenshots.json (BTS gallery)\n├── assets/images/series/     key-visual.jpg · school.jpg · industrial-building.jpg · ancient-room.jpg (concept arts)\n├── series/natan-the-hidden-warrior/\n│   ├── index.html         official series page (Season 1 hub, adapts to all 8 layouts × 6 themes)\n│   └── screenplay.html    interactive screenplay viewer (search, copy prompts, print)\n├── content/series/season-01/\n│   ├── series.json        all series-page copy (teaser, synopsis, episodes, characters, locations, timeline)\n│   ├── season-overview.md · teaser.md · story-bible.md · character-bible.md · location-bible.md\n│   ├── visual-style-guide.md · continuity-guide.md · production-plan.md\n│   └── episodes/episode-01…05/  screenplay.md + scene-list.json + flow-prompts.md\n├── README.md\n├── assets/\n│   ├── images/        placeholder.svg\n│   ├── thumbnails/    (reserved for video posters you add)\n│   ├── backgrounds/   (reserved for background artwork)\n│   ├── logos/         logo.svg\n│   └── icons/         play.svg, close.svg, fullscreen.svg, arrow-down.svg\n├── content/\n│   ├── content.json        all editable text & data\n│   ├── design-config.json  layouts, themes, defaults\n│   └── EDITING-GUIDE.txt   Polish editing guide\n├── css/               style.css · animations.css · layouts.css · responsive.css\n└── js/                main.js · gallery.js · video-player.js · content-loader.js · design-studio.js\n```\n\n## Asset policy\n\nThe project is **self-contained** — it has no dependencies outside its own folder:\n\n```\nassets/shots/renders/     45 rendered Full HD shots (16:9 + 9:16)\nassets/shots/thumbs/      45 matching thumbnails\nassets/source-clips/       9 raw Google Flow source clips\nassets/characte",
-      "filesCount": 535,
-      "videosCount": 60,
-      "imagesCount": 323,
+      "filesCount": 538,
+      "videosCount": 61,
+      "imagesCount": 325,
       "docsCount": 88,
-      "totalSize": 304698045,
+      "totalSize": 316894709,
       "subfolders": [
         "assets",
         "content",
@@ -215,6 +215,27 @@
         "shots"
       ],
       "sampleMedia": [
+        {
+          "id": "0e69b7f7d510",
+          "name": "comic-video.mp4",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/comic/comic-video.mp4",
+          "type": "video",
+          "thumbnail": "assets/media-thumbs/0e69b7f7d510.jpg"
+        },
+        {
+          "id": "8f170ba61e97",
+          "name": "comic-page-02.png",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/comic/comic-page-02.png",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/comic/comic-page-02.png"
+        },
+        {
+          "id": "c28408ef025e",
+          "name": "comic-page-01.png",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/comic/comic-page-01.png",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/comic/comic-page-01.png"
+        },
         {
           "id": "468b4cc1b909",
           "name": "scene-01-natan.mp3",
@@ -319,30 +340,15 @@
           "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg",
           "type": "image",
           "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg"
-        },
-        {
-          "id": "de3707704255",
-          "name": "SHOT_49_LIGHT_TO_DARK.jpg",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_49_LIGHT_TO_DARK.jpg",
-          "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_49_LIGHT_TO_DARK.jpg"
-        },
-        {
-          "id": "5496d5ad0a97",
-          "name": "SHOT_48_CINEMATIC_FLASHBACK.jpg",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_48_CINEMATIC_FLASHBACK.jpg",
-          "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_48_CINEMATIC_FLASHBACK.jpg"
-        },
-        {
-          "id": "bf897d697112",
-          "name": "SHOT_47_RADIAL_ZOOM.jpg",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_47_RADIAL_ZOOM.jpg",
-          "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_47_RADIAL_ZOOM.jpg"
         }
       ],
       "recentCommits": [
+        {
+          "sha": "d1d1a6f",
+          "date": "2026-12-05T19:34:30Z",
+          "message": "feat(NATAN): komiks 2 strony x 5 efektow + wideo 30 s (lektor+napisy) na Pages",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/d1d1a6fa6a8002ffe8a7aaf6010006ab2aa6da34"
+        },
         {
           "sha": "dc12393",
           "date": "2026-12-05T19:04:54Z",
@@ -366,15 +372,134 @@
           "date": "2026-12-05T10:05:25Z",
           "message": "feat(anime-env): single source of truth for the 21 Flow environment prompts",
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/37ec343508e7f5baf992a58e54bff50bcd58718d"
-        },
-        {
-          "sha": "24a0e08",
-          "date": "2026-12-05T01:43:55Z",
-          "message": "feat(auto-media): add GitHub Actions automatic video detection, media-index.json & MASTER MEDIA GALLERY",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/24a0e0881173b38228b9313d94be277e14e26990"
         }
       ],
-      "updatedAt": "2026-12-05T19:06:46Z"
+      "updatedAt": "2026-12-05T19:35:00Z"
+    },
+    {
+      "id": "988e02121901",
+      "name": "comic natan ep01",
+      "description": "Katalog 05-AI-GENERATION/comic-natan-ep01 (22 plików).",
+      "folder": "05-AI-GENERATION/comic-natan-ep01",
+      "repo": "03N",
+      "kind": "project",
+      "category": "AI PROJECTS",
+      "status": "Active Media",
+      "tech": [
+        "JSON",
+        "Python",
+        "Visual Assets",
+        "Markdown"
+      ],
+      "thumbnail": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/natan/versions/base/turnaround-sheet.png",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/05-AI-GENERATION/comic-natan-ep01",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 22,
+      "videosCount": 0,
+      "imagesCount": 10,
+      "docsCount": 2,
+      "totalSize": 603392,
+      "subfolders": [
+        "img-memory"
+      ],
+      "sampleMedia": [
+        {
+          "id": "e6c65d82dda5",
+          "name": "turnaround-sheet.png",
+          "path": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/natan/versions/base/turnaround-sheet.png",
+          "type": "image",
+          "thumbnail": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/natan/versions/base/turnaround-sheet.png"
+        },
+        {
+          "id": "1f3ca7ac8dcd",
+          "name": "prompt-to-generate.md",
+          "path": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/natan/versions/base/prompt-to-generate.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "97aeb466b141",
+          "name": "pose-sheet.png",
+          "path": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/natan/versions/base/pose-sheet.png",
+          "type": "image",
+          "thumbnail": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/natan/versions/base/pose-sheet.png"
+        },
+        {
+          "id": "e2ba50544828",
+          "name": "portrait-front.png",
+          "path": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/natan/versions/base/portrait-front.png",
+          "type": "image",
+          "thumbnail": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/natan/versions/base/portrait-front.png"
+        },
+        {
+          "id": "64fb9ddeb71e",
+          "name": "full-body-front.png",
+          "path": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/natan/versions/base/full-body-front.png",
+          "type": "image",
+          "thumbnail": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/natan/versions/base/full-body-front.png"
+        },
+        {
+          "id": "561aead3fae4",
+          "name": "expression-sheet.png",
+          "path": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/natan/versions/base/expression-sheet.png",
+          "type": "image",
+          "thumbnail": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/natan/versions/base/expression-sheet.png"
+        },
+        {
+          "id": "1b85578e0c1c",
+          "name": "turnaround-sheet.png",
+          "path": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/lena/versions/base/turnaround-sheet.png",
+          "type": "image",
+          "thumbnail": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/lena/versions/base/turnaround-sheet.png"
+        },
+        {
+          "id": "5ebb4f0e0263",
+          "name": "prompt-to-generate.md",
+          "path": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/lena/versions/base/prompt-to-generate.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "f2d4959bd01a",
+          "name": "pose-sheet.png",
+          "path": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/lena/versions/base/pose-sheet.png",
+          "type": "image",
+          "thumbnail": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/lena/versions/base/pose-sheet.png"
+        },
+        {
+          "id": "05177d4a3089",
+          "name": "portrait-front.png",
+          "path": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/lena/versions/base/portrait-front.png",
+          "type": "image",
+          "thumbnail": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/lena/versions/base/portrait-front.png"
+        },
+        {
+          "id": "7447f8c6069f",
+          "name": "full-body-front.png",
+          "path": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/lena/versions/base/full-body-front.png",
+          "type": "image",
+          "thumbnail": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/lena/versions/base/full-body-front.png"
+        },
+        {
+          "id": "1f89af1dd537",
+          "name": "expression-sheet.png",
+          "path": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/lena/versions/base/expression-sheet.png",
+          "type": "image",
+          "thumbnail": "05-AI-GENERATION/comic-natan-ep01/img-memory/assets/main-characters/lena/versions/base/expression-sheet.png"
+        }
+      ],
+      "recentCommits": [
+        {
+          "sha": "d1d1a6f",
+          "date": "2026-12-05T19:34:30Z",
+          "message": "feat(NATAN): komiks 2 strony x 5 efektow + wideo 30 s (lektor+napisy) na Pages",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/d1d1a6fa6a8002ffe8a7aaf6010006ab2aa6da34"
+        }
+      ],
+      "updatedAt": "2026-12-05T19:34:30Z"
     },
     {
       "id": "11f378786de4",
@@ -1219,49 +1344,6 @@
         }
       ],
       "updatedAt": "2026-12-05T18:24:21Z"
-    },
-    {
-      "id": "7cf11c97c749",
-      "name": "AI image, video and audio workflows",
-      "description": "NATAN STUDIO production area. No delivered projects are registered here yet. 1. Copy a suitable starter from ../10-TEMPLATES/ into a named project folder. 2. Fill out its brief, ownership, status and delivery criteria.",
-      "folder": "05-AI-GENERATION",
-      "repo": "03N",
-      "kind": "workspace-area",
-      "category": "AI PROJECTS",
-      "status": "Workspace Ready",
-      "tech": [
-        "Markdown"
-      ],
-      "thumbnail": "assets/img/mark.svg",
-      "liveUrl": "",
-      "localHref": "",
-      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/05-AI-GENERATION",
-      "readmePath": "05-AI-GENERATION/README.md",
-      "readmeExcerpt": "# AI image, video and audio workflows\n\nNATAN STUDIO production area. No delivered projects are registered here yet.\n\n## Workflow\n\n1. Copy a suitable starter from `../10-TEMPLATES/` into a named project folder.\n2. Fill out its brief, ownership, status and delivery criteria.\n3. Keep editable work in `source/` and licensed inputs in `assets/`.\n4. Store only small approved deliverables in Git; use external storage for large media.\n5. Register public projects in `assets/js/projects.js` at the repository root.\n\nDo not upload client secrets, personal information, API keys or unlicensed media.\nSee [the handbook](../15-DOCUMENTATION/README.md).\n",
-      "filesCount": 1,
-      "videosCount": 0,
-      "imagesCount": 0,
-      "docsCount": 1,
-      "totalSize": 644,
-      "subfolders": [],
-      "sampleMedia": [
-        {
-          "id": "46c48b5bf6c7",
-          "name": "README.md",
-          "path": "05-AI-GENERATION/README.md",
-          "type": "document",
-          "thumbnail": ""
-        }
-      ],
-      "recentCommits": [
-        {
-          "sha": "4b19b5b",
-          "date": "2026-12-04T17:55:09Z",
-          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
-        }
-      ],
-      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "fbba895e44e3",

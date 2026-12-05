@@ -11,12 +11,16 @@ on:
       - image-library.html
       - google-flow.html
       - repo.html
+      - gallery.html
+      - media-index.json
       - 'image-library/**'
       - 'google-flow/**'
       - 'repo-explorer/**'
+      - 'gallery/**'
       - 'assets/**'
       - '01-WEBSITES/NATAN-STUDIO-ANIME/**'
-      - '03-ANIMATION/NatanAnime001/**'
+      - '03-ANIMATION/**'
+      - 'GOOGLE-FLOW/**'
       - 'NATAN_STUDIO_ANIME/**'
       - 'NATAN_STUDIO/**'
       - '.github/workflows/pages.yml'
@@ -40,10 +44,11 @@ jobs:
       - name: Stage public site and NATAN STUDIO ANIME deliverables
         run: |
           mkdir -p _site/01-WEBSITES _site/03-ANIMATION _site/NATAN_STUDIO_ANIME _site/NATAN_STUDIO
-          cp index.html shots.html environments.html anime.html series.html image-library.html google-flow.html repo.html .nojekyll _site/
-          cp -R assets image-library google-flow repo-explorer _site/
+          cp index.html shots.html environments.html anime.html series.html image-library.html google-flow.html repo.html gallery.html media-index.json .nojekyll _site/
+          cp -R assets image-library google-flow repo-explorer gallery _site/
           cp -R 01-WEBSITES/NATAN-STUDIO-ANIME _site/01-WEBSITES/NATAN-STUDIO-ANIME
           cp -R 03-ANIMATION/NatanAnime001 _site/03-ANIMATION/NatanAnime001
+          [ -d GOOGLE-FLOW ] && cp -R GOOGLE-FLOW _site/GOOGLE-FLOW || true
           cp -R NATAN_STUDIO_ANIME/08_FINAL_RENDERS _site/NATAN_STUDIO_ANIME/08_FINAL_RENDERS
           cp -R NATAN_STUDIO_ANIME/09_THUMBNAILS _site/NATAN_STUDIO_ANIME/09_THUMBNAILS
           cp NATAN_STUDIO_ANIME/SHOT_LIST.csv NATAN_STUDIO_ANIME/SHOT_REPORT.md NATAN_STUDIO_ANIME/TRAILER_REPORT.md _site/NATAN_STUDIO_ANIME/

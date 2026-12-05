@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#090c14" />
+    <meta
+      name="description"
+      content="MASTER MEDIA GALLERY — automatyczna, zjednoczona galeria wszystkich filmów (Google Flow, Zwiastuny, 50 Shots) i zdjęć NATAN STUDIO ANIME zasilana przez GitHub Actions i media-index.json."
+    />
+    <title>MASTER MEDIA GALLERY — Auto-Updated Video &amp; Image Hub · NATAN STUDIO ANIME</title>
+    <link rel="icon" href="../assets/img/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark">N<span>↗</span></span>
+          <span class="brand-text">
+            <strong>MASTER MEDIA GALLERY</strong>
+            <small>AUTO-UPDATED · MEDIA-INDEX.JSON</small>
+          </span>
+        </a>
+
+        <nav class="top-nav" aria-label="Nawigacja">
+          <a href="../index.html">Dashboard</a>
+          <a href="../google-flow/">Google Flow Raw</a>
+          <a href="../image-library/">Image Library (Repo)</a>
+          <a href="../repo-explorer/">Repo Explorer</a>
+          <a href="../01-WEBSITES/NATAN-STUDIO-ANIME/">Anime Studio</a>
+          <a href="../01-WEBSITES/NATAN-STUDIO-ANIME/shots/">50 Shots</a>
+          <a href="../01-WEBSITES/NATAN-STUDIO-ANIME/environments.html">21 Scenerii</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">AUTOMATIC VIDEO DETECTION SYSTEM · ALL-IN-ONE GALLERY</span>
+          <h1>
+            Jedna główna galeria wszystkich <span class="accent">filmów i grafik</span> NATAN
+            STUDIO.
+          </h1>
+          <p class="hero-lead">
+            <strong>Zasada: nowy film w folderze = nowy film na stronie.</strong> Galeria ładuje
+            centralny indeks <code>media-index.json</code> budowany automatycznie przez
+            <strong>GitHub Actions</strong> przy każdym pushu — łączy wszystkie surowe filmy z
+            Google Flow, 6 zwiastunów, 50 Shots, postacie NATAN/LENA/Zwierzęta, 21 scenerii oraz
+            klatki BTS bez ręcznej edycji kodu.
+          </p>
+        </div>
+
+        <aside class="sync-card" aria-live="polite">
+          <div class="sync-row">
+            <span class="dot" id="sync-dot"></span>
+            <strong id="sync-title">Ładowanie media-index.json…</strong>
+          </div>
+          <p class="sync-meta" id="sync-meta">Sprawdzanie najnowszej rewizji indeksu…</p>
+          <div class="sync-controls">
+            <button type="button" class="btn btn-primary btn-sm" id="refresh-now-btn">
+              ↻ Sprawdź nowe filmy
+            </button>
+            <label class="toggle-inline">
+              <input type="checkbox" id="auto-refresh-toggle" checked />
+              <span>Auto-odświeżanie (45 s)</span>
+            </label>
+          </div>
+        </aside>
+      </section>
+
+      <div class="new-alert" id="new-alert" hidden role="status"></div>
+
+      <section class="stats-grid" aria-label="Statystyki indeksu mediów">
+        <article class="stat-box">
+          <span class="stat-label">UNIKALNE WIDEO</span>
+          <strong class="stat-num" id="st-videos">—</strong>
+          <small id="st-videos-sub">Wszystkie klipy MP4/MOV/WEBM</small>
+        </article>
+        <article class="stat-box">
+          <span class="stat-label">GOOGLE FLOW RAW</span>
+          <strong class="stat-num" id="st-flow">—</strong>
+          <small>Automatycznie wykryte z Flow</small>
+        </article>
+        <article class="stat-box">
+          <span class="stat-label">UNIKALNE ZDJĘCIA</span>
+          <strong class="stat-num" id="st-images">—</strong>
+          <small id="st-images-sub">Postacie, tła, BTS, plakaty</small>
+        </article>
+        <article class="stat-box">
+          <span class="stat-label">FOLDERY Z MEDIAMI</span>
+          <strong class="stat-num" id="st-folders">—</strong>
+          <small id="st-dirs-sub">Przeskanowane katalogi: —</small>
+        </article>
+        <article class="stat-box">
+          <span class="stat-label">REWIZJA INDEKSU</span>
+          <strong class="stat-num" id="st-rev">—</strong>
+          <small id="st-updated">—</small>
+        </article>
+      </section>
+
+      <section class="controls" aria-label="Filtry Master Media Gallery">
+        <div class="cat-tabs" id="cat-tabs" role="tablist">
+          <button type="button" class="cat-tab active" data-cat="all">
+            WSZYSTKO <span class="cnt" data-cnt="all">0</span>
+          </button>
+          <button type="button" class="cat-tab" data-cat="videos">
+            🎬 WSZYSTKIE WIDEO <span class="cnt" data-cnt="videos">0</span>
+          </button>
+          <button type="button" class="cat-tab" data-cat="google-flow-raw">
+            ✦ GOOGLE FLOW RAW <span class="cnt" data-cnt="google-flow-raw">0</span>
+          </button>
+          <button type="button" class="cat-tab" data-cat="trailers">
+            🎥 ZWIASTUNY <span class="cnt" data-cnt="trailers">0</span>
+          </button>
+          <button type="button" class="cat-tab" data-cat="shots-50">
+            🎞 50 SHOTS <span class="cnt" data-cnt="shots-50">0</span>
+          </button>
+          <button type="button" class="cat-tab" data-cat="characters">
+            🧑‍🎨 POSTACIE <span class="cnt" data-cnt="characters">0</span>
+          </button>
+          <button type="button" class="cat-tab" data-cat="environments">
+            🏙 SCENERIE <span class="cnt" data-cnt="environments">0</span>
+          </button>
+          <button type="button" class="cat-tab" data-cat="bts-posters">
+            📸 BTS &amp; PLAKATY <span class="cnt" data-cnt="bts-posters">0</span>
+          </button>
+          <button type="button" class="cat-tab" data-cat="favorites">
+            ★ ULUBIONE <span class="cnt" data-cnt="favorites">0</span>
+          </button>
+        </div>
+
+        <div class="filter-bar">
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Szukaj po nazwie pliku, tytule, ścieżce, folderze lub Flow ID…"
+            aria-label="Szukaj mediów"
+          />
+          <select id="folder-select" aria-label="Filtruj według folderu">
+            <option value="">Wszystkie foldery</option>
+          </select>
+          <select id="sort-select" aria-label="Sortowanie">
+            <option value="latest">Najnowsze (LATEST)</option>
+            <option value="videos-first">Najpierw wideo</option>
+            <option value="size-desc">Największe pliki</option>
+            <option value="name-asc">Nazwa A → Z</option>
+            <option value="path-asc">Ścieżka A → Z</option>
+          </select>
+          <label class="toggle-inline">
+            <input type="checkbox" id="dedupe-toggle" checked />
+            <span>Ukryj duplikaty SHA-256</span>
+          </label>
+        </div>
+      </section>
+
+      <div class="results-bar">
+        <p id="results-summary">Ładowanie…</p>
+        <button type="button" class="btn btn-ghost btn-sm" id="reset-btn" hidden>Resetuj filtry</button>
+      </div>
+
+      <section class="media-grid" id="media-grid" aria-live="polite"></section>
+
+      <div class="empty-box" id="empty-box" hidden>
+        <h2>Brak pasujących materiałów</h2>
+        <p>Zmień wyszukiwaną frazę lub zresetuj filtry.</p>
+        <button type="button" class="btn btn-primary btn-sm" id="empty-reset-btn">Pokaż wszystko</button>
+      </div>
+
+      <div class="more-bar" id="more-bar" hidden>
+        <button type="button" class="btn btn-primary" id="load-more-btn">Załaduj więcej</button>
+      </div>
+      <div id="sentinel" class="sentinel" aria-hidden="true"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>NATAN STUDIO ANIME · MASTER MEDIA GALLERY (Auto-Sync via GitHub Actions)</span>
+        <span>
+          Indeks: <a href="../media-index.json" target="_blank" rel="noopener">media-index.json ↗</a>
+          ·
+          <a href="https://github.com/adrianmikigo-cloud/03N" target="_blank" rel="noopener">GitHub 03N ↗</a>
+        </span>
+      </div>
+    </footer>
+
+    <!-- Lightbox Wideo + Zdjęcia -->
+    <dialog id="media-dialog" class="media-dialog" aria-label="Odtwarzacz / Podgląd multimediów">
+      <div class="dlg-shell">
+        <header class="dlg-head">
+          <div class="dlg-title-wrap">
+            <span class="dlg-counter" id="dlg-counter">1 / 1</span>
+            <h2 id="dlg-title">—</h2>
+          </div>
+          <div class="dlg-head-btns">
+            <button type="button" class="icon-btn" id="dlg-fav" aria-label="Ulubione">☆</button>
+            <button type="button" class="icon-btn" id="dlg-close" aria-label="Zamknij">×</button>
+          </div>
+        </header>
+
+        <div class="dlg-stage" id="dlg-stage">
+          <button type="button" class="nav-btn prev" id="dlg-prev" aria-label="Poprzedni">←</button>
+          <div class="dlg-media-box" id="dlg-media-box"></div>
+          <button type="button" class="nav-btn next" id="dlg-next" aria-label="Następny">→</button>
+        </div>
+
+        <div class="dlg-meta">
+          <dl class="meta-grid" id="dlg-meta-grid"></dl>
+          <div class="dlg-actions">
+            <a class="btn btn-primary btn-sm" id="dlg-open" href="#" target="_blank" rel="noopener">
+              ↗ Otwórz oryginał
+            </a>
+            <a class="btn btn-ghost btn-sm" id="dlg-download" href="#" download>⬇ Pobierz</a>
+            <button type="button" class="btn btn-ghost btn-sm" id="dlg-copy-path">⧉ Kopiuj ścieżkę</button>
+            <a class="btn btn-ghost btn-sm" id="dlg-github" href="#" target="_blank" rel="noopener">
+              GitHub ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>

@@ -1,93 +1,86 @@
-/* GOOGLE FLOW ORIGINALS — Raw unedited Google Flow MP4 archive + theme switcher */
+/* GOOGLE FLOW ORIGINALS — Automatically driven by ../media-index.json
+ * Detects every raw Google Flow clip across the repository (including newly
+ * added folders like GOOGLE-FLOW/NEW-EPISODE/) with zero manual HTML/JS edits.
+ */
 (() => {
   "use strict";
 
   const THEME_KEY = "natan_google_flow_theme_v1";
+  const INDEX_URL = "../media-index.json";
+  const AUTO_REFRESH_MS = 45 * 1000;
 
-  const RAW_FLOW_CLIPS = [
-    {
-      id: "53e763e3",
-      num: "RAW 01",
-      title: "Masked Warrior Removes Face Mask (Dach Miasta)",
-      repoPath: "03-ANIMATION/NatanAnime001/Masked_warrior_removes_face_mask_53e763e3.mp4",
-      poster: "../01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
-      size: "3.00 MB",
-      bitrate: "3175 kb/s",
-      resolution: "1280×720",
-      fps: "24 fps",
-      duration: "7.93 s",
+  // Optional rich Polish scene notes keyed by Google Flow 8-hex ID.
+  // Any newly uploaded clip without a note here still appears automatically!
+  const SCENE_NOTES = {
+    "24ea3d30": {
       whatItIs:
-        "Kultowe ujęcie z dachu nad nocną metropolią — zamaskowany wojownik powoli zdejmuje maskę i ujawnia twarz NATANA. Czysty plik z Google Flow: widać oryginalną pracę kamery, animację włosów na wietrze oraz oryginalny dźwięk otoczenia bez żadnego podkładu muzycznego.",
+        "NATAN i Lena spacerują razem słoneczną japońską ulicą w towarzystwie całego stada Animal Companions (pies, wilk, lis, kot, lew i lwica). Surowy plik prosto z Google Flow (7.1 Mb/s) — pełen detali i ruchu tła bez żadnego montażu.",
+      usedIn: "Nowa sekwencja otwierająca + MASTER MEDIA GALLERY.",
+    },
+    "f1546876": {
+      whatItIs:
+        "NATAN i Lena w czarnych koszulkach „natan” idą wieczorną japońską uliczką, a tuż nad nimi na dachu stoi tajemniczy obserwator w płaszczu. 100% surowy eksport Google Flow z naturalnym oświetleniem i dźwiękiem.",
+      usedIn: "Wątek obserwatora w Sezonie 1 + MASTER MEDIA GALLERY.",
+    },
+    "0c93fb25": {
+      whatItIs:
+        "Kameralna scena w pracowni artystycznej — NATAN i Lena siedzą przy biurku i wspólnie tworzą szkice na tablecie i w szkicowniku w ciepłym dziennym świetle. Czysty, nieobrobiony klip Google Flow.",
+      usedIn: "Sceny relacji bohaterów (Pracownia Artystyczna) + MASTER MEDIA GALLERY.",
+    },
+    "7ba37003": {
+      whatItIs:
+        "Nocna sylwetka tajemniczej postaci w długim, powiewającym na wietrze płaszczu na dachach miasta. Oryginalny plik z Google Flow bez żadnego color gradingu — czysty kontrast nocnego kadru.",
+      usedIn: "Sceny tajemnicy i napięcia (Dark Cinematic) + MASTER MEDIA GALLERY.",
+    },
+    "53e763e3": {
+      whatItIs:
+        "Kultowe ujęcie z dachu nad nocną metropolią — zamaskowany wojownik powoli zdejmuje maskę i ujawnia twarz NATANA. Czysty plik z Google Flow: widać oryginalną pracę kamery, animację włosów na wietrze oraz oryginalny dźwięk otoczenia.",
       usedIn: "Hero strony głównej + ujęcia otwierające w 50 Shot Collection i zwiastunach NEW SEASON.",
     },
-    {
-      id: "fd2bb9f5",
-      num: "RAW 02",
-      title: "Warrior Rescuing Civilian in City (Akcja Ratunkowa)",
-      repoPath: "03-ANIMATION/NatanAnime001/Warrior_rescuing_civilian_in_city_fd2bb9f5.mp4",
-      poster: "../01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/warrior-rescue.jpg",
-      size: "3.94 MB",
-      bitrate: "4164 kb/s",
-      resolution: "1280×720",
-      fps: "24 fps",
-      duration: "7.93 s",
+    "fd2bb9f5": {
       whatItIs:
-        "Najbardziej dynamiczny klip akcji z najwyższym bitratem (4.16 Mb/s) — NATAN wkracza w środek zagrożenia na miejskiej ulicy, by ocalić cywila. Surowy wyrender prosto z silnika Veo pokazuje naturalną fizykę ruchu, efekty świetlne i oryginalne audio sceny.",
+        "Dynamiczny klip akcji — NATAN wkracza w środek zagrożenia na miejskiej ulicy, by ocalić cywila. Surowy render prosto z silnika Veo pokazuje naturalną fizykę ruchu, efekty świetlne i oryginalne audio sceny.",
       usedIn: "Sekwencje akcji w Epic Action Trailer oraz kategorii Action & Combat (50 Shots).",
     },
-    {
-      id: "452ed965",
-      num: "RAW 03",
-      title: "Natan Sitting in Bedroom (Cicha Scena w Pokoju)",
-      repoPath: "03-ANIMATION/NatanAnime001/Natan_sitting_in_bedroom_452ed965.mp4",
-      poster: "../01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-bedroom.jpg",
-      size: "2.30 MB",
-      bitrate: "2436 kb/s",
-      resolution: "1280×720",
-      fps: "24 fps",
-      duration: "7.93 s",
+    "452ed965": {
       whatItIs:
-        "Kameralna, emocjonalna scena — NATAN siedzi w swoim pokoju w zamyśleniu, w spokojnym świetle dziennym. Bez żadnej obróbki widać subtelny ruch oczu, naturalną paletę barw Google Flow oraz cichy klimat przed przemianą bohatera.",
+        "Kameralna, emocjonalna scena — NATAN siedzi w swoim pokoju w zamyśleniu, w spokojnym świetle dziennym. Bez żadnej obróbki widać subtelny ruch oczu, naturalną paletę barw Google Flow oraz cichy klimat przed przemianą.",
       usedIn: "Emotional Story Trailer oraz ujęcia Character & Emotion w 50 Shot Collection.",
     },
-    {
-      id: "197c8fde",
-      num: "RAW 04",
-      title: "Cinematic Anime Animation Showcase (Prezentacja Postaci)",
-      repoPath: "03-ANIMATION/NatanAnime001/Cinematic_anime_animation_featuring_this_197c8fde.mp4",
-      poster: "../01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/cinematic-showcase.jpg",
-      size: "1.97 MB",
-      bitrate: "2086 kb/s",
-      resolution: "1280×720",
-      fps: "24 fps",
-      duration: "7.93 s",
+    "197c8fde": {
       whatItIs:
-        "Filmowa prezentacja bohatera wygenerowana wprost z arkusza referencyjnego (Ingredients to Video). Doskonały przykład tego, jak Google Flow zachowuje spójność rysów twarzy, fryzury i stylu anime bez jakiegokolwiek retuszu w postprodukcji.",
+        "Filmowa prezentacja bohatera wygenerowana wprost z arkusza referencyjnego (Ingredients to Video). Doskonały przykład spójności rysów twarzy, fryzury i stylu anime bez jakiegokolwiek retuszu.",
       usedIn: "Anime Opening Trailer i sekcja Featured Showcase.",
     },
-    {
-      id: "1ab20a85",
-      num: "RAW 05",
-      title: "Natan Discovered by Mysterious Observer (Tajemnicze Odkrycie)",
-      repoPath: "03-ANIMATION/NatanAnime001/Natan_discovered_by_mysterious_o…_1ab20a85.mp4",
-      poster: "../01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-discovered.jpg",
-      size: "1.62 MB",
-      bitrate: "1716 kb/s",
-      resolution: "1280×720",
-      fps: "24 fps",
-      duration: "7.93 s",
+    "1ab20a85": {
       whatItIs:
-        "Napięciowa scena zwrotna — tajemnicza postać odkrywa sekret NATANA. Oryginalna, surowa ścieżka prosto z Google Flow bez dodanego kontrastu czy efektów dźwiękowych pozwala zobaczyć wyjściowe kadrowanie i tempo animacji modelu.",
+        "Napięciowa scena zwrotna — tajemnicza postać odkrywa sekret NATANA. Oryginalna, surowa ścieżka prosto z Google Flow bez dodanego kontrastu czy efektów dźwiękowych.",
       usedIn: "Dark Cinematic Trailer oraz sceny napięcia (Atmospheric / Mystery) w 50 Shots.",
     },
-  ];
+  };
 
   const encodeRepoPath = (p) => p.split("/").map(encodeURIComponent).join("/");
+  const esc = (s) =>
+    String(s ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+
+  function formatBytes(b) {
+    if (!Number.isFinite(b) || b < 0) return "—";
+    if (b < 1024 * 1024) return `${(b / 1024).toFixed(1)} KB`;
+    return `${(b / (1024 * 1024)).toFixed(2)} MB`;
+  }
 
   const grid = document.getElementById("raw-grid");
+  const titleHeading = document.getElementById("videos-title");
   const dlg = document.getElementById("flow-dialog");
   const dlgVideo = document.getElementById("dlg-video");
   const toast = document.getElementById("toast");
+
+  let clips = [];
+  let lastRevision = null;
 
   let toastTimer = null;
   function showToast(msg) {
@@ -124,73 +117,119 @@
   }
 
   function openCinema(clip) {
-    const src = `../${encodeRepoPath(clip.repoPath)}`;
-    document.getElementById("dlg-badge").textContent = `${clip.num} · GOOGLE FLOW ID: ${clip.id}`;
+    const src = `../${encodeRepoPath(clip.path)}`;
+    const poster = clip.thumbnail ? `../${encodeRepoPath(clip.thumbnail)}` : "";
+    const note = SCENE_NOTES[clip.flowId];
+    document.getElementById("dlg-badge").textContent =
+      `GOOGLE FLOW RAW${clip.flowId ? ` · ID: ${clip.flowId}` : ""}`;
     document.getElementById("dlg-title").textContent = clip.title;
-    document.getElementById("dlg-desc").textContent = clip.whatItIs;
+    document.getElementById("dlg-desc").textContent =
+      note?.whatItIs ||
+      `Automatycznie wykryty surowy plik wideo z folderu ${clip.folder} — zero obróbki, oryginalny eksport.`;
     document.getElementById("dlg-specs").textContent =
-      `Plik: ${clip.repoPath} · ${clip.resolution} · ${clip.fps} · ${clip.duration} · ${clip.bitrate} · ${clip.size} · encoder: Google`;
+      `Plik: ${clip.path} · ${clip.width || "?"}×${clip.height || "?"} · ${clip.fps || "?"} fps · ${clip.duration ? clip.duration.toFixed(2) + " s" : "?"} · ${clip.bitrateKbps ? clip.bitrateKbps + " kb/s" : ""} · ${formatBytes(clip.size)}${clip.encoder ? ` · encoder: ${clip.encoder}` : ""}`;
     document.getElementById("dlg-open").href = src;
     document.getElementById("dlg-download").href = src;
     dlgVideo.pause();
     dlgVideo.src = src;
-    dlgVideo.poster = clip.poster;
+    if (poster) dlgVideo.poster = poster;
     dlg.showModal();
     dlgVideo.play().catch(() => {});
   }
 
   function renderClips() {
-    grid.innerHTML = RAW_FLOW_CLIPS.map((clip, i) => {
-      const src = `../${encodeRepoPath(clip.repoPath)}`;
-      return (
-        `<article class="raw-card">` +
-        `<div class="raw-video-box">` +
-        `<video controls playsinline preload="metadata" poster="${clip.poster}" src="${src}"></video>` +
-        `<span class="raw-overlay-badge">RAW · ZERO OBRÓBKI · GOOGLE ENCODER</span>` +
-        `</div>` +
-        `<div class="raw-body">` +
-        `<div class="raw-top">` +
-        `<span class="raw-tag">${clip.num} · ORYGINAŁ GOOGLE FLOW</span>` +
-        `<span class="flow-id">Flow ID: ${clip.id}</span>` +
-        `</div>` +
-        `<h3>${clip.title}</h3>` +
-        `<p class="raw-what"><strong>O co chodzi:</strong> ${clip.whatItIs}</p>` +
-        `<p class="raw-what"><strong>Wykorzystanie w studio:</strong> ${clip.usedIn}</p>` +
-        `<div class="raw-file" title="Oryginalna ścieżka w repozytorium">${clip.repoPath}</div>` +
-        `<div class="raw-specs">` +
-        `<span>${clip.resolution}</span>` +
-        `<span>${clip.fps}</span>` +
-        `<span>${clip.duration}</span>` +
-        `<span>${clip.bitrate}</span>` +
-        `<span>${clip.size}</span>` +
-        `<span>AAC 48 kHz</span>` +
-        `</div>` +
-        `<div class="raw-actions">` +
-        `<button type="button" class="btn btn-primary btn-sm" data-cinema-idx="${i}">▶ Duży podgląd</button>` +
-        `<a class="btn btn-ghost btn-sm" href="${src}" target="_blank" rel="noopener">↗ Otwórz MP4</a>` +
-        `<a class="btn btn-ghost btn-sm" href="${src}" download>⬇ Pobierz</a>` +
-        `<button type="button" class="btn btn-ghost btn-sm" data-copy-path="${clip.repoPath}">⧉ Ścieżka</button>` +
-        `</div>` +
-        `</div>` +
-        `</article>`
-      );
-    }).join("");
+    if (titleHeading) {
+      titleHeading.textContent = `${clips.length} surowych klipów wideo prosto z Google Flow (Auto-Sync)`;
+    }
 
-    grid.addEventListener("click", (e) => {
-      const cinemaBtn = e.target.closest("[data-cinema-idx]");
-      if (cinemaBtn) {
-        openCinema(RAW_FLOW_CLIPS[Number(cinemaBtn.dataset.cinemaIdx)]);
+    if (!clips.length) {
+      grid.innerHTML = `<p>Brak wykrytych klipów Google Flow w <code>media-index.json</code>.</p>`;
+      return;
+    }
+
+    grid.innerHTML = clips
+      .map((clip, i) => {
+        const src = `../${encodeRepoPath(clip.path)}`;
+        const poster = clip.thumbnail ? `../${encodeRepoPath(clip.thumbnail)}` : "";
+        const note = SCENE_NOTES[clip.flowId];
+        const num = `RAW ${String(i + 1).padStart(2, "0")}`;
+        const desc =
+          note?.whatItIs ||
+          `Automatycznie wykryty klip z katalogu ${clip.folder} — oryginalny plik wideo dodany bezpośrednio do repozytorium bez ręcznej edycji strony.`;
+        const usedIn = note?.usedIn || "Automatycznie zsynchronizowany z MASTER MEDIA GALLERY.";
+
+        return (
+          `<article class="raw-card">` +
+          `<div class="raw-video-box">` +
+          `<video controls playsinline preload="metadata"${poster ? ` poster="${esc(poster)}"` : ""} src="${esc(src)}"></video>` +
+          `<span class="raw-overlay-badge">RAW · ZERO OBRÓBKI${clip.encoder ? ` · ${esc(clip.encoder.toUpperCase())}` : ""}</span>` +
+          `</div>` +
+          `<div class="raw-body">` +
+          `<div class="raw-top">` +
+          `<span class="raw-tag">${num} · ORYGINAŁ GOOGLE FLOW</span>` +
+          `<span class="flow-id">${clip.flowId ? `Flow ID: ${esc(clip.flowId)}` : `ID: ${esc(clip.id)}`}</span>` +
+          `</div>` +
+          `<h3>${esc(clip.title)}</h3>` +
+          `<p class="raw-what"><strong>O co chodzi:</strong> ${esc(desc)}</p>` +
+          `<p class="raw-what"><strong>Wykorzystanie:</strong> ${esc(usedIn)}</p>` +
+          `<div class="raw-file" title="Oryginalna ścieżka w repozytorium">${esc(clip.path)}</div>` +
+          `<div class="raw-specs">` +
+          (clip.width ? `<span>${clip.width}×${clip.height}</span>` : "") +
+          (clip.fps ? `<span>${clip.fps} fps</span>` : "") +
+          (clip.duration ? `<span>${clip.duration.toFixed(2)} s</span>` : "") +
+          (clip.bitrateKbps ? `<span>${clip.bitrateKbps} kb/s</span>` : "") +
+          `<span>${esc(formatBytes(clip.size))}</span>` +
+          `<span>${clip.audio ? "Audio AAC" : "Bez audio"}</span>` +
+          `</div>` +
+          `<div class="raw-actions">` +
+          `<button type="button" class="btn btn-primary btn-sm" data-cinema-idx="${i}">▶ Duży podgląd</button>` +
+          `<a class="btn btn-ghost btn-sm" href="${esc(src)}" target="_blank" rel="noopener">↗ Otwórz MP4</a>` +
+          `<a class="btn btn-ghost btn-sm" href="${esc(src)}" download>⬇ Pobierz</a>` +
+          `<button type="button" class="btn btn-ghost btn-sm" data-copy-path="${esc(clip.path)}">⧉ Ścieżka</button>` +
+          `</div>` +
+          `</div>` +
+          `</article>`
+        );
+      })
+      .join("");
+  }
+
+  async function loadFlowClips({ silent = false } = {}) {
+    try {
+      const res = await fetch(`${INDEX_URL}?v=${Date.now()}`, { cache: "no-store" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const doc = await res.json();
+      const incoming = (doc.items || []).filter(
+        (it) => it.type === "video" && it.category === "google-flow-raw" && !it.duplicateOf,
+      );
+      if (lastRevision !== null && doc.revision === lastRevision && incoming.length === clips.length) {
         return;
       }
-      const copyBtn = e.target.closest("[data-copy-path]");
-      if (copyBtn) {
-        const path = copyBtn.dataset.copyPath;
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(path).then(() => showToast("Skopiowano ścieżkę oryginalnego MP4"));
-        }
+      const prevCount = clips.length;
+      clips = incoming;
+      lastRevision = doc.revision ?? 1;
+      renderClips();
+      if (silent && prevCount > 0 && clips.length > prevCount) {
+        showToast(`✨ Wykryto nowe filmy z Google Flow (łącznie: ${clips.length})!`);
       }
-    });
+    } catch (err) {
+      if (!silent) {
+        grid.innerHTML = `<p>Nie udało się załadować <code>media-index.json</code> (${esc(err.message)}).</p>`;
+      }
+    }
   }
+
+  grid.addEventListener("click", (e) => {
+    const cinemaBtn = e.target.closest("[data-cinema-idx]");
+    if (cinemaBtn) {
+      openCinema(clips[Number(cinemaBtn.dataset.cinemaIdx)]);
+      return;
+    }
+    const copyBtn = e.target.closest("[data-copy-path]");
+    if (copyBtn && navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(copyBtn.dataset.copyPath).then(() => showToast("Skopiowano ścieżkę oryginalnego MP4"));
+    }
+  });
 
   document.getElementById("dlg-close").addEventListener("click", () => {
     dlgVideo.pause();
@@ -205,5 +244,8 @@
   dlg.addEventListener("close", () => dlgVideo.pause());
 
   initThemeSwitcher();
-  renderClips();
+  loadFlowClips({ silent: false });
+  setInterval(() => {
+    if (!document.hidden) loadFlowClips({ silent: true });
+  }, AUTO_REFRESH_MS);
 })();

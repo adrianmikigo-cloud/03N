@@ -67,6 +67,18 @@ const PROJECTS = [
     githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
   },
   {
+    name: "MASTER MEDIA GALLERY — Automatic Video Detection System",
+    category: "Tools & Software",
+    description:
+      "Zjednoczona galeria wszystkich filmów i grafik zasilana przez GitHub Actions (scan_media.py → media-index.json) z auto-odświeżaniem co 45s, miniaturami FFmpeg i deduplikacją SHA-256.",
+    status: "Completed",
+    preview: "assets/media-thumbs/a42094dc2640.jpg",
+    tech: ["GitHub Actions", "media-index.json", "Auto Thumbs", "SHA-256"],
+    folder: "gallery",
+    liveUrl: "gallery/",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/gallery",
+  },
+  {
     name: "REPOSITORY EXPLORER — Wgląd do Repozytoriów przez Pages",
     category: "Tools & Software",
     description:

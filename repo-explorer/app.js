@@ -23,6 +23,13 @@
       ghUrl: `https://github.com/${OWNER}/03N`,
     },
     {
+      badge: "AUTO-SYNC · ALL GALLERIES",
+      title: "MASTER MEDIA GALLERY — Auto Video & Image Hub",
+      desc: "Zjednoczona galeria wszystkich wideo i grafik napędzana przez GitHub Actions (media-index.json).",
+      pagesUrl: `https://${OWNER}.github.io/03N/gallery/`,
+      ghUrl: `https://github.com/${OWNER}/03N/tree/main/gallery`,
+    },
+    {
       badge: "IMAGE SCANNER",
       title: "IMAGE LIBRARY — Wszystkie Zdjęcia 03N",
       desc: "Automatyczny katalog wszystkich 504 zdjęć z całego repozytorium 03N.",

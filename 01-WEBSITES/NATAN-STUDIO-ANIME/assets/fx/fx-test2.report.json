@@ -1,0 +1,99 @@
+{
+  "mode": "test2",
+  "set": "particles+light",
+  "w": 960,
+  "h": 540,
+  "fps": 25,
+  "clip_seconds": 1.5,
+  "effects": 10,
+  "scenes": [
+    {
+      "scene": "ENV_012_CHERRY_GARDEN",
+      "title": "OGRÓD WIŚNIOWY",
+      "file": "012_cherry_garden-10-efektow.mp4",
+      "bytes": 2756040,
+      "seconds": 15.0,
+      "w": 960,
+      "h": 540,
+      "fps": 25,
+      "effects": [
+        "01-deszcz",
+        "02-snieg",
+        "03-platki",
+        "04-mgla",
+        "05-swietliki",
+        "06-blyskawica",
+        "07-promienie",
+        "08-rack-focus",
+        "09-aberracja",
+        "10-film-burn"
+      ]
+    },
+    {
+      "scene": "ENV_016_RAINY_CITY",
+      "title": "MIASTO W DESZCZU",
+      "file": "016_rainy_city-10-efektow.mp4",
+      "bytes": 2671647,
+      "seconds": 15.0,
+      "w": 960,
+      "h": 540,
+      "fps": 25,
+      "effects": [
+        "01-deszcz",
+        "02-snieg",
+        "03-platki",
+        "04-mgla",
+        "05-swietliki",
+        "06-blyskawica",
+        "07-promienie",
+        "08-rack-focus",
+        "09-aberracja",
+        "10-film-burn"
+      ]
+    },
+    {
+      "scene": "ENV_015_SUMMER_FESTIVAL",
+      "title": "LETNI FESTIWAL",
+      "file": "015_summer_festival-10-efektow.mp4",
+      "bytes": 2826869,
+      "seconds": 15.0,
+      "w": 960,
+      "h": 540,
+      "fps": 25,
+      "effects": [
+        "01-deszcz",
+        "02-snieg",
+        "03-platki",
+        "04-mgla",
+        "05-swietliki",
+        "06-blyskawica",
+        "07-promienie",
+        "08-rack-focus",
+        "09-aberracja",
+        "10-film-burn"
+      ]
+    },
+    {
+      "scene": "ENV_020_DREAM_WORLD",
+      "title": "DREAM WORLD",
+      "file": "020_dream_world-10-efektow.mp4",
+      "bytes": 2129595,
+      "seconds": 15.0,
+      "w": 960,
+      "h": 540,
+      "fps": 25,
+      "effects": [
+        "01-deszcz",
+        "02-snieg",
+        "03-platki",
+        "04-mgla",
+        "05-swietliki",
+        "06-blyskawica",
+        "07-promienie",
+        "08-rack-focus",
+        "09-aberracja",
+        "10-film-burn"
+      ]
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:56:41Z",
+  "generatedAt": "2026-12-05T20:06:32Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
-  "count": 32,
+  "count": 33,
   "items": [
     {
       "id": "c3ff1517cb10",
@@ -374,7 +374,7 @@
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/d006d1cb728f7203301c71a5314f4c55e03c3205"
         }
       ],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "988e02121901",
@@ -500,6 +500,73 @@
         }
       ],
       "updatedAt": "2026-12-05T19:34:30Z"
+    },
+    {
+      "id": "3d5bd5ad7c31",
+      "name": "skills audit",
+      "description": "Katalog 05-AI-GENERATION/skills-audit (5 plików).",
+      "folder": "05-AI-GENERATION/skills-audit",
+      "repo": "03N",
+      "kind": "project",
+      "category": "AI PROJECTS",
+      "status": "Active Media",
+      "tech": [
+        "Visual Assets",
+        "Markdown"
+      ],
+      "thumbnail": "05-AI-GENERATION/skills-audit/tests/test-displace.png",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/05-AI-GENERATION/skills-audit",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 5,
+      "videosCount": 0,
+      "imagesCount": 4,
+      "docsCount": 1,
+      "totalSize": 2245140,
+      "subfolders": [
+        "tests"
+      ],
+      "sampleMedia": [
+        {
+          "id": "0a0aebf1dd04",
+          "name": "test-displace.png",
+          "path": "05-AI-GENERATION/skills-audit/tests/test-displace.png",
+          "type": "image",
+          "thumbnail": "05-AI-GENERATION/skills-audit/tests/test-displace.png"
+        },
+        {
+          "id": "f9c5cc915b1c",
+          "name": "disp-y.png",
+          "path": "05-AI-GENERATION/skills-audit/tests/disp-y.png",
+          "type": "image",
+          "thumbnail": "05-AI-GENERATION/skills-audit/tests/disp-y.png"
+        },
+        {
+          "id": "f13350891b16",
+          "name": "disp-x.png",
+          "path": "05-AI-GENERATION/skills-audit/tests/disp-x.png",
+          "type": "image",
+          "thumbnail": "05-AI-GENERATION/skills-audit/tests/disp-x.png"
+        },
+        {
+          "id": "c9c16f2eb924",
+          "name": "depth-heuristic.png",
+          "path": "05-AI-GENERATION/skills-audit/tests/depth-heuristic.png",
+          "type": "image",
+          "thumbnail": "05-AI-GENERATION/skills-audit/tests/depth-heuristic.png"
+        },
+        {
+          "id": "c0e9d4fe1670",
+          "name": "AUDYT-SKILLS-40-TECHNIK.md",
+          "path": "05-AI-GENERATION/skills-audit/AUDYT-SKILLS-40-TECHNIK.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T20:05:46Z"
     },
     {
       "id": "11f378786de4",
@@ -1378,7 +1445,7 @@
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/9100cb8eff01159780e1a0a35145e3b2eeac99f7"
         }
       ],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "fbba895e44e3",
@@ -1425,15 +1492,9 @@
           "date": "2026-12-04T19:42:16Z",
           "message": "Add files via upload",
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/2dcaad3da6c9b532b01d3bd6c78dfb40c61eda2b"
-        },
-        {
-          "sha": "5e2c3e8",
-          "date": "2026-12-04T18:04:52Z",
-          "message": "Add files via upload",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/5e2c3e827fef76f7aae444462bc4dd9449144e7d"
         }
       ],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "d30e9ac0e93f",
@@ -1469,7 +1530,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "3a6081cddb1d",
@@ -1505,7 +1566,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "2f6b27ff7fd3",
@@ -1541,7 +1602,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "a493f8a8f7d6",
@@ -1577,7 +1638,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "1f1107dc7c9c",
@@ -1613,7 +1674,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "064de2d4ad41",
@@ -1649,7 +1710,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "2b0d4a45ba5d",
@@ -1685,7 +1746,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "9ad797f32465",
@@ -1721,7 +1782,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "06c7416353b5",
@@ -1757,7 +1818,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "1537ecf898a8",
@@ -1841,7 +1902,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "b8631912307d",
@@ -1925,7 +1986,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "0f7bfddbe6c0",
@@ -2009,7 +2070,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "8bd27feb17d2",
@@ -2093,7 +2154,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "871f3b8c11f5",
@@ -2177,7 +2238,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "8b50af38fc09",
@@ -2261,7 +2322,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "c4a9443433a1",
@@ -2345,7 +2406,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     },
     {
       "id": "8f69b882181c",
@@ -2429,7 +2490,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T19:56:13Z"
+      "updatedAt": "2026-12-05T20:06:18Z"
     }
   ]
 }

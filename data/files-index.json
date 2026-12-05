@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:56:41Z",
+  "generatedAt": "2026-12-05T20:06:32Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
-  "count": 705,
+  "count": 710,
   "items": [
     {
       "path": ".gitignore",
@@ -6441,7 +6441,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 7044099,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "assets/media-thumbs/0549ae45d497.jpg",
       "type": "video"
     },
@@ -7617,7 +7617,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 635,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7631,7 +7631,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 637,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7645,7 +7645,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 636,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7659,7 +7659,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 637,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7673,7 +7673,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 644,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8014,6 +8014,76 @@
       "type": "file"
     },
     {
+      "path": "05-AI-GENERATION/skills-audit/AUDYT-SKILLS-40-TECHNIK.md",
+      "name": "AUDYT-SKILLS-40-TECHNIK.md",
+      "ext": "md",
+      "folder": "05-AI-GENERATION/skills-audit",
+      "project": "05-AI-GENERATION/skills-audit",
+      "repo": "03N",
+      "group": "DOCUMENTS",
+      "category": "DOCUMENTS",
+      "size": 13028,
+      "updatedAt": "2026-12-05T20:05:46Z",
+      "thumbnail": "",
+      "type": "document"
+    },
+    {
+      "path": "05-AI-GENERATION/skills-audit/tests/depth-heuristic.png",
+      "name": "depth-heuristic.png",
+      "ext": "png",
+      "folder": "05-AI-GENERATION/skills-audit/tests",
+      "project": "05-AI-GENERATION/skills-audit",
+      "repo": "03N",
+      "group": "IMAGES",
+      "category": "IMAGES",
+      "size": 257938,
+      "updatedAt": "2026-12-05T20:05:46Z",
+      "thumbnail": "05-AI-GENERATION/skills-audit/tests/depth-heuristic.png",
+      "type": "image"
+    },
+    {
+      "path": "05-AI-GENERATION/skills-audit/tests/disp-x.png",
+      "name": "disp-x.png",
+      "ext": "png",
+      "folder": "05-AI-GENERATION/skills-audit/tests",
+      "project": "05-AI-GENERATION/skills-audit",
+      "repo": "03N",
+      "group": "IMAGES",
+      "category": "IMAGES",
+      "size": 103562,
+      "updatedAt": "2026-12-05T20:05:46Z",
+      "thumbnail": "05-AI-GENERATION/skills-audit/tests/disp-x.png",
+      "type": "image"
+    },
+    {
+      "path": "05-AI-GENERATION/skills-audit/tests/disp-y.png",
+      "name": "disp-y.png",
+      "ext": "png",
+      "folder": "05-AI-GENERATION/skills-audit/tests",
+      "project": "05-AI-GENERATION/skills-audit",
+      "repo": "03N",
+      "group": "IMAGES",
+      "category": "IMAGES",
+      "size": 2678,
+      "updatedAt": "2026-12-05T20:05:46Z",
+      "thumbnail": "05-AI-GENERATION/skills-audit/tests/disp-y.png",
+      "type": "image"
+    },
+    {
+      "path": "05-AI-GENERATION/skills-audit/tests/test-displace.png",
+      "name": "test-displace.png",
+      "ext": "png",
+      "folder": "05-AI-GENERATION/skills-audit/tests",
+      "project": "05-AI-GENERATION/skills-audit",
+      "repo": "03N",
+      "group": "IMAGES",
+      "category": "IMAGES",
+      "size": 1867934,
+      "updatedAt": "2026-12-05T20:05:46Z",
+      "thumbnail": "05-AI-GENERATION/skills-audit/tests/test-displace.png",
+      "type": "image"
+    },
+    {
       "path": "06-GAMES/README.md",
       "name": "README.md",
       "ext": "md",
@@ -8023,7 +8093,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 622,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8037,7 +8107,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 643,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8051,7 +8121,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 638,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8135,7 +8205,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 634,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8149,7 +8219,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 777,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8163,7 +8233,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1213,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8177,7 +8247,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 141,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8191,7 +8261,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8205,7 +8275,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 169,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8219,7 +8289,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 147,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8233,7 +8303,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 157,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8247,7 +8317,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 159,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8261,7 +8331,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1196,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8275,7 +8345,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 155,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8289,7 +8359,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8303,7 +8373,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 154,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8317,7 +8387,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 162,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8331,7 +8401,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 151,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8345,7 +8415,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 154,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8359,7 +8429,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1163,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8373,7 +8443,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 142,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8387,7 +8457,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8401,7 +8471,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 164,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8415,7 +8485,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 144,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8429,7 +8499,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 146,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8443,7 +8513,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 137,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8457,7 +8527,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1205,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8471,7 +8541,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 133,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8485,7 +8555,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8499,7 +8569,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 167,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8513,7 +8583,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 161,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8527,7 +8597,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 146,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8541,7 +8611,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 147,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8555,7 +8625,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1182,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8569,7 +8639,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 149,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8583,7 +8653,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8597,7 +8667,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 162,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8611,7 +8681,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 143,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8625,7 +8695,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 149,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8639,7 +8709,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 136,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8653,7 +8723,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1218,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8667,7 +8737,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 172,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8681,7 +8751,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8695,7 +8765,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 163,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8709,7 +8779,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 142,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8723,7 +8793,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 142,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8737,7 +8807,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 150,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8751,7 +8821,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1118,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8765,7 +8835,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 143,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8779,7 +8849,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8793,7 +8863,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 148,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8807,7 +8877,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 136,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8821,7 +8891,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 139,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8835,7 +8905,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 129,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8849,7 +8919,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1144,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8863,7 +8933,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 142,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8877,7 +8947,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8891,7 +8961,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 158,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8905,7 +8975,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 147,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8919,7 +8989,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 150,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8933,7 +9003,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 124,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8947,7 +9017,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 631,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8961,7 +9031,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 636,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8975,7 +9045,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 644,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8989,7 +9059,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 637,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9101,7 +9171,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 3152,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9115,7 +9185,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 4577,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9129,7 +9199,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1420,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9143,7 +9213,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1288,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9157,7 +9227,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1260,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9199,7 +9269,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 6107,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9255,7 +9325,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 185,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "assets/img/mark.svg",
       "type": "image"
     },
@@ -9465,7 +9535,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 58640,
-      "updatedAt": "2026-12-05T19:56:40Z",
+      "updatedAt": "2026-12-05T19:56:42Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9674,8 +9744,8 @@
       "repo": "03N",
       "group": "JSON",
       "category": "JSON",
-      "size": 358180,
-      "updatedAt": "2026-12-05T19:35:23Z",
+      "size": 361039,
+      "updatedAt": "2026-12-05T19:56:42Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9814,8 +9884,8 @@
       "repo": "03N",
       "group": "JSON",
       "category": "JSON",
-      "size": 23550,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "size": 44476,
+      "updatedAt": "2026-12-05T20:05:46Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9829,7 +9899,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 2206,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9843,7 +9913,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 6166,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9857,7 +9927,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 3082,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9871,7 +9941,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 4446,
-      "updatedAt": "2026-12-05T19:56:13Z",
+      "updatedAt": "2026-12-05T20:06:18Z",
       "thumbnail": "",
       "type": "file"
     }

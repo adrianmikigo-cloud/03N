@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:56:41Z",
+  "generatedAt": "2026-12-05T20:06:32Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
-  "count": 50,
+  "count": 51,
   "items": [
     {
       "id": "35212f26c3d4",
@@ -422,6 +422,16 @@
       "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/05-AI-GENERATION/comic-natan-ep01",
       "category": "AI PROJECTS",
       "project": "05-AI-GENERATION/comic-natan-ep01",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "c216165397d8",
+      "name": "skills audit (GitHub Folder)",
+      "description": "Katalog 05-AI-GENERATION/skills-audit (5 plików).",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/05-AI-GENERATION/skills-audit",
+      "category": "AI PROJECTS",
+      "project": "05-AI-GENERATION/skills-audit",
       "source": "Project Directory",
       "pinned": false
     },

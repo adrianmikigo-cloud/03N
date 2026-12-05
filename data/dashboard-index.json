@@ -1,43 +1,43 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:56:41Z",
+  "generatedAt": "2026-12-05T20:06:32Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
   "branch": "main",
   "pagesBase": "https://adrianmikigo-cloud.github.io/03N",
   "githubBase": "https://github.com/adrianmikigo-cloud/03N",
   "latestCommit": {
-    "sha": "05354a7",
-    "fullSha": "05354a76b7195976e9a33d9a0c658c78dfb71907",
-    "date": "2026-12-05T19:55:57Z",
+    "sha": "10488d5",
+    "fullSha": "10488d5a7ac53bbcb12e0edc92d745e16438be05",
+    "date": "2026-12-05T20:06:06Z",
     "author": "Miki",
-    "message": "Merge pull request #33 from adrianmikigo-cloud/arena/41d483c8-03n",
+    "message": "Merge pull request #34 from adrianmikigo-cloud/arena/41d483c8-03n",
     "filesCount": 0,
     "addedFiles": [],
     "modifiedFiles": [],
-    "url": "https://github.com/adrianmikigo-cloud/03N/commit/05354a76b7195976e9a33d9a0c658c78dfb71907"
+    "url": "https://github.com/adrianmikigo-cloud/03N/commit/10488d5a7ac53bbcb12e0edc92d745e16438be05"
   },
   "stats": {
-    "totalProjects": 32,
+    "totalProjects": 33,
     "websites": 11,
     "githubPages": 20,
     "repositories": 14,
     "videos": 62,
-    "images": 257,
+    "images": 261,
     "animations": 0,
     "audio": 7,
-    "documents": 175,
+    "documents": 176,
     "googleFlow": 31,
     "games": 1,
     "tools": 12,
-    "totalFiles": 705,
-    "totalLinks": 50,
-    "totalDirectories": 507
+    "totalFiles": 710,
+    "totalLinks": 51,
+    "totalDirectories": 535
   },
   "mediaCategoryCounts": {
-    "DOCUMENTS": 175,
+    "DOCUMENTS": 176,
     "ANIME": 416,
-    "IMAGES": 257,
+    "IMAGES": 261,
     "POSTERS": 40,
     "VIDEOS": 62,
     "CHARACTERS": 66,
@@ -95,7 +95,7 @@
       "sizeKb": 259247,
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-05T19:55:58Z",
+      "pushedAt": "2026-12-05T20:06:07Z",
       "updatedAt": "2026-12-04T21:20:33Z",
       "topics": []
     },
@@ -288,6 +288,67 @@
     }
   ],
   "recentCommits": [
+    {
+      "sha": "10488d5",
+      "fullSha": "10488d5a7ac53bbcb12e0edc92d745e16438be05",
+      "date": "2026-12-05T20:06:06Z",
+      "author": "Miki",
+      "message": "Merge pull request #34 from adrianmikigo-cloud/arena/41d483c8-03n",
+      "filesCount": 0,
+      "addedFiles": [],
+      "modifiedFiles": [],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/10488d5a7ac53bbcb12e0edc92d745e16438be05"
+    },
+    {
+      "sha": "3b27267",
+      "fullSha": "3b27267e0574cb97252c2857798ce8f6a0f7b869",
+      "date": "2026-12-05T20:05:46Z",
+      "author": "adrianmikigo-cloud",
+      "message": "chore(skills): audyt 40 technik animacji + 6 nowych skilli + OpenCV",
+      "filesCount": 137,
+      "addedFiles": [
+        ".agents/skills/blender-cinema-craft/SKILL.md",
+        ".agents/skills/blender-cinema-craft/references/blender53-api-notes.md",
+        ".agents/skills/blender-cinema-craft/scripts/asset_fetch.py",
+        ".agents/skills/blender-cinema-craft/scripts/cinema_kit.py",
+        ".agents/skills/blender-cinema-craft/scripts/image_to_3d.py",
+        ".agents/skills/blender-cinema-craft/scripts/lookdev_gate.py",
+        ".agents/skills/photo-editing-craft/.gitignore",
+        ".agents/skills/photo-editing-craft/CONTRIBUTING.md"
+      ],
+      "modifiedFiles": [
+        ".agents/skills/photo-editing-craft/LICENSE",
+        ".agents/skills/photo-editing-craft/README.md",
+        ".agents/skills/photo-editing-craft/SKILL.md",
+        ".agents/skills/photo-editing-craft/backends/photocraft-commands.tsv",
+        ".agents/skills/photo-editing-craft/backends/photocraft.md",
+        ".agents/skills/photo-editing-craft/backends/photoshop.md",
+        ".agents/skills/photo-editing-craft/craft/color-and-tone.md",
+        ".agents/skills/photo-editing-craft/craft/compositing.md"
+      ],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/3b27267e0574cb97252c2857798ce8f6a0f7b869"
+    },
+    {
+      "sha": "8bf68bc",
+      "fullSha": "8bf68bc28bf559c9e27797a4e791fe3c24c86537",
+      "date": "2026-12-05T19:56:42Z",
+      "author": "github-actions[bot]",
+      "message": "chore(media-index): auto-update media & command center indexes [skip ci]",
+      "filesCount": 8,
+      "addedFiles": [
+        "assets/media-thumbs/fe3a9ee19982.jpg"
+      ],
+      "modifiedFiles": [
+        "data/dashboard-index.json",
+        "data/files-index.json",
+        "data/links-index.json",
+        "data/media-index.json",
+        "data/projects-index.json",
+        "data/websites-index.json",
+        "media-index.json"
+      ],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/8bf68bc28bf559c9e27797a4e791fe3c24c86537"
+    },
     {
       "sha": "05354a7",
       "fullSha": "05354a76b7195976e9a33d9a0c658c78dfb71907",
@@ -679,47 +740,36 @@
         "repo-explorer/style.css"
       ],
       "url": "https://github.com/adrianmikigo-cloud/03N/commit/78a359843a9c417e532a191e076d4ade427ca8fc"
-    },
-    {
-      "sha": "1ff5594",
-      "fullSha": "1ff55947d256e4e7d567213b92dec952a9746e14",
-      "date": "2026-12-05T01:50:00Z",
-      "author": "github-actions[bot]",
-      "message": "chore(media-index): auto-update media gallery index [skip ci]",
-      "filesCount": 1,
-      "addedFiles": [],
-      "modifiedFiles": [
-        "media-index.json"
-      ],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/1ff55947d256e4e7d567213b92dec952a9746e14"
-    },
-    {
-      "sha": "618c730",
-      "fullSha": "618c73069c8cbfa7015190675de504fcbb6ddd4a",
-      "date": "2026-12-05T01:49:36Z",
-      "author": "Miki",
-      "message": "Merge pull request #25 from adrianmikigo-cloud/arena/1f80e94b-03n",
-      "filesCount": 0,
-      "addedFiles": [],
-      "modifiedFiles": [],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/618c73069c8cbfa7015190675de504fcbb6ddd4a"
-    },
-    {
-      "sha": "e470bb4",
-      "fullSha": "e470bb4b76887cac27437a47c33e971bafcfc4f2",
-      "date": "2026-12-05T01:49:27Z",
-      "author": "adrianmikigo-cloud",
-      "message": "fix(auto-media): normalize timestamps to UTC so newly uploaded videos always sort #1 in LATEST",
-      "filesCount": 2,
-      "addedFiles": [],
-      "modifiedFiles": [
-        "gallery/app.js",
-        "scripts/scan_media.py"
-      ],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/e470bb4b76887cac27437a47c33e971bafcfc4f2"
     }
   ],
   "recentActivity": [
+    {
+      "id": "fa7169ab878c",
+      "type": "commit",
+      "title": "Merge pull request #34 from adrianmikigo-cloud/arena/41d483c8-03n",
+      "detail": "Miki · 0 plików · 10488d5",
+      "date": "2026-12-05T20:06:06Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/10488d5a7ac53bbcb12e0edc92d745e16438be05",
+      "path": ""
+    },
+    {
+      "id": "d31c017fe043",
+      "type": "commit",
+      "title": "chore(skills): audyt 40 technik animacji + 6 nowych skilli + OpenCV",
+      "detail": "adrianmikigo-cloud · 137 plików · 3b27267",
+      "date": "2026-12-05T20:05:46Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/3b27267e0574cb97252c2857798ce8f6a0f7b869",
+      "path": ".agents/skills/blender-cinema-craft/SKILL.md"
+    },
+    {
+      "id": "521d5b3ce90f",
+      "type": "image",
+      "title": "chore(media-index): auto-update media & command center indexes [skip ci]",
+      "detail": "github-actions[bot] · 8 plików · 8bf68bc",
+      "date": "2026-12-05T19:56:42Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/8bf68bc28bf559c9e27797a4e791fe3c24c86537",
+      "path": "assets/media-thumbs/fe3a9ee19982.jpg"
+    },
     {
       "id": "53ee9cebd71b",
       "type": "commit",
@@ -1127,33 +1177,6 @@
       "date": "2026-12-05T01:44:34Z",
       "url": "https://github.com/adrianmikigo-cloud/03N/commit/36c7d0401c2be060e773abb40554a9d39680aba6",
       "path": "media-index.json"
-    },
-    {
-      "id": "6a39e337d71a",
-      "type": "commit",
-      "title": "Merge pull request #22 from adrianmikigo-cloud/arena/1f80e94b-03n",
-      "detail": "Miki · 0 plików · 6e006a3",
-      "date": "2026-12-05T01:44:04Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/6e006a354f1f03b86a2ddcef6931c22179610c68",
-      "path": ""
-    },
-    {
-      "id": "6e9e812e6f8d",
-      "type": "image",
-      "title": "feat(auto-media): add GitHub Actions automatic video detection, media-index.json & MASTER MEDIA GALLERY",
-      "detail": "adrianmikigo-cloud · 30 plików · 24a0e08",
-      "date": "2026-12-05T01:43:55Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/24a0e0881173b38228b9313d94be277e14e26990",
-      "path": ".github/workflows/update-media-gallery.yml"
-    },
-    {
-      "id": "184573ca7471",
-      "type": "video",
-      "title": "Add files via upload",
-      "detail": "Miki · 4 plików · 69cc5ff",
-      "date": "2026-12-05T01:32:04Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/69cc5ff4197b64f11b2a8d63df4064b1ff6f2955",
-      "path": "\"03-ANIMATION/NatanAnime001/Characters_walking_on_Japanese_s\\342\\200\\246_24ea3d30.mp4\""
     }
   ]
 }

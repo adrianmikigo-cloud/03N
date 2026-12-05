@@ -1,0 +1,12 @@
+{
+  "mode": "mix",
+  "shots": [
+    "04-burza-na-dachu"
+  ],
+  "seconds": 3.0,
+  "w": 960,
+  "h": 540,
+  "fps_out": 50,
+  "bytes": 2332100,
+  "note": "kazde ujecie = kilka efektow naraz, nie sekwencja"
+}

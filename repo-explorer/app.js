@@ -403,20 +403,24 @@
   }
 
   function dirStatsFor(prefix) {
+    // files / images / videos = recursive contents of the folder;
+    // folders = immediate subfolders
     const p = prefix ? `${prefix}/` : "";
-    let files = 0, images = 0, videos = 0, folders = new Set();
+    let files = 0, images = 0, videos = 0;
+    const subfolders = new Set();
     for (const it of state.treeItems) {
       if (!it.path.startsWith(p)) continue;
       const rest = it.path.slice(p.length);
       if (!rest) continue;
-      if (rest.includes("/")) { folders.add(rest.split("/")[0]); continue; }
+      const slash = rest.indexOf("/");
+      if (slash !== -1) subfolders.add(rest.slice(0, slash));
       if (it.type !== "blob") continue;
       files += 1;
       const e = getExt(it.path);
       if (IMAGE_EXTS.has(e)) images += 1;
       else if (VIDEO_EXTS.has(e)) videos += 1;
     }
-    return { files, images, videos, folders: folders.size };
+    return { files, images, videos, folders: subfolders.size };
   }
 
   function sortRows(rows) {
@@ -460,7 +464,7 @@
         `<span class="fcard-media">${media}</span>` +
         `<span class="fcard-body"><span class="fcard-name">${esc(name)}</span>` +
         `<span class="fcard-sub">${st.folders} podfolderów</span>` +
-        `<span class="fcard-meta"><span>${st.files} plików</span><span>🖼${st.images} 🎬${st.videos}</span></span>` +
+        `<span class="fcard-meta"><span>${st.files} plików</span><span>🖼${st.images} · 🎬${st.videos}</span></span>` +
         `</span></button>`
       );
     }

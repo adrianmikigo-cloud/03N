@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:35:22Z",
+  "generatedAt": "2026-12-05T19:56:41Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
-  "count": 49,
+  "count": 50,
   "items": [
     {
       "id": "35212f26c3d4",
@@ -138,7 +138,7 @@
     {
       "id": "8b1289882ea0",
       "name": "04 — GitHub Pages",
-      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/04 (Web).",
+      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/04 (JavaScript).",
       "url": "https://adrianmikigo-cloud.github.io/04/",
       "category": "OTHER",
       "project": "04",
@@ -238,7 +238,7 @@
     {
       "id": "9de2948e0c4a",
       "name": "Repo: 04",
-      "description": "Repozytorium GitHub (Multi)",
+      "description": "Repozytorium GitHub (JavaScript)",
       "url": "https://github.com/adrianmikigo-cloud/04",
       "category": "OTHER",
       "project": "04",
@@ -432,6 +432,16 @@
       "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/08-AUDIO-STUDIO/voice-profiles",
       "category": "MEDIA",
       "project": "08-AUDIO-STUDIO/voice-profiles",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "a2befad9a373",
+      "name": "natan 25d (GitHub Folder)",
+      "description": "Katalog 05-AI-GENERATION/natan-25d (2 plików).",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/05-AI-GENERATION/natan-25d",
+      "category": "AI PROJECTS",
+      "project": "05-AI-GENERATION/natan-25d",
       "source": "Project Directory",
       "pinned": false
     },

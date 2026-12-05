@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T19:35:22Z",
+  "generatedAt": "2026-12-05T19:56:41Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
   "branch": "main",
   "pagesBase": "https://adrianmikigo-cloud.github.io/03N",
   "githubBase": "https://github.com/adrianmikigo-cloud/03N",
   "latestCommit": {
-    "sha": "344ef85",
-    "fullSha": "344ef854469954999645b5b5cdd3a0179e08d6c6",
-    "date": "2026-12-05T19:34:49Z",
+    "sha": "05354a7",
+    "fullSha": "05354a76b7195976e9a33d9a0c658c78dfb71907",
+    "date": "2026-12-05T19:55:57Z",
     "author": "Miki",
-    "message": "Merge pull request #32 from adrianmikigo-cloud/arena/41d483c8-03n",
+    "message": "Merge pull request #33 from adrianmikigo-cloud/arena/41d483c8-03n",
     "filesCount": 0,
     "addedFiles": [],
     "modifiedFiles": [],
-    "url": "https://github.com/adrianmikigo-cloud/03N/commit/344ef854469954999645b5b5cdd3a0179e08d6c6"
+    "url": "https://github.com/adrianmikigo-cloud/03N/commit/05354a76b7195976e9a33d9a0c658c78dfb71907"
   },
   "stats": {
-    "totalProjects": 31,
+    "totalProjects": 32,
     "websites": 11,
     "githubPages": 20,
     "repositories": 14,
-    "videos": 61,
-    "images": 255,
+    "videos": 62,
+    "images": 257,
     "animations": 0,
     "audio": 7,
     "documents": 175,
     "googleFlow": 31,
     "games": 1,
     "tools": 12,
-    "totalFiles": 699,
-    "totalLinks": 49,
-    "totalDirectories": 505
+    "totalFiles": 705,
+    "totalLinks": 50,
+    "totalDirectories": 507
   },
   "mediaCategoryCounts": {
     "DOCUMENTS": 175,
+    "ANIME": 416,
+    "IMAGES": 257,
+    "POSTERS": 40,
+    "VIDEOS": 62,
     "CHARACTERS": 66,
-    "VIDEOS": 61,
-    "ANIME": 413,
-    "IMAGES": 255,
     "AUDIO": 7,
     "SCENES": 284,
     "GOOGLE FLOW": 31,
-    "POSTERS": 39,
     "LOGOS": 8,
     "PROMOTIONAL": 9
   },
@@ -57,12 +57,12 @@
       "pagesUrl": "https://adrianmikigo-cloud.github.io/04/",
       "hasPages": true,
       "defaultBranch": "main",
-      "language": "",
+      "language": "JavaScript",
       "sizeKb": 0,
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-05T19:12:00Z",
-      "updatedAt": "2026-12-05T19:12:00Z",
+      "pushedAt": "2026-12-05T19:53:26Z",
+      "updatedAt": "2026-12-05T19:53:32Z",
       "topics": []
     },
     {
@@ -75,7 +75,7 @@
       "hasPages": true,
       "defaultBranch": "main",
       "language": "HTML",
-      "sizeKb": 1473588,
+      "sizeKb": 1764960,
       "stars": 0,
       "forks": 0,
       "pushedAt": "2026-12-05T19:35:11Z",
@@ -95,7 +95,7 @@
       "sizeKb": 259247,
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-05T19:34:49Z",
+      "pushedAt": "2026-12-05T19:55:58Z",
       "updatedAt": "2026-12-04T21:20:33Z",
       "topics": []
     },
@@ -288,6 +288,59 @@
     }
   ],
   "recentCommits": [
+    {
+      "sha": "05354a7",
+      "fullSha": "05354a76b7195976e9a33d9a0c658c78dfb71907",
+      "date": "2026-12-05T19:55:57Z",
+      "author": "Miki",
+      "message": "Merge pull request #33 from adrianmikigo-cloud/arena/41d483c8-03n",
+      "filesCount": 0,
+      "addedFiles": [],
+      "modifiedFiles": [],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/05354a76b7195976e9a33d9a0c658c78dfb71907"
+    },
+    {
+      "sha": "3d6de87",
+      "fullSha": "3d6de87374c2f0a51e147c30f51a63cea3f9b820",
+      "date": "2026-12-05T19:55:36Z",
+      "author": "adrianmikigo-cloud",
+      "message": "feat(NATAN): 2.5D parallax — postac na przezroczu + 3 warstwy scenerii",
+      "filesCount": 8,
+      "addedFiles": [
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/25d/natan-25d-rooftop.mp4",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/25d/natan-cutout.png",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/25d/poster.png",
+        "05-AI-GENERATION/natan-25d/build_parallax.py",
+        "05-AI-GENERATION/natan-25d/cutout_flat.py"
+      ],
+      "modifiedFiles": [
+        "01-WEBSITES/NATAN-STUDIO-ANIME/css/style.css",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/index.html",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/js/content-loader.js"
+      ],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/3d6de87374c2f0a51e147c30f51a63cea3f9b820"
+    },
+    {
+      "sha": "0d51f69",
+      "fullSha": "0d51f692fd346c54aa4d6f1cb4866b7759e63113",
+      "date": "2026-12-05T19:35:23Z",
+      "author": "github-actions[bot]",
+      "message": "chore(media-index): auto-update media & command center indexes [skip ci]",
+      "filesCount": 8,
+      "addedFiles": [
+        "assets/media-thumbs/0e69b7f7d510.jpg"
+      ],
+      "modifiedFiles": [
+        "data/dashboard-index.json",
+        "data/files-index.json",
+        "data/links-index.json",
+        "data/media-index.json",
+        "data/projects-index.json",
+        "data/websites-index.json",
+        "media-index.json"
+      ],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/0d51f692fd346c54aa4d6f1cb4866b7759e63113"
+    },
     {
       "sha": "344ef85",
       "fullSha": "344ef854469954999645b5b5cdd3a0179e08d6c6",
@@ -664,47 +717,46 @@
         "scripts/scan_media.py"
       ],
       "url": "https://github.com/adrianmikigo-cloud/03N/commit/e470bb4b76887cac27437a47c33e971bafcfc4f2"
-    },
-    {
-      "sha": "af4746f",
-      "fullSha": "af4746fdfde2bd5d159f516fadcb2fb59f6d4b03",
-      "date": "2026-12-05T01:47:43Z",
-      "author": "github-actions[bot]",
-      "message": "chore(media-index): auto-update media gallery index [skip ci]",
-      "filesCount": 2,
-      "addedFiles": [],
-      "modifiedFiles": [
-        "assets/media-thumbs/d639f5be74d4.jpg",
-        "media-index.json"
-      ],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/af4746fdfde2bd5d159f516fadcb2fb59f6d4b03"
-    },
-    {
-      "sha": "04d170e",
-      "fullSha": "04d170e9308b00a778d0e967cba7723dad2922d6",
-      "date": "2026-12-05T01:47:14Z",
-      "author": "Miki",
-      "message": "Merge pull request #24 from adrianmikigo-cloud/arena/1f80e94b-03n",
-      "filesCount": 0,
-      "addedFiles": [],
-      "modifiedFiles": [],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/04d170e9308b00a778d0e967cba7723dad2922d6"
-    },
-    {
-      "sha": "9a11914",
-      "fullSha": "9a11914a0ebe2c574568e3f3e2bd7ba8cbdce937",
-      "date": "2026-12-05T01:46:59Z",
-      "author": "adrianmikigo-cloud",
-      "message": "test(auto-media): remove FLOW_SCENE_051_TEST.mp4 to verify automatic index & thumb cleanup",
-      "filesCount": 1,
-      "addedFiles": [],
-      "modifiedFiles": [
-        "GOOGLE-FLOW/AUTO-TEST/FLOW_SCENE_051_TEST.mp4"
-      ],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/9a11914a0ebe2c574568e3f3e2bd7ba8cbdce937"
     }
   ],
   "recentActivity": [
+    {
+      "id": "53ee9cebd71b",
+      "type": "commit",
+      "title": "Merge pull request #33 from adrianmikigo-cloud/arena/41d483c8-03n",
+      "detail": "Miki · 0 plików · 05354a7",
+      "date": "2026-12-05T19:55:57Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/05354a76b7195976e9a33d9a0c658c78dfb71907",
+      "path": ""
+    },
+    {
+      "id": "8003eb0bc04d",
+      "type": "video",
+      "title": "feat(NATAN): 2.5D parallax — postac na przezroczu + 3 warstwy scenerii",
+      "detail": "adrianmikigo-cloud · 8 plików · 3d6de87",
+      "date": "2026-12-05T19:55:36Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/3d6de87374c2f0a51e147c30f51a63cea3f9b820",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/25d/natan-25d-rooftop.mp4"
+    },
+    {
+      "id": "049d02ca415c",
+      "type": "video",
+      "title": "Wideo: natan 25d rooftop",
+      "detail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/25d · MP4 · 23.19 MB",
+      "date": "2026-12-05T19:55:36Z",
+      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/25d/natan-25d-rooftop.mp4",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/25d/natan-25d-rooftop.mp4",
+      "thumbnail": "assets/media-thumbs/fe3a9ee19982.jpg"
+    },
+    {
+      "id": "46b7bfbc7c43",
+      "type": "image",
+      "title": "chore(media-index): auto-update media & command center indexes [skip ci]",
+      "detail": "github-actions[bot] · 8 plików · 0d51f69",
+      "date": "2026-12-05T19:35:23Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/0d51f692fd346c54aa4d6f1cb4866b7759e63113",
+      "path": "assets/media-thumbs/0e69b7f7d510.jpg"
+    },
     {
       "id": "cab8d2cc64d0",
       "type": "commit",
@@ -868,16 +920,6 @@
       "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/renders/SHOT_45_GLITCH_MOMENT.mp4",
       "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/renders/SHOT_45_GLITCH_MOMENT.mp4",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_45_GLITCH_MOMENT.jpg"
-    },
-    {
-      "id": "e2247d395dd5",
-      "type": "video",
-      "title": "Wideo: SHOT 44 LIGHT LEAK",
-      "detail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/renders · MP4 · 1.66 MB",
-      "date": "2026-12-05T18:22:14Z",
-      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/renders/SHOT_44_LIGHT_LEAK.mp4",
-      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/renders/SHOT_44_LIGHT_LEAK.mp4",
-      "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_44_LIGHT_LEAK.jpg"
     },
     {
       "id": "faca96a1c698",
@@ -1112,33 +1154,6 @@
       "date": "2026-12-05T01:32:04Z",
       "url": "https://github.com/adrianmikigo-cloud/03N/commit/69cc5ff4197b64f11b2a8d63df4064b1ff6f2955",
       "path": "\"03-ANIMATION/NatanAnime001/Characters_walking_on_Japanese_s\\342\\200\\246_24ea3d30.mp4\""
-    },
-    {
-      "id": "54a764610935",
-      "type": "commit",
-      "title": "Merge pull request #21 from adrianmikigo-cloud/arena/1f80e94b-03n",
-      "detail": "Miki · 0 plików · 5632adc",
-      "date": "2026-12-05T01:27:54Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/5632adcf1c55ccb0039e2d4a5ae8322e7f629c25",
-      "path": ""
-    },
-    {
-      "id": "ac6dc6d4e539",
-      "type": "project",
-      "title": "feat(pages): add Repo Explorer, Image Library & Google Flow quick links to root Pages topbar/sidebar",
-      "detail": "adrianmikigo-cloud · 3 plików · cfe5e25",
-      "date": "2026-12-05T01:27:43Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/cfe5e25ceb60ec92cfb521ea54f965eec48c078b",
-      "path": "assets/css/studio.css"
-    },
-    {
-      "id": "2ac03ee34516",
-      "type": "commit",
-      "title": "Merge pull request #20 from adrianmikigo-cloud/arena/1f80e94b-03n",
-      "detail": "Miki · 0 plików · 1e5e93f",
-      "date": "2026-12-05T01:24:20Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/1e5e93fec9bc2866bf6ab4ab8f490c8dcc8d77f3",
-      "path": ""
     }
   ]
 }

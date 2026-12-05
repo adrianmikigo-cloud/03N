@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "originalUnchanged": true,
+  "size": [
+    1086,
+    1448
+  ],
+  "layers": [
+    {
+      "id": "subject",
+      "originalRgb": true,
+      "coverage": 0.14209285939582633,
+      "bounds": [
+        313,
+        437,
+        1023,
+        967
+      ]
+    },
+    {
+      "id": "foreground-accent",
+      "originalRgb": true,
+      "coverage": 0.025283492567381948,
+      "bounds": [
+        49,
+        976,
+        487,
+        1178
+      ]
+    }
+  ],
+  "visualInspection": "pending",
+  "interactiveInspection": "pending"
+}

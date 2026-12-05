@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "size": [
+    1086,
+    1448
+  ],
+  "original": "original.png",
+  "background": "background.png",
+  "layers": [
+    {
+      "id": "subject",
+      "role": "main",
+      "src": "subject.png",
+      "receiver": "background"
+    },
+    {
+      "id": "foreground-accent",
+      "role": "accent",
+      "src": "foreground-accent.png",
+      "receiver": "background"
+    }
+  ],
+  "material": "subtle",
+  "depth": 1,
+  "foil": 0.28,
+  "frame": false,
+  "motion": true,
+  "sourceHash": "c27d5516442a51e8b777c4bdebbfd461d60517b444cfff6bdc8409c6d690022e"
+}

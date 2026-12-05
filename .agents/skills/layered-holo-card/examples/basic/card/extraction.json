@@ -1,0 +1,87 @@
+{
+  "background": {
+    "inputSize": [
+      1086,
+      1448
+    ],
+    "outputSize": [
+      1086,
+      1448
+    ],
+    "resampled": false
+  },
+  "layers": [
+    {
+      "id": "subject",
+      "family": "magenta",
+      "hue": 0.8313725490196079,
+      "method": "hsv-key",
+      "alignment": {
+        "structuralGradientAgreement": 0.9075679697650285,
+        "analysisRadius": 3.62,
+        "passed": true
+      },
+      "boundary": {
+        "method": "source-seeded-grabcut",
+        "bandPixels": 6,
+        "changedPixels": 3616,
+        "interiorSeedsPreserved": true,
+        "requiresVisualInspection": true
+      },
+      "coverage": 0.14209285939582633,
+      "bounds": [
+        313,
+        437,
+        1023,
+        967
+      ],
+      "normalization": {
+        "inputSize": [
+          1086,
+          1448
+        ],
+        "outputSize": [
+          1086,
+          1448
+        ],
+        "resampled": false
+      }
+    },
+    {
+      "id": "foreground-accent",
+      "family": "magenta",
+      "hue": 0.8313725490196079,
+      "method": "hsv-key",
+      "alignment": {
+        "structuralGradientAgreement": 0.912583279144217,
+        "analysisRadius": 3.62,
+        "passed": true
+      },
+      "boundary": {
+        "method": "source-seeded-grabcut",
+        "bandPixels": 6,
+        "changedPixels": 2461,
+        "interiorSeedsPreserved": true,
+        "requiresVisualInspection": true
+      },
+      "coverage": 0.025283492567381948,
+      "bounds": [
+        49,
+        976,
+        487,
+        1178
+      ],
+      "normalization": {
+        "inputSize": [
+          1086,
+          1448
+        ],
+        "outputSize": [
+          1086,
+          1448
+        ],
+        "resampled": false
+      }
+    }
+  ]
+}

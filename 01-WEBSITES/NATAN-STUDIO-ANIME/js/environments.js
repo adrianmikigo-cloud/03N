@@ -253,7 +253,7 @@
             return (
               '<div class="lpa-row"><span class="lpa-key">' +
               esc(label) +
-              "</span><span>" +
+              "</span> <span>" +
               esc(lpa[r[0]]) +
               "</span></div>"
             );

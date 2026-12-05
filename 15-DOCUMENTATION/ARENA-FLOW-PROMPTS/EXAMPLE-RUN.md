@@ -72,7 +72,7 @@ Raport wg `web-quality`:
 | 🔴 | brak jakiegokolwiek ładowania danych → nie da się aktualizować | environments.html | naprawione (fetch) |
 | 🟡 | kontrast przycisku 4.47 (<4.5) | `--accent2` | naprawione `#5b5ce8` |
 | 🟡 | brak pola search przy 21 kartach | toolbar | dodane |
-| 🟢 | ENV_021 miesza EN/PL w plikach źródłowych | NATAN_STUDIO/ENVIRONMENTS | zgłoszone (nie ruszać bez decyzji) |
+| 🟢 | ENV_021 miesza EN/PL w plikach źródłowych | NATAN_STUDIO/ENVIRONMENTS | ujednolicone na PL (2. commit); EN tylko w `PL:/EN:/DE:` description + prompt Flow |
 
 ## Faza 5–6 — Git i publikacja
 
@@ -104,3 +104,21 @@ python3 scripts/build_environments.py --check   # musi być OK
 - nie zmieniał `NATAN_STUDIO/ENVIRONMENTS/**/*.txt` (źródło zostaje źródłem),
 - nie obiecywał URL-a Pages przed merge,
 - nie dodawał zależności frontendu (jsdom użyty tylko lokalnie w testach).
+
+## Follow-up: ujednolicenie ENV_021
+
+```text
+NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/
+  description.txt                      # PL:/EN:/DE: (dozwolony wyjątek)
+  lighting_perspective_atmosphere.txt  # PL: Oświetlenie:/Perspektywa:/Atmosfera:
+  google_flow_prompt.txt               # EN (prompt Flow — zawsze EN)
+mirror assets/environments/ENV_021…    # identyczny (zweryfikowane diff -q)
+content/environments.json              # PL z TXT, EN/DE z tłumaczeń
+scripts/build_environments.py          # BILINGUAL_ALLOWED = {ENV_021}; guard
+                                       # looks_like_english() ostrzega, gdy
+                                       # polski plik źródłowy zastąpi angielski
+```
+
+Test guardu (temp env): angielski `description.txt` i
+`lighting_perspective_atmosphere.txt` → 2 ostrzeżenia; env PL → 0 ostrzeżeń;
+`Lighting: ...` z ENV_021 sprzed zmiany → wykryte jako `looks_like_english=True`.

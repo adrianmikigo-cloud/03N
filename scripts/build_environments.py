@@ -38,8 +38,9 @@ CONTENT_JSON = (
     REPO_ROOT / "01-WEBSITES" / "NATAN-STUDIO-ANIME" / "content" / "environments.json"
 )
 
-# ENV_021 is authored bilingually in English; the rest are Polish-authored.
-EN_FIRST = {"ENV_021_NIGHT_LIVING_ROOM"}
+# Environments allowed to carry a bilingual `PL:/EN:/DE:` description file.
+# Everything else is Polish-authored; EN/DE live in content/environments.json.
+BILINGUAL_ALLOWED = {"ENV_021_NIGHT_LIVING_ROOM"}
 
 HEADER_RE = re.compile(r"^[A-ZŁŚŻŹĆŃÓ][A-ZŁŚŻŹĆŃÓ ,.&'\-–—()/]+\s*[-–—]\s*\d", re.UNICODE)
 
@@ -120,6 +121,40 @@ def description_blocks(text: str) -> dict[str, str]:
 
 
 TITLE_FROM_DESC_RE = re.compile(r"^\d{1,2}\s*[–-]\s*(.+)$")
+
+
+def looks_like_english(text: str) -> bool:
+    """Heuristic: the Polish source files must stay Polish.
+
+    Not a language detector — it catches the realistic failure mode found in
+    ENV_021 (an English `Lighting:/Perspective:` block or an English-only
+    description pasted into the PL source). Word-boundary matches keep
+    `LED`, `Loft`, `Tokyo`, `Wi-Fi` and other loanwords from firing.
+    """
+    if not text.strip():
+        return False
+    english_markers = (
+        r"\bthe\b",
+        r"\bwith\b",
+        r"\bthrough\b",
+        r"\bwindow\b",
+        r"\bwarm\b",
+        r"\bcozy\b",
+        r"\bwide\b",
+        r"\bshot\b",
+        r"\bevening\b",
+        r"\blighting\b",
+        r"\bperspective\b",
+        r"\batmosphere\b",
+    )
+    lowered = text.lower()
+    hits = sum(1 for m in english_markers if re.search(m, lowered))
+    polish_markers = sum(
+        1
+        for m in (r"[ąćęłńóśźż]", r"\bjest\b", r"\boraz\b", r"\bprzez\b", r"\bwnętrz")
+        if re.search(m, lowered)
+    )
+    return hits >= 3 and polish_markers == 0
 
 
 def extract_title(desc_text: str) -> tuple[str, str]:
@@ -205,6 +240,19 @@ def main(argv: list[str]) -> int:
         if flow and prev and prev.get("flow") != flow:
             warnings.append(f"{env_id}: flow prompt changed vs content/environments.json")
 
+        # Language guard: source TXT files are Polish; only allowlisted envs may
+        # carry a bilingual `PL:/EN:/DE:` description. The Flow prompt itself is
+        # always English and is not checked here.
+        if env_id not in BILINGUAL_ALLOWED:
+            for field, value in (
+                ("description.txt", desc_body),
+                ("lighting_perspective_atmosphere.txt", lpa_raw),
+            ):
+                if looks_like_english(value):
+                    warnings.append(
+                        f"{env_id}: {field} looks English — source files must stay Polish"
+                    )
+
         items.append(
             {
                 "id": env_id,
@@ -232,7 +280,7 @@ def main(argv: list[str]) -> int:
 
     payload = {
         "schemaVersion": 1,
-        "source": "NATAN_STUDIO/ENVIRONMENTS/*/{google_flow_prompt,description,lighting_perspective_atmosphere}.txt",
+        "source": "NATAN_STUDIO/ENVIRONMENTS/*/*.txt (Polish sources; EN/DE translations live in this file)",
         "generator": "scripts/build_environments.py",
         "count": len(items),
         "environments": items,
@@ -249,7 +297,11 @@ def main(argv: list[str]) -> int:
 
     CONTENT_JSON.parent.mkdir(parents=True, exist_ok=True)
     CONTENT_JSON.write_text(text, encoding="utf-8")
-    print(f"[environments] wrote {CONTENT_JSON.relative_to(REPO_ROOT)} — {len(items)} envs")
+    try:
+        shown = CONTENT_JSON.relative_to(REPO_ROOT)
+    except ValueError:  # custom output path in tests/tools
+        shown = CONTENT_JSON
+    print(f"[environments] wrote {shown} — {len(items)} envs")
     if untranslated:
         print("  needs translation (desc == PL): " + ", ".join(untranslated))
     if titleless:

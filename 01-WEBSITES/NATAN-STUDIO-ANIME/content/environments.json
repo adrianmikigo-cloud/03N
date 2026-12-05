@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "source": "NATAN_STUDIO/ENVIRONMENTS/*/*.txt (Polish sources; EN/DE translations live in this file)",
+  "source": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/*/*.txt (Polish sources; EN/DE translations live in this file)",
   "generator": "scripts/build_environments.py",
   "count": 21,
   "environments": [

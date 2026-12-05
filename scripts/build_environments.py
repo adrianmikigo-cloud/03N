@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build the single source of truth for the 21 Google Flow environments.
 
-Source of truth (per environment folder under NATAN_STUDIO/ENVIRONMENTS/):
+Source of truth (per environment folder under
+01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/):
   - google_flow_prompt.txt          -> `flow` (camera + motion prompt, EN)
   - description.txt                 -> PL description (or PL/EN/DE for ENV_021)
   - lighting_perspective_atmosphere.txt -> PL lighting/perspective/atmosphere
@@ -33,7 +34,7 @@ import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-ENV_ROOT = REPO_ROOT / "NATAN_STUDIO" / "ENVIRONMENTS"
+ENV_ROOT = REPO_ROOT / "01-WEBSITES" / "NATAN-STUDIO-ANIME" / "assets" / "environments"
 CONTENT_JSON = (
     REPO_ROOT / "01-WEBSITES" / "NATAN-STUDIO-ANIME" / "content" / "environments.json"
 )
@@ -280,7 +281,7 @@ def main(argv: list[str]) -> int:
 
     payload = {
         "schemaVersion": 1,
-        "source": "NATAN_STUDIO/ENVIRONMENTS/*/*.txt (Polish sources; EN/DE translations live in this file)",
+        "source": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/*/*.txt (Polish sources; EN/DE translations live in this file)",
         "generator": "scripts/build_environments.py",
         "count": len(items),
         "environments": items,

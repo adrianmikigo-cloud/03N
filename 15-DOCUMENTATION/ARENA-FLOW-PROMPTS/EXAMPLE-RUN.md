@@ -10,7 +10,7 @@ To jest wzór raportu, którego flow ma wymagać po każdej fazie.
 ```text
 CEL: środowiska 21 envów — jedno źródło prawdy, zero duplikacji.
 SCOPE: 01-WEBSITES/NATAN-STUDIO-ANIME/{environments.html,js/,content/},
-       NATAN_STUDIO/ENVIRONMENTS/**; poza scope: .agents/skills/**, media binarne.
+       01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/**; poza scope: .agents/skills/**, media binarne.
 DONE: 21/21 envów z promptem, opisy PL/EN/DE, lpa PL/EN/DE; brak hardcoded
       promptów w HTML; node --check czysty; fallback dla file://; commit + PR.
 ```
@@ -18,7 +18,7 @@ DONE: 21/21 envów z promptem, opisy PL/EN/DE, lpa PL/EN/DE; brak hardcoded
 ## Faza 0 — Discovery (dowód, nie opinia)
 
 ```text
-21 folderów NATAN_STUDIO/ENVIRONMENTS/ENV_* (każdy: google_flow_prompt.txt,
+21 folderów 01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_* (każdy: google_flow_prompt.txt,
 description.txt, lighting_perspective_atmosphere.txt, main.png, preview.png)
 21/21 main.png istnieje w assets/environments/
 20/21 promptów w environments.html różniło się od google_flow_prompt.txt
@@ -72,7 +72,7 @@ Raport wg `web-quality`:
 | 🔴 | brak jakiegokolwiek ładowania danych → nie da się aktualizować | environments.html | naprawione (fetch) |
 | 🟡 | kontrast przycisku 4.47 (<4.5) | `--accent2` | naprawione `#5b5ce8` |
 | 🟡 | brak pola search przy 21 kartach | toolbar | dodane |
-| 🟢 | ENV_021 miesza EN/PL w plikach źródłowych | NATAN_STUDIO/ENVIRONMENTS | ujednolicone na PL (2. commit); EN tylko w `PL:/EN:/DE:` description + prompt Flow |
+| 🟢 | ENV_021 miesza EN/PL w plikach źródłowych | 01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments | ujednolicone na PL (2. commit); EN tylko w `PL:/EN:/DE:` description + prompt Flow |
 
 ## Faza 5–6 — Git i publikacja
 
@@ -91,7 +91,7 @@ w PR nie ma obiecanego URL-a (zgodnie z `GUARDRAILS.md`, punkt 6).
 ## Po merge — jak dodać ENV_022
 
 ```bash
-mkdir NATAN_STUDIO/ENVIRONMENTS/ENV_022_NEW_PLACE
+mkdir 01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_022_NEW_PLACE
 # google_flow_prompt.txt + description.txt (PL) + lighting_perspective_atmosphere.txt
 python3 scripts/build_environments.py     # dopisze env, ostrzeże o braku EN/DE
 # uzupełnij EN/DE desc + tytuły w content/environments.json
@@ -101,14 +101,14 @@ python3 scripts/build_environments.py --check   # musi być OK
 ## Czego ten przebieg nie zrobił (świadomie)
 
 - nie ruszał `.agents/skills/**` ani `skills-lock.json`,
-- nie zmieniał `NATAN_STUDIO/ENVIRONMENTS/**/*.txt` (źródło zostaje źródłem),
+- nie zmieniał `01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/**/*.txt` (źródło zostaje źródłem),
 - nie obiecywał URL-a Pages przed merge,
 - nie dodawał zależności frontendu (jsdom użyty tylko lokalnie w testach).
 
 ## Follow-up: ujednolicenie ENV_021
 
 ```text
-NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/
+01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/
   description.txt                      # PL:/EN:/DE: (dozwolony wyjątek)
   lighting_perspective_atmosphere.txt  # PL: Oświetlenie:/Perspektywa:/Atmosfera:
   google_flow_prompt.txt               # EN (prompt Flow — zawsze EN)

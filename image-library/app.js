@@ -19,10 +19,6 @@
   const PAGES_PUBLISHED_PREFIXES = [
     "assets/",
     "01-WEBSITES/NATAN-STUDIO-ANIME/",
-    "03-ANIMATION/NatanAnime001/",
-    "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/",
-    "NATAN_STUDIO_ANIME/09_THUMBNAILS/",
-    "NATAN_STUDIO/ENVIRONMENTS/",
     "image-library/",
     "google-flow/",
   ];
@@ -158,9 +154,7 @@
     if (parts.length === 1) return "Root Repository";
     const top = parts[0];
     if (top === "01-WEBSITES" && parts[1]) return `01-WEBSITES / ${parts[1]}`;
-    if (top === "03-ANIMATION" && parts[1]) return `03-ANIMATION / ${parts[1]}`;
-    if (top === "NATAN_STUDIO" && parts[1]) return `NATAN_STUDIO / ${parts[1]}`;
-    if (top === "NATAN_STUDIO_ANIME") return "NATAN_STUDIO_ANIME (50 Shots)";
+    if (top === "03-ANIMATION") return "03-ANIMATION";
     if (top === ".agents") return "Agent Skills (.agents)";
     if (top === "assets") return "Root Workspace (assets)";
     return top;

@@ -67,7 +67,20 @@ Then open: <http://localhost:8000/01-WEBSITES/NATAN-STUDIO-ANIME/>
 
 ## Asset policy
 
-Large source videos in `03-ANIMATION/NatanAnime001/` are **referenced, not copied**, via relative paths (`../../03-ANIMATION/NatanAnime001/...`). Works when the whole repository is served (e.g. GitHub Pages from the repo root). See "Publishing with GitHub Pages" below.
+The project is **self-contained** — it has no dependencies outside its own folder:
+
+```
+assets/shots/renders/     45 rendered Full HD shots (16:9 + 9:16)
+assets/shots/thumbs/      45 matching thumbnails
+assets/source-clips/       9 raw Google Flow source clips
+assets/characters/         NATAN · LENA · animals character bible
+assets/environments/       21 cinematic environments + prompts
+docs/shots/                SHOT_REPORT.md · SHOT_LIST.csv
+docs/production-archive/   trailer build scripts · FFmpeg/Numpy beds · TRAILER_REPORT.md
+```
+
+Everything is stored inside the project folder, so the site works both as a standalone
+deployment and when the whole repository is served. See "Publishing with GitHub Pages" below.
 
 Placeholders used and why they exist:
 
@@ -80,7 +93,7 @@ Placeholders used and why they exist:
 ## Publishing with GitHub Pages
 
 1. In the GitHub repo go to **Settings → Pages**.
-2. **Source: Deploy from a branch**, branch `main` (or your working branch), folder **`/ (root)`** — because the site references `../../03-ANIMATION/...`.
+2. **Source: Deploy from a branch**, branch `main` (or your working branch), folder **`/ (root)`** — the project folder `01-WEBSITES/NATAN-STUDIO-ANIME/` is self-contained, so it can also be published on its own.
 3. Save. The site will be available at `https://<user>.github.io/<repo>/01-WEBSITES/NATAN-STUDIO-ANIME/`.
 
 If you prefer the website to be served from the folder itself (root of Pages), copy — never move — the media into the site folder, e.g. `assets/media/`, and rewrite the `src`/`poster`/`image` paths in `content.json` accordingly. Do **not** duplicate the large videos into git unless you accept the repo growing by ~13 MB per copy; referencing the shared source keeps one copy.

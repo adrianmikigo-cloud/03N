@@ -299,7 +299,7 @@ const TODAY_RELEASES = [
     badge: "45 MP4 · 4 SLIDERY",
     title: "50 Shot Cinematic Gallery",
     desc: "45 gotowych ujęć Full HD 24 fps (24× 16:9 + 21× 9:16) podzielonych na 4 kategorie ze sliderami, filtrami kolorystyki i odtwarzaczem Lightbox.",
-    thumb: "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg",
+    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg",
     href: "01-WEBSITES/NATAN-STUDIO-ANIME/shots/",
     cta: "Otwórz 50 ujęć ↗",
   },

@@ -8,9 +8,9 @@
     "count9x16": 21,
     "totalMb": 79.82,
     "fps": 24,
-    "referenceSheet": "../../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png",
-    "reportPath": "../../../NATAN_STUDIO_ANIME/SHOT_REPORT.md",
-    "csvPath": "../../../NATAN_STUDIO_ANIME/SHOT_LIST.csv"
+    "referenceSheet": "../assets/images/natan/reference-sheet.png",
+    "reportPath": "../docs/shots/SHOT_REPORT.md",
+    "csvPath": "../docs/shots/SHOT_LIST.csv"
   },
   "sources": [
     {
@@ -104,10 +104,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1709.0,
       "description": "Ekstremalne panoramiczne zbliżenie na brązowe oczy NATANA podczas zdejmowania maski na tle rozmytych świateł miasta. Subtelny push-in oraz miękka optyczna głębia ostrości skupiają całą uwagę na determinacji spojrzenia.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_01_EYES.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_01_EYES.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_01_EYES.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_01_EYES.jpg"
+      "video": "../assets/shots/renders/SHOT_01_EYES.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_01_EYES.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_01_EYES.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_01_EYES.jpg"
     },
     {
       "id": "SHOT_02",
@@ -130,10 +130,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1686.1,
       "description": "Klasyczny pionowy portret 9:16 obejmujący całą twarz bohatera w alejce. Ciepły color grading podkreśla naturalną tonację skóry i przyjazny charakter postaci przy zachowaniu filmowego ziarna.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_02_FULL_FACE.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_02_FULL_FACE.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_02_FULL_FACE.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_02_FULL_FACE.jpg"
+      "video": "../assets/shots/renders/SHOT_02_FULL_FACE.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_02_FULL_FACE.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_02_FULL_FACE.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_02_FULL_FACE.jpg"
     },
     {
       "id": "SHOT_03",
@@ -156,10 +156,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1010.7,
       "description": "Krótkie, intymne ujęcie wyłapujące naturalne mrugnięcie, delikatne przechylenie głowy i ruch oczu. Miękka krzywa tonalna nadaje scenie lekkości i autentycznego rytmu anime.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_03_EYE_MOVEMENT.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_03_EYE_MOVEMENT.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_03_EYE_MOVEMENT.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_03_EYE_MOVEMENT.jpg"
+      "video": "../assets/shots/renders/SHOT_03_EYE_MOVEMENT.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_03_EYE_MOVEMENT.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_03_EYE_MOVEMENT.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_03_EYE_MOVEMENT.jpg"
     },
     {
       "id": "SHOT_04",
@@ -182,10 +182,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1272.9,
       "description": "Dramatyczne zbliżenie na poruszoną, pełną napięcia twarz NATANA w nocnej scenerii. Delikatne spowolnienie do 0.66× i chłodny grading noir wydobywają emocjonalny ciężar chwili.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_04_FACIAL_EXPRESSION.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_04_FACIAL_EXPRESSION.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_04_FACIAL_EXPRESSION.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_04_FACIAL_EXPRESSION.jpg"
+      "video": "../assets/shots/renders/SHOT_04_FACIAL_EXPRESSION.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_04_FACIAL_EXPRESSION.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_04_FACIAL_EXPRESSION.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_04_FACIAL_EXPRESSION.jpg"
     },
     {
       "id": "SHOT_05",
@@ -208,10 +208,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1299.4,
       "description": "Naturalny, rozbrajający uśmiech NATANA przechodzący w serdeczny gest w ciepłym świetle. Zbalansowane kadrowanie pionowe 9:16 idealnie nadaje się do materiałów social i prezentacji charakteru bohatera.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_05_SMILE.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_05_SMILE.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_05_SMILE.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_05_SMILE.jpg"
+      "video": "../assets/shots/renders/SHOT_05_SMILE.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_05_SMILE.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_05_SMILE.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_05_SMILE.jpg"
     },
     {
       "id": "SHOT_06",
@@ -234,10 +234,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1545.9,
       "description": "Ciasne zbliżenie na usta i dolną część twarzy zsynchronizowane z oryginalną animacją mówienia i ścieżką audio. Miękka głębia ostrości dyskretnie separuje tło, zostawiając ruch warg w pełnej ostrości.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_06_SINGING_LIPS.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_06_SINGING_LIPS.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_06_SINGING_LIPS.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_06_SINGING_LIPS.jpg"
+      "video": "../assets/shots/renders/SHOT_06_SINGING_LIPS.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_06_SINGING_LIPS.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_06_SINGING_LIPS.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_06_SINGING_LIPS.jpg"
     },
     {
       "id": "SHOT_07",
@@ -260,10 +260,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 2619.3,
       "description": "Płynne, ciągłe przybliżanie kamery (smooth push-in) towarzyszące odwróceniu się NATANA na dachu i opuszczeniu maski. Łagodny grading soft pozwala na naturalne przejście z tajemnicy w bliski kontakt wzrokowy.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_07_SLOW_PUSH_IN.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_07_SLOW_PUSH_IN.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_07_SLOW_PUSH_IN.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_07_SLOW_PUSH_IN.jpg"
+      "video": "../assets/shots/renders/SHOT_07_SLOW_PUSH_IN.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_07_SLOW_PUSH_IN.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_07_SLOW_PUSH_IN.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_07_SLOW_PUSH_IN.jpg"
     },
     {
       "id": "SHOT_08",
@@ -286,10 +286,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1849.2,
       "description": "Czysty, klasyczny profil twarzy NATANA w nocnej sypialni przy oknie z widokiem na metropolię. Chłodne, księżycowe światło, subtelna winieta i spokojne tempo 0.64× tworzą kontemplacyjny nastrój.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_08_FACE_PROFILE.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_08_FACE_PROFILE.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_08_FACE_PROFILE.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_08_FACE_PROFILE.jpg"
+      "video": "../assets/shots/renders/SHOT_08_FACE_PROFILE.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_08_FACE_PROFILE.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_08_FACE_PROFILE.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_08_FACE_PROFILE.jpg"
     },
     {
       "id": "SHOT_09",
@@ -312,10 +312,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1025.4,
       "description": "Najbardziej intensywne 1.5 sekundy sekwencji ratunkowej — ciasny kadr 16:9 wyeksponowany na moment rozbłysku energii i odbicia spadającego dźwigara. Wysoki kontrast noir potęguje siłę uderzenia.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_09_KEY_ACTION_MOMENT.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_09_KEY_ACTION_MOMENT.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_09_KEY_ACTION_MOMENT.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_09_KEY_ACTION_MOMENT.jpg"
+      "video": "../assets/shots/renders/SHOT_09_KEY_ACTION_MOMENT.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_09_KEY_ACTION_MOMENT.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_09_KEY_ACTION_MOMENT.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_09_KEY_ACTION_MOMENT.jpg"
     },
     {
       "id": "SHOT_10",
@@ -338,10 +338,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 2179.6,
       "description": "Pełna sylwetka NATANA w dynamicznym ruchu: zeskakuje z zabudowy miejskiej, ląduje w obłoku pyłu i błyskawicznie kontruje zagrożenie. Złoty grading golden nadaje ujęciu heroicznego blasku.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_10_FULL_BODY_MOTION.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_10_FULL_BODY_MOTION.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_10_FULL_BODY_MOTION.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_10_FULL_BODY_MOTION.jpg"
+      "video": "../assets/shots/renders/SHOT_10_FULL_BODY_MOTION.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_10_FULL_BODY_MOTION.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_10_FULL_BODY_MOTION.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_10_FULL_BODY_MOTION.jpg"
     },
     {
       "id": "SHOT_11",
@@ -364,10 +364,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 955.5,
       "description": "Energetyczne przyspieszenie 1.5× ze zsynchronizowanym filtrem audio atempo=1.5. Pionowy kadr 9:16 śledzi ruch wojownika od lądowania po uderzenie w chłodnej, stalowej palecie barw.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_11_SPEED_UP.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_11_SPEED_UP.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_11_SPEED_UP.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_11_SPEED_UP.jpg"
+      "video": "../assets/shots/renders/SHOT_11_SPEED_UP.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_11_SPEED_UP.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_11_SPEED_UP.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_11_SPEED_UP.jpg"
     },
     {
       "id": "SHOT_12",
@@ -390,10 +390,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 2478.5,
       "description": "Majestatyczne zwolnienie 0.5× (atempo=0.5) rozciągające kluczowe lądowanie, błysk energii i falę uderzeniową do pełnych pięciu sekund. Ciepły grading podkreśla heroiczną obronę cywila.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_12_SLOW_MOTION.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_12_SLOW_MOTION.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_12_SLOW_MOTION.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_12_SLOW_MOTION.jpg"
+      "video": "../assets/shots/renders/SHOT_12_SLOW_MOTION.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_12_SLOW_MOTION.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_12_SLOW_MOTION.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_12_SLOW_MOTION.jpg"
     },
     {
       "id": "SHOT_13",
@@ -416,10 +416,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1175.5,
       "description": "Wyrazista reakcja NATANA na odkrycie obecności tajemniczej postaci stojącej na dachu za jego plecami. Kontrastowy grading noir i subtelne spowolnienie potęgują dramaturgię sceny.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_13_REACTION.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_13_REACTION.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_13_REACTION.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_13_REACTION.jpg"
+      "video": "../assets/shots/renders/SHOT_13_REACTION.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_13_REACTION.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_13_REACTION.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_13_REACTION.jpg"
     },
     {
       "id": "SHOT_14",
@@ -442,10 +442,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 2847.4,
       "description": "Alternatywna, dynamiczna perspektywa pionowa 9:16 uzyskana bez rozciągania obrazu dzięki inteligentnemu śledzeniu pozycji NATANA w kadrze — od skoku z lewej strony po spektakularny odlot.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_14_ALTERNATIVE_ANGLE.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_14_ALTERNATIVE_ANGLE.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_14_ALTERNATIVE_ANGLE.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_14_ALTERNATIVE_ANGLE.jpg"
+      "video": "../assets/shots/renders/SHOT_14_ALTERNATIVE_ANGLE.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_14_ALTERNATIVE_ANGLE.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_14_ALTERNATIVE_ANGLE.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_14_ALTERNATIVE_ANGLE.jpg"
     },
     {
       "id": "SHOT_15",
@@ -468,10 +468,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 499.3,
       "description": "Ultrakrótki, 0.71-sekundowy impuls akcji wycięty dokładnie w oknie rozbłysku energii i fali uderzeniowej. Mocne ziarno 7 i ciemny noir czynią z niego idealną przebitkę montażową.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_15_QUICK_ACTION_BURST.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_15_QUICK_ACTION_BURST.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_15_QUICK_ACTION_BURST.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_15_QUICK_ACTION_BURST.jpg"
+      "video": "../assets/shots/renders/SHOT_15_QUICK_ACTION_BURST.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_15_QUICK_ACTION_BURST.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_15_QUICK_ACTION_BURST.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_15_QUICK_ACTION_BURST.jpg"
     },
     {
       "id": "SHOT_16",
@@ -494,10 +494,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1863.9,
       "description": "3.5-sekundowe narastanie napięcia na krawędzi dachu — płynny przejazd kamery A→B z powolnym zbliżeniem towarzyszy chwili, w której zamaskowany wojownik powoli zwraca wzrok ku kamerze.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_16_BUILD_UP.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_16_BUILD_UP.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_16_BUILD_UP.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_16_BUILD_UP.jpg"
+      "video": "../assets/shots/renders/SHOT_16_BUILD_UP.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_16_BUILD_UP.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_16_BUILD_UP.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_16_BUILD_UP.jpg"
     },
     {
       "id": "SHOT_17",
@@ -520,10 +520,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1671.4,
       "description": "Syntetyczna płytka głębia ostrości (DOF) utrzymująca twarz i sylwetkę NATANA w krystalicznej ostrości, podczas gdy ceglane ściany alejki rozpływają się w miękkim, filmowym rozmyciu.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_17_SHALLOW_DOF.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_17_SHALLOW_DOF.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_17_SHALLOW_DOF.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_17_SHALLOW_DOF.jpg"
+      "video": "../assets/shots/renders/SHOT_17_SHALLOW_DOF.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_17_SHALLOW_DOF.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_17_SHALLOW_DOF.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_17_SHALLOW_DOF.jpg"
     },
     {
       "id": "SHOT_18",
@@ -546,10 +546,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 3633.6,
       "description": "Pełny 7.92-sekundowy plan mistrzowski ukazujący całą architekturę sceny na dachu: od monumentalnej panoramy nocnego miasta z sylwetką wojownika po finałowe odsłonięcie twarzy.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_18_MASTER_WIDE.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_18_MASTER_WIDE.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_18_MASTER_WIDE.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_18_MASTER_WIDE.jpg"
+      "video": "../assets/shots/renders/SHOT_18_MASTER_WIDE.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_18_MASTER_WIDE.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_18_MASTER_WIDE.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_18_MASTER_WIDE.jpg"
     },
     {
       "id": "SHOT_19",
@@ -572,10 +572,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1958.8,
       "description": "Heroiczna niska perspektywa 9:16 skierowana w górę na NATANA szybującego nad ulicą i lądującego w pełnej gotowości bojowej. Chłodny grading i winieta budują wrażenie potęgi.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_19_LOW_ANGLE.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_19_LOW_ANGLE.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_19_LOW_ANGLE.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_19_LOW_ANGLE.jpg"
+      "video": "../assets/shots/renders/SHOT_19_LOW_ANGLE.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_19_LOW_ANGLE.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_19_LOW_ANGLE.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_19_LOW_ANGLE.jpg"
     },
     {
       "id": "SHOT_20",
@@ -598,10 +598,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 2043.2,
       "description": "Spokojna wysoka perspektywa z góry nad biurkiem w sypialni — kamera spogląda na metaliczną maskę wojownika i dłoń NATANA w chwili cichej decyzji przed kolejną misją.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_20_HIGH_ANGLE.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_20_HIGH_ANGLE.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_20_HIGH_ANGLE.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_20_HIGH_ANGLE.jpg"
+      "video": "../assets/shots/renders/SHOT_20_HIGH_ANGLE.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_20_HIGH_ANGLE.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_20_HIGH_ANGLE.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_20_HIGH_ANGLE.jpg"
     },
     {
       "id": "SHOT_21",
@@ -624,10 +624,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1967.2,
       "description": "Płynny pionowy najazd kamery w górę (tilt-up) rozpoczynający się na dolnej części sylwetki NATANA i wędrujący w rytmie jego kroków aż do uśmiechniętej twarzy w złotym świetle.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_21_TILT_UP_TO_FACE.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_21_TILT_UP_TO_FACE.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_21_TILT_UP_TO_FACE.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_21_TILT_UP_TO_FACE.jpg"
+      "video": "../assets/shots/renders/SHOT_21_TILT_UP_TO_FACE.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_21_TILT_UP_TO_FACE.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_21_TILT_UP_TO_FACE.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_21_TILT_UP_TO_FACE.jpg"
     },
     {
       "id": "SHOT_22",
@@ -650,10 +650,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 778.1,
       "description": "Surowe, 1.58-sekundowe ujęcie o ekstremalnym kontraście światła i cienia (high-contrast noir) z wyrazistym ziarnem filmowym 8 i głęboką winietą podkreślającą dramatyzm spojrzenia.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_22_HIGH_CONTRAST.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_22_HIGH_CONTRAST.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_22_HIGH_CONTRAST.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_22_HIGH_CONTRAST.jpg"
+      "video": "../assets/shots/renders/SHOT_22_HIGH_CONTRAST.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_22_HIGH_CONTRAST.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_22_HIGH_CONTRAST.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_22_HIGH_CONTRAST.jpg"
     },
     {
       "id": "SHOT_23",
@@ -676,10 +676,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1778.6,
       "description": "Ikoniczna sylwetka NATANA w powiewającym czarnym płaszczu na skalistym skraju dachu naprzeciw tysiąca świateł nocnej metropolii. Mocny kontrast i winieta tworzą plakatową kompozycję.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_23_CHARACTER_SILHOUETTE.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_23_CHARACTER_SILHOUETTE.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_23_CHARACTER_SILHOUETTE.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_23_CHARACTER_SILHOUETTE.jpg"
+      "video": "../assets/shots/renders/SHOT_23_CHARACTER_SILHOUETTE.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_23_CHARACTER_SILHOUETTE.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_23_CHARACTER_SILHOUETTE.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_23_CHARACTER_SILHOUETTE.jpg"
     },
     {
       "id": "SHOT_24",
@@ -702,10 +702,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 2391.2,
       "description": "Wariant montażowy bez audio z płynnym przejściem prędkości od 1.0× do 0.55×. Dynamika skoku miękko wyhamowuje w majestatyczny slow-motion ciosu w ciepłej palecie golden.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_24_SPEED_RAMP.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_24_SPEED_RAMP.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_24_SPEED_RAMP.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_24_SPEED_RAMP.jpg"
+      "video": "../assets/shots/renders/SHOT_24_SPEED_RAMP.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_24_SPEED_RAMP.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_24_SPEED_RAMP.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_24_SPEED_RAMP.jpg"
     },
     {
       "id": "SHOT_25",
@@ -728,10 +728,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1684.0,
       "description": "Wariant bez audio z dramatycznym zatrzymaniem obrazu na dokładnie 1.2 sekundy w apogeum rozbłysku energii, dopełniony ziarnem filmowym 7 oraz miękkim wejściem i wyjściem fade.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_25_FREEZE_FRAME.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_25_FREEZE_FRAME.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_25_FREEZE_FRAME.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_25_FREEZE_FRAME.jpg"
+      "video": "../assets/shots/renders/SHOT_25_FREEZE_FRAME.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_25_FREEZE_FRAME.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_25_FREEZE_FRAME.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_25_FREEZE_FRAME.jpg"
     },
     {
       "id": "SHOT_26",
@@ -754,10 +754,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 2378.8,
       "description": "Poetycki match cut (bez audio) łączący dwie idealnie dopasowane kompozycje pleców NATANA na tle nocnej panoramy miasta — przejście xfade 0.3 s przenosi go wprost z okna sypialni na krawędź dachu.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_26_MATCH_CUT.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_26_MATCH_CUT.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_26_MATCH_CUT.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_26_MATCH_CUT.jpg"
+      "video": "../assets/shots/renders/SHOT_26_MATCH_CUT.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_26_MATCH_CUT.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_26_MATCH_CUT.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_26_MATCH_CUT.jpg"
     },
     {
       "id": "SHOT_27",
@@ -780,10 +780,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1758.3,
       "description": "Dynamiczne przejście whip-pan (smoothleft, bez audio) z kierunkowym rozmyciem ruchu, błyskawicznie przenoszące widza ze spokojnej alejki prosto w sam środek miejskiej akcji ratunkowej.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_27_WHIP_TRANSITION.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_27_WHIP_TRANSITION.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_27_WHIP_TRANSITION.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_27_WHIP_TRANSITION.jpg"
+      "video": "../assets/shots/renders/SHOT_27_WHIP_TRANSITION.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_27_WHIP_TRANSITION.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_27_WHIP_TRANSITION.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_27_WHIP_TRANSITION.jpg"
     },
     {
       "id": "SHOT_28",
@@ -806,10 +806,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 2301.3,
       "description": "Trzyklatkowy subtelny motion blur (tmix 1-2-1) wygładzający szybki ruch wojownika w formacie 9:16 na wzór klasycznej migawki filmowej 180°, utrzymany w ciepłym golden grading i delikatnym ziarnie 4.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_28_SUBTLE_MOTION_BLUR.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_28_SUBTLE_MOTION_BLUR.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_28_SUBTLE_MOTION_BLUR.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_28_SUBTLE_MOTION_BLUR.jpg"
+      "video": "../assets/shots/renders/SHOT_28_SUBTLE_MOTION_BLUR.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_28_SUBTLE_MOTION_BLUR.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_28_SUBTLE_MOTION_BLUR.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_28_SUBTLE_MOTION_BLUR.jpg"
     },
     {
       "id": "SHOT_29",
@@ -832,10 +832,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1944.3,
       "description": "Atmosferyczne przejście przez głęboką ciemność (dip-to-black) z chłodnym gradingiem cold i płynnym fade in/out — twarz NATANA wyłania się z mroku nocnej ulicy w pełnej ostrości.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_29_DARKNESS_TRANSITION.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_29_DARKNESS_TRANSITION.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_29_DARKNESS_TRANSITION.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_29_DARKNESS_TRANSITION.jpg"
+      "video": "../assets/shots/renders/SHOT_29_DARKNESS_TRANSITION.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_29_DARKNESS_TRANSITION.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_29_DARKNESS_TRANSITION.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_29_DARKNESS_TRANSITION.jpg"
     },
     {
       "id": "SHOT_30",
@@ -858,10 +858,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 2421.9,
       "description": "Spokojne, 4.92-sekundowe oddalenie kamery (zoompan pull-back) w formacie 9:16, stopniowo poszerzające perspektywę wokół uniesionego spojrzenia NATANA z łagodnym fade in/out.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_30_FINAL_PULL_BACK.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_30_FINAL_PULL_BACK.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_30_FINAL_PULL_BACK.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_30_FINAL_PULL_BACK.jpg"
+      "video": "../assets/shots/renders/SHOT_30_FINAL_PULL_BACK.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_30_FINAL_PULL_BACK.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_30_FINAL_PULL_BACK.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_30_FINAL_PULL_BACK.jpg"
     },
     {
       "id": "SHOT_32",
@@ -884,10 +884,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1973.4,
       "description": "Bardzo bliskie, intymne ujęcie twarzy NATANA po zdjęciu maski, wzbogacone subtelnym dryfem kamery i miękkim filmowym gradingiem soft cinematic wydobywającym emocje w oczach.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_32_EMOTIONAL_CLOSE_UP.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_32_EMOTIONAL_CLOSE_UP.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_32_EMOTIONAL_CLOSE_UP.jpg"
+      "video": "../assets/shots/renders/SHOT_32_EMOTIONAL_CLOSE_UP.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_32_EMOTIONAL_CLOSE_UP.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_32_EMOTIONAL_CLOSE_UP.jpg"
     },
     {
       "id": "SHOT_34",
@@ -910,10 +910,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 945.4,
       "description": "Podkreślenie kulminacji uderzenia krótkim 0.30-sekundowym zatrzymaniem impact-frame, dynamicznym przybliżeniem i mocnym kontrastem z ziarnem 7 — natychmiastowy wizualny akcent akcji.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_34_ACTION_IMPACT.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_34_ACTION_IMPACT.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_34_ACTION_IMPACT.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_34_ACTION_IMPACT.jpg"
+      "video": "../assets/shots/renders/SHOT_34_ACTION_IMPACT.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_34_ACTION_IMPACT.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_34_ACTION_IMPACT.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_34_ACTION_IMPACT.jpg"
     },
     {
       "id": "SHOT_35",
@@ -936,10 +936,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1805.2,
       "description": "Klasyczne ujęcie zza ramienia (Over the Shoulder) w sypialni — kamera towarzyszy NATANOWI, gdy odwraca wzrok od maski ku bezkresnej panoramie rozświetlonego nocą miasta.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_35_OVER_THE_SHOULDER.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_35_OVER_THE_SHOULDER.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_35_OVER_THE_SHOULDER.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_35_OVER_THE_SHOULDER.jpg"
+      "video": "../assets/shots/renders/SHOT_35_OVER_THE_SHOULDER.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_35_OVER_THE_SHOULDER.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_35_OVER_THE_SHOULDER.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_35_OVER_THE_SHOULDER.jpg"
     },
     {
       "id": "SHOT_38",
@@ -962,10 +962,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1831.2,
       "description": "Dramatyczna kompozycja pionowa 9:16 z przekrzywionym horyzontem miasta (Dutch angle 7.5°) i mrocznym gradingiem noir, potęgująca niepokój w chwili obrotu zamaskowanego bohatera.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_38_DUTCH_ANGLE.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_38_DUTCH_ANGLE.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_38_DUTCH_ANGLE.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_38_DUTCH_ANGLE.jpg"
+      "video": "../assets/shots/renders/SHOT_38_DUTCH_ANGLE.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_38_DUTCH_ANGLE.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_38_DUTCH_ANGLE.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_38_DUTCH_ANGLE.jpg"
     },
     {
       "id": "SHOT_39",
@@ -988,10 +988,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 2068.3,
       "description": "Konturowe podświetlenie od tyłu (backlight) wykorzystujące światło nocnej panoramy i lampki biurkowej, wzmocnione subtelnym optycznym bloomem świateł bez utraty ostrości kreski anime.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_39_BACKLIGHT.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_39_BACKLIGHT.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_39_BACKLIGHT.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_39_BACKLIGHT.jpg"
+      "video": "../assets/shots/renders/SHOT_39_BACKLIGHT.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_39_BACKLIGHT.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_39_BACKLIGHT.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_39_BACKLIGHT.jpg"
     },
     {
       "id": "SHOT_40",
@@ -1014,10 +1014,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 2206.3,
       "description": "Naturalna wieloplanowa głębia przestrzeni w kadrze 9:16 — pierwszy plan z fragmentem biurka i maski zostaje miękko rozmyty, pozostawiając sylwetkę NATANA w pełnej ostrości.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_40_FOREGROUND_DEPTH.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_40_FOREGROUND_DEPTH.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_40_FOREGROUND_DEPTH.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_40_FOREGROUND_DEPTH.jpg"
+      "video": "../assets/shots/renders/SHOT_40_FOREGROUND_DEPTH.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_40_FOREGROUND_DEPTH.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_40_FOREGROUND_DEPTH.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_40_FOREGROUND_DEPTH.jpg"
     },
     {
       "id": "SHOT_41",
@@ -1040,10 +1040,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 2504.1,
       "description": "Wyciszony, 5-sekundowy szeroki kadr kontemplacyjny NATANA wpatrzonego w nocną metropolię z ledwie wyczuwalnym ruchem kamery i zrównoważonym kinowym gradingiem.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_41_SILENT_WIDE_FRAME.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_41_SILENT_WIDE_FRAME.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_41_SILENT_WIDE_FRAME.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_41_SILENT_WIDE_FRAME.jpg"
+      "video": "../assets/shots/renders/SHOT_41_SILENT_WIDE_FRAME.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_41_SILENT_WIDE_FRAME.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_41_SILENT_WIDE_FRAME.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_41_SILENT_WIDE_FRAME.jpg"
     },
     {
       "id": "SHOT_43",
@@ -1066,10 +1066,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 962.5,
       "description": "Energetyczny flash cut z krótkim, subtelnym błyskiem białego światła dokładnie na cięciu — łączy intensywne spojrzenie unmasked NATANA bezpośrednio z uderzeniem wojownika w mieście.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_43_FLASH_CUT.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_43_FLASH_CUT.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_43_FLASH_CUT.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_43_FLASH_CUT.jpg"
+      "video": "../assets/shots/renders/SHOT_43_FLASH_CUT.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_43_FLASH_CUT.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_43_FLASH_CUT.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_43_FLASH_CUT.jpg"
     },
     {
       "id": "SHOT_44",
@@ -1092,10 +1092,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1703.3,
       "description": "Ciepły, organiczny przeciek światła (light leak) delikatnie przesuwający się wzdłuż prawej krawędzi pionowego kadru 9:16 bez przesłaniania twarzy bohatera, w palecie warm cinematic.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_44_LIGHT_LEAK.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_44_LIGHT_LEAK.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_44_LIGHT_LEAK.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_44_LIGHT_LEAK.jpg"
+      "video": "../assets/shots/renders/SHOT_44_LIGHT_LEAK.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_44_LIGHT_LEAK.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_44_LIGHT_LEAK.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_44_LIGHT_LEAK.jpg"
     },
     {
       "id": "SHOT_45",
@@ -1118,10 +1118,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 953.7,
       "description": "Dwa precyzyjne, krótkie impulsy cyfrowego glitchu z subtelnym rozszczepieniem kanałów RGB i lekką teksturą skanlinii — zachowuje 100% czytelności i anatomii twarzy NATANA.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_45_GLITCH_MOMENT.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_45_GLITCH_MOMENT.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_45_GLITCH_MOMENT.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_45_GLITCH_MOMENT.jpg"
+      "video": "../assets/shots/renders/SHOT_45_GLITCH_MOMENT.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_45_GLITCH_MOMENT.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_45_GLITCH_MOMENT.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_45_GLITCH_MOMENT.jpg"
     },
     {
       "id": "SHOT_46",
@@ -1144,10 +1144,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 2153.7,
       "description": "Artystyczna podwójna ekspozycja delikatnie splatająca profil NATANA w nocnej sypialni z sylwetką wojownika na dachu nad miastem — poetycka metafora jego podwójnej tożsamości.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_46_DOUBLE_EXPOSURE.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_46_DOUBLE_EXPOSURE.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_46_DOUBLE_EXPOSURE.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_46_DOUBLE_EXPOSURE.jpg"
+      "video": "../assets/shots/renders/SHOT_46_DOUBLE_EXPOSURE.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_46_DOUBLE_EXPOSURE.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_46_DOUBLE_EXPOSURE.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_46_DOUBLE_EXPOSURE.jpg"
     },
     {
       "id": "SHOT_47",
@@ -1170,10 +1170,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1729.3,
       "description": "Subtelny efekt radial zoom przyciągający perspektywę krawędzi ku twarzy i oczom NATANA podczas zdjęcia maski, z zachowaniem centralnej strefy ostrości.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_47_RADIAL_ZOOM.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_47_RADIAL_ZOOM.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_47_RADIAL_ZOOM.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_47_RADIAL_ZOOM.jpg"
+      "video": "../assets/shots/renders/SHOT_47_RADIAL_ZOOM.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_47_RADIAL_ZOOM.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_47_RADIAL_ZOOM.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_47_RADIAL_ZOOM.jpg"
     },
     {
       "id": "SHOT_48",
@@ -1196,10 +1196,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1909.7,
       "description": "Filmowa stylizacja retrospekcji (flashback): ciepła, lekko wyblakła kolorystyka, podniesione czernie, miękki kontrast, winieta, ziarno 7 i łagodny fade in/out nad biurkiem z maską.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_48_CINEMATIC_FLASHBACK.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_48_CINEMATIC_FLASHBACK.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_48_CINEMATIC_FLASHBACK.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_48_CINEMATIC_FLASHBACK.jpg"
+      "video": "../assets/shots/renders/SHOT_48_CINEMATIC_FLASHBACK.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_48_CINEMATIC_FLASHBACK.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_48_CINEMATIC_FLASHBACK.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_48_CINEMATIC_FLASHBACK.jpg"
     },
     {
       "id": "SHOT_49",
@@ -1222,10 +1222,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 1866.8,
       "description": "Płynne przejście ekspozycji od jasnego, oświetlonego lampką profilu aż po głęboki nocny półmrok z chłodnym gradingiem cold — symboliczne przejście w tryb ukrytego wojownika.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_49_LIGHT_TO_DARK.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_49_LIGHT_TO_DARK.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_49_LIGHT_TO_DARK.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_49_LIGHT_TO_DARK.jpg"
+      "video": "../assets/shots/renders/SHOT_49_LIGHT_TO_DARK.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_49_LIGHT_TO_DARK.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_49_LIGHT_TO_DARK.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_49_LIGHT_TO_DARK.jpg"
     },
     {
       "id": "SHOT_50",
@@ -1248,10 +1248,10 @@
       "status": "RENDERED_OK",
       "sizeKb": 2389.5,
       "description": "Epickie, 5-sekundowe ujęcie finałowe NATANA z powolnym majestatycznym najazdem kamery, kinowym podświetleniem, subtelnym bloomem, winietą i płynnym wygaszeniem fade out.",
-      "video": "../../../NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_50_EPIC_FINAL.mp4",
-      "thumb": "../../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg",
-      "rootVideo": "NATAN_STUDIO_ANIME/08_FINAL_RENDERS/SHOT_50_EPIC_FINAL.mp4",
-      "rootThumb": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg"
+      "video": "../assets/shots/renders/SHOT_50_EPIC_FINAL.mp4",
+      "thumb": "../assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg",
+      "rootVideo": "assets/shots/renders/SHOT_50_EPIC_FINAL.mp4",
+      "rootThumb": "assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg"
     }
   ],
   "missing": [

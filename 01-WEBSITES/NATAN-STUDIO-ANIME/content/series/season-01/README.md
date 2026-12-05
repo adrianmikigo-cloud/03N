@@ -21,7 +21,7 @@ Status wszystkich odcinków: **IN PRODUCTION** (0/5 ukończonych animacji). Anim
 
 ## Zasoby istniejące (source of truth)
 
-`03-ANIMATION/NatanAnime001/`:
+`assets/source-clips/`:
 
 - `Anime Character Reference Sheet(1).png` — zatwierdzony arkusz referencyjny Natana (1536×1024). **Wzorzec twarzy/sylwetki.**
 - `Cinematic_anime_animation_featuring_this_197c8fde.mp4` — cinematicowy klip showcase (hero strony / zwiastun).

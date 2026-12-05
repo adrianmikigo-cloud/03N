@@ -16,10 +16,10 @@ coverage/
 playwright-report/
 test-results/
 # Large original media and editable production files (use external storage)
-NATAN_STUDIO_ANIME/01_SOURCE/
+# Generated deliverables live inside their project folder:
+#   01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/       (45 rendered shots + thumbnails)
+#   01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/ (9 Google Flow source clips)
 *.mp4
-!NATAN_STUDIO_ANIME/08_FINAL_RENDERS/*.mp4
-!03-ANIMATION/**/*.mp4
 !GOOGLE-FLOW/**/*.mp4
 !01-WEBSITES/**/*.mp4
 *.mov

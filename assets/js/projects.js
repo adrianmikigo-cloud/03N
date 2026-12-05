@@ -24,11 +24,11 @@ const PROJECTS = [
     description:
       "Biblioteka 50 ujęć filmowych anime (45 gotowych renderów Full HD 16:9 i 9:16 + 5 w produkcji) z 4 kategoriami i sliderami, kinowym color gradingiem, ziarnem filmowym 4–8 oraz pełną spójnością postaci NATANA.",
     status: "Completed",
-    preview: "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg",
+    preview: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg",
     tech: ["Full HD 24fps", "FFmpeg", "Color Grading", "HTML/CSS/JS"],
-    folder: "NATAN_STUDIO_ANIME",
+    folder: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots",
     liveUrl: "01-WEBSITES/NATAN-STUDIO-ANIME/shots/",
-    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/NATAN_STUDIO_ANIME",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots",
   },
   {
     name: "NATAN: THE HIDDEN WARRIOR — 6 Trailers, Portfolio & Season 1",
@@ -50,9 +50,9 @@ const PROJECTS = [
     status: "Completed",
     preview: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/preview.png",
     tech: ["21 Environments 16:9", "Google Flow Prompts", "PL / EN / DE"],
-    folder: "NATAN_STUDIO/ENVIRONMENTS",
+    folder: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments",
     liveUrl: "01-WEBSITES/NATAN-STUDIO-ANIME/environments.html",
-    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/NATAN_STUDIO/ENVIRONMENTS",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments",
   },
   {
     name: "Character Bible — NATAN (31), LENA (18) & Animals (10)",
@@ -62,9 +62,9 @@ const PROJECTS = [
     status: "Completed",
     preview: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/expressions/LENA-EXPRESSION-NEUTRAL.jpg",
     tech: ["NATAN · 31", "LENA · 18", "Animals · 10", "Lightbox"],
-    folder: "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
+    folder: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters",
     liveUrl: "01-WEBSITES/NATAN-STUDIO-ANIME/#characters",
-    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters",
   },
   {
     name: "MASTER MEDIA GALLERY — Automatic Video Detection System",

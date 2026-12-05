@@ -43,8 +43,7 @@ IGNORED_DIR_NAMES = {
 
 IGNORED_REL_PREFIXES = (
     "assets/media-thumbs/",
-    "NATAN_STUDIO_ANIME/01_SOURCE/",
-    "NATAN_STUDIO_ANIME/10_TRAILER_BUILD/",
+    "01-WEBSITES/NATAN-STUDIO-ANIME/docs/production-archive/",
 )
 
 
@@ -204,8 +203,8 @@ def find_existing_video_thumb(rel_path: str) -> str | None:
     p = Path(rel_path)
     stem = p.stem
     # 50 Shot Collection thumbnails
-    if rel_path.startswith("NATAN_STUDIO_ANIME/08_FINAL_RENDERS/"):
-        cand = REPO_ROOT / "NATAN_STUDIO_ANIME" / "09_THUMBNAILS" / f"{stem}.jpg"
+    if "/assets/shots/renders/" in rel_path:
+        cand = REPO_ROOT / "01-WEBSITES" / "NATAN-STUDIO-ANIME" / "assets" / "shots" / "thumbs" / f"{stem}.jpg"
         if cand.exists():
             return cand.relative_to(REPO_ROOT).as_posix()
     # NEW SEASON trailers posters/thumbnails
@@ -276,22 +275,16 @@ def classify_item(rel_path: str, media_type: str, encoder: str) -> tuple[str, st
     # Project name
     if top == "01-WEBSITES" and len(parts) > 1:
         project = f"01-WEBSITES / {parts[1]}"
-    elif top == "03-ANIMATION" and len(parts) > 1:
-        project = f"03-ANIMATION / {parts[1]}"
-    elif top == "NATAN_STUDIO" and len(parts) > 1:
-        project = f"NATAN_STUDIO / {parts[1]}"
-    elif top == "NATAN_STUDIO_ANIME":
-        project = "NATAN_STUDIO_ANIME (50 Shots)"
     else:
         project = top
 
     if media_type == "video":
-        if "08_final_renders" in low or "/shots/" in low:
+        if "assets/shots/renders" in low or "/shots/" in low:
             return "shots-50", project
         if "new-season/trailers" in low or "trailer" in low:
             return "trailers", project
         if (
-            low.startswith("03-animation/natananime001/")
+            low.startswith("01-websites/natan-studio-anime/assets/source-clips/")
             or "google-flow" in low
             or "google_flow" in low
             or "/flow" in low
@@ -304,13 +297,13 @@ def classify_item(rel_path: str, media_type: str, encoder: str) -> tuple[str, st
         return "videos-other", project
 
     # Images
-    if "20-character-assets" in low or "/characters/" in low or "reference sheet" in low:
+    if "/characters/" in low or "reference sheet" in low:
         return "characters", project
     if "/environments/" in low:
         return "environments", project
     if "/screenshots/" in low:
         return "bts-screenshots", project
-    if "/posters/" in low or "/thumbnails/" in low or "09_thumbnails" in low:
+    if "/posters/" in low or "/thumbnails/" in low or "/shots/thumbs/" in low:
         return "posters-thumbs", project
     return "images-other", project
 
@@ -330,24 +323,22 @@ def canonical_priority(rel_path: str, media_type: str) -> tuple[int, str]:
     """Lower tuple wins as canonical entry when binary SHA-256 duplicates exist."""
     low = rel_path.lower()
     if media_type == "video":
-        if low.startswith("03-animation/natananime001/"):
-            return (0, rel_path)
         if "google-flow" in low or "google_flow" in low:
             return (1, rel_path)
-        if low.startswith("01-websites/natan-studio-anime/assets/new-season/"):
+        if low.startswith("01-websites/natan-studio-anime/assets/source-clips/"):
             return (2, rel_path)
-        if low.startswith("natan_studio_anime/08_final_renders/"):
+        if low.startswith("01-websites/natan-studio-anime/assets/new-season/"):
             return (3, rel_path)
+        if low.startswith("01-websites/natan-studio-anime/assets/shots/renders/"):
+            return (4, rel_path)
         return (5, rel_path)
     # Images: prefer direct web portfolio assets, avoid redundant gallery/ copies
     if "/gallery/" in low or "/05-character-gallery/" in low:
         return (8, rel_path)
     if low.startswith("01-websites/natan-studio-anime/"):
         return (1, rel_path)
-    if low.startswith("03-animation/"):
+    if low.startswith("01-websites/natan-studio-anime/assets/shots/"):
         return (3, rel_path)
-    if low.startswith("natan_studio/"):
-        return (4, rel_path)
     return (5, rel_path)
 
 

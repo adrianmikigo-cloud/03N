@@ -3,7 +3,7 @@
 All six trailers carry **original synthesized music beds** (no licensed third-party
 music) mixed with the **original dialogue/AAC audio from the source shots**.
 
-- Beds were synthesized with FFmpeg + NumPy (see `NATAN_STUDIO_ANIME/10_TRAILER_BUILD/`):
+- Beds were synthesized with FFmpeg + NumPy (see `docs/production-archive/trailer-build/`):
   sub-bass impacts, heartbeat pulses, pad chords, plucked motifs and riser sweeps.
 - SFX cues are placed on the actual shot-cut timeline of each trailer.
 - Final loudness: `loudnorm I=-13 TP=-1.5 LRA=11`, 48 kHz stereo AAC.

@@ -1,6 +1,6 @@
 # CHARACTER BIBLE — NATAN: THE HIDDEN WARRIOR · SEZON 1
 
-Zatwierdzony wzorzec twarzy/sylwetki Natana: `03-ANIMATION/NatanAnime001/Anime Character Reference Sheet(1).png` (1536×1024). Każda postać powyżej Natana ma **brakujący artwork** — używamy placeholderów do czasu akceptacji projektów.
+Zatwierdzony wzorzec twarzy/sylwetki Natana: `assets/images/natan/reference-sheet.png` (1536×1024). Każda postać powyżej Natana ma **brakujący artwork** — używamy placeholderów do czasu akceptacji projektów.
 
 ---
 

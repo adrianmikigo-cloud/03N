@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T10:11:03Z",
+  "generatedAt": "2026-12-05T18:23:46Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
-  "count": 46,
+  "count": 45,
   "items": [
     {
       "id": "35212f26c3d4",
@@ -396,16 +396,6 @@
       "pinned": false
     },
     {
-      "id": "c3bac28fee0a",
-      "name": "NatanAnime001 (GitHub Folder)",
-      "description": "Katalog 03-ANIMATION/NatanAnime001 (119 plików).",
-      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/03-ANIMATION/NatanAnime001",
-      "category": "ANIME",
-      "project": "03-ANIMATION/NatanAnime001",
-      "source": "Project Directory",
-      "pinned": false
-    },
-    {
       "id": "09ad26b08006",
       "name": "NATAN: THE HIDDEN WARRIOR — Season 1 · NATAN STUDIO ANIME (GitHub Folder)",
       "description": "NATAN: THE HIDDEN WARRIOR — oficjalne centrum produkcji Sezonu 1. Pięć odcinków, kompletny screenplay, bible postaci i lokacji. Tworzone w Google Flow.",
@@ -426,32 +416,32 @@
       "pinned": false
     },
     {
-      "id": "aa1e4410be53",
-      "name": "20-CHARACTER-ASSETS — NATAN STUDIO ANIME Master Character Library (GitHub Folder)",
-      "description": "Master, high-quality character library for NATAN: THE HIDDEN WARRIOR. Web-ready copies live inside the site (01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/) and are consumed by content/characters.json — never referenced cross-repo at run",
-      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
+      "id": "c296ec156a64",
+      "name": "characters (GitHub Folder)",
+      "description": "Katalog 01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters (108 plików).",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters",
       "category": "ANIME",
-      "project": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters",
       "source": "Project Directory",
       "pinned": false
     },
     {
-      "id": "925db7f7e4a1",
-      "name": "NATAN STUDIO ANIME (GitHub Folder)",
-      "description": "Katalog NATAN_STUDIO_ANIME (108 plików).",
-      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/NATAN_STUDIO_ANIME",
+      "id": "287836dccef8",
+      "name": "Redirecting to NATAN STUDIO ANIME – Environments (GitHub Folder)",
+      "description": "Katalog 01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments (106 plików).",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments",
       "category": "ANIME",
-      "project": "NATAN_STUDIO_ANIME",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments",
       "source": "Project Directory",
       "pinned": false
     },
     {
-      "id": "7afd50447742",
-      "name": "ENVIRONMENTS (GitHub Folder)",
-      "description": "Katalog NATAN_STUDIO/ENVIRONMENTS (105 plików).",
-      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/NATAN_STUDIO/ENVIRONMENTS",
+      "id": "9ac30f375f28",
+      "name": "shots (GitHub Folder)",
+      "description": "Katalog 01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots (90 plików).",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots",
       "category": "ANIME",
-      "project": "NATAN_STUDIO/ENVIRONMENTS",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots",
       "source": "Project Directory",
       "pinned": false
     },

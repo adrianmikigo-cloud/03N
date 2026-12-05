@@ -41,7 +41,7 @@ brakuje przecinka albo jest zbędny. Popraw i odśwież.
 2) JAK DODAĆ NOWY FILM?
 --------------------------------------------------------------------
 a) Skopiuj plik MP4 do folderu:
-   03-ANIMATION/NatanAnime001/
+   assets/source-clips/
    (oryginalne pliki zostaw w miejscu — strona je odczytuje
    przez ścieżkę względną ../../03-ANIMATION/...)
 
@@ -54,8 +54,8 @@ b) W content/content.json, w sekcji "videos", dodaj nowy blok.
     "description": "Krótki opis filmu.",
     "category": "action-scenes",            <- kategoria (patrz niżej)
     "trailer": false,                       <- true = pokaże się też w TRAILERS
-    "src": "../../03-ANIMATION/NatanAnime001/TWOJ_PLIK.mp4",
-    "poster": "../../03-ANIMATION/NatanAnime001/Anime%20Character%20Reference%20Sheet(1).png"
+    "src": "assets/source-clips/TWOJ_PLIK.mp4",
+    "poster": "assets/images/natan/reference-sheet.png"
   },
 
 c) Kategorie (pole "category"):
@@ -92,8 +92,8 @@ W content/content.json, w sekcji "characters", dodaj blok:
 
 Obrazek postaci:
 - jeśli masz gotowy plik PNG/JPG, wrzuć go do folderu
-  03-ANIMATION/NatanAnime001/ i wpisz ścieżkę
-  "../../03-ANIMATION/NatanAnime001/NAZWA_PLIKU.png"
+  assets/source-clips/ i wpisz ścieżkę
+  "assets/source-clips/NAZWA_PLIKU.png"
 - jeśli masz film z postacią, wpisz ścieżkę do MP4 —
   strona pokaże klatkę z filmu (tak jak u Masked Warrior)
 - jeśli nie masz jeszcze grafiki, zostaw
@@ -110,7 +110,7 @@ W content/content.json, w sekcji "episodes", dodaj blok:
     "title": "Tytuł odcinka",
     "status": "IN PRODUCTION",        <- gdy odcinek gotowy: "AVAILABLE"
     "description": "Opis odcinka.",
-    "artwork": "../../03-ANIMATION/NatanAnime001/PLIK.mp4",
+    "artwork": "assets/source-clips/PLIK.mp4",
     "videoId": "id-filmu-z-sekcji-videos",
     "watchLabel": "WATCH EPISODE"
   }
@@ -184,7 +184,7 @@ cyber-cyan, japanese-sunset, pure-monochrome.
 - Strona pokazuje stare teksty: wyczyść pamięć podręczną
   (Ctrl+Shift+R) albo odśwież z pominięciem cache.
 - Film się nie odtwarza: sprawdź, czy ścieżka "src" jest
-  poprawna i plik istnieje w 03-ANIMATION/NatanAnime001/.
+  poprawna i plik istnieje w assets/source-clips/.
   Spacje w nazwie zamień na %20.
 - Strona pokazuje komunikat o kopii zapasowej: otwierasz
   stronę z dysku (file://). Uruchom serwer HTTP — patrz README.

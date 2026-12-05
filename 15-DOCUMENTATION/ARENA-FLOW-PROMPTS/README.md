@@ -9,7 +9,7 @@ a nie opis zadania. Do każdego promptu dobrane są **realne skille z `.agents/s
 > 1. **Arena flow** — sekwencja kroków agenta (plan → kod → test → commit → PR → deploy).
 > 2. **Google Flow** — generator wideo (Veo) opisany niżej. Prompty Flow są już w repo,
 >    np. `01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/episodes/episode-01/flow-prompts.md`
->    i builder envów w `NATAN_STUDIO/ENVIRONMENTS/`.
+>    i builder envów w `01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/`.
 
 ## Zawartość
 

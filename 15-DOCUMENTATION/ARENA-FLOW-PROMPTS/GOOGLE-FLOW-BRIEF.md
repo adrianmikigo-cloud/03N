@@ -6,7 +6,7 @@ w Google Flow: prompty EN, spójność postaci, negatywy, mapowanie klipów,
 nazewnictwo eksportów i archiwum RAW.
 
 > Kontekst repo: Google Flow = 8 s klipy 1280×720 / 24 fps z Veo + Imagen.
-> Surowce lądują w `03-ANIMATION/NatanAnime001/` i `GOOGLE-FLOW/`, indeksuje je
+> Surowce lądują w `01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/` i `GOOGLE-FLOW/`, indeksuje je
 > `scripts/scan_media.py` → `media-index.json`, a stronę „GOOGLE FLOW ORIGINALS”
 > buduje `google-flow/` (motywy: flow-prism, veo-cinema, material-light, prompt-lab).
 
@@ -25,7 +25,7 @@ ZADANIE: Przygotuj pakiet promptów Google Flow dla
    - location-bible.md         (tła i gotowe prompty EN lokacji)
    - visual-style-guide.md     (kolory #3fa9ff/#22d3ee, kadry, slow-mo)
    - episodes/episode-XX/screenplay.md  i  scene-list.json  i  flow-prompts.md
-2. NATAN_STUDIO/ENVIRONMENTS/ (21 teł + opisy PL/EN/DE)
+2. 01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ (21 teł + opisy PL/EN/DE)
 3. media-index.json / google-flow/app.js SCENE_NOTES (co już wygenerowano)
 
 SKILLS (użyj dokładnie tych):
@@ -59,7 +59,7 @@ C. Reguły spójności sekwencji (max 8 punktów)
 
 D. Plan eksportu i archiwizacji
    - nazwy plików: <EP>_<SCENA>_<KLIP>_<seed>.mp4
-   - surowe pliki → 03-ANIMATION/NatanAnime001/ lub GOOGLE-FLOW/<EPIZOD>/
+   - surowe pliki → 01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/ lub GOOGLE-FLOW/<EPIZOD>/
    - po wrzuceniu: python3 scripts/scan_media.py → media-index.json
    - strona RAW: google-flow/ (auto-detekcja nowych folderów, bez edycji HTML)
    - postproduct: 50 Shot Collection + zwiastuny (kolory, ziarno) — ścieżka osobna

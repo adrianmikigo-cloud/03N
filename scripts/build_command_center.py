@@ -342,13 +342,13 @@ def find_project_thumbnail(folder_rel: str, media_by_path: dict[str, dict[str, A
         "image-library": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
         "repo-explorer": "assets/img/mark.svg",
         "01-WEBSITES/NATAN-STUDIO-ANIME": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
-        "01-WEBSITES/NATAN-STUDIO-ANIME/shots": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_001.jpg",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/shots": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_01_EYES.jpg",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/renders": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_01_EYES.jpg",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_01_EYES.jpg",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_18_MASTER_WIDE.jpg",
         "01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/warrior-rescue.jpg",
-        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments": "NATAN_STUDIO/ENVIRONMENTS/ENV_001_BEDROOM/env_001.jpg",
-        "03-ANIMATION/NatanAnime001": "assets/media-thumbs/a42094dc2640.jpg",
-        "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS": "03-ANIMATION/NatanAnime001/Anime Character Reference Sheet(1).png",
-        "NATAN_STUDIO/ENVIRONMENTS": "NATAN_STUDIO/ENVIRONMENTS/ENV_001_BEDROOM/env_001.jpg",
-        "NATAN_STUDIO_ANIME": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_001.jpg",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_001_BEDROOM/main.png",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/natan/reference-sheet.png",
     }
     if folder_rel in explicit_map and (REPO_ROOT / explicit_map[folder_rel]).exists():
         return explicit_map[folder_rel]
@@ -530,7 +530,7 @@ def main() -> int:
             continue
         if rel.startswith("assets/media-thumbs/"):
             continue
-        if rel.startswith("NATAN_STUDIO_ANIME/01_SOURCE/") or rel.startswith("NATAN_STUDIO_ANIME/10_TRAILER_BUILD/"):
+        if rel.startswith("01-WEBSITES/NATAN-STUDIO-ANIME/docs/production-archive/"):
             continue
         if rel.startswith("skills/") or rel == "skills-lock.json":
             continue
@@ -644,8 +644,8 @@ def main() -> int:
         thumb = find_project_thumbnail(folder, media_by_path, media_items)
         # Specific thumbnail refinements for subpages
         if rel.endswith("environments.html") or "assets/environments/" in rel:
-            if (REPO_ROOT / "NATAN_STUDIO/ENVIRONMENTS/ENV_001_BEDROOM/env_001.jpg").exists():
-                thumb = "NATAN_STUDIO/ENVIRONMENTS/ENV_001_BEDROOM/env_001.jpg"
+            if (REPO_ROOT / "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_001_BEDROOM/main.png").exists():
+                thumb = "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_001_BEDROOM/main.png"
         elif rel.endswith("admin.html"):
             thumb = "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg"
         elif rel.endswith("screenplay.html") and (REPO_ROOT / "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-discovered.jpg").exists():
@@ -714,8 +714,8 @@ def main() -> int:
     # 4. Detect ALL PROJECTS automatically from folder structure, README.md, index.html, package.json, media
     # Candidate project roots:
     #  - Active standalone web apps/tools in root: gallery, google-flow, image-library, repo-explorer
-    #  - Concrete subprojects inside numbered areas (e.g. 01-WEBSITES/NATAN-STUDIO-ANIME, 03-ANIMATION/NatanAnime001)
-    #  - Major production roots: NATAN_STUDIO/ENVIRONMENTS, NATAN_STUDIO_ANIME
+    #  - Concrete subprojects inside numbered areas (e.g. 01-WEBSITES/NATAN-STUDIO-ANIME, 01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots)
+
     #  - Numbered studio area directories (01-WEBSITES .. 15-DOCUMENTATION) that have README.md
     #  - Template kits under 10-TEMPLATES/*
     project_candidates: list[tuple[str, str]] = []
@@ -742,17 +742,14 @@ def main() -> int:
                         sub_found = True
             if not sub_found and (child / "README.md").exists():
                 project_candidates.append((rel, "workspace-area"))
-        elif rel in ("NATAN_STUDIO_ANIME", "NATAN_STUDIO"):
-            if rel == "NATAN_STUDIO" and (child / "ENVIRONMENTS").is_dir():
-                project_candidates.append(("NATAN_STUDIO/ENVIRONMENTS", "media-library"))
-            else:
-                project_candidates.append((rel, "media-library"))
 
-    # Add key sub-deliverables inside NATAN-STUDIO-ANIME & NatanAnime001 if they have own index.html or README
+    # Add key sub-deliverables inside NATAN-STUDIO-ANIME if they have own index.html or README
     extra_subprojects = [
         ("01-WEBSITES/NATAN-STUDIO-ANIME/shots", "subproject"),
         ("01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior", "subproject"),
-        ("03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS", "media-library"),
+        ("01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots", "media-library"),
+        ("01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters", "media-library"),
+        ("01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments", "media-library"),
     ]
     seen_proj_folders = {p[0] for p in project_candidates}
     for ep, kind in extra_subprojects:

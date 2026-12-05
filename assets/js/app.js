@@ -256,6 +256,14 @@ function bindShotsGallery() {
 }
 const TODAY_RELEASES = [
   {
+    badge: "AUTO-SYNC · WSZYSTKIE GALERIE",
+    title: "MASTER MEDIA GALLERY — Auto Video & Image Hub",
+    desc: "Jedna zjednoczona galeria wszystkich wideo (Google Flow, Zwiastuny, 50 Shots) i grafik. Nowy film w folderze = automatyczny skan GitHub Actions → od razu na stronie!",
+    thumb: "assets/media-thumbs/a42094dc2640.jpg",
+    href: "gallery/",
+    cta: "Otwórz Master Gallery ↗",
+  },
+  {
     badge: "WGLĄD DO REPO · PAGES",
     title: "REPOSITORY EXPLORER — Wszystkie Repozytoria & Linki",
     desc: "Przeglądaj wszystkie publiczne repozytoria adrianmikigo-cloud przez Pages: drzewo folderów, podgląd kodu/obrazów/wideo, commity i centrum linków 03N.",
@@ -272,10 +280,10 @@ const TODAY_RELEASES = [
     cta: "Otwórz Image Library ↗",
   },
   {
-    badge: "5 RAW MP4 · ZERO OBRÓBKI",
+    badge: "AUTO-SYNC · RAW MP4",
     title: "GOOGLE FLOW ORIGINALS — Surowe Wideo & Motywy",
-    desc: "Osobna strona z 5 oryginalnymi, nieobrobionymi klipami prosto z Google Flow (encoder: Google, 1280×720 24 fps), opisem o co chodzi i 4 motywami Flow.",
-    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
+    desc: "Automatycznie aktualizowana strona wszystkich surowych klipów prosto z Google Flow (encoder: Google, zero obróbki, już 9 klipów + 4 motywy Flow).",
+    thumb: "assets/media-thumbs/0f9113f07c7d.jpg",
     href: "google-flow/",
     cta: "Otwórz Google Flow Raw ↗",
   },

@@ -41,7 +41,6 @@ są w `.agents/skills/` (`.claude/skills/` to symlinki).
 | Trudne strony (anti-bot, dynamiczne) | `scrapling-official` / `firecrawl-interact` | interakcja dopiero po zawodzie `scrape` |
 | Czytanie stron pod agenta (clean markdown) | `defuddle` / `firecrawl-parse` | najpierw parse lokalnych plików |
 | Biblioteki/API/błędy | `firecrawl-developer-index` | dokumentacja, nie blog-posty |
-| Pytania prawne/regulacyjne US | `firecrawl` → `gov` (jeśli dostępny) | źródła pierwotne |
 | Testy E2E / screenshot / klik-kanie | `agent-browser` → `web-quality` | scenariusz: happy path + 2 brzegowe |
 | Audyt przed publikacją | `web-quality` (format 🔴/🟡/🟢) | `node --check` + parser HTML + checklisty 1–7 |
 | Deploy GitHub Pages / Vercel / domena | `web-deploy` | `gh api repos/<o>/<r>/pages`; Vercel: `npx vercel --prod` |

@@ -22,6 +22,7 @@ on:
       - '01-WEBSITES/NATAN-STUDIO-ANIME/**'
       - '03-ANIMATION/**'
       - 'GOOGLE-FLOW/**'
+      - '06-GAMES/KAWAII-DOLLHOUSE-PACK/**'
       - 'NATAN_STUDIO_ANIME/**'
       - 'NATAN_STUDIO/**'
       - '.github/workflows/pages.yml'
@@ -54,6 +55,9 @@ jobs:
           cp -R NATAN_STUDIO_ANIME/09_THUMBNAILS _site/NATAN_STUDIO_ANIME/09_THUMBNAILS
           cp NATAN_STUDIO_ANIME/SHOT_LIST.csv NATAN_STUDIO_ANIME/SHOT_REPORT.md NATAN_STUDIO_ANIME/TRAILER_REPORT.md _site/NATAN_STUDIO_ANIME/
           cp -R NATAN_STUDIO/ENVIRONMENTS _site/NATAN_STUDIO/ENVIRONMENTS
+          mkdir -p _site/06-GAMES
+          cp -R 06-GAMES/KAWAII-DOLLHOUSE-PACK _site/06-GAMES/KAWAII-DOLLHOUSE-PACK
+          rm -rf _site/06-GAMES/KAWAII-DOLLHOUSE-PACK/source
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

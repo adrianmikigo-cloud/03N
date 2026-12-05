@@ -20,6 +20,7 @@ a nie opis zadania. Do każdego promptu dobrane są **realne skille z `.agents/s
 | [`GOOGLE-FLOW-BRIEF.md`](GOOGLE-FLOW-BRIEF.md) | Prompt do flow wideo: od scenopisu do katalogu promptów + archiwum RAW |
 | [`PROMPT-VARIANTS.md`](PROMPT-VARIANTS.md) | 5 krótkich promptów do wklejenia od razu (nowa strona, audyt, deploy, serial, migracja strony) |
 | [`GUARDRAILS.md`](GUARDRAILS.md) | Zasady repo: prawda w `projects.js`, media poza Git, sekrety, Pages/Vercel |
+| [`EXAMPLE-RUN.md`](EXAMPLE-RUN.md) | Zapis realnego przebiegu flow (env 21: JSON jako jedyne źródło) — wzór raportu i testów |
 
 ## Konwencje branchy obowiązujące w tych promptach
 

@@ -41,6 +41,9 @@ jobs:
           ffmpeg -version | head -n 1
           python3 -c "import PIL" 2>/dev/null || pip3 install --quiet --user Pillow
 
+      - name: Verify the 21-environment JSON is in sync with its source TXT files
+        run: python3 scripts/build_environments.py --check
+
       - name: Run recursive media & Command Center index scanners
         run: |
           python3 scripts/scan_media.py

@@ -65,7 +65,7 @@
       portfolioTitle: "PORTFOLIO",
       portfolioLinks: [{ label: "Videos", href: "#videos" }, { label: "Characters", href: "#characters" }, { label: "Episodes", href: "#episodes" }],
       projectsTitle: "ANIME PROJECTS",
-      projectsLinks: [{ label: "NATAN: THE HIDDEN WARRIOR", href: "#featured" }, { label: "50 SHOT CINEMATIC GALLERY", href: "shots/" }, { label: "20 CINEMATIC ENVIRONMENTS (PL/EN/DE)", href: "environments.html" }, { label: "SEASON 1 — series & screenplays", href: "series/natan-the-hidden-warrior/" }, { label: "STUDIO TREŚCI — CMS", href: "admin.html" }],
+      projectsLinks: [{ label: "NATAN: THE HIDDEN WARRIOR", href: "#featured" }, { label: "50 SHOT CINEMATIC GALLERY", href: "shots/" }, { label: "21 CINEMATIC ENVIRONMENTS (PL/EN/DE)", href: "environments.html" }, { label: "SEASON 1 — series & screenplays", href: "series/natan-the-hidden-warrior/" }, { label: "STUDIO TREŚCI — CMS", href: "admin.html" }],
       contactTitle: "CONTACT", contactEmail: "studio@natanstudio.anime",
       contactNote: "For collaboration and business inquiries.",
       copyright: "© NATAN STUDIO ANIME. All rights reserved."

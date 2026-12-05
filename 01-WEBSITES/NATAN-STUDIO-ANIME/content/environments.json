@@ -1,0 +1,764 @@
+{
+  "schemaVersion": 1,
+  "source": "NATAN_STUDIO/ENVIRONMENTS/*/{google_flow_prompt,description,lighting_perspective_atmosphere}.txt",
+  "generator": "scripts/build_environments.py",
+  "count": 21,
+  "environments": [
+    {
+      "id": "ENV_001_BEDROOM",
+      "num": 1,
+      "image": "assets/environments/ENV_001_BEDROOM/main.png",
+      "preview": "assets/environments/ENV_001_BEDROOM/preview.png",
+      "flow": "Gentle camera pan and slow zoom-in toward the sunlit window; soft sheer curtains swaying in a light breeze; floating dust motes illuminated by golden sunbeams; subtle ambient light flicker on the laptop screen.",
+      "languages": {
+        "pl": {
+          "title": "01 – Japońska Sypialnia",
+          "desc": "Przytulny pokój młodej bohaterki w stylu anime: łóżko z pastelową pościelą, drewniane biurko z otwartym laptopem, półki z książkami i figurkami anime, duże okno z lekkimi firankami wpuszczające ciepłe popołudniowe światło.",
+          "lpa": {
+            "lighting": "Ciepłe, popołudniowe światło słoneczne wpadające przez okno, miękkie cienie.",
+            "perspective": "Lekko szerokokątny kadr na wysokości oczu, wyraźny pierwszy plan (biurko/łóżko), środkowy plan (wolna przestrzeń na podłodze dla postaci) i tło (okno).",
+            "atmosphere": "Przytulna, spokojna, intymna, codzienna."
+          }
+        },
+        "en": {
+          "title": "01 – Japanese Bedroom",
+          "desc": "Cozy anime-style bedroom of a young heroine: bed with pastel bedding, wooden desk with an open laptop, shelves with books and anime figurines, and a large window with light curtains letting in warm afternoon light.",
+          "lpa": {
+            "lighting": "Warm afternoon sunlight through the window, soft shadows.",
+            "perspective": "Slightly wide eye-level shot with a clear foreground (desk/bed), open floor space in the midground for characters, and the window in the background.",
+            "atmosphere": "Cozy, calm, intimate, everyday."
+          }
+        },
+        "de": {
+          "title": "01 – Japanisches Schlafzimmer",
+          "desc": "Gemütliches Anime-Zimmer einer jungen Heldin: Bett mit pastellfarbener Bettwäsche, Holzschreibtisch mit offenem Laptop, Regale mit Büchern und Anime-Figuren sowie ein großes Fenster mit leichten Vorhängen im warmen Nachmittagslicht.",
+          "lpa": {
+            "lighting": "Warmes Nachmittagssonnenlicht durch das Fenster, weiche Schatten.",
+            "perspective": "Leicht weite Augenhöhe mit klarem Vordergrund (Schreibtisch/Bett), freier Bodenfläche im Mittelgrund für Figuren und dem Fenster im Hintergrund.",
+            "atmosphere": "Gemütlich, ruhig, intim, alltäglich."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_002_LIVING_ROOM",
+      "num": 2,
+      "image": "assets/environments/ENV_002_LIVING_ROOM/main.png",
+      "preview": "assets/environments/ENV_002_LIVING_ROOM/preview.png",
+      "flow": "Slow smooth camera push-in; soft natural sunlight shifting gently across the floor; subtle movement of tree leaves visible outside the large windows; calm, airy indoor atmosphere.",
+      "languages": {
+        "pl": {
+          "title": "02 – Nowoczesny Salon",
+          "desc": "Nowoczesny japoński salon rodzinny: wygodna sofa, niski drewniany stolik kawowy, telewizor na szafce RTV, duże panoramiczne okna wychodzące na słoneczny ogród, rośliny doniczkowe.",
+          "lpa": {
+            "lighting": "Jasne, naturalne światło dzienne z dużych okien, ciepłe refleksy na drewnianej podłodze.",
+            "perspective": "Szeroki plan wnętrza z głębią prowadzącą ku oknom, dużo wolnej przestrzeni na środku dla ruchu postaci.",
+            "atmosphere": "Ciepła, rodzinna, harmonijna, nowoczesna."
+          }
+        },
+        "en": {
+          "title": "02 – Modern Living Room",
+          "desc": "Modern Japanese family living room with a comfortable sofa, low coffee table, TV console, indoor plants, and floor-to-ceiling windows overlooking a sunlit garden.",
+          "lpa": {
+            "lighting": "Bright natural daylight from the large windows, warm reflections on the wooden floor.",
+            "perspective": "Wide interior shot with depth leading toward the windows and plenty of open space in the center for character movement.",
+            "atmosphere": "Warm, family-oriented, harmonious, modern."
+          }
+        },
+        "de": {
+          "title": "02 – Modernes Wohnzimmer",
+          "desc": "Modernes japanisches Familienwohnzimmer mit bequemem Sofa, Couchtisch, Fernseher, Zimmerpflanzen und großen Fenstern mit Blick auf einen sonnigen Garten.",
+          "lpa": {
+            "lighting": "Helles Tageslicht aus den großen Fenstern, warme Reflexe auf dem Holzboden.",
+            "perspective": "Weite Innenaufnahme mit Tiefe Richtung Fenster und viel freier Fläche in der Mitte für Figurenbewegung.",
+            "atmosphere": "Warm, familiär, harmonisch, modern."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_003_KITCHEN",
+      "num": 3,
+      "image": "assets/environments/ENV_003_KITCHEN/main.png",
+      "preview": "assets/environments/ENV_003_KITCHEN/preview.png",
+      "flow": "Gentle camera drift from left to right; crisp morning sunbeams streaming through the kitchen window; subtle steam rising from a kettle on the counter; soft dust particles in the morning light.",
+      "languages": {
+        "pl": {
+          "title": "03 – Kuchnia Anime",
+          "desc": "Piękna nowoczesna kuchnia anime: lodówka, drewniane i białe szafki, stół jadalniany z naczyniami i kubkami, blat kuchenny z czajnikiem, okno wpuszczające poranne promienie słońca.",
+          "lpa": {
+            "lighting": "Świeże, poranne światło słoneczne, czyste i miękkie cienie.",
+            "perspective": "Ujęcie na wysokości wzroku, wyraźny podział na strefę blatu, stołu i okna.",
+            "atmosphere": "Świeża, poranna, domowa, spokojna."
+          }
+        },
+        "en": {
+          "title": "03 – Anime Kitchen",
+          "desc": "Beautiful modern anime kitchen: refrigerator, wooden and white cabinets, dining table with dishes and cups, counter with a kettle, and a window letting in morning sunbeams.",
+          "lpa": {
+            "lighting": "Fresh morning sunlight, clean and soft shadows.",
+            "perspective": "Eye-level shot with a clear division between the counter, the table and the window.",
+            "atmosphere": "Fresh, morning, domestic, calm."
+          }
+        },
+        "de": {
+          "title": "03 – Anime-Küche",
+          "desc": "Wunderschöne moderne Anime-Küche: Kühlschrank, Holz- und weiße Schränke, Esstisch mit Geschirr und Tassen, Arbeitsplatte mit Wasserkocher und ein Fenster mit Morgensonne.",
+          "lpa": {
+            "lighting": "Frisches Morgenlicht, klare und weiche Schatten.",
+            "perspective": "Aufnahme auf Augenhöhe mit klarer Gliederung in Arbeitsfläche, Tisch und Fenster.",
+            "atmosphere": "Frisch, morgendlich, häuslich, ruhig."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_004_SCHOOL_CLASS",
+      "num": 4,
+      "image": "assets/environments/ENV_004_SCHOOL_CLASS/main.png",
+      "preview": "assets/environments/ENV_004_SCHOOL_CLASS/preview.png",
+      "flow": "Slow cinematic camera pan across the empty classroom; warm afternoon sunbeams casting long shadows from the desks; floating dust motes in the light shafts; gentle breeze moving curtains.",
+      "languages": {
+        "pl": {
+          "title": "04 – Japońska Klasa Szkolna",
+          "desc": "Przestronna sala lekcyjna japońskiego liceum: rzędy drewnianych ławek i krzeseł, zielona tablica z przodu, wysokie okna po lewej stronie wpuszczające jasne popołudniowe światło.",
+          "lpa": {
+            "lighting": "Jasne popołudniowe słońce wpadające z boku przez wysokie okna, długie miękkie cienie.",
+            "perspective": "Klasyczna perspektywa szkolna z głębią wzdłuż rzędów ławek, wolne przejście dla postaci.",
+            "atmosphere": "Nostalgiczna, szkolna, spokojna, lekko melancholijna."
+          }
+        },
+        "en": {
+          "title": "04 – Japanese High School",
+          "desc": "Spacious Japanese high school classroom with rows of wooden desks, green chalkboard, and tall windows letting in bright afternoon sunbeams.",
+          "lpa": {
+            "lighting": "Bright afternoon sun entering from the side through tall windows, long soft shadows.",
+            "perspective": "Classic classroom perspective with depth along the rows of desks and a clear aisle for characters.",
+            "atmosphere": "Nostalgic, school-like, calm, slightly melancholic."
+          }
+        },
+        "de": {
+          "title": "04 – Japanisches Klassenzimmer",
+          "desc": "Geräumiges Klassenzimmer mit Holzpulten, grüner Tafel und hohen Fenstern, durch die warmes Nachmittagslicht fällt.",
+          "lpa": {
+            "lighting": "Helles Nachmittagslicht von der Seite durch hohe Fenster, lange weiche Schatten.",
+            "perspective": "Klassische Klassenzimmer-Perspektive mit Tiefe entlang der Sitzreihen und freiem Gang für Figuren.",
+            "atmosphere": "Nostalgisch, schulisch, ruhig, leicht melancholisch."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_005_SCHOOL_CORRIDOR",
+      "num": 5,
+      "image": "assets/environments/ENV_005_SCHOOL_CORRIDOR/main.png",
+      "preview": "assets/environments/ENV_005_SCHOOL_CORRIDOR/preview.png",
+      "flow": "Slow forward dolly movement down the corridor; subtle shift of afternoon sunlight reflections on the polished floor; gentle movement of trees outside the windows.",
+      "languages": {
+        "pl": {
+          "title": "05 – Szkolny Korytarz",
+          "desc": "Długi szkolny korytarz o silnej perspektywie: drewniane drzwi klas po jednej stronie, szafki uczniowskie, duże okna po drugiej stronie rzucające rytmiczne pasy światła na wypolerowaną podłogę.",
+          "lpa": {
+            "lighting": "Rytmiczne, ciepłe światło popołudniowe wpadające przez rząd okien, odbicia na podłodze.",
+            "perspective": "Mocna perspektywa centralna/zbieżna, idealna do scen spaceru i rozmów.",
+            "atmosphere": "Szkolna, przestronna, filmowa."
+          }
+        },
+        "en": {
+          "title": "05 – School Corridor",
+          "desc": "Long Japanese high school corridor with wooden classroom doors, student lockers, and large windows casting rhythmic rectangles of sunlight.",
+          "lpa": {
+            "lighting": "Rhythmic warm afternoon light through a row of windows, reflections on the floor.",
+            "perspective": "Strong central one-point perspective, ideal for walking and dialogue scenes.",
+            "atmosphere": "School-like, spacious, cinematic."
+          }
+        },
+        "de": {
+          "title": "05 – Schulkorridor",
+          "desc": "Langer Schulkorridor mit hölzernen Klassenzimmertüren, Schließfächern und großen Fenstern, die Lichtstreifen auf den Boden werfen.",
+          "lpa": {
+            "lighting": "Rhythmisch warmes Nachmittagslicht durch eine Fensterreihe, Reflexe auf dem Boden.",
+            "perspective": "Starke zentrale Fluchtpunktperspektive, ideal für Geh- und Dialogszenen.",
+            "atmosphere": "Schulisch, geräumig, filmisch."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_006_SCHOOL_ROOFTOP",
+      "num": 6,
+      "image": "assets/environments/ENV_006_SCHOOL_ROOFTOP/main.png",
+      "preview": "assets/environments/ENV_006_SCHOOL_ROOFTOP/preview.png",
+      "flow": "Slow wide camera pan revealing the city skyline; white cumulus clouds drifting gently across the blue sky; subtle wind effect on the rooftop atmosphere.",
+      "languages": {
+        "pl": {
+          "title": "06 – Dach Szkoły",
+          "desc": "Dach szkoły z siatką zabezpieczającą, betonową posadzką, drzwiami wyjściowymi i rozległą panoramą japońskiego miasta pod błękitnym niebem z białymi chmurami.",
+          "lpa": {
+            "lighting": "Jasne, czyste światło dzienne, otwarte niebo, wyraźny kontrast światła i cienia.",
+            "perspective": "Szeroki kadr panoramiczny, otwarta przestrzeń na dachu dla postaci na tle miasta.",
+            "atmosphere": "Wolność, przestrzeń, świeżość, filmowy oddech."
+          }
+        },
+        "en": {
+          "title": "06 – School Rooftop",
+          "desc": "School rooftop with chain-link safety fence, concrete floor, and a panoramic view of a Japanese city skyline under a bright blue sky.",
+          "lpa": {
+            "lighting": "Bright, clean daylight, open sky, strong light-and-shadow contrast.",
+            "perspective": "Wide panoramic shot with open rooftop space for characters against the city backdrop.",
+            "atmosphere": "Freedom, space, freshness, a cinematic breath of air."
+          }
+        },
+        "de": {
+          "title": "06 – Schuldach",
+          "desc": "Schuldach mit Sicherheitszaun, Betonboden und weitem Panoramablick über eine japanische Stadt unter blauem Himmel.",
+          "lpa": {
+            "lighting": "Helles, klares Tageslicht, offener Himmel, starker Licht-Schatten-Kontrast.",
+            "perspective": "Weite Panoramaaufnahme mit offener Dachfläche für Figuren vor der Stadtkulisse.",
+            "atmosphere": "Freiheit, Weite, Frische, filmischer Atemzug."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_007_LIBRARY",
+      "num": 7,
+      "image": "assets/environments/ENV_007_LIBRARY/main.png",
+      "preview": "assets/environments/ENV_007_LIBRARY/preview.png",
+      "flow": "Slow quiet camera glide along the library aisle; warm desk lamps glowing softly; golden dust motes floating in the sunbeams from high windows.",
+      "languages": {
+        "pl": {
+          "title": "07 – Biblioteka Anime",
+          "desc": "Przytulna biblioteka anime: wysokie drewniane regały pełne książek, stoliki do czytania z ciepłymi lampkami, wysokie okna wpuszczające miękkie światło.",
+          "lpa": {
+            "lighting": "Połączenie ciepłego światła lampek i miękkiego naturalnego światła z wysokich okien.",
+            "perspective": "Głęboka perspektywa między regałami, wolna alejka pośrodku.",
+            "atmosphere": "Cicha, skupiona, magiczna, przytulna."
+          }
+        },
+        "en": {
+          "title": "07 – Anime Library",
+          "desc": "Cozy anime library with tall wooden bookshelves, reading tables with warm desk lamps, and high arched windows.",
+          "lpa": {
+            "lighting": "A mix of warm desk-lamp light and soft natural light from the tall windows.",
+            "perspective": "Deep perspective between the bookshelves with a clear aisle in the middle.",
+            "atmosphere": "Quiet, focused, magical, cozy."
+          }
+        },
+        "de": {
+          "title": "07 – Anime-Bibliothek",
+          "desc": "Gemütliche Bibliothek mit hohen Holzregalen voller Bücher, Lesetischen mit warmen Lampen und hohen Fenstern.",
+          "lpa": {
+            "lighting": "Mischung aus warmem Lampenlicht und weichem Tageslicht aus den hohen Fenstern.",
+            "perspective": "Tiefe Perspektive zwischen den Regalen mit freiem Gang in der Mitte.",
+            "atmosphere": "Still, konzentriert, magisch, gemütlich."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_008_JAPANESE_STREET",
+      "num": 8,
+      "image": "assets/environments/ENV_008_JAPANESE_STREET/main.png",
+      "preview": "assets/environments/ENV_008_JAPANESE_STREET/preview.png",
+      "flow": "Gentle camera pan along the street; subtle flickering glow from vending machines; soft movement of power lines and distant foliage in the breeze.",
+      "languages": {
+        "pl": {
+          "title": "08 – Japońska Ulica",
+          "desc": "Urokliwa japońska ulica w świetle dziennym: małe sklepy, świecące automaty vendingowe, przejście dla pieszych, słupy energetyczne z przewodami, znaki uliczne bez czytelnych napisów.",
+          "lpa": {
+            "lighting": "Naturalne światło dzienne, wyraźne cienie budynków, akcenty świetlne z automatów.",
+            "perspective": "Ujęcie uliczne z wyraźnym chodnikiem na pierwszym planie i głębią ulicy.",
+            "atmosphere": "Codzienna, miejska, autentyczna, japońska."
+          }
+        },
+        "en": {
+          "title": "08 – Japanese Street",
+          "desc": "Charming Japanese city street in daylight with small local shops, glowing vending machines, pedestrian crosswalk, and utility poles.",
+          "lpa": {
+            "lighting": "Natural daylight, crisp building shadows, light accents from the vending machines.",
+            "perspective": "Street-level shot with a clear sidewalk in the foreground and depth down the street.",
+            "atmosphere": "Everyday, urban, authentic, Japanese."
+          }
+        },
+        "de": {
+          "title": "08 – Japanische Straße",
+          "desc": "Charmante japanische Straße bei Tag mit kleinen Läden, leuchtenden Getränkeautomaten, Zebrastreifen und Strommasten.",
+          "lpa": {
+            "lighting": "Natürliches Tageslicht, klare Gebäudeschatten, Lichtakzente der Automaten.",
+            "perspective": "Straßenaufnahme mit klarem Bürgersteig im Vordergrund und Tiefe entlang der Straße.",
+            "atmosphere": "Alltäglich, urban, authentisch, japanisch."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_009_SHOPPING_DISTRICT",
+      "num": 9,
+      "image": "assets/environments/ENV_009_SHOPPING_DISTRICT/main.png",
+      "preview": "assets/environments/ENV_009_SHOPPING_DISTRICT/preview.png",
+      "flow": "Slow cinematic camera push-in down the shopping street; vibrant neon signs gently pulsing and glowing; atmospheric bokeh lights shimmering in the dusk air.",
+      "languages": {
+        "pl": {
+          "title": "09 – Dzielnica Handlowa Tokio",
+          "desc": "Kolorowa dzielnica handlowa Tokio o zmierzchu: świecące neony (abstrakcyjne kształty bez tekstu), oświetlone witryny sklepów, szeroki deptak, nastrojowe światła bokeh w oddali.",
+          "lpa": {
+            "lighting": "Zmierzchowe niebo połączone z intensywnym, kolorowym światłem neonów i witryn.",
+            "perspective": "Szeroki deptak prowadzący w głąb kadru, dużo miejsca dla postaci.",
+            "atmosphere": "Energetyczna, miejska, nocno-wieczorna, filmowa."
+          }
+        },
+        "en": {
+          "title": "09 – Tokyo Shopping District",
+          "desc": "Vibrant Tokyo shopping district at dusk with colorful glowing neon signs, illuminated shopfronts, and atmospheric bokeh lights.",
+          "lpa": {
+            "lighting": "Dusk sky combined with intense colorful light from neon signs and shop windows.",
+            "perspective": "Wide pedestrian street leading into the frame with plenty of space for characters.",
+            "atmosphere": "Energetic, urban, evening-night, cinematic."
+          }
+        },
+        "de": {
+          "title": "09 – Einkaufsviertel Tokio",
+          "desc": "Lebhaftes Einkaufsviertel in Tokio zur Dämmerung mit bunten Leuchtreklamen, beleuchteten Schaufenstern und Bokeh-Lichtern.",
+          "lpa": {
+            "lighting": "Dämmerungshimmel kombiniert mit intensivem, farbigem Licht von Neonschildern und Schaufenstern.",
+            "perspective": "Breite Fußgängerzone mit Tiefe im Bild und viel Platz für Figuren.",
+            "atmosphere": "Energetisch, urban, abendlich-nächtlich, filmisch."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_010_CAFE",
+      "num": 10,
+      "image": "assets/environments/ENV_010_CAFE/main.png",
+      "preview": "assets/environments/ENV_010_CAFE/preview.png",
+      "flow": "Gentle camera pan across the cafe interior; warm pendant lights glowing softly; subtle steam rising near the espresso counter; soft daylight filtering through the front windows.",
+      "languages": {
+        "pl": {
+          "title": "10 – Kawiarnia Anime",
+          "desc": "Przytulne wnętrze kawiarni anime: drewniane stoliki i krzesła, lada z ekspresem i ciepłymi lampami wiszącymi, duże okna wychodzące na spokojną ulicę, bujne rośliny.",
+          "lpa": {
+            "lighting": "Ciepłe światło wnętrza (lampy) zmieszane z miękkim światłem dziennym z okien.",
+            "perspective": "Przytulny kadr z wolną przestrzenią między stolikami.",
+            "atmosphere": "Relaksująca, aromatyczna, przyjazna, kameralna."
+          }
+        },
+        "en": {
+          "title": "10 – Anime Café",
+          "desc": "Cozy Japanese cafe interior with wooden tables, espresso counter, warm pendant lights, indoor plants, and large glass windows.",
+          "lpa": {
+            "lighting": "Warm interior lamp light mixed with soft daylight from the windows.",
+            "perspective": "Cozy framing with open space between the tables.",
+            "atmosphere": "Relaxed, aromatic, friendly, intimate."
+          }
+        },
+        "de": {
+          "title": "10 – Anime-Café",
+          "desc": "Gemütliches Café mit Holztischen, Espressotheke, warmen Pendelleuchten, Pflanzen und großen Fenstern.",
+          "lpa": {
+            "lighting": "Warmes Innenlicht der Lampen gemischt mit weichem Tageslicht aus den Fenstern.",
+            "perspective": "Gemütliche Bildkomposition mit freiem Raum zwischen den Tischen.",
+            "atmosphere": "Entspannt, aromatisch, freundlich, intim."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_011_PARK",
+      "num": 11,
+      "image": "assets/environments/ENV_011_PARK/main.png",
+      "preview": "assets/environments/ENV_011_PARK/preview.png",
+      "flow": "Slow camera pan; gentle ripples on the pond water reflecting the sky; cherry blossom branches swaying softly in the spring breeze; clouds drifting slowly.",
+      "languages": {
+        "pl": {
+          "title": "11 – Japoński Park",
+          "desc": "Spokojny japoński park wiosną: kręte kamienne alejki, kwitnące drzewa wiśniowe, drewniane ławki, spokojny staw odbijający błękitne niebo i chmury.",
+          "lpa": {
+            "lighting": "Jasne, miękkie światło wiosennego dnia, refleksy na wodzie.",
+            "perspective": "Szeroki plan alejki i stawu, naturalna ścieżka dla postaci.",
+            "atmosphere": "Spokojna, romantyczna, wiosenna, harmonijna."
+          }
+        },
+        "en": {
+          "title": "11 – Japanese Park",
+          "desc": "Serene Japanese city park in spring with winding stone pathways, blooming cherry blossom trees, wooden benches, and a tranquil pond.",
+          "lpa": {
+            "lighting": "Bright, soft spring daylight, reflections on the water.",
+            "perspective": "Wide shot of the path and pond with a natural route for characters.",
+            "atmosphere": "Calm, romantic, spring-like, harmonious."
+          }
+        },
+        "de": {
+          "title": "11 – Japanischer Park",
+          "desc": "Ruhiger Stadtpark im Frühling mit geschwungenen Steinwegen, blühenden Kirschbäumen, Holzbänken und einem Teich.",
+          "lpa": {
+            "lighting": "Helles, weiches Frühlingslicht, Reflexe auf dem Wasser.",
+            "perspective": "Weite Aufnahme von Weg und Teich mit natürlicher Route für Figuren.",
+            "atmosphere": "Ruhig, romantisch, frühlingshaft, harmonisch."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_012_CHERRY_GARDEN",
+      "num": 12,
+      "image": "assets/environments/ENV_012_CHERRY_GARDEN/main.png",
+      "preview": "assets/environments/ENV_012_CHERRY_GARDEN/preview.png",
+      "flow": "Slow dreamy camera zoom; hundreds of delicate pink cherry blossom petals floating and swirling gently in the warm breeze; golden sunbeams filtering through the sakura canopy.",
+      "languages": {
+        "pl": {
+          "title": "12 – Ogród Kwitnących Wiśni",
+          "desc": "Romantyczny ogród pełen kwitnących wiśni: bujne różowe drzewa sakura tworzące sklepienie nad kamienną ścieżką, płatki unoszące się na wietrze, złote światło słoneczne.",
+          "lpa": {
+            "lighting": "Złota godzina, ciepłe promienie słońca przebijające przez różowe kwiaty.",
+            "perspective": "Centralna alejka z głębią, idealna do scen romantycznych i emocjonalnych.",
+            "atmosphere": "Magiczna, romantyczna, lekka, poetycka."
+          }
+        },
+        "en": {
+          "title": "12 – Cherry Blossom Garden",
+          "desc": "Romantic cherry blossom garden in full bloom with lush pink sakura trees arching over a stone path and floating petals.",
+          "lpa": {
+            "lighting": "Golden hour, warm sunbeams breaking through the pink blossoms.",
+            "perspective": "Central path with depth, ideal for romantic and emotional scenes.",
+            "atmosphere": "Magical, romantic, light, poetic."
+          }
+        },
+        "de": {
+          "title": "12 – Kirschblütengarten",
+          "desc": "Romantischer Kirschblütengarten in voller Blüte mit rosa Sakura-Bäumen über einem Steinweg und schwebenden Blütenblättern.",
+          "lpa": {
+            "lighting": "Goldene Stunde, warme Sonnenstrahlen durch die rosa Blüten.",
+            "perspective": "Zentraler Weg mit Tiefe, ideal für romantische und emotionale Szenen.",
+            "atmosphere": "Magisch, romantisch, leicht, poetisch."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_013_TRAIN_STATION",
+      "num": 13,
+      "image": "assets/environments/ENV_013_TRAIN_STATION/main.png",
+      "preview": "assets/environments/ENV_013_TRAIN_STATION/preview.png",
+      "flow": "Slow camera pan along the platform; commuter train smoothly gliding into the station in the background; warm late-afternoon light reflecting off the rails and metal.",
+      "languages": {
+        "pl": {
+          "title": "13 – Stacja Kolejowa",
+          "desc": "Japońska stacja kolejowa późnym popołudniem: długi betonowy peron z żółtą linią, ławki, zadaszenie, puste tablice informacyjne i pociąg zbliżający się w oddali.",
+          "lpa": {
+            "lighting": "Ciepłe, późnopopołudniowe światło, długie cienie pod zadaszeniem.",
+            "perspective": "Długa perspektywa peronu, dużo miejsca dla postaci oczekujących na pociąg.",
+            "atmosphere": "Nostalgiczna, podróżna, filmowa, wyczekująca."
+          }
+        },
+        "en": {
+          "title": "13 – Train Station",
+          "desc": "Japanese suburban train station platform in late afternoon with tactile paving, benches, canopy, and a commuter train approaching.",
+          "lpa": {
+            "lighting": "Warm late-afternoon light, long shadows under the canopy.",
+            "perspective": "Long platform perspective with plenty of space for characters waiting for the train.",
+            "atmosphere": "Nostalgic, travel-like, cinematic, expectant."
+          }
+        },
+        "de": {
+          "title": "13 – Bahnhof",
+          "desc": "Japanischer Vorortbahnhof am späten Nachmittag mit Bahnsteig, Bänken, Überdachung und einem einfahrenden Zug.",
+          "lpa": {
+            "lighting": "Warmes Spätnachmittagslicht, lange Schatten unter dem Dach.",
+            "perspective": "Lange Bahnsteigperspektive mit viel Platz für wartende Figuren.",
+            "atmosphere": "Nostalgisch, reisend, filmisch, erwartungsvoll."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_014_BEACH",
+      "num": 14,
+      "image": "assets/environments/ENV_014_BEACH/main.png",
+      "preview": "assets/environments/ENV_014_BEACH/preview.png",
+      "flow": "Slow wide camera pan; gentle ocean waves rolling onto the sandy shore; shimmering golden reflections dancing on the water surface; sunset clouds drifting slowly.",
+      "languages": {
+        "pl": {
+          "title": "14 – Plaża o Zachodzie Słońca",
+          "desc": "Malownicza plaża o zachodzie słońca: łagodne fale oceanu obmywające złoty piasek, zachodzące słońce na horyzoncie rzucające złote refleksy na wodę, ciepłe pomarańczowo-fioletowe chmury.",
+          "lpa": {
+            "lighting": "Złoto-pomarańczowe światło zachodzącego słońca, silne refleksy na wodzie.",
+            "perspective": "Szeroki horyzont, otwarta plaża na pierwszym i środkowym planie.",
+            "atmosphere": "Romantyczna, wzruszająca, spokojna, epicka."
+          }
+        },
+        "en": {
+          "title": "14 – Beach at Sunset",
+          "desc": "Scenic Japanese beach at sunset with gentle ocean waves, golden sand, and the setting sun casting shimmering reflections.",
+          "lpa": {
+            "lighting": "Golden-orange sunset light, strong reflections on the water.",
+            "perspective": "Wide horizon with an open beach in the foreground and midground.",
+            "atmosphere": "Romantic, moving, calm, epic."
+          }
+        },
+        "de": {
+          "title": "14 – Strand bei Sonnenuntergang",
+          "desc": "Malerischer Strand bei Sonnenuntergang mit sanften Wellen, goldenem Sand und glitzernden Reflexionen auf dem Meer.",
+          "lpa": {
+            "lighting": "Gold-oranges Sonnenuntergangslicht, starke Reflexe auf dem Wasser.",
+            "perspective": "Weiter Horizont mit offenem Strand im Vorder- und Mittelgrund.",
+            "atmosphere": "Romantisch, bewegend, ruhig, episch."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_015_SUMMER_FESTIVAL",
+      "num": 15,
+      "image": "assets/environments/ENV_015_SUMMER_FESTIVAL/main.png",
+      "preview": "assets/environments/ENV_015_SUMMER_FESTIVAL/preview.png",
+      "flow": "Gentle camera drift through the festival walkway; warm paper lanterns swaying slightly and glowing softly; subtle steam rising from food stalls; festive evening ambiance.",
+      "languages": {
+        "pl": {
+          "title": "15 – Letni Festiwal",
+          "desc": "Japoński letni festiwal (matsuri) o zmierzchu: świecące papierowe lampiony rozwieszone nad głowami, kolorowe drewniane stoiska z jedzeniem (yatai), świąteczne dekoracje.",
+          "lpa": {
+            "lighting": "Ciepłe światło lampionów i stoisk kontrastujące z głębokim granatem wieczornego nieba.",
+            "perspective": "Alejka między stoiskami prowadząca w głąb kadru.",
+            "atmosphere": "Radosna, świąteczna, letnia, magiczna."
+          }
+        },
+        "en": {
+          "title": "15 – Summer Festival",
+          "desc": "Japanese summer festival (matsuri) at twilight with glowing paper lanterns strung overhead and colorful wooden food stalls.",
+          "lpa": {
+            "lighting": "Warm lantern and stall light contrasting with the deep navy evening sky.",
+            "perspective": "A path between the stalls leading into the depth of the frame.",
+            "atmosphere": "Joyful, festive, summery, magical."
+          }
+        },
+        "de": {
+          "title": "15 – Sommerfest",
+          "desc": "Japanisches Sommerfest (Matsuri) in der Dämmerung mit leuchtenden Papierlaternen und bunten Essensständen.",
+          "lpa": {
+            "lighting": "Warmes Licht von Laternen und Ständen im Kontrast zum tiefen Nachtblau des Abendhimmels.",
+            "perspective": "Ein Weg zwischen den Ständen, der in die Bildtiefe führt.",
+            "atmosphere": "Fröhlich, festlich, sommerlich, magisch."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_016_RAINY_CITY",
+      "num": 16,
+      "image": "assets/environments/ENV_016_RAINY_CITY/main.png",
+      "preview": "assets/environments/ENV_016_RAINY_CITY/preview.png",
+      "flow": "Slow cinematic camera push-in; steady rainfall with raindrops creating ripples in street puddles; neon reflections shimmering on the wet asphalt.",
+      "languages": {
+        "pl": {
+          "title": "16 – Deszczowe Miasto",
+          "desc": "Miasto podczas deszczu nocą: mokry asfalt odbijający kolorowe światła neonów i latarni, kałuże, rozmyte światła w oddali, klimatyczna deszczowa mgiełka.",
+          "lpa": {
+            "lighting": "Nocne neony i latarnie miejskie odbijające się w mokrej nawierzchni.",
+            "perspective": "Ujęcie uliczne z niskim punktem obserwacji podkreślającym kałuże i odbicia.",
+            "atmosphere": "Melancholijna, nastrojowa, filmowa, deszczowa."
+          }
+        },
+        "en": {
+          "title": "16 – Rainy City Street",
+          "desc": "Japanese city street during rain at night with wet asphalt reflecting colorful neon lights, puddles, and misty rain.",
+          "lpa": {
+            "lighting": "Night neon signs and street lamps reflecting in the wet pavement.",
+            "perspective": "Street shot from a low angle emphasizing puddles and reflections.",
+            "atmosphere": "Melancholic, moody, cinematic, rainy."
+          }
+        },
+        "de": {
+          "title": "16 – Verregnete Stadtstraße",
+          "desc": "Stadtstraße bei Nacht im Regen mit nassem Asphalt, der bunte Neonlichter spiegelt, Pfützen und leichtem Nebel.",
+          "lpa": {
+            "lighting": "Nächtliche Neonschilder und Straßenlaternen, die sich im nassen Pflaster spiegeln.",
+            "perspective": "Straßenaufnahme aus niedriger Perspektive, die Pfützen und Reflexe betont.",
+            "atmosphere": "Melancholisch, stimmungsvoll, filmisch, regnerisch."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_017_NIGHT_BEDROOM",
+      "num": 17,
+      "image": "assets/environments/ENV_017_NIGHT_BEDROOM/main.png",
+      "preview": "assets/environments/ENV_017_NIGHT_BEDROOM/preview.png",
+      "flow": "Slow quiet camera zoom; soft warm glow from the bedside lamp; gentle moonlight streaming through the window; subtle twinkling stars in the night sky.",
+      "languages": {
+        "pl": {
+          "title": "17 – Sypialnia Nocą",
+          "desc": "Sypialnia nocą: przytulne ciepłe światło nocnej lampki, księżyc i gwiazdy widoczne za oknem, chłodny błękit nocy kontrastujący z ciepłym wnętrzem.",
+          "lpa": {
+            "lighting": "Dwubarwne — ciepłe światło lampki nocnej i chłodne, srebrzysto-niebieskie światło księżyca.",
+            "perspective": "Kameralny kadr pokoju z łóżkiem, biurkiem i oknem.",
+            "atmosphere": "Spokojna, senna, intymna, bezpieczna."
+          }
+        },
+        "en": {
+          "title": "17 – Cozy Bedroom at Night",
+          "desc": "Cozy bedroom at night with a warm amber bedside lamp and a bright crescent moon with stars visible through the window.",
+          "lpa": {
+            "lighting": "Two-tone — warm bedside lamp light and cool silvery-blue moonlight.",
+            "perspective": "Intimate room shot with the bed, desk and window.",
+            "atmosphere": "Calm, sleepy, intimate, safe."
+          }
+        },
+        "de": {
+          "title": "17 – Schlafzimmer bei Nacht",
+          "desc": "Gemütliches Schlafzimmer bei Nacht mit warmer Nachttischlampe sowie Mond und Sternen vor dem Fenster.",
+          "lpa": {
+            "lighting": "Zweifarbig — warmes Nachttischlampenlicht und kühles silbrig-blaues Mondlicht.",
+            "perspective": "Intime Zimmeraufnahme mit Bett, Schreibtisch und Fenster.",
+            "atmosphere": "Ruhig, schläfrig, intim, geborgen."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_018_CITY_ROOFTOP",
+      "num": 18,
+      "image": "assets/environments/ENV_018_CITY_ROOFTOP/main.png",
+      "preview": "assets/environments/ENV_018_CITY_ROOFTOP/preview.png",
+      "flow": "Slow wide camera pan across the night skyline; city skyscraper lights twinkling softly in the distance; subtle stars shimmering in the deep night sky.",
+      "languages": {
+        "pl": {
+          "title": "18 – Dach Miasta Nocą",
+          "desc": "Dach budynku nocą: ogrodzenie, panorama wielkiego miasta z tysiącami świateł wieżowców, rozgwieżdżone nocne niebo.",
+          "lpa": {
+            "lighting": "Chłodne światło nocnego nieba i tysiące ciepłych oraz kolorowych punktów świetlnych miasta.",
+            "perspective": "Szeroka panorama z otwartym dachem na pierwszym planie.",
+            "atmosphere": "Refleksyjna, epicka, nocna, spokojna."
+          }
+        },
+        "en": {
+          "title": "18 – Rooftop City Night",
+          "desc": "High-rise rooftop at night overlooking a sprawling city skyline with thousands of glowing skyscraper lights under starry skies.",
+          "lpa": {
+            "lighting": "Cool night-sky light and thousands of warm and colorful city lights.",
+            "perspective": "Wide panorama with an open rooftop in the foreground.",
+            "atmosphere": "Reflective, epic, nocturnal, calm."
+          }
+        },
+        "de": {
+          "title": "18 – Stadtdach bei Nacht",
+          "desc": "Hochhausdach bei Nacht mit Blick auf eine riesige Skyline voller Lichter unter einem klaren Sternenhimmel.",
+          "lpa": {
+            "lighting": "Kühles Nachthimmellicht und tausende warme und farbige Stadtlichter.",
+            "perspective": "Weite Panorama mit offenem Dach im Vordergrund.",
+            "atmosphere": "Nachdenklich, episch, nächtlich, ruhig."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_019_ART_STUDIO",
+      "num": 19,
+      "image": "assets/environments/ENV_019_ART_STUDIO/main.png",
+      "preview": "assets/environments/ENV_019_ART_STUDIO/preview.png",
+      "flow": "Gentle camera pan across the creative workspace; subtle glow from the computer monitor and graphic tablet; warm desk lamp illuminating sketches and art supplies.",
+      "languages": {
+        "pl": {
+          "title": "19 – Studio Artystyczne Anime",
+          "desc": "Profesjonalne kreatywne studio anime: komputer z dużym monitorem, tablet graficzny, szkice i ilustracje na biurku, plakaty na ścianach, ciepłe światło lampki.",
+          "lpa": {
+            "lighting": "Połączenie ciepłej lampki biurkowej i chłodnej poświaty monitora.",
+            "perspective": "Kadr wnętrza pracowni z miejscem przy biurku.",
+            "atmosphere": "Twórcza, inspirująca, nowoczesna, skupiona."
+          }
+        },
+        "en": {
+          "title": "19 – Anime Art Studio",
+          "desc": "Professional anime art studio with a large computer monitor, graphic drawing tablet, hand-drawn sketches, and warm desk lamp.",
+          "lpa": {
+            "lighting": "A mix of warm desk lamp light and the cool glow of the monitor.",
+            "perspective": "Studio interior shot with space at the desk.",
+            "atmosphere": "Creative, inspiring, modern, focused."
+          }
+        },
+        "de": {
+          "title": "19 – Anime-Kunststudio",
+          "desc": "Professionelles Kreativstudio mit großem Monitor, Grafiktablett, Skizzen auf dem Schreibtisch und warmer Schreibtischlampe.",
+          "lpa": {
+            "lighting": "Mischung aus warmem Schreibtischlampenlicht und kühlem Monitorleuchten.",
+            "perspective": "Studio-Innenaufnahme mit Platz am Schreibtisch.",
+            "atmosphere": "Kreativ, inspirierend, modern, konzentriert."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_020_DREAM_WORLD",
+      "num": 20,
+      "image": "assets/environments/ENV_020_DREAM_WORLD/main.png",
+      "preview": "assets/environments/ENV_020_DREAM_WORLD/preview.png",
+      "flow": "Slow sweeping cinematic camera movement; floating islands drifting gently; glowing magical light particles rising into the sky; soft clouds and waterfalls in motion.",
+      "languages": {
+        "pl": {
+          "title": "20 – Magiczna Kraina Snów",
+          "desc": "Fantastyczna kraina anime: unoszące się w powietrzu wyspy z wodospadami, magiczne świecące kryształy i cząsteczki światła, ogromne prastare drzewa, bajkowa atmosfera.",
+          "lpa": {
+            "lighting": "Magiczne, eteryczne światło, bioluminescencja, pastelowe promienie słońca.",
+            "perspective": "Monumentalna, szeroka perspektywa fantasy z dużą głębią.",
+            "atmosphere": "Bajkowa, epicka, magiczna, oniryczna."
+          }
+        },
+        "en": {
+          "title": "20 – Magical Dream World",
+          "desc": "Magical anime fantasy world with floating islands, cascading waterfalls, glowing crystals, and gigantic ancient trees.",
+          "lpa": {
+            "lighting": "Magical ethereal light, bioluminescence, pastel sunbeams.",
+            "perspective": "Monumental, wide fantasy perspective with great depth.",
+            "atmosphere": "Fairytale-like, epic, magical, dreamlike."
+          }
+        },
+        "de": {
+          "title": "20 – Magische Traumwelt",
+          "desc": "Fantastische Anime-Welt mit schwebenden Inseln, Wasserfällen, leuchtenden Kristallen und riesigen uralten Bäumen.",
+          "lpa": {
+            "lighting": "Magisches, ätherisches Licht, Biolumineszenz, pastellfarbene Sonnenstrahlen.",
+            "perspective": "Monumentale, weite Fantasy-Perspektive mit großer Tiefe.",
+            "atmosphere": "Märchenhaft, episch, magisch, traumhaft."
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_021_NIGHT_LIVING_ROOM",
+      "num": 21,
+      "image": "assets/environments/ENV_021_NIGHT_LIVING_ROOM/main.png",
+      "preview": "assets/environments/ENV_021_NIGHT_LIVING_ROOM/preview.png",
+      "flow": "Slow cinematic pan across the modern night living room; warm ambient LED glow softly reflecting on the wooden floor; distant city skyline lights gently twinkling outside the tall window.",
+      "languages": {
+        "pl": {
+          "title": "21 – Nocny Nowoczesny Salon (Tokyo Loft)",
+          "desc": "Nocny nowoczesny salon z ciemną sofą narożną, ciepłym podświetleniem LED, plakatami Tokio i Wielkiej Fali oraz panoramicznym oknem na rozświetloną metropolię.",
+          "lpa": {
+            "lighting": "Ciepłe, bursztynowe taśmy LED pod sufitem i w szafkach kontrastujące z chłodnym, głęboko niebieskim światłem nocnej panoramy miasta za oknem.",
+            "perspective": "Szeroki kadr wnętrza na wysokości oczu z mocną głębią okna.",
+            "atmosphere": "Intymna, nowoczesna miejska oaza nocna — cichy nastrój po godzinach."
+          }
+        },
+        "en": {
+          "title": "21 – Night Modern Living Room (Tokyo Loft)",
+          "desc": "Cozy modern night living room with dark sectional sofa, warm indirect LED lighting, Tokyo and Great Wave wall art, TV lounge and floor-to-ceiling city skyline window.",
+          "lpa": {
+            "lighting": "Warm amber indirect ceiling/cabinet LEDs balanced against cool deep-blue night skyline light through the window.",
+            "perspective": "Wide eye-level interior establishing shot with strong window depth.",
+            "atmosphere": "Intimate, modern urban night sanctuary — quiet after-hours mood."
+          }
+        },
+        "de": {
+          "title": "21 – Modernes Wohnzimmer bei Nacht (Tokio-Loft)",
+          "desc": "Gemütliches modernes Wohnzimmer bei Nacht mit dunklem Ecksofa, warmer LED-Beleuchtung, Tokio-Postern und Panoramafenster auf die beleuchtete Skyline.",
+          "lpa": {
+            "lighting": "Warmes bernsteinfarbenes indirektes LED-Licht an Decke und Schränken im Kontrast zum kühlen, tiefblauen Licht der nächtlichen Skyline.",
+            "perspective": "Weite Innenaufnahme auf Augenhöhe mit starker Fenstertiefe.",
+            "atmosphere": "Intime, moderne nächtliche Stadtoase — ruhige Stimmung nach Feierabend."
+          }
+        }
+      }
+    }
+  ]
+}

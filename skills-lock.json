@@ -1,10 +1,66 @@
 {
   "skills": {
+    "ad-voiceover": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "6664561475acdc7dbec9e54abcc61c7019f671f1d78488ac06ffdf26f1ad090a",
+      "skillPath": "skills/ad-voiceover/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
     "agent-browser": {
       "commit": "6b86f23e8e453a7a4cc1a773824f32f628812881",
       "computedHash": "a0dfac7503f69bcf529b2660fc79964064c4f179eb65695904ddc45fc0d99d20",
       "skillPath": "skills/agent-browser/SKILL.md",
       "source": "vercel-labs/agent-browser",
+      "sourceType": "github"
+    },
+    "agent-voice-notify": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "9a7d069754a3351b772707deec62b6aba9f5c2e71ae4bce63cd2a93bd21f5d8d",
+      "skillPath": "skills/agent-voice-notify/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "agents": {
+      "commit": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+      "computedHash": "65ecf5f0dce54b9d4d24b37a812f7ba08f413a302c0b9832c2f144c3e922c4f4",
+      "skillPath": "agents/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "ai-audiobook-maker": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "4c2ced105b6279fd6044f61db1c1221ebc807f190e7a3e5ea130789d3fa916d0",
+      "skillPath": "skills/ai-audiobook-maker/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "ai-drama-dubbing": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "9ad3f35640d1ab5c4b0bf5fb4c7a6ab010abf1c2fede7fbd80d8e2791d219006",
+      "skillPath": "skills/ai-drama-dubbing/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "ai-photo-restyler": {
+      "commit": "12b7a0a344e41bff7b1872ab92a7113b7dec3615",
+      "computedHash": "529f921a187a4e63cf91e702c4e524d8096e881b1dbd28fc1a94eace8ddba476",
+      "skillPath": "skills/ai-photo-restyler/SKILL.md",
+      "source": "beatra-ai/photo-to-anime-skill",
+      "sourceType": "github"
+    },
+    "ai-podcast-voiceover": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "67daf0b6539c7358424a7106a58a4fb3417d26e6fa1527a8ba4c164d6d5ca737",
+      "skillPath": "skills/ai-podcast-voiceover/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "ai-subtitle-generator": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "4fe58a7bdf0cd1c1187544a5f55a59f2eb563cdcd5b5b5cec02e1c7b790dc672",
+      "skillPath": "skills/ai-subtitle-generator/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
       "sourceType": "github"
     },
     "algorithmic-art": {
@@ -49,6 +105,13 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "article-to-audio": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "ac13c49424068294c4505634bf4691384637b9344f31804db765f8cbe5391deb",
+      "skillPath": "skills/article-to-audio/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
     "ask-emil": {
       "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
       "computedHash": "e7a92fe034a4151a27fbe2fad8813ffd18a9c98d6db8689930a1fdb3a7d536f5",
@@ -70,11 +133,39 @@
       "source": "freshtechbro/claudedesignskills",
       "sourceType": "github"
     },
+    "base-webtoon-style": {
+      "commit": "8c1006b4ef79eaf7400b4058780192c978ba9955",
+      "computedHash": "9fd7a5d4108b621808639790dc4e040854c626a75e3ccfb5be31691ee16a339d",
+      "skillPath": ".agents/skills/base-webtoon-style/SKILL.md",
+      "source": "Saeyeon-developer/agent-comic-kit",
+      "sourceType": "github"
+    },
+    "bedtime-story-picture-book": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "e3adab1276d261e7dd026119038bb12a641af8c890dff31f18dabb716c09ccc7",
+      "skillPath": "skills/bedtime-story-picture-book/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "blender-cinema-craft": {
+      "commit": "d12eaa46c2628b5bcdd02230a67dcb6f8af20fc1",
+      "computedHash": "ee31462b4131157b8d3c26203436dc297db362ad9239dde5c1a990400cbb7e70",
+      "skillPath": "skills/blender-cinema-craft/SKILL.md",
+      "source": "twbst/agent-media-craft",
+      "sourceType": "github"
+    },
     "break-ui": {
       "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
       "computedHash": "f089f3663e197fb4e106249df70e815a96e3236520a2e1c0919d1694816baca8",
       "skillPath": "skills/break-ui/SKILL.md",
       "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "build-scroll-webtoon": {
+      "commit": "8c1006b4ef79eaf7400b4058780192c978ba9955",
+      "computedHash": "f65aabef6a1bf663152f10ca9fcdc0fc232db506e28ca9840a16a47a761fa7f0",
+      "skillPath": ".agents/skills/build-scroll-webtoon/SKILL.md",
+      "source": "Saeyeon-developer/agent-comic-kit",
       "sourceType": "github"
     },
     "canvas-design": {
@@ -105,11 +196,46 @@
       "source": "obsidianmd/obsidian-skills",
       "sourceType": "github"
     },
+    "dialogue-stems": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "411ab4c282611e7800954cebce42acb5b1c1a047d7de78512d4c4ecdc42875ad",
+      "skillPath": "skills/dialogue-stems/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "dictation-audio": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "5f1383904496d88b6affb7a213cc99fd8a7af175316f5e525e75055a7a79b0f7",
+      "skillPath": "skills/dictation-audio/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "dubbing": {
+      "commit": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+      "computedHash": "02199ec6cbcb7387988149082c8a4412a0cf66f8feb85e26c77771cb487df798",
+      "skillPath": "dubbing/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
     "emil-design-eng": {
       "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
       "computedHash": "e1b377ccde1d32743d1d3f7d8626629deb8055c9114d180c184697928cc66cc6",
       "skillPath": "skills/emil-design-eng/SKILL.md",
       "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "emotion-tag-voiceover": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "13f1c189b81b36429217851e669934d3b01c07952ce3c49596018e7158ed8f11",
+      "skillPath": "skills/emotion-tag-voiceover/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "english-listening-material": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "d7aec49542535dd4ea5c7f32f3e33b08972202838ea7a40d864b7bc848e3a750",
+      "skillPath": "skills/english-listening-material/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
       "sourceType": "github"
     },
     "figma": {
@@ -217,6 +343,34 @@
       "source": "firecrawl/cli",
       "sourceType": "github"
     },
+    "follow-reading-audio": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "96e74b45a5ccad9f79a125efb76126f24fa45fdbfc6eee789c514912190a7758",
+      "skillPath": "skills/follow-reading-audio/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "gala-emcee-audio": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "d2ccae00ed1d856c9b175a6c544e580f6080073412afaa1e9103674d58069b4f",
+      "skillPath": "skills/gala-emcee-audio/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "game-voice-pack": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "a6a532c6ebf3b67ef2242395551877faa0312d01ad534dff878d79b49d02e606",
+      "skillPath": "skills/game-voice-pack/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "generatemangapage": {
+      "commit": "1168ba358e539a94a3a1743ecbf98dbdf9720d65",
+      "computedHash": "0fd9ba46d010e6604263d0172f29103d71f239853c27566f96bda24336019ed0",
+      "skillPath": "skills/generatemangapage/SKILL.md",
+      "source": "RemiPelloux/agent-mangaka-forge",
+      "sourceType": "github"
+    },
     "gestures": {
       "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
       "computedHash": "f17aa90d244bed37d09a608f9b8f58cd7a8dd6b9ff1a06fe2217f6f242c624f7",
@@ -266,6 +420,34 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "ivr-voice-prompts": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "0cb1515bce1cd34657c40cdc33dcbc933fb612b66f9f7c38af934053d47fe713",
+      "skillPath": "skills/ivr-voice-prompts/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "jiaomai-shout-recording": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "26313d09e48325aa6f90f72f3b90739422f3f1376f0bb743d1f07df625cc0c86",
+      "skillPath": "skills/jiaomai-shout-recording/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "koubo-ai-voiceover": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "74be65d3dbadbb7441d1c17df80afb2807569253e5f3899f3695b6709a25a8e3",
+      "skillPath": "skills/koubo-ai-voiceover/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "lazybird-api": {
+      "commit": "cb233c3e84b447fd4f7f9461a06287f2fe2fc9ec",
+      "computedHash": "4533eb63089f7895c09b40ef7bb7b8bfc1552645c5db24c633c8f4f88eda2a7f",
+      "skillPath": "skills/lazybird-api/SKILL.md",
+      "source": "lazybirdai/skills",
+      "sourceType": "github"
+    },
     "learn-taste": {
       "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
       "computedHash": "edaec540d02abdad48727b7d769574d0ee42e79304826c899a7aba90ef0197c1",
@@ -287,6 +469,41 @@
       "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
+    "meditation-sleep-guide": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "2e78d9d3887d2c5a76a7b401098c71e5d152165d4a79e36dc4dde1255829447b",
+      "skillPath": "skills/meditation-sleep-guide/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "meeting-recording-minutes": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "440be0126940be37078228ede203c917a51b97acbd9b6ea831d9ea56db312f82",
+      "skillPath": "skills/meeting-recording-minutes/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "migration": {
+      "commit": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+      "computedHash": "01eff083dbfbd5c88317aadb7c7935fa3b6051b68008d5f4f8f61e59a79886ba",
+      "skillPath": "migration/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "miragea-video-voiceover": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "18ac16a70eb2eb13e7ce59a23f33ed69dd4ec100979fa426b2cabf2b2c8e429f",
+      "skillPath": "skills/miragea-video-voiceover/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "miragea-voiceover-mcp": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "5a59138cbd2b942bde0f58a53130b9b58ca6d6048fdadcff1a7320cf7d32da28",
+      "skillPath": "mcp/miragea-voiceover-mcp/skills/miragea-voiceover-mcp/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
     "mobile-native": {
       "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
       "computedHash": "2f55a258f185314d585cb6a3514a66c15e9cfc8cd45c936284c4fb7374603d7e",
@@ -301,11 +518,95 @@
       "source": "freshtechbro/claudedesignskills",
       "sourceType": "github"
     },
+    "movie-recap-ai-voiceover": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "231c177028fd16bdd2bc9342c011ff06d018a56a85918f003a1ef70bf9dde7b8",
+      "skillPath": "skills/movie-recap-ai-voiceover/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "music": {
+      "commit": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+      "computedHash": "526c5156d1c711c459c6ad8688a8bee245a6605545a59c0c46decc948337a701",
+      "skillPath": "music/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "natural-voiceover": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "dd973e83e708bce9dceaa0f1b5fc801046a730b7db5d469079e51d79c6d964c6",
+      "skillPath": "skills/natural-voiceover/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "new-year-greeting-voice": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "4b03a608c32ddee6f63d4afdce91367e71343ddca7d49fc123ad02425e1aa0e8",
+      "skillPath": "skills/new-year-greeting-voice/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "news-briefing-audio": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "0cd51de5500579afcac07bf2e85cb2babd57fffa43fc3e31eb932fe186e75907",
+      "skillPath": "skills/news-briefing-audio/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "novel-video-voiceover": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "13f69e9dc0dc83290e501dae4e9a9ffb0d6211e8128b4a89034104c2900089d9",
+      "skillPath": "skills/novel-video-voiceover/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "onboarding": {
+      "commit": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+      "computedHash": "0d119f0575e5b6f50528af2d0284cfbd0786935ccb130ad279b47ae3ea9d5a3d",
+      "skillPath": "onboarding/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "photo-editing-craft": {
+      "commit": "448f34fc8e53f406e8c002cf061c0471fe6030c2",
+      "computedHash": "6316c6ea72a29cb7d727723861d66e016a15783f58836387a76ab9fdad4e8016",
+      "skillPath": "SKILL.md",
+      "source": "aipiratesMunich/photo-editing-craft",
+      "sourceType": "github"
+    },
+    "photo-retouch-master": {
+      "commit": "d12eaa46c2628b5bcdd02230a67dcb6f8af20fc1",
+      "computedHash": "fa998b13d0104f6f3a1ed0fea8c3bf826e4a3a94fc09fba4b8fc11fd04b90150",
+      "skillPath": "skills/photo-retouch-master/SKILL.md",
+      "source": "twbst/agent-media-craft",
+      "sourceType": "github"
+    },
     "pick-ui-library": {
       "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
       "computedHash": "3bc44e7faccb949583f4af6c8a15b5a50acc04a5e656f5168a96e5aa43e9f3cd",
       "skillPath": "skills/pick-ui-library/SKILL.md",
       "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "podcast-audio-master": {
+      "commit": "d12eaa46c2628b5bcdd02230a67dcb6f8af20fc1",
+      "computedHash": "2d0e3d75ba9ce6765d00867336da3ca6d83d8b6e4eb7cee8d3e2bcca67e49062",
+      "skillPath": "skills/podcast-audio-master/SKILL.md",
+      "source": "twbst/agent-media-craft",
+      "sourceType": "github"
+    },
+    "poetry-recitation": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "555fa89e30abf1010e80e0078689c6dfb518d50698b2471dceabc11fbcd15dee",
+      "skillPath": "skills/poetry-recitation/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "ppt-voiceover-narration": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "c23bcc1e0011e2784da33d6b5e765df6bf28768f255f562186faa716514a0820",
+      "skillPath": "skills/ppt-voiceover-narration/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
       "sourceType": "github"
     },
     "prototype": {
@@ -315,11 +616,25 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "quips-voiceover-mcp": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "df1f7a60de49e3a2b5176cfb6b39fe563b39c5a68e643e301c82031561c04be6",
+      "skillPath": "mcp/quips-voiceover-mcp/skills/quips-voiceover-mcp/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
     "react-three-fiber": {
       "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
       "computedHash": "b459a2f891d1d93032e6c69a11f9bced82a27044ee89122f540fdb9de39d900e",
       "skillPath": ".claude/skills/react-three-fiber/SKILL.md",
       "source": "freshtechbro/claudedesignskills",
+      "sourceType": "github"
+    },
+    "realtime": {
+      "commit": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+      "computedHash": "cf603d5ee74312bbb29e058faeef8f3cc0321b1189b9d21d165a7a52b0e33bcd",
+      "skillPath": "realtime/SKILL.md",
+      "source": "elevenlabs/skills",
       "sourceType": "github"
     },
     "remotion-best-practices": {
@@ -448,6 +763,20 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "revision-redub": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "00e233392b205e4f521431a4e80a0c115743a1f0a5caad10f9175c8e26364a7f",
+      "skillPath": "skills/revision-redub/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "ringback-ivr-prompts": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "2d03794c7ce84abc5ffa8f36b560127521b92fa54a75ef61418672c7fcf0117f",
+      "skillPath": "skills/ringback-ivr-prompts/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
     "rive-interactive": {
       "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
       "computedHash": "209caf217ba29fc4dce30abdf1b71252ea4781040bdf17d9121923adf759eb2f",
@@ -455,11 +784,32 @@
       "source": "freshtechbro/claudedesignskills",
       "sourceType": "github"
     },
+    "scenic-guide-audio": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "b87aa8a17eacec556e9ded615cbd8e4f61c6fe1f087cc17e0c998a9578754688",
+      "skillPath": "skills/scenic-guide-audio/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
     "scrapling-official": {
       "commit": "c400f089360f624750d1b379594536226248ff1c",
       "computedHash": "3fcbb0d4919ec8d4666688bd22545cdf8f24ea74e510fa50bf44f0cbbd1a31c6",
       "skillPath": "agent-skill/Scrapling-Skill/SKILL.md",
       "source": "D4Vinci/Scrapling",
+      "sourceType": "github"
+    },
+    "setup-api-key": {
+      "commit": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+      "computedHash": "a2ba053366a4c07c6f845c3673f6d2aea97a8a9a45f91806c80405f8bf429af8",
+      "skillPath": "setup-api-key/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "shortcast": {
+      "commit": "7e1f7ec7e022dcbe0530d21133204502e5ff9bc8",
+      "computedHash": "a6fcf92dc6557e696853fceaa092d13142aeefd7a4dd6e33367820ab1a22d6e7",
+      "skillPath": "SKILL.md",
+      "source": "rkstory1/shortcast",
       "sourceType": "github"
     },
     "slack-gif-creator": {
@@ -474,6 +824,34 @@
       "computedHash": "b0c3701a36602b39c169cbcbde5918e8c0f5dcadf93535d55f0578deb445f24d",
       "skillPath": "skills/slideshow/SKILL.md",
       "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "sound-effects": {
+      "commit": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+      "computedHash": "5c0a1d653194633986f9887c599f3f98c595bce0fcb0e16dc5d90935ec65a6df",
+      "skillPath": "sound-effects/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "speech-engine": {
+      "commit": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+      "computedHash": "9069223d22eed5d440c48627bf39bbbe51aa6c4a15eb99d92be7dc00ca9ffd7f",
+      "skillPath": "speech-engine/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "speech-to-text": {
+      "commit": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+      "computedHash": "d0f943e97c587802f1ff2f53a107eafc6492f4bc07b433208ef526a9c0d5627b",
+      "skillPath": "speech-to-text/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "store-announcements": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "bdd5ad4392637ddeb7261b19ae59f23fd202c397d56eea06c08f07f97568a90a",
+      "skillPath": "skills/store-announcements/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
       "sourceType": "github"
     },
     "strony-www": {
@@ -497,6 +875,20 @@
       "source": "supermemoryai/skills",
       "sourceType": "github"
     },
+    "text-to-speech": {
+      "commit": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+      "computedHash": "fec523d1f12af3c06c94783129f2d556fafc9309ee3f13578170f7ef33c5f97e",
+      "skillPath": "text-to-speech/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "text-to-speech-voiceover": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "6fa54901eac1685b510bf1bdbf4ae5aecfff44fcd25d19269f82549b57f48a53",
+      "skillPath": "skills/text-to-speech-voiceover/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
     "threejs-webgl": {
       "commit": "1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd",
       "computedHash": "30fd8428b0c7eff6a725a42a9aee9c39e3c319cd95f2557a1bbbe8ade1baefb3",
@@ -504,11 +896,74 @@
       "source": "freshtechbro/claudedesignskills",
       "sourceType": "github"
     },
+    "timeline-dubbing": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "380b57f705017b82fd6ed671af709fa27ebfcaf869b64f8fe5cd4be5887b8d62",
+      "skillPath": "skills/timeline-dubbing/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "transcript-proofread": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "6195c24b9e50a3d598b7508301fb3d975b89d33c793a9b4acf6fc876fa2d8de3",
+      "skillPath": "skills/transcript-proofread/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
     "ui-ux-pro-max": {
       "commit": "eceaaca451febd5d6928f7edde90809ad20d7831",
       "computedHash": "15fa9aa7526179a10f6b60bf0ae0c1ee91801e2e943c6d0fa3d7fa2621dfe847",
       "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github"
+    },
+    "update-skills-from-changelog": {
+      "commit": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+      "computedHash": "bc6a5e6d702317f781d0159096432c5f9e4b2870c8f63d9eda062d661c346204",
+      "skillPath": ".agents/skills/update-skills-from-changelog/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "video-edit-master": {
+      "commit": "d12eaa46c2628b5bcdd02230a67dcb6f8af20fc1",
+      "computedHash": "90c3d1e1599097a3b144ed4f249ffce0a803106474c78323806f81ad24cc8df0",
+      "skillPath": "skills/video-edit-master/SKILL.md",
+      "source": "twbst/agent-media-craft",
+      "sourceType": "github"
+    },
+    "video-script-extract": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "2355a8087d94e3fed73b7457bfca85186ab26031f179f7eca34a2c6fda4b6080",
+      "skillPath": "skills/video-script-extract/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "video-translation-dubbing": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "5b63afb74831a5cb038cd666a73b83d8408b85aa66e5cde1e001a8e45ac0fc33",
+      "skillPath": "skills/video-translation-dubbing/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "voice-changer": {
+      "commit": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+      "computedHash": "c7dbca7fbc40c9216f0065d2d4aaa015e297280922dec2a6659a3ffd4d3b416c",
+      "skillPath": "voice-changer/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "voice-cloning-voiceover": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "35ad44f988f6acd7284e9ce2e98d5ba4e8f514973aa1223e4895cd39442c283b",
+      "skillPath": "skills/voice-cloning-voiceover/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
+      "sourceType": "github"
+    },
+    "voice-isolator": {
+      "commit": "2a0bc1b03965fc70e6ae1990ccb877da4e2187fe",
+      "computedHash": "8bc07ba491ce751835f29027fb879f54e518851bcb60fd29d1e0c39cc3a2547d",
+      "skillPath": "voice-isolator/SKILL.md",
+      "source": "elevenlabs/skills",
       "sourceType": "github"
     },
     "web-deploy": {
@@ -523,6 +978,13 @@
       "computedHash": "a788581b07ded63cbd7cec3ddfa34c5966754b661039e5b39c7070c012c74cbf",
       "skillPath": "skills/web-quality/SKILL.md",
       "source": "adrianmikigo-cloud/01",
+      "sourceType": "github"
+    },
+    "workout-voice-cues": {
+      "commit": "5f6bde4f73eab5837eb020164298057ff04c1b94",
+      "computedHash": "3c921c182a32722d659a27368a17e6597c6d30a8ce64dcfa4b0a8d3d1600cf53",
+      "skillPath": "skills/workout-voice-cues/SKILL.md",
+      "source": "yanghhu/miragea-voiceover-skills",
       "sourceType": "github"
     },
     "write-swift": {

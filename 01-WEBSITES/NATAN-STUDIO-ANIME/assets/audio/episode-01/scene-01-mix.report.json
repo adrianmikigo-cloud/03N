@@ -1,0 +1,19 @@
+{
+  "output": "/home/user/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01/scene-01-mix.wav",
+  "duration_s": 27.0,
+  "peak_after_norm": 0.891,
+  "master_gain_db": 0.64,
+  "rms_db": -19.4,
+  "rms_voice_only": -20.1,
+  "rms_ambience_ducked": -41.2,
+  "narrator_s": 20.29,
+  "natan_s": 3.83,
+  "cues": {
+    "room": 0.0,
+    "birds": 0.3,
+    "chime": 1.2,
+    "tick": 2.0,
+    "narrator": 0.9,
+    "natan": 21.6
+  }
+}

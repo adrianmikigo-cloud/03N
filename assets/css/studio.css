@@ -1384,4 +1384,33 @@ nav {
     margin-left: 0;
   }
 }
+.topbar-quick {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  flex-wrap: wrap;
+}
+.quick-pill {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(139, 92, 246, 0.14);
+  color: var(--text);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color 0.16s ease, background 0.16s ease;
+}
+.quick-pill:hover {
+  border-color: var(--purple);
+  background: rgba(139, 92, 246, 0.28);
+}
+@media (max-width: 900px) {
+  .topbar-quick {
+    display: none;
+  }
+}
+
 

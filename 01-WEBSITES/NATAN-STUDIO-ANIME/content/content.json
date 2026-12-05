@@ -61,6 +61,10 @@
       "href": "../../image-library/"
     },
     {
+      "label": "REPO EXPLORER",
+      "href": "../../repo-explorer/"
+    },
+    {
       "label": "SERIES",
       "href": "series/natan-the-hidden-warrior/"
     }
@@ -376,6 +380,10 @@
       {
         "label": "SEASON 1 — series & screenplays",
         "href": "series/natan-the-hidden-warrior/"
+      },
+      {
+        "label": "REPOSITORY EXPLORER (ALL REPOS)",
+        "href": "../../repo-explorer/"
       },
       {
         "label": "IMAGE LIBRARY — ALL REPO IMAGES (03N)",

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#090c14" />
+    <meta
+      name="description"
+      content="REPOSITORY EXPLORER — wgląd na żywo do wszystkich publicznych repozytoriów GitHub konta adrianmikigo-cloud oraz gotowe linki GitHub Pages NATAN STUDIO."
+    />
+    <title>REPOSITORY EXPLORER — Wgląd do Repozytoriów przez GitHub Pages</title>
+    <link rel="icon" href="../assets/img/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark">N<span>↗</span></span>
+          <span class="brand-text">
+            <strong>REPOSITORY EXPLORER</strong>
+            <small>GITHUB PAGES · ADRIANMIKIGO-CLOUD</small>
+          </span>
+        </a>
+
+        <nav class="top-nav" aria-label="Nawigacja">
+          <a href="../index.html">Dashboard 03N</a>
+          <a href="../image-library/">Image Library</a>
+          <a href="../google-flow/">Google Flow Raw</a>
+          <a href="../01-WEBSITES/NATAN-STUDIO-ANIME/">Anime Studio</a>
+          <a href="../01-WEBSITES/NATAN-STUDIO-ANIME/shots/">50 Shots</a>
+          <a href="../01-WEBSITES/NATAN-STUDIO-ANIME/environments.html">21 Scenerii</a>
+          <a
+            class="gh-pill"
+            href="https://github.com/adrianmikigo-cloud?tab=repositories"
+            target="_blank"
+            rel="noopener"
+            >Profil GitHub ↗</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">LIVE GITHUB PAGES · REPOSITORY VIEWER</span>
+          <h1>
+            Wgląd do wszystkich repozytoriów <span class="accent">adrianmikigo-cloud</span> przez
+            Pages.
+          </h1>
+          <p class="hero-lead">
+            Centralny panel podglądu publicznych repozytoriów, ich aktywnych stron
+            <strong>GitHub Pages</strong>, pełnego drzewa folderów i plików, podglądu kodu,
+            obrazów, wideo oraz ostatnich commitów — na żywo przez publiczne
+            <strong>GitHub REST API</strong>.
+          </p>
+        </div>
+
+        <aside class="status-card" aria-live="polite">
+          <div class="status-top">
+            <span class="dot" id="api-dot"></span>
+            <strong id="api-status-title">Łączenie z GitHub API…</strong>
+          </div>
+          <p class="status-meta" id="api-status-meta">Pobieranie listy repozytoriów…</p>
+          <div class="status-btns">
+            <button type="button" class="btn btn-primary btn-sm" id="refresh-btn">↻ Odśwież dane</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="token-btn">🔑 Token API</button>
+            <span class="rate-pill" id="rate-pill">API: —</span>
+          </div>
+        </aside>
+      </section>
+
+      <div class="banner" id="api-banner" hidden role="status"></div>
+
+      <form class="token-box" id="token-box" hidden>
+        <label for="token-input">
+          Opcjonalny token GitHub (tylko sesja przeglądarki <code>sessionStorage</code> — zwiększa
+          limit z 60 do 5000 req/h):
+        </label>
+        <div class="token-row">
+          <input type="password" id="token-input" placeholder="ghp_... lub github_pat_..." autocomplete="off" />
+          <button type="submit" class="btn btn-primary btn-sm">Zapisz i odśwież</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="token-clear">Wyczyść</button>
+        </div>
+      </form>
+
+      <!-- SEKCJA 1: SZYBKIE LINKI NATAN STUDIO (03N) -->
+      <section class="panel" aria-labelledby="quick-title">
+        <div class="panel-head">
+          <div>
+            <span class="kicker">GOTOWE LINKI · NATAN STUDIO (03N)</span>
+            <h2 id="quick-title">Wszystkie opublikowane strony NATAN STUDIO na GitHub Pages</h2>
+          </div>
+          <a
+            class="btn btn-ghost btn-sm"
+            href="https://github.com/adrianmikigo-cloud/03N"
+            target="_blank"
+            rel="noopener"
+            >Repozytorium 03N na GitHub ↗</a
+          >
+        </div>
+        <div class="quick-grid" id="quick-links-grid"></div>
+      </section>
+
+      <!-- SEKCJA 2: WSZYSTKIE PUBLICZNE REPOZYTORIA KONTA -->
+      <section class="panel" aria-labelledby="repos-title">
+        <div class="panel-head">
+          <div>
+            <span class="kicker">WSZYSTKIE REPOZYTORIA KONTA · GITHUB API</span>
+            <h2 id="repos-title">Wybierz repozytorium do przeglądania (<span id="repo-count">0</span>)</h2>
+          </div>
+          <div class="repo-filters">
+            <input
+              type="search"
+              id="repo-search"
+              placeholder="Szukaj repozytorium…"
+              aria-label="Szukaj repozytorium"
+            />
+            <button type="button" class="chip active" data-repo-filter="all">Wszystkie</button>
+            <button type="button" class="chip" data-repo-filter="pages">Tylko z Pages</button>
+          </div>
+        </div>
+        <div class="repos-grid" id="repos-grid"></div>
+      </section>
+
+      <!-- SEKCJA 3: PRZEGLĄDARKA DRZEWA PLIKÓW I PODGLĄD NA ŻYWO -->
+      <section class="panel explorer-panel" id="explorer-section" aria-labelledby="explorer-title">
+        <div class="panel-head">
+          <div>
+            <span class="kicker" id="explorer-kicker">PRZEGLĄDARKA PLIKÓW REPOZYTORIUM</span>
+            <h2 id="explorer-title">03N</h2>
+          </div>
+          <div class="explorer-head-actions">
+            <a class="btn btn-primary btn-sm" id="exp-pages-btn" href="#" target="_blank" rel="noopener" hidden>
+              🌐 Otwórz stronę Pages ↗
+            </a>
+            <a class="btn btn-ghost btn-sm" id="exp-gh-btn" href="#" target="_blank" rel="noopener">
+              GitHub Repo ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="explorer-stats" id="explorer-stats"></div>
+
+        <div class="explorer-toolbar">
+          <nav class="breadcrumbs" id="breadcrumbs" aria-label="Ścieżka katalogu"></nav>
+
+          <div class="toolbar-controls">
+            <input
+              type="search"
+              id="file-search"
+              placeholder="Szukaj pliku lub ścieżki w tym repo…"
+              aria-label="Szukaj pliku w repozytorium"
+            />
+            <select id="file-type-filter" aria-label="Filtruj według typu pliku">
+              <option value="all">Wszystkie pliki</option>
+              <option value="html">Strony HTML</option>
+              <option value="image">Obrazy</option>
+              <option value="video">Wideo</option>
+              <option value="code">Kod (JS/CSS/JSON/PY)</option>
+              <option value="doc">Dokumenty (MD/TXT/CSV)</option>
+            </select>
+            <div class="view-toggle" role="group" aria-label="Tryb listy plików">
+              <button type="button" class="chip active" data-view="tree">Foldery</button>
+              <button type="button" class="chip" data-view="flat">Wszystkie pliki</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="explorer-split">
+          <!-- LEWA KOLUMNA: LISTA PLIKÓW -->
+          <div class="file-list-col">
+            <div class="file-list-head">
+              <span id="file-list-count">Ładowanie drzewa plików…</span>
+              <button type="button" class="mini-btn" id="up-dir-btn" hidden>↑ Poziom wyżej</button>
+            </div>
+            <div class="file-list" id="file-list" role="list"></div>
+          </div>
+
+          <!-- PRAWA KOLUMNA: PODGLĄD PLIKU (INSPECTOR) -->
+          <div class="preview-col" id="preview-col">
+            <div class="preview-empty" id="preview-empty">
+              <div class="preview-empty-icon">📂</div>
+              <h3>Wybierz plik z listy po lewej</h3>
+              <p>
+                Podgląd obsługuje na żywo <strong>zdjęcia</strong>, <strong>wideo MP4</strong>,
+                <strong>kod źródłowy</strong> (HTML, CSS, JS, JSON, Python) oraz dokumentację
+                <strong>Markdown / TXT / CSV</strong>. Dla plików HTML możesz jednym kliknięciem
+                otworzyć gotową stronę na GitHub Pages.
+              </p>
+            </div>
+
+            <div class="preview-active" id="preview-active" hidden>
+              <div class="preview-head">
+                <div class="preview-title-wrap">
+                  <span class="preview-badge" id="pv-ext">FILE</span>
+                  <strong id="pv-name">—</strong>
+                </div>
+                <div class="preview-actions">
+                  <a class="btn btn-primary btn-sm" id="pv-pages" href="#" target="_blank" rel="noopener" hidden>
+                    🌐 Otwórz na Pages ↗
+                  </a>
+                  <a class="btn btn-ghost btn-sm" id="pv-raw" href="#" target="_blank" rel="noopener">
+                    RAW ↗
+                  </a>
+                  <a class="btn btn-ghost btn-sm" id="pv-github" href="#" target="_blank" rel="noopener">
+                    GitHub ↗
+                  </a>
+                  <button type="button" class="btn btn-ghost btn-sm" id="pv-copy-path">⧉ Ścieżka</button>
+                </div>
+              </div>
+              <div class="preview-sub" id="pv-meta"></div>
+              <div class="preview-stage" id="pv-stage"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- OSTATNIE COMMITTY -->
+        <div class="commits-block">
+          <div class="commits-head">
+            <h3>Ostatnie commity w repozytorium <span id="commits-repo-name">03N</span></h3>
+            <span class="muted-sm" id="commits-meta"></span>
+          </div>
+          <div class="commits-list" id="commits-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>NATAN STUDIO · REPOSITORY EXPLORER (GitHub Pages + Public GitHub API)</span>
+        <span>
+          Konto:
+          <a href="https://github.com/adrianmikigo-cloud" target="_blank" rel="noopener"
+            >github.com/adrianmikigo-cloud ↗</a
+          >
+        </span>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>

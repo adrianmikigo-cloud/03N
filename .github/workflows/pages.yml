@@ -8,6 +8,10 @@ on:
       - environments.html
       - anime.html
       - series.html
+      - image-library.html
+      - google-flow.html
+      - 'image-library/**'
+      - 'google-flow/**'
       - 'assets/**'
       - '01-WEBSITES/NATAN-STUDIO-ANIME/**'
       - '03-ANIMATION/NatanAnime001/**'
@@ -34,8 +38,8 @@ jobs:
       - name: Stage public site and NATAN STUDIO ANIME deliverables
         run: |
           mkdir -p _site/01-WEBSITES _site/03-ANIMATION _site/NATAN_STUDIO_ANIME _site/NATAN_STUDIO
-          cp index.html shots.html environments.html anime.html series.html .nojekyll _site/
-          cp -R assets _site/assets
+          cp index.html shots.html environments.html anime.html series.html image-library.html google-flow.html .nojekyll _site/
+          cp -R assets image-library google-flow _site/
           cp -R 01-WEBSITES/NATAN-STUDIO-ANIME _site/01-WEBSITES/NATAN-STUDIO-ANIME
           cp -R 03-ANIMATION/NatanAnime001 _site/03-ANIMATION/NatanAnime001
           cp -R NATAN_STUDIO_ANIME/08_FINAL_RENDERS _site/NATAN_STUDIO_ANIME/08_FINAL_RENDERS

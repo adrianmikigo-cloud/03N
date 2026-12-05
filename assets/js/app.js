@@ -256,6 +256,22 @@ function bindShotsGallery() {
 }
 const TODAY_RELEASES = [
   {
+    badge: "GITHUB API · ALL REPO IMAGES",
+    title: "IMAGE LIBRARY — Skaner Całego Repozytorium 03N",
+    desc: "Automatyczny centralny katalog WSZYSTKICH zdjęć w repozytorium 03N (Git Trees API recursive=1): wszystkie foldery, projekty, formaty, ulubione i Lightbox.",
+    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/LENA-REFERENCE-SHEET.jpg",
+    href: "image-library/",
+    cta: "Otwórz Image Library ↗",
+  },
+  {
+    badge: "5 RAW MP4 · ZERO OBRÓBKI",
+    title: "GOOGLE FLOW ORIGINALS — Surowe Wideo & Motywy",
+    desc: "Osobna strona z 5 oryginalnymi, nieobrobionymi klipami prosto z Google Flow (encoder: Google, 1280×720 24 fps), opisem o co chodzi i 4 motywami Flow.",
+    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
+    href: "google-flow/",
+    cta: "Otwórz Google Flow Raw ↗",
+  },
+  {
     badge: "NEW SEASON · 6 TRAILERS",
     title: "NATAN STUDIO ANIME — Portfolio & 6 Zwiastunów",
     desc: "Kampania NEW SEASON (6 zwiastunów Full HD: Official, Dark, Epic Action, Emotional, Opening, Social), wideo na dachu w hero oraz Design Studio.",

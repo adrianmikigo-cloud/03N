@@ -67,6 +67,30 @@ const PROJECTS = [
     githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
   },
   {
+    name: "IMAGE LIBRARY — Complete 03N Repository Image Scanner",
+    category: "Tools & Software",
+    description:
+      "Automatyczny skaner całego repozytorium 03N (GitHub Git Trees API recursive=1): centralny katalog wszystkich zdjęć z każdego folderu i projektu z wyszukiwarką, filtrami, ulubionymi i Lightboxem.",
+    status: "Completed",
+    preview: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/LENA-REFERENCE-SHEET.jpg",
+    tech: ["GitHub Trees API", "Recursive Scan", "Lazy Load", "Lightbox"],
+    folder: "image-library",
+    liveUrl: "image-library/",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/image-library",
+  },
+  {
+    name: "GOOGLE FLOW ORIGINALS — Surowe Wideo Bez Obróbki",
+    category: "AI Generation",
+    description:
+      "Osobna strona prezentująca 5 oryginalnych, nieobrobionych plików MP4 prosto z Google Flow (encoder: Google, 1280×720 24 fps, 7.93 s), opis o co chodzi oraz 4 przełączane motywy Google Flow.",
+    status: "Completed",
+    preview: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
+    tech: ["Google Flow RAW", "4 Flow Themes", "5 Unedited MP4"],
+    folder: "google-flow",
+    liveUrl: "google-flow/",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/google-flow",
+  },
+  {
     name: "Studio Treści — Anime CMS & Layout Manager",
     category: "Tools & Software",
     description:

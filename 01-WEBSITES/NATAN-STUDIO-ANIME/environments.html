@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NATAN STUDIO ANIME – 21 Cinematic Environments</title>
+  <meta name="description" content="21 filmowych scenerii anime 16:9 z promptami Google Flow (PL/EN/DE) — NATAN STUDIO ANIME." />
+  <script defer src="js/environments.js"></script>
   <style>
     :root {
       --bg: #0b0d14;
@@ -12,7 +14,7 @@
       --text: #f1f5f9;
       --muted: #94a3b8;
       --accent: #ff4d8d;
-      --accent2: #6366f1;
+      --accent2: #5b5ce8;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -151,15 +153,108 @@
       background: var(--accent2);
       color: #fff;
       border: none;
-      padding: 0.45rem 0.9rem;
+      padding: 0.5rem 0.9rem;
       border-radius: 6px;
       cursor: pointer;
       font-size: 0.8rem;
       font-weight: 600;
+      min-height: 44px;
+      flex: 0 0 auto;
     }
     .copy-btn:hover { opacity: 0.9; }
+    .copy-btn:focus-visible,
+    .lang-btn:focus-visible,
+    .env-search:focus-visible,
+    summary:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .prompt-box {
+      align-items: flex-start;
+      flex-wrap: wrap;
+      margin-top: 0.25rem;
+      padding-top: 0.75rem;
+      border-top: 1px dashed var(--border);
+    }
+    .prompt-text {
+      display: block;
+      flex: 1 1 220px;
+      color: #cbd5e1;
+      font-size: 0.78rem;
+      line-height: 1.5;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.5rem 0.6rem;
+      max-height: 7.5rem;
+      overflow: auto;
+    }
+    details.meta-box { padding: 0.6rem 0.75rem; }
+    details.meta-box summary {
+      cursor: pointer;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.82rem;
+      min-height: 30px;
+    }
+    .lpa-row {
+      display: grid;
+      grid-template-columns: minmax(96px, 0.32fr) 1fr;
+      gap: 0.5rem;
+      padding-top: 0.4rem;
+      font-size: 0.82rem;
+    }
+    .lpa-key { color: var(--text); font-weight: 600; }
+    .env-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem 1rem;
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    .env-search-label {
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .env-search {
+      flex: 1 1 260px;
+      max-width: 420px;
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.6rem 0.75rem;
+      font: inherit;
+      font-size: 0.9rem;
+      min-height: 44px;
+    }
+    .env-search::placeholder { color: #8b9ab1; }
+    .env-count { color: var(--muted); font-size: 0.85rem; }
+    .env-notice {
+      max-width: 1600px;
+      margin: 1rem auto 0;
+      padding: 0.75rem 2rem 0;
+      color: #fbbf24;
+      font-size: 0.88rem;
+    }
+    .env-empty {
+      grid-column: 1 / -1;
+      color: var(--muted);
+      padding: 2rem 0;
+      text-align: center;
+    }
     @media (max-width: 600px) {
       .grid { grid-template-columns: 1fr; padding: 1rem; }
+      .env-toolbar { padding: 0 1rem; }
+      .env-notice { padding: 0.75rem 1rem 0; }
+      .lpa-row { grid-template-columns: 1fr; gap: 0.15rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .card, .card:hover { transition: none; transform: none; }
     }
   </style>
 </head>
@@ -174,9 +269,9 @@
       <a href="../../">STUDIO HUB ↗</a>
     </div>
     <div class="lang-switcher">
-      <button class="lang-btn active" onclick="setLang('pl')">PL</button>
-      <button class="lang-btn" onclick="setLang('en')">EN</button>
-      <button class="lang-btn" onclick="setLang('de')">DE</button>
+      <button class="lang-btn active" type="button" data-lang="pl" aria-pressed="true">PL</button>
+      <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button class="lang-btn" type="button" data-lang="de" aria-pressed="false">DE</button>
     </div>
   </header>
 
@@ -185,235 +280,15 @@
     <p id="hero-sub">Kompletna biblioteka teł 16:9 przygotowana do produkcji serialu NATAN STUDIO ANIME oraz animacji w Google Flow.</p>
   </section>
 
-  <main class="grid" id="env-grid"></main>
+  <div class="env-toolbar">
+    <label class="env-search-label" for="env-search">Szukaj scenerii</label>
+    <input id="env-search" class="env-search" type="search" autocomplete="off" spellcheck="false" placeholder="np. noc, deszcz, szkoła…" aria-label="Szukaj scenerii" />
+    <span class="env-count" id="env-count" role="status" aria-live="polite"></span>
+  </div>
 
-  <script>
-    const ui = {
-      pl: {
-        back: "← Strona główna",
-        heroTitle: "21 Filmowych Scenerii Anime",
-        heroSub: "Kompletna biblioteka teł 16:9 przygotowana do produkcji serialu NATAN STUDIO ANIME oraz animacji w Google Flow.",
-        lpaLabel: "Oświetlenie i atmosfera:",
-        copy: "Kopiuj prompt Google Flow",
-        copied: "Skopiowano!"
-      },
-      en: {
-        back: "← Home",
-        heroTitle: "21 Cinematic Anime Environments",
-        heroSub: "Complete 16:9 background library crafted for the NATAN STUDIO ANIME series and Google Flow animation.",
-        lpaLabel: "Lighting & Atmosphere:",
-        copy: "Copy Google Flow Prompt",
-        copied: "Copied!"
-      },
-      de: {
-        back: "← Startseite",
-        heroTitle: "21 Filmische Anime-Szenerien",
-        heroSub: "Komplette 16:9-Hintergrundbibliothek für die Serie NATAN STUDIO ANIME und Google Flow Animationen.",
-        lpaLabel: "Beleuchtung & Atmosphäre:",
-        copy: "Google Flow Prompt kopieren",
-        copied: "Kopiert!"
-      }
-    };
+  <p class="env-notice" id="env-notice" role="alert" hidden></p>
 
-    const envs = [
-      {
-        id: "ENV_001_BEDROOM",
-        flow: "Gentle camera pan and slow zoom-in toward the sunlit window; soft sheer curtains swaying in a light breeze; floating dust motes illuminated by golden sunbeams.",
-        pl: { title: "01 – Japońska Sypialnia", desc: "Przytulny pokój młodej bohaterki: łóżko z pastelową pościelą, biurko z laptopem, półki z mangą i figurkami oraz duże okno wpuszczające ciepłe popołudniowe światło.", lpa: "Ciepłe popołudniowe słońce, miękkie cienie, przytulna i intymna atmosfera." },
-        en: { title: "01 – Japanese Bedroom", desc: "Cozy teenage girl's bedroom with pastel bedding, wooden desk and open laptop, shelves with manga and figurines, and a large window letting in warm afternoon sunlight.", lpa: "Warm afternoon sunlight, soft shadows, cozy and intimate daily atmosphere." },
-        de: { title: "01 – Japanisches Schlafzimmer", desc: "Gemütliches Zimmer einer jungen Heldin mit pastellfarbener Bettwäsche, Holzschreibtisch mit Laptop, Manga-Regalen und großem Fenster im warmen Nachmittagslicht.", lpa: "Warmes Nachmittagssonnenlicht, weiche Schatten, gemütliche Atmosphäre." }
-      },
-      {
-        id: "ENV_002_LIVING_ROOM",
-        flow: "Slow smooth camera push-in; soft natural sunlight shifting gently across the floor; subtle movement of tree leaves visible outside the large windows.",
-        pl: { title: "02 – Nowoczesny Salon", desc: "Nowoczesny salon rodzinny z wygodną sofą, niskim stolikiem, telewizorem, roślinami doniczkowymi oraz dużymi oknami wychodzącymi na słoneczny ogród.", lpa: "Jasne naturalne światło dzienne, ciepłe refleksy, rodzinna harmonia." },
-        en: { title: "02 – Modern Living Room", desc: "Modern Japanese family living room with a comfortable sofa, low coffee table, TV console, indoor plants, and floor-to-ceiling windows overlooking a sunlit garden.", lpa: "Bright natural daylight, warm reflections, harmonious family atmosphere." },
-        de: { title: "02 – Modernes Wohnzimmer", desc: "Modernes japanisches Familienwohnzimmer mit bequemem Sofa, Couchtisch, Fernseher, Zimmerpflanzen und großen Fenstern mit Blick auf einen sonnigen Garten.", lpa: "Helles Tageslicht, warme Reflexionen, harmonische Familienatmosphäre." }
-      },
-      {
-        id: "ENV_003_KITCHEN",
-        flow: "Gentle camera drift from left to right; crisp morning sunbeams streaming through the window; subtle steam rising from a kettle on the counter.",
-        pl: { title: "03 – Kuchnia Anime", desc: "Piękna nowoczesna kuchnia w porannym słońcu: lodówka, drewniane szafki, stół jadalniany z naczyniami i kubkami oraz blat z czajnikiem.", lpa: "Świeże poranne światło, czyste cienie, spokojny domowy klimat." },
-        en: { title: "03 – Anime Kitchen", desc: "Beautiful modern Japanese kitchen bathed in crisp morning sunlight, featuring a refrigerator, wooden cabinets, dining table with ceramic dishes, and counter.", lpa: "Crisp morning sunlight, clean soft shadows, peaceful domestic mood." },
-        de: { title: "03 – Anime-Küche", desc: "Wunderschöne moderne Küche im frischen Morgenlicht mit Kühlschrank, Holzschränken, Esstisch mit Geschirr und Arbeitsplatte.", lpa: "Frisches Morgenlicht, weiche Schatten, ruhige häusliche Stimmung." }
-      },
-      {
-        id: "ENV_004_SCHOOL_CLASS",
-        flow: "Slow cinematic camera pan across the empty classroom; warm afternoon sunbeams casting long shadows from the desks; floating dust motes.",
-        pl: { title: "04 – Japońska Klasa Szkolna", desc: "Przestronna sala lekcyjna z rzędami drewnianych ławek, zieloną tablicą i wysokimi oknami wpuszczającymi złote promienie popołudniowego słońca.", lpa: "Jasne popołudniowe słońce z boku, długie cienie, nostalgiczny klimat." },
-        en: { title: "04 – Japanese High School", desc: "Spacious Japanese high school classroom with rows of wooden desks, green chalkboard, and tall windows letting in bright afternoon sunbeams.", lpa: "Bright afternoon side-light, long soft shadows, nostalgic school mood." },
-        de: { title: "04 – Japanisches Klassenzimmer", desc: "Geräumiges Klassenzimmer mit Holzpulten, grüner Tafel und hohen Fenstern, durch die warmes Nachmittagslicht fällt.", lpa: "Helles Nachmittagslicht, lange Schatten, nostalgische Schulstimmung." }
-      },
-      {
-        id: "ENV_005_SCHOOL_CORRIDOR",
-        flow: "Slow forward dolly movement down the corridor; subtle shift of afternoon sunlight reflections on the polished floor.",
-        pl: { title: "05 – Szkolny Korytarz", desc: "Długi szkolny korytarz z drewnianymi drzwiami klas, szafkami uczniowskimi i rzędem dużych okien rzucających pasy światła na podłogę.", lpa: "Rytmiczne światło z okien, mocna perspektywa, przestrzeń do rozmów." },
-        en: { title: "05 – School Corridor", desc: "Long Japanese high school corridor with wooden classroom doors, student lockers, and large windows casting rhythmic rectangles of sunlight.", lpa: "Rhythmic window light, strong central perspective, cinematic depth." },
-        de: { title: "05 – Schulkorridor", desc: "Langer Schulkorridor mit hölzernen Klassenzimmertüren, Schließfächern und großen Fenstern, die Lichtstreifen auf den Boden werfen.", lpa: "Rhythmisches Fensterlicht, starke Perspektive, filmische Tiefe." }
-      },
-      {
-        id: "ENV_006_SCHOOL_ROOFTOP",
-        flow: "Slow wide camera pan revealing the city skyline; white cumulus clouds drifting gently across the blue sky.",
-        pl: { title: "06 – Dach Szkoły", desc: "Dach szkoły z siatką zabezpieczającą, betonową posadzką i rozległą panoramą japońskiego miasta pod błękitnym niebem z białymi chmurami.", lpa: "Czyste światło dzienne, otwarta panorama, poczucie wolności." },
-        en: { title: "06 – School Rooftop", desc: "School rooftop with chain-link safety fence, concrete floor, and a panoramic view of a Japanese city skyline under a bright blue sky.", lpa: "Bright daylight, open panorama, sense of freedom and space." },
-        de: { title: "06 – Schuldach", desc: "Schuldach mit Sicherheitszaun, Betonboden und weitem Panoramablick über eine japanische Stadt unter blauem Himmel.", lpa: "Helles Tageslicht, weites Panorama, Gefühl von Freiheit." }
-      },
-      {
-        id: "ENV_007_LIBRARY",
-        flow: "Slow quiet camera glide along the library aisle; warm desk lamps glowing softly; golden dust motes floating in sunbeams.",
-        pl: { title: "07 – Biblioteka Anime", desc: "Przytulna biblioteka z wysokimi drewnianymi regałami pełnymi książek, stolikami do czytania z ciepłymi lampkami i wysokimi oknami.", lpa: "Ciepłe światło lampek i miękkie światło z okien, cicha atmosfera." },
-        en: { title: "07 – Anime Library", desc: "Cozy anime library with tall wooden bookshelves, reading tables with warm desk lamps, and high arched windows.", lpa: "Warm desk lamps mixed with soft window light, quiet focused mood." },
-        de: { title: "07 – Anime-Bibliothek", desc: "Gemütliche Bibliothek mit hohen Holzregalen voller Bücher, Lesetischen mit warmen Lampen und hohen Fenstern.", lpa: "Warmes Lampenlicht und weiches Tageslicht, ruhige Atmosphäre." }
-      },
-      {
-        id: "ENV_008_JAPANESE_STREET",
-        flow: "Gentle camera pan along the street; subtle flickering glow from vending machines; soft movement of power lines in the breeze.",
-        pl: { title: "08 – Japońska Ulica", desc: "Urokliwa ulica japońskiego miasta w dzień: małe sklepy, świecące automaty vendingowe, przejście dla pieszych i słupy energetyczne.", lpa: "Naturalne światło dzienne, wyraźne cienie, autentyczny miejski klimat." },
-        en: { title: "08 – Japanese Street", desc: "Charming Japanese city street in daylight with small local shops, glowing vending machines, pedestrian crosswalk, and utility poles.", lpa: "Natural daylight, crisp shadows, authentic everyday urban vibe." },
-        de: { title: "08 – Japanische Straße", desc: "Charmante japanische Straße bei Tag mit kleinen Läden, leuchtenden Getränkeautomaten, Zebrastreifen und Strommasten.", lpa: "Natürliches Tageslicht, klare Schatten, authentische Stadtatmosphäre." }
-      },
-      {
-        id: "ENV_009_SHOPPING_DISTRICT",
-        flow: "Slow cinematic camera push-in down the shopping street; vibrant neon signs gently pulsing and glowing; atmospheric bokeh lights.",
-        pl: { title: "09 – Dzielnica Handlowa Tokio", desc: "Kolorowa dzielnica handlowa o zmierzchu pełna świecących neonów, oświetlonych witryn sklepowych i nastrojowych świateł bokeh.", lpa: "Zmierzchowe niebo i intensywne kolorowe neony, energetyczny klimat." },
-        en: { title: "09 – Tokyo Shopping District", desc: "Vibrant Tokyo shopping district at dusk with colorful glowing neon signs, illuminated shopfronts, and atmospheric bokeh lights.", lpa: "Twilight sky combined with vibrant neon glow, energetic city mood." },
-        de: { title: "09 – Einkaufsviertel Tokio", desc: "Lebhaftes Einkaufsviertel in Tokio zur Dämmerung mit bunten Leuchtreklamen, beleuchteten Schaufenstern und Bokeh-Lichtern.", lpa: "Dämmerung und leuchtende Neonfarben, energiegeladene Stimmung." }
-      },
-      {
-        id: "ENV_010_CAFE",
-        flow: "Gentle camera pan across the cafe interior; warm pendant lights glowing softly; subtle steam rising near the espresso counter.",
-        pl: { title: "10 – Kawiarnia Anime", desc: "Przytulne wnętrze kawiarni z drewnianymi stolikami, ladą z ekspresem, ciepłymi lampami wiszącymi, roślinami i dużymi oknami.", lpa: "Ciepłe światło lamp i miękkie światło dzienne, kameralny relaks." },
-        en: { title: "10 – Anime Café", desc: "Cozy Japanese cafe interior with wooden tables, espresso counter, warm pendant lights, indoor plants, and large glass windows.", lpa: "Warm interior pendant lights mixed with soft daylight, cozy mood." },
-        de: { title: "10 – Anime-Café", desc: "Gemütliches Café mit Holztischen, Espressotheke, warmen Pendelleuchten, Pflanzen und großen Fenstern.", lpa: "Warmes Innenlicht und sanftes Tageslicht, entspannte Atmosphäre." }
-      },
-      {
-        id: "ENV_011_PARK",
-        flow: "Slow camera pan; gentle ripples on the pond water reflecting the sky; cherry blossom branches swaying softly in the spring breeze.",
-        pl: { title: "11 – Japoński Park", desc: "Spokojny park wiosną z krętymi kamiennymi alejkami, kwitnącymi drzewami wiśniowymi, drewnianymi ławkami i stawem.", lpa: "Miękkie światło wiosennego dnia, refleksy na wodzie, harmonia." },
-        en: { title: "11 – Japanese Park", desc: "Serene Japanese city park in spring with winding stone pathways, blooming cherry blossom trees, wooden benches, and a tranquil pond.", lpa: "Soft spring daylight, water reflections, peaceful and harmonious." },
-        de: { title: "11 – Japanischer Park", desc: "Ruhiger Stadtpark im Frühling mit geschwungenen Steinwegen, blühenden Kirschbäumen, Holzbänken und einem Teich.", lpa: "Weiches Frühlingslicht, Wasserreflexionen, harmonische Ruhe." }
-      },
-      {
-        id: "ENV_012_CHERRY_GARDEN",
-        flow: "Slow dreamy camera zoom; hundreds of delicate pink cherry blossom petals floating and swirling gently in the warm breeze.",
-        pl: { title: "12 – Ogród Kwitnących Wiśni", desc: "Romantyczny ogród pełen różowych drzew sakura tworzących sklepienie nad ścieżką, z płatkami unoszącymi się na wietrze.", lpa: "Złota godzina, ciepłe promienie przez kwiaty, poetycki nastrój." },
-        en: { title: "12 – Cherry Blossom Garden", desc: "Romantic cherry blossom garden in full bloom with lush pink sakura trees arching over a stone path and floating petals.", lpa: "Golden hour sunlight filtering through sakura, poetic and dreamy." },
-        de: { title: "12 – Kirschblütengarten", desc: "Romantischer Kirschblütengarten in voller Blüte mit rosa Sakura-Bäumen über einem Steinweg und schwebenden Blütenblättern.", lpa: "Goldene Stunde, warmes Licht durch Blüten, poetische Stimmung." }
-      },
-      {
-        id: "ENV_013_TRAIN_STATION",
-        flow: "Slow camera pan along the platform; commuter train smoothly gliding into the station in the background.",
-        pl: { title: "13 – Stacja Kolejowa", desc: "Japońska stacja kolejowa późnym popołudniem: długi peron z żółtą linią, ławki, zadaszenie, tablice i pociąg w oddali.", lpa: "Ciepłe późnopopołudniowe światło, długie cienie, nostalgia podróży." },
-        en: { title: "13 – Train Station", desc: "Japanese suburban train station platform in late afternoon with tactile paving, benches, canopy, and a commuter train approaching.", lpa: "Warm late-afternoon light, long shadows, nostalgic travel mood." },
-        de: { title: "13 – Bahnhof", desc: "Japanischer Vorortbahnhof am späten Nachmittag mit Bahnsteig, Bänken, Überdachung und einem einfahrenden Zug.", lpa: "Warmes Spätnachmittagslicht, lange Schatten, nostalgische Stimmung." }
-      },
-      {
-        id: "ENV_014_BEACH",
-        flow: "Slow wide camera pan; gentle ocean waves rolling onto the sandy shore; shimmering golden reflections on the water.",
-        pl: { title: "14 – Plaża o Zachodzie Słońca", desc: "Malownicza plaża z łagodnymi falami, złotym piaskiem i zachodzącym słońcem rzucającym złote refleksy na wodę.", lpa: "Złoto-pomarańczowe światło zachodu, silne refleksy, epicki spokój." },
-        en: { title: "14 – Beach at Sunset", desc: "Scenic Japanese beach at sunset with gentle ocean waves, golden sand, and the setting sun casting shimmering reflections.", lpa: "Golden-orange sunset light, water reflections, romantic and epic." },
-        de: { title: "14 – Strand bei Sonnenuntergang", desc: "Malerischer Strand bei Sonnenuntergang mit sanften Wellen, goldenem Sand und glitzernden Reflexionen auf dem Meer.", lpa: "Gold-oranges Abendlicht, Wasserreflexionen, romantische Weite." }
-      },
-      {
-        id: "ENV_015_SUMMER_FESTIVAL",
-        flow: "Gentle camera drift through the festival walkway; warm paper lanterns swaying slightly and glowing softly.",
-        pl: { title: "15 – Letni Festiwal", desc: "Japoński letni festiwal (matsuri) o zmierzchu ze świecącymi papierowymi lampionami, kolorowymi stoiskami z jedzeniem i dekoracjami.", lpa: "Ciepłe światło lampionów na tle granatowego nieba, radosny klimat." },
-        en: { title: "15 – Summer Festival", desc: "Japanese summer festival (matsuri) at twilight with glowing paper lanterns strung overhead and colorful wooden food stalls.", lpa: "Warm lantern glow against deep indigo sky, festive and magical." },
-        de: { title: "15 – Sommerfest", desc: "Japanisches Sommerfest (Matsuri) in der Dämmerung mit leuchtenden Papierlaternen und bunten Essensständen.", lpa: "Warmes Laternenlicht vor dunkelblauem Himmel, festliche Stimmung." }
-      },
-      {
-        id: "ENV_016_RAINY_CITY",
-        flow: "Slow cinematic camera push-in; steady rainfall with raindrops creating ripples in street puddles; neon reflections shimmering.",
-        pl: { title: "16 – Deszczowe Miasto", desc: "Ulica miasta podczas deszczu nocą: mokry asfalt odbijający kolorowe neony i latarnie, kałuże i deszczowa mgiełka.", lpa: "Nocne neony odbite w mokrej nawierzchni, melancholijny klimat." },
-        en: { title: "16 – Rainy City Street", desc: "Japanese city street during rain at night with wet asphalt reflecting colorful neon lights, puddles, and misty rain.", lpa: "Night neon reflections on wet pavement, melancholic cinematic mood." },
-        de: { title: "16 – Verregnete Stadtstraße", desc: "Stadtstraße bei Nacht im Regen mit nassem Asphalt, der bunte Neonlichter spiegelt, Pfützen und leichtem Nebel.", lpa: "Neonreflexionen auf nassem Asphalt, melancholische Filmstimmung." }
-      },
-      {
-        id: "ENV_017_NIGHT_BEDROOM",
-        flow: "Slow quiet camera zoom; soft warm glow from the bedside lamp; gentle moonlight streaming through the window.",
-        pl: { title: "17 – Sypialnia Nocą", desc: "Przytulna sypialnia nocą: ciepłe światło nocnej lampki oraz księżyc i gwiazdy widoczne za dużym oknem.", lpa: "Kontrast ciepłej lampki i chłodnego światła księżyca, senny spokój." },
-        en: { title: "17 – Cozy Bedroom at Night", desc: "Cozy bedroom at night with a warm amber bedside lamp and a bright crescent moon with stars visible through the window.", lpa: "Warm lamp vs. cool moonlight contrast, calm and intimate." },
-        de: { title: "17 – Schlafzimmer bei Nacht", desc: "Gemütliches Schlafzimmer bei Nacht mit warmer Nachttischlampe sowie Mond und Sternen vor dem Fenster.", lpa: "Kontrast aus warmem Lampenlicht und kühlem Mondlicht, ruhige Nacht." }
-      },
-      {
-        id: "ENV_018_CITY_ROOFTOP",
-        flow: "Slow wide camera pan across the night skyline; city skyscraper lights twinkling softly; subtle stars shimmering.",
-        pl: { title: "18 – Dach Miasta Nocą", desc: "Dach wieżowca nocą z barierką i rozległą panoramą miasta pełną tysięcy świateł pod rozgwieżdżonym niebem.", lpa: "Chłodne nocne niebo i tysiące świateł miasta, refleksyjna skala." },
-        en: { title: "18 – Rooftop City Night", desc: "High-rise rooftop at night overlooking a sprawling city skyline with thousands of glowing skyscraper lights under starry skies.", lpa: "Cool starry sky with thousands of warm city lights, epic scale." },
-        de: { title: "18 – Stadtdach bei Nacht", desc: "Hochhausdach bei Nacht mit Blick auf eine riesige Skyline voller Lichter unter einem klaren Sternenhimmel.", lpa: "Kühler Sternenhimmel und tausende Stadtlichter, epische Weite." }
-      },
-      {
-        id: "ENV_019_ART_STUDIO",
-        flow: "Gentle camera pan across the creative workspace; subtle glow from the computer monitor and graphic tablet.",
-        pl: { title: "19 – Studio Artystyczne Anime", desc: "Profesjonalne studio kreatywne: komputer z monitorem, tablet graficzny, szkice na biurku, plakaty i ciepła lampka.", lpa: "Ciepła lampka biurkowa i poświata monitora, twórcza atmosfera." },
-        en: { title: "19 – Anime Art Studio", desc: "Professional anime art studio with a large computer monitor, graphic drawing tablet, hand-drawn sketches, and warm desk lamp.", lpa: "Warm desk lamp and cool monitor glow, creative and focused." },
-        de: { title: "19 – Anime-Kunststudio", desc: "Professionelles Kreativstudio mit großem Monitor, Grafiktablett, Skizzen auf dem Schreibtisch und warmer Schreibtischlampe.", lpa: "Warme Schreibtischlampe und Monitorlicht, kreative Atmosphäre." }
-      },
-      {
-        id: "ENV_020_DREAM_WORLD",
-        flow: "Slow sweeping cinematic camera movement; floating islands drifting gently; glowing magical light particles rising.",
-        pl: { title: "20 – Magiczna Kraina Snów", desc: "Fantastyczna kraina anime z unoszącymi się wyspami, wodospadami, magicznymi kryształami i ogromnymi drzewami.", lpa: "Eteryczne światło, bioluminescencja, bajkowa i epicka atmosfera." },
-        en: { title: "20 – Magical Dream World", desc: "Magical anime fantasy world with floating islands, cascading waterfalls, glowing crystals, and gigantic ancient trees.", lpa: "Ethereal pastel light and bioluminescence, fairy-tale epic mood." },
-        de: { title: "20 – Magische Traumwelt", desc: "Fantastische Anime-Welt mit schwebenden Inseln, Wasserfällen, leuchtenden Kristallen und riesigen uralten Bäumen.", lpa: "Ätherisches Licht und Biolumineszenz, märchenhafte Atmosphäre." }
-      },
-      {
-        id: "ENV_021_NIGHT_LIVING_ROOM",
-        flow: "Slow cinematic pan across the modern night living room; warm ambient LED glow softly reflecting on the wooden floor; distant city skyline lights gently twinkling outside the tall window.",
-        pl: { title: "21 – Nocny Nowoczesny Salon (Tokyo Loft)", desc: "Przytulny nocny salon z ciemną sofą narożną, ciepłym podświetleniem LED, plakatami Tokio i Wielkiej Fali oraz panoramicznym oknem na rozświetloną metropolię.", lpa: "Ciepłe światło LED i lampa stojąca w kontraście z chłodnym granatem nocnego miasta za oknem." },
-        en: { title: "21 – Night Modern Living Room (Tokyo Loft)", desc: "Cozy modern night living room with dark sectional sofa, warm indirect LED lighting, Tokyo and Great Wave wall art, TV lounge and floor-to-ceiling city skyline window.", lpa: "Warm amber LED strips balanced against cool deep-blue night skyline light." },
-        de: { title: "21 – Modernes Wohnzimmer bei Nacht (Tokio-Loft)", desc: "Gemütliches modernes Wohnzimmer bei Nacht mit dunklem Ecksofa, warmer LED-Beleuchtung, Tokio-Postern und Panoramafenster auf die beleuchtete Skyline.", lpa: "Warmes indirektes LED-Licht im Kontrast zum kühlen Blau der nächtlichen Stadt." }
-      }
-    ];
+  <main class="grid" id="env-grid" aria-live="polite"></main>
 
-    let currentLang = 'pl';
-
-    function setLang(lang) {
-      currentLang = lang;
-      document.documentElement.lang = lang;
-      document.querySelectorAll('.lang-btn').forEach(b => {
-        b.classList.toggle('active', b.textContent.toLowerCase() === lang);
-      });
-      document.getElementById('back-link').textContent = ui[lang].back;
-      document.getElementById('hero-title').textContent = ui[lang].heroTitle;
-      document.getElementById('hero-sub').textContent = ui[lang].heroSub;
-      renderGrid();
-    }
-
-    function copyPrompt(text, btn) {
-      navigator.clipboard.writeText(text).then(() => {
-        const orig = btn.textContent;
-        btn.textContent = ui[currentLang].copied;
-        setTimeout(() => { btn.textContent = orig; }, 1500);
-      });
-    }
-
-    function renderGrid() {
-      const grid = document.getElementById('env-grid');
-      grid.innerHTML = '';
-      envs.forEach(env => {
-        const data = env[currentLang];
-        const card = document.createElement('article');
-        card.className = 'card';
-        card.innerHTML = `
-          <img src="assets/environments/${env.id}/main.png" alt="${data.title}" loading="lazy" />
-          <div class="card-body">
-            <div class="card-id">${env.id}</div>
-            <h3 class="card-title">${data.title}</h3>
-            <p class="card-desc">${data.desc}</p>
-            <div class="meta-box">
-              <strong>${ui[currentLang].lpaLabel}</strong> ${data.lpa}
-            </div>
-            <div class="prompt-box">
-              <button class="copy-btn">${ui[currentLang].copy}</button>
-            </div>
-          </div>
-        `;
-        card.querySelector('.copy-btn').addEventListener('click', (e) => copyPrompt(env.flow, e.target));
-        grid.appendChild(card);
-      });
-    }
-
-    renderGrid();
-  </script>
 </body>
 </html>

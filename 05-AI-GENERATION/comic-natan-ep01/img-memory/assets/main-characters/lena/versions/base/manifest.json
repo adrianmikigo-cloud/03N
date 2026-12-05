@@ -1,0 +1,23 @@
+{
+  "name": "LENA",
+  "character_slug": "lena",
+  "asset_group": "main-characters",
+  "version": "base",
+  "version_type": "base",
+  "description": "16-17 lat, przyjaciolka Natana, zolty sweter",
+  "identity_markers": [
+    "zolty sweter",
+    "dlugie wlosy",
+    "cieply usmiech"
+  ],
+  "inherits_from": null,
+  "required_images": {
+    "portrait-front.png": "present",
+    "full-body-front.png": "present",
+    "turnaround-sheet.png": "present",
+    "expression-sheet.png": "present",
+    "pose-sheet.png": "present"
+  },
+  "created_at": "2026-12-05T19:25:41.161731+00:00",
+  "updated_at": "2026-12-05T19:25:55.834342+00:00"
+}

@@ -81,6 +81,58 @@
       </div>
     </section>
 
+    <!-- ============ SECTION A2.4: COMIC PAGES & VIDEO ============ -->
+    <section id="comic" class="newseason-section" aria-labelledby="cm-title">
+      <div class="wrap">
+        <span class="kicker reveal">SEASON 01 · EPISODE 01 · COMIC</span>
+        <h2 class="section-title reveal" id="cm-title" data-chapter="PAGES">10 PANELI — 10 EFEKTÓW</h2>
+        <p class="section-desc reveal">Dwie strony komiksu zbudowane przez skill <code>generatemangapage</code> na bibliotece 45 kadrów. Każdy panel z innym efektem: linie prędkości, impact, głębia, dutch angle, radial zoom, light leak, motion blur, podwójna ekspozycja i glitch. Pamięć postaci: NATAN 5/5, LENA 5/5.</p>
+
+        <div class="cm-video-wrap reveal">
+          <video id="cm-video" controls playsinline preload="metadata" poster="assets/comic/comic-page-01.png" width="1920" height="1080">
+            <source src="assets/comic/comic-video.mp4" type="video/mp4" />
+          </video>
+          <div class="cm-video-meta">
+            <span class="sa-tag">COMPOSITE · 30 s · 1920×1080</span>
+            <h3 class="sa-title">Comic sequence — lektor + napisy</h3>
+            <p class="sa-desc">10 paneli × 3 s z ruchem kamery (Ken Burns), lektor <code>voice-04</code>, kwestia <code>voice-05</code>, napisy PL wypalone.</p>
+            <a class="sa-dl" href="assets/comic/comic-video.mp4" download>Pobierz MP4 ↓</a>
+          </div>
+        </div>
+
+        <div class="cm-grid">
+          <figure class="cm-page reveal">
+            <img src="assets/comic/comic-page-01.png" alt="Strona 1 komiksu NATAN: speed lines, impact panel, depth, dutch angle, epic final" loading="lazy" />
+            <figcaption>
+              <strong>PAGE 01</strong> — speed lines · impact · depth/DOF · dutch angle · epic final
+            </figcaption>
+            <a class="sa-dl" href="assets/comic/comic-page-01.png" download>Pobierz PNG ↓</a>
+          </figure>
+          <figure class="cm-page reveal">
+            <img src="assets/comic/comic-page-02.png" alt="Strona 2 komiksu NATAN: radial zoom, light leak, motion blur, double exposure, glitch" loading="lazy" />
+            <figcaption>
+              <strong>PAGE 02</strong> — radial zoom · light leak · motion blur · double exposure · glitch
+            </figcaption>
+            <a class="sa-dl" href="assets/comic/comic-page-02.png" download>Pobierz PNG ↓</a>
+          </figure>
+        </div>
+
+        <details class="sa-details reveal">
+          <summary>Jak zbudowane — pipeline</summary>
+          <table class="sa-table">
+            <thead><tr><th>Etap</th><th>Narzędzie</th><th>Wynik</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td><code>manage_img_memory.py</code> (skill)</td><td>img-memory: NATAN 5/5, LENA 5/5</td></tr>
+              <tr><td>2</td><td>Pillow — 10 efektów</td><td>2 strony 1600×2400</td></tr>
+              <tr><td>3</td><td>ffmpeg <code>zoompan</code></td><td>10 klipów × 3 s, Ken Burns</td></tr>
+              <tr><td>4</td><td>ffmpeg <code>drawtext</code></td><td>napisy PL (20 linii)</td></tr>
+              <tr><td>5</td><td>ffmpeg <code>amix</code> + aac</td><td>lektor 48 kHz, −20,5 dB</td></tr>
+            </tbody>
+          </table>
+        </details>
+      </div>
+    </section>
+
     <!-- ============ SECTION A2.5: VOICE & SCENE AUDIO ============ -->
     <section id="scene-audio" class="newseason-section" aria-labelledby="sa-title">
       <div class="wrap">

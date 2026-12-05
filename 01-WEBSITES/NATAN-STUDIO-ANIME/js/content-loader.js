@@ -13,7 +13,7 @@
     navigation: [
       { label: "HOME", href: "#home" }, { label: "FEATURED", href: "#featured" },
       { label: "VIDEOS", href: "#videos" }, { label: "CHARACTERS", href: "#characters" },
-      { label: "EPISODES", href: "#episodes" }, { label: "SCENE AUDIO", href: "#scene-audio" }, { label: "ABOUT", href: "#about" }, { label: "50 SHOTS", href: "shots/" }, { label: "ENVIRONMENTS", href: "environments.html" }, { label: "SERIES", href: "series/natan-the-hidden-warrior/" }
+      { label: "EPISODES", href: "#episodes" }, { label: "COMIC", href: "#comic" }, { label: "SCENE AUDIO", href: "#scene-audio" }, { label: "ABOUT", href: "#about" }, { label: "50 SHOTS", href: "shots/" }, { label: "ENVIRONMENTS", href: "environments.html" }, { label: "SERIES", href: "series/natan-the-hidden-warrior/" }
     ],
     hero: {
       headline: "ENTER THE WORLD OF ANIME",

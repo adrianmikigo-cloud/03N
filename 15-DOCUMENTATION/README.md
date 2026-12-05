@@ -9,6 +9,7 @@ skills, lockfile and symlinks remain unchanged. All 15 numbered areas are docume
 - [GitHub Pages deployment](DEPLOYMENT.md)
 - [Media and security](MEDIA-AND-SECURITY.md)
 - [Delivery report](DELIVERY-REPORT.md)
+- [Arena AI flow prompts × GitHub × skills](ARENA-FLOW-PROMPTS/README.md)
 - [Reusable starters](../10-TEMPLATES/README.md)
 
 ## Run locally

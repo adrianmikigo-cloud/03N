@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0b0d14" />
+    <meta
+      name="description"
+      content="IMAGE LIBRARY — kompletny, automatyczny katalog wszystkich zdjęć z całego repozytorium GitHub adrianmikigo-cloud/03N (Git Trees API recursive=1)."
+    />
+    <title>IMAGE LIBRARY — Complete 03N Repository Image Scanner</title>
+    <link rel="icon" href="../assets/img/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#gallery-grid">Przejdź do galerii zdjęć</a>
+
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark">N<span>↗</span></span>
+          <span class="brand-text">
+            <strong>IMAGE LIBRARY</strong>
+            <small>GITHUB REPO SCANNER · 03N</small>
+          </span>
+        </a>
+
+        <nav class="top-nav" aria-label="Nawigacja ekosystemu">
+          <a href="../index.html">Dashboard</a>
+          <a href="../google-flow/">Google Flow Raw</a>
+          <a href="../01-WEBSITES/NATAN-STUDIO-ANIME/">Anime Studio</a>
+          <a href="../01-WEBSITES/NATAN-STUDIO-ANIME/shots/">50 Shots</a>
+          <a href="../01-WEBSITES/NATAN-STUDIO-ANIME/environments.html">21 Environments</a>
+          <a
+            class="repo-pill"
+            href="https://github.com/adrianmikigo-cloud/03N"
+            target="_blank"
+            rel="noopener"
+            >GitHub 03N ↗</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="eyebrow">COMPLETE GITHUB REPOSITORY IMAGE SCANNER</span>
+          <h1 id="hero-title">
+            Centralny katalog wszystkich zdjęć repozytorium <span class="accent">03N</span>.
+          </h1>
+          <p class="hero-lead">
+            Automatyczne, rekurencyjne skanowanie całego drzewa plików
+            <code>adrianmikigo-cloud/03N</code> przez publiczne
+            <strong>GitHub Git Trees API (<code>recursive=1</code>)</strong>. Bez ręcznych list,
+            bez kopiowania plików — każdy kafelek wyświetla rzeczywisty plik bezpośrednio z
+            repozytorium (JPG, JPEG, PNG, WEBP, GIF, AVIF, SVG).
+          </p>
+        </div>
+
+        <div class="hero-actions">
+          <div class="scan-status-card" id="scan-status-card" aria-live="polite">
+            <div class="status-row">
+              <span class="status-dot" id="status-dot"></span>
+              <strong id="status-title">Inicjalizacja skanera…</strong>
+            </div>
+            <p class="status-meta" id="status-meta">Łączenie z GitHub API…</p>
+            <div class="status-controls">
+              <button type="button" class="btn btn-primary" id="rescan-btn">
+                ↻ RESCAN REPOSITORY
+              </button>
+              <label class="source-switch" title="Źródło wyświetlania obrazów">
+                <span>Źródło:</span>
+                <select id="url-mode-select" aria-label="Tryb adresów obrazów">
+                  <option value="auto" selected>AUTO (Pages + RAW)</option>
+                  <option value="raw">GitHub RAW</option>
+                  <option value="local">Relatywne / Lokalne</option>
+                </select>
+              </label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-bar" aria-label="Statystyki skanowania repozytorium">
+        <article class="stat-card">
+          <span class="stat-label">ZNALEZIONE ZDJĘCIA</span>
+          <strong class="stat-value" id="stat-images">—</strong>
+          <small id="stat-visible">Widoczne: —</small>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">PRZESKANOWANE FOLDERY</span>
+          <strong class="stat-value" id="stat-folders">—</strong>
+          <small id="stat-total-dirs">Wszystkie foldery w repo: —</small>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">PROJEKTY / OBSZARY</span>
+          <strong class="stat-value" id="stat-projects">—</strong>
+          <small id="stat-branch">Gałąź: main</small>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">FORMATY GRAFICZNE</span>
+          <strong class="stat-value" id="stat-formats">—</strong>
+          <small id="stat-formats-list">Obsługiwane: 7 formatów</small>
+        </article>
+        <article class="stat-card">
+          <span class="stat-label">ŁĄCZNY ROZMIAR</span>
+          <strong class="stat-value" id="stat-size">—</strong>
+          <small id="stat-rate">Limit API: —</small>
+        </article>
+      </section>
+
+      <div class="api-banner" id="api-banner" hidden role="status">
+        <div class="api-banner-text" id="api-banner-text"></div>
+        <div class="api-banner-actions">
+          <button type="button" class="btn btn-ghost btn-sm" id="token-toggle-btn">
+            🔑 Ustaw token GitHub (opcjonalnie)
+          </button>
+          <button type="button" class="btn btn-primary btn-sm" id="retry-btn">Spróbuj ponownie</button>
+        </div>
+      </div>
+
+      <form class="token-panel" id="token-panel" hidden>
+        <label for="gh-token-input">
+          Opcjonalny Personal Access Token (tylko odczyt publicznych repo — zwiększa limit API z 60
+          do 5000 zapytań/h; zapisywany wyłącznie w <code>sessionStorage</code> przeglądarki):
+        </label>
+        <div class="token-row">
+          <input
+            type="password"
+            id="gh-token-input"
+            placeholder="ghp_... lub github_pat_..."
+            autocomplete="off"
+          />
+          <button type="submit" class="btn btn-primary btn-sm">Zapisz i skanuj</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="token-clear-btn">Wyczyść</button>
+        </div>
+      </form>
+
+      <section class="controls-bar" aria-label="Filtry i tryby galerii">
+        <div class="mode-tabs" id="mode-tabs" role="tablist" aria-label="Organizacja galerii">
+          <button type="button" class="mode-tab active" role="tab" aria-selected="true" data-mode="all">
+            ALL IMAGES <span class="tab-count" data-count="all">0</span>
+          </button>
+          <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="folder">
+            BY FOLDER <span class="tab-count" data-count="folder">0</span>
+          </button>
+          <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="project">
+            BY PROJECT <span class="tab-count" data-count="project">0</span>
+          </button>
+          <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="type">
+            BY FILE TYPE <span class="tab-count" data-count="type">0</span>
+          </button>
+          <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="latest">
+            LATEST <span class="tab-count" data-count="latest">↻</span>
+          </button>
+          <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="largest">
+            LARGEST <span class="tab-count" data-count="largest">↓</span>
+          </button>
+          <button type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="favorites">
+            ★ FAVORITES <span class="tab-count" data-count="favorites">0</span>
+          </button>
+        </div>
+
+        <div class="filter-row">
+          <label class="search-wrap">
+            <span class="sr-only">Szukaj po nazwie pliku lub pełnej ścieżce</span>
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Szukaj po nazwie pliku, pełnej ścieżce, folderze lub projekcie…"
+              autocomplete="off"
+            />
+            <button type="button" class="clear-search" id="clear-search" aria-label="Wyczyść wyszukiwanie" hidden>
+              ×
+            </button>
+          </label>
+
+          <select id="project-filter" aria-label="Filtruj według projektu">
+            <option value="">Wszystkie projekty</option>
+          </select>
+
+          <select id="folder-filter" aria-label="Filtruj według folderu">
+            <option value="">Wszystkie foldery</option>
+          </select>
+
+          <select id="type-filter" aria-label="Filtruj według rozszerzenia">
+            <option value="">Wszystkie formaty</option>
+          </select>
+
+          <select id="sort-select" aria-label="Sortowanie">
+            <option value="path-asc">Ścieżka A → Z</option>
+            <option value="name-asc">Nazwa A → Z</option>
+            <option value="name-desc">Nazwa Z → A</option>
+            <option value="size-desc">Rozmiar: największe</option>
+            <option value="size-asc">Rozmiar: najmniejsze</option>
+            <option value="latest">Ostatnio zmienione</option>
+            <option value="type-asc">Format pliku</option>
+          </select>
+        </div>
+
+        <div class="facet-strip" id="facet-strip" hidden aria-label="Szybkie grupy"></div>
+      </section>
+
+      <section class="results-meta">
+        <p id="results-summary">Ładowanie indeksu obrazów z repozytorium…</p>
+        <div class="results-right">
+          <label class="density-label">
+            <input type="checkbox" id="infinite-toggle" checked />
+            <span>Infinite scroll</span>
+          </label>
+          <button type="button" class="btn btn-ghost btn-sm" id="reset-filters-btn" hidden>
+            Resetuj filtry
+          </button>
+        </div>
+      </section>
+
+      <section id="gallery-grid" class="gallery-grid" aria-live="polite" aria-busy="true"></section>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <div class="empty-icon">🖼</div>
+        <h2 id="empty-title">Brak pasujących zdjęć</h2>
+        <p id="empty-desc">Zmień frazę wyszukiwania lub zresetuj aktywne filtry.</p>
+        <button type="button" class="btn btn-primary" id="empty-reset-btn">Pokaż wszystkie zdjęcia</button>
+      </div>
+
+      <div class="pagination-bar" id="pagination-bar" hidden>
+        <p class="pagination-info" id="pagination-info"></p>
+        <button type="button" class="btn btn-primary" id="load-more-btn">Załaduj więcej zdjęć</button>
+      </div>
+      <div id="scroll-sentinel" class="scroll-sentinel" aria-hidden="true"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>NATAN STUDIO · IMAGE LIBRARY (GitHub Trees API <code>recursive=1</code>)</span>
+        <span>
+          Repozytorium:
+          <a href="https://github.com/adrianmikigo-cloud/03N" target="_blank" rel="noopener"
+            >adrianmikigo-cloud/03N</a
+          >
+          · Bez kopiowania oryginałów
+        </span>
+      </div>
+    </footer>
+
+    <!-- Lightbox / Widok pełnego zdjęcia -->
+    <dialog id="lightbox" class="lightbox" aria-label="Podgląd zdjęcia">
+      <div class="lb-shell">
+        <header class="lb-head">
+          <div class="lb-title-group">
+            <span class="lb-counter" id="lb-counter">1 / 1</span>
+            <h2 class="lb-name" id="lb-name">filename.jpg</h2>
+          </div>
+          <div class="lb-head-actions">
+            <button type="button" class="lb-icon-btn" id="lb-fav" aria-label="Dodaj do ulubionych" title="Ulubione (F)">
+              ☆
+            </button>
+            <button type="button" class="lb-icon-btn" id="lb-close" aria-label="Zamknij podgląd" title="Zamknij (Esc)">
+              ×
+            </button>
+          </div>
+        </header>
+
+        <div class="lb-stage" id="lb-stage">
+          <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Poprzednie zdjęcie">←</button>
+          <figure class="lb-figure">
+            <img id="lb-img" alt="" />
+            <div class="lb-loading" id="lb-loading" hidden>Ładowanie oryginału…</div>
+          </figure>
+          <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Następne zdjęcie">→</button>
+        </div>
+
+        <div class="lb-meta-panel">
+          <dl class="lb-meta-grid">
+            <div>
+              <dt>PEŁNA ŚCIEŻKA REPOZYTORIUM</dt>
+              <dd><code id="lb-path">—</code></dd>
+            </div>
+            <div>
+              <dt>FOLDER</dt>
+              <dd id="lb-folder">—</dd>
+            </div>
+            <div>
+              <dt>PROJEKT</dt>
+              <dd id="lb-project">—</dd>
+            </div>
+            <div>
+              <dt>ROZDZIELCZOŚĆ</dt>
+              <dd id="lb-res">Odczytywanie…</dd>
+            </div>
+            <div>
+              <dt>FORMAT / ROZMIAR</dt>
+              <dd id="lb-format">—</dd>
+            </div>
+            <div>
+              <dt>ADRES ŹRÓDŁOWY</dt>
+              <dd id="lb-source">—</dd>
+            </div>
+          </dl>
+
+          <div class="lb-actions">
+            <a class="btn btn-primary" id="lb-open" href="#" target="_blank" rel="noopener">
+              ↗ OPEN ORIGINAL
+            </a>
+            <button type="button" class="btn btn-secondary" id="lb-download">⬇ DOWNLOAD</button>
+            <button type="button" class="btn btn-ghost" id="lb-copy-path">⧉ COPY PATH</button>
+            <a class="btn btn-ghost" id="lb-github" href="#" target="_blank" rel="noopener">
+              GitHub Blob ↗
+            </a>
+          </div>
+          <p class="lb-hints">
+            Skróty: <kbd>←</kbd> <kbd>→</kbd> nawigacja · <kbd>F</kbd> ulubione · <kbd>C</kbd>
+            kopiuj ścieżkę · <kbd>Esc</kbd> zamknij · Na telefonie: przesuń palcem w lewo/prawo.
+          </p>
+        </div>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T18:23:46Z",
+  "generatedAt": "2026-12-05T19:07:03Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
-  "count": 45,
+  "count": 46,
   "items": [
     {
       "id": "35212f26c3d4",
@@ -392,6 +392,16 @@
       "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME",
       "category": "ANIME",
       "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "5cf70296a10f",
+      "name": "Voice profiles — registered narrator voices (GitHub Folder)",
+      "description": "Approved narrator voices for NATAN STUDIO productions. Each profile is a registered Arena TTS voice (addvoice / generatespeech) with a stored sample so the choice can be re-checked before a production.",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/08-AUDIO-STUDIO/voice-profiles",
+      "category": "MEDIA",
+      "project": "08-AUDIO-STUDIO/voice-profiles",
       "source": "Project Directory",
       "pinned": false
     },

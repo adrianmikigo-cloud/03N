@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T18:23:46Z",
+  "generatedAt": "2026-12-05T19:07:03Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
   "count": 31,
@@ -29,11 +29,24 @@
       "videosCount": 0,
       "imagesCount": 0,
       "docsCount": 0,
-      "totalSize": 38692,
+      "totalSize": 38733,
       "subfolders": [],
       "sampleMedia": [],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "0909a0f",
+          "date": "2026-12-05T01:24:11Z",
+          "message": "feat(pages): add REPOSITORY EXPLORER website for live multi-repo & Pages browsing",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/0909a0f794fa7774fffb9f381ec71a997b3af94f"
+        },
+        {
+          "sha": "8ac21ad",
+          "date": "2026-12-05T00:26:55Z",
+          "message": "feat(pages): add automatic GitHub repo IMAGE LIBRARY scanner & GOOGLE FLOW RAW originals site",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/8ac21ad01edb79d5247ac41bd5d3b8d97fa63cfd"
+        }
+      ],
+      "updatedAt": "2026-12-05T18:24:21Z"
     },
     {
       "id": "0fe89c69ddcb",
@@ -62,8 +75,21 @@
       "totalSize": 79043,
       "subfolders": [],
       "sampleMedia": [],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "0909a0f",
+          "date": "2026-12-05T01:24:11Z",
+          "message": "feat(pages): add REPOSITORY EXPLORER website for live multi-repo & Pages browsing",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/0909a0f794fa7774fffb9f381ec71a997b3af94f"
+        },
+        {
+          "sha": "8ac21ad",
+          "date": "2026-12-05T00:26:55Z",
+          "message": "feat(pages): add automatic GitHub repo IMAGE LIBRARY scanner & GOOGLE FLOW RAW originals site",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/8ac21ad01edb79d5247ac41bd5d3b8d97fa63cfd"
+        }
+      ],
+      "updatedAt": "2026-12-05T18:24:21Z"
     },
     {
       "id": "2cf4e7418a69",
@@ -92,8 +118,15 @@
       "totalSize": 44198,
       "subfolders": [],
       "sampleMedia": [],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "e470bb4",
+          "date": "2026-12-05T01:49:27Z",
+          "message": "fix(auto-media): normalize timestamps to UTC so newly uploaded videos always sort #1 in LATEST",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/e470bb4b76887cac27437a47c33e971bafcfc4f2"
+        }
+      ],
+      "updatedAt": "2026-12-05T01:49:27Z"
     },
     {
       "id": "1fedc6701d5c",
@@ -122,8 +155,27 @@
       "totalSize": 138323,
       "subfolders": [],
       "sampleMedia": [],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "bfa857e",
+          "date": "2026-12-05T01:59:44Z",
+          "message": "repo-explorer: folder cards show recursive file/photo/video counts",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/bfa857e25b001119bcbfd1d7f541c68fbb1f8069"
+        },
+        {
+          "sha": "78a3598",
+          "date": "2026-12-05T01:58:13Z",
+          "message": "REPO EXPLORER v2.0: GITHUB VISUAL COMMAND CENTER",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/78a359843a9c417e532a191e076d4ade427ca8fc"
+        },
+        {
+          "sha": "0909a0f",
+          "date": "2026-12-05T01:24:11Z",
+          "message": "feat(pages): add REPOSITORY EXPLORER website for live multi-repo & Pages browsing",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/0909a0f794fa7774fffb9f381ec71a997b3af94f"
+        }
+      ],
+      "updatedAt": "2026-12-05T18:24:21Z"
     },
     {
       "id": "4413b3b212b8",
@@ -148,11 +200,11 @@
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME",
       "readmePath": "01-WEBSITES/NATAN-STUDIO-ANIME/README.md",
       "readmeExcerpt": "# NATAN STUDIO ANIME\n\nCinematic anime production-studio portfolio for **NATAN STUDIO ANIME** — showcasing original anime created with Google Flow, centered on the flagship series **NATAN: THE HIDDEN WARRIOR**.\n\nStatic website: HTML5 + CSS3 + vanilla JavaScript + JSON content. No build tools, no backend, no database.\n\n## Quick start\n\nThe site loads `content/content.json` with `fetch()`, so it must be served over HTTP (opening `index.html` via `file://` shows a built-in fallback copy instead).\n\nFrom the **repository root**:\n\n```bash\npython3 -m http.server 8000\n```\n\nThen open: <http://localhost:8000/01-WEBSITES/NATAN-STUDIO-ANIME/>\n\n(An equivalent local server, e.g. `npx serve`, works too.)\n\n## Features\n\n- Full-screen cinematic hero with muted background video, particles and letterbox mode\n- Featured project panel (NATAN: THE HIDDEN WARRIOR)\n- Video portfolio with 6 category filters (TRAILERS / EPISODES / ACTION SCENES / CHARACTER SCENES / CINEMATIC MOMENTS / BEHIND THE SCENES) and a cinematic modal player (keyboard: `Esc` closes, `Space` play/pause)\n- Character showcase, episodes (marked **IN PRODUCTION**), about, footer\n- **DESIGN STUDIO** (button, bottom-right): 8 genuinely different layouts × 6 color themes = **48 combinations**\n  - Live preview toggle, RESET DESIGN, SAVE MY DESIGN\n  - Selection persisted in `localStorage` (survives refresh), no page reload on switch\n  - Defaults: layout `cinematic-movie`, theme `midnight-blue`\n- All visible text editable in `content/content.json` (see `content/EDITING-GUIDE.txt`, in Polish)\n- Respects `prefers-reduced-motion`; lazy-loaded videos; no autoplay with sound; responsive down to 320 px\n\n## File structure\n\n```\n01-WEBSITES/NATAN-STUDIO-ANIME/\n├── index.html         the site itself\n├── admin.html         Studio Treści — reorder sections/lists, pick hero background, export final content.json (Polish UI)\n├── assets/video/             natan-rooftop-mask-reveal.mp4 (MAIN HERO — dash + zdejmowanie maski) · natan-cinematic-showcase · natan-discovered · natan-bedroom · warrior-rescue (MP4, 1280×720)\n├── assets/images/posters/    5 klatek-plakatów 16:9 (poster fallback + gallery thumbs)\n├── assets/images/natan/      reference-sheet.png (zatwierdzony arkusz NATANA)\n├── assets/images/screenshots/ 100 klatek z sekwencji AI + screenshots.json (BTS gallery)\n├── assets/images/series/     key-visual.jpg · school.jpg · industrial-building.jpg · ancient-room.jpg (concept arts)\n├── series/natan-the-hidden-warrior/\n│   ├── index.html         official series page (Season 1 hub, adapts to all 8 layouts × 6 themes)\n│   └── screenplay.html    interactive screenplay viewer (search, copy prompts, print)\n├── content/series/season-01/\n│   ├── series.json        all series-page copy (teaser, synopsis, episodes, characters, locations, timeline)\n│   ├── season-overview.md · teaser.md · story-bible.md · character-bible.md · location-bible.md\n│   ├── visual-style-guide.md · continuity-guide.md · production-plan.md\n│   └── episodes/episode-01…05/  screenplay.md + scene-list.json + flow-prompts.md\n├── README.md\n├── assets/\n│   ├── images/        placeholder.svg\n│   ├── thumbnails/    (reserved for video posters you add)\n│   ├── backgrounds/   (reserved for background artwork)\n│   ├── logos/         logo.svg\n│   └── icons/         play.svg, close.svg, fullscreen.svg, arrow-down.svg\n├── content/\n│   ├── content.json        all editable text & data\n│   ├── design-config.json  layouts, themes, defaults\n│   └── EDITING-GUIDE.txt   Polish editing guide\n├── css/               style.css · animations.css · layouts.css · responsive.css\n└── js/                main.js · gallery.js · video-player.js · content-loader.js · design-studio.js\n```\n\n## Asset policy\n\nThe project is **self-contained** — it has no dependencies outside its own folder:\n\n```\nassets/shots/renders/     45 rendered Full HD shots (16:9 + 9:16)\nassets/shots/thumbs/      45 matching thumbnails\nassets/source-clips/       9 raw Google Flow source clips\nassets/characte",
-      "filesCount": 529,
+      "filesCount": 535,
       "videosCount": 60,
       "imagesCount": 323,
       "docsCount": 88,
-      "totalSize": 303705559,
+      "totalSize": 304698045,
       "subfolders": [
         "assets",
         "content",
@@ -164,32 +216,102 @@
       ],
       "sampleMedia": [
         {
+          "id": "468b4cc1b909",
+          "name": "scene-01-natan.mp3",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01/scene-01-natan.mp3",
+          "type": "audio",
+          "thumbnail": ""
+        },
+        {
+          "id": "78f92b85982d",
+          "name": "scene-01-narrator.mp3",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01/scene-01-narrator.mp3",
+          "type": "audio",
+          "thumbnail": ""
+        },
+        {
+          "id": "f17c69e339e4",
+          "name": "scene-01-mix.mp3",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01/scene-01-mix.mp3",
+          "type": "audio",
+          "thumbnail": ""
+        },
+        {
+          "id": "6768e1c24a8d",
+          "name": "SHOT_REPORT.md",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/docs/shots/SHOT_REPORT.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "05fee0828816",
+          "name": "SHOT_LIST.csv",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/docs/shots/SHOT_LIST.csv",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "70de6de615f4",
+          "name": "character-bible.md",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/character-bible.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "1624829ab52e",
+          "name": "README.md",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "c0e926403796",
+          "name": "EDITING-GUIDE.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/content/EDITING-GUIDE.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "ed3bad75a93b",
+          "name": "README.md",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/audio/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "988d257e2198",
+          "name": "README.md",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
           "id": "5afd87ef1e14",
           "name": "Natan_the_hidden_warrior_observer_f1546876.mp4",
           "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Natan_the_hidden_warrior_observer_f1546876.mp4",
           "type": "video",
-          "thumbnail": ""
+          "thumbnail": "assets/media-thumbs/5afd87ef1e14.jpg"
         },
         {
           "id": "57139857b93c",
           "name": "Natan_and_Laura_working_together_0c93fb25.mp4",
           "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Natan_and_Laura_working_together_0c93fb25.mp4",
           "type": "video",
-          "thumbnail": ""
+          "thumbnail": "assets/media-thumbs/57139857b93c.jpg"
         },
         {
           "id": "d155e00eec08",
           "name": "Natan_and_Laura_discovered_7ba37003.mp4",
           "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Natan_and_Laura_discovered_7ba37003.mp4",
           "type": "video",
-          "thumbnail": ""
+          "thumbnail": "assets/media-thumbs/d155e00eec08.jpg"
         },
         {
           "id": "0549ae45d497",
           "name": "Characters_walking_on_Japanese_s…_24ea3d30.mp4",
           "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Characters_walking_on_Japanese_s…_24ea3d30.mp4",
           "type": "video",
-          "thumbnail": ""
+          "thumbnail": "assets/media-thumbs/0549ae45d497.jpg"
         },
         {
           "id": "ac1f37244e3f",
@@ -218,80 +340,114 @@
           "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_47_RADIAL_ZOOM.jpg",
           "type": "image",
           "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_47_RADIAL_ZOOM.jpg"
-        },
-        {
-          "id": "171da35d6987",
-          "name": "SHOT_46_DOUBLE_EXPOSURE.jpg",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_46_DOUBLE_EXPOSURE.jpg",
-          "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_46_DOUBLE_EXPOSURE.jpg"
-        },
-        {
-          "id": "839582ca4a19",
-          "name": "SHOT_45_GLITCH_MOMENT.jpg",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_45_GLITCH_MOMENT.jpg",
-          "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_45_GLITCH_MOMENT.jpg"
-        },
-        {
-          "id": "5354449f4e5c",
-          "name": "SHOT_44_LIGHT_LEAK.jpg",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_44_LIGHT_LEAK.jpg",
-          "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_44_LIGHT_LEAK.jpg"
-        },
-        {
-          "id": "2d085e918310",
-          "name": "SHOT_43_FLASH_CUT.jpg",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_43_FLASH_CUT.jpg",
-          "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_43_FLASH_CUT.jpg"
-        },
-        {
-          "id": "6f604d77aa28",
-          "name": "SHOT_41_SILENT_WIDE_FRAME.jpg",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_41_SILENT_WIDE_FRAME.jpg",
-          "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_41_SILENT_WIDE_FRAME.jpg"
-        },
-        {
-          "id": "80fc7f6ad7d6",
-          "name": "SHOT_40_FOREGROUND_DEPTH.jpg",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_40_FOREGROUND_DEPTH.jpg",
-          "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_40_FOREGROUND_DEPTH.jpg"
-        },
-        {
-          "id": "9e18ce00b2db",
-          "name": "SHOT_39_BACKLIGHT.jpg",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_39_BACKLIGHT.jpg",
-          "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_39_BACKLIGHT.jpg"
-        },
-        {
-          "id": "a869e804e713",
-          "name": "SHOT_38_DUTCH_ANGLE.jpg",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_38_DUTCH_ANGLE.jpg",
-          "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_38_DUTCH_ANGLE.jpg"
-        },
-        {
-          "id": "c8aba514bb56",
-          "name": "SHOT_35_OVER_THE_SHOULDER.jpg",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_35_OVER_THE_SHOULDER.jpg",
-          "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_35_OVER_THE_SHOULDER.jpg"
-        },
-        {
-          "id": "902112755909",
-          "name": "SHOT_34_ACTION_IMPACT.jpg",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_34_ACTION_IMPACT.jpg",
-          "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_34_ACTION_IMPACT.jpg"
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T18:16:29Z"
+      "recentCommits": [
+        {
+          "sha": "dc12393",
+          "date": "2026-12-05T19:04:54Z",
+          "message": "feat(NATAN): scena 01 odc. 1 z narracja voice-04 + miks z ambience",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/dc12393b5c5901f39c2aac7a3f8b9342228770a5"
+        },
+        {
+          "sha": "c6ed887",
+          "date": "2026-12-05T18:24:21Z",
+          "message": "refactor: usuń produkcję anime, zachowaj system i wygenerowane projekty",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/c6ed887ca24ba3a3cf00e856c436e44d3627c41c"
+        },
+        {
+          "sha": "d006d1c",
+          "date": "2026-12-05T10:07:46Z",
+          "message": "refactor(anime-env): unify ENV_021 sources to Polish + guard against EN drift",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/d006d1cb728f7203301c71a5314f4c55e03c3205"
+        },
+        {
+          "sha": "37ec343",
+          "date": "2026-12-05T10:05:25Z",
+          "message": "feat(anime-env): single source of truth for the 21 Flow environment prompts",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/37ec343508e7f5baf992a58e54bff50bcd58718d"
+        },
+        {
+          "sha": "24a0e08",
+          "date": "2026-12-05T01:43:55Z",
+          "message": "feat(auto-media): add GitHub Actions automatic video detection, media-index.json & MASTER MEDIA GALLERY",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/24a0e0881173b38228b9313d94be277e14e26990"
+        }
+      ],
+      "updatedAt": "2026-12-05T19:06:46Z"
+    },
+    {
+      "id": "11f378786de4",
+      "name": "Voice profiles — registered narrator voices",
+      "description": "Approved narrator voices for NATAN STUDIO productions. Each profile is a registered Arena TTS voice (addvoice / generatespeech) with a stored sample so the choice can be re-checked before a production.",
+      "folder": "08-AUDIO-STUDIO/voice-profiles",
+      "repo": "03N",
+      "kind": "project",
+      "category": "MEDIA",
+      "status": "Active",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/08-AUDIO-STUDIO/voice-profiles",
+      "readmePath": "08-AUDIO-STUDIO/voice-profiles/README.md",
+      "readmeExcerpt": "# Voice profiles — registered narrator voices\n\nApproved narrator voices for NATAN STUDIO productions. Each profile is a\nregistered Arena TTS voice (`add_voice` / `generate_speech`) with a stored\nsample so the choice can be re-checked before a production.\n\n## Registry\n\n| ID | Language | Register | Gender | Use case | Status | Sample |\n|---|---|---|---|---|---|---|\n| `voice-04` | en | low, trailer/ad read | masculine | advertising | **APPROVED** | `samples/voice-04-sample-en.mp3` |\n| `voice-05` | en | lower, character-heavy | masculine | characters | **APPROVED** | `samples/voice-05-sample-en.mp3` |\n| `voice-01` | pl | cinematic trailer narrator | masculine | narration | reference | `samples/voice-01-sample-pl.mp3` |\n| `voice-02` | pl | ad read | masculine | advertising | reference | `samples/voice-02-sample-pl.mp3` |\n\n**In production use `voice-04` and `voice-05` for English narration.**\nThe `pl` voices are kept as reference samples only — the user has not approved\nthem for production.\n\n## How to use\n\n```\ngenerate_speech(\n  file_path=\"<project>/audio/<line>.mp3\",\n  text=\"<script line>\",\n  voice_id=\"voice-04\",\n)\n```\n\n`voice-04` and `voice-05` are English voices. Passing `language` is only needed\nwhen the text differs from the audition language.\n\n## Roles\n\n| Voice | Best for |\n|---|---|\n| `voice-04` | Trailer / promo narration, cold opens, single-narrator pieces |\n| `voice-05` | Character lines, dialogue-heavy scenes, alternate narrator take |\n\n## Sample metrics\n\n| Sample | Duration | Bitrate | Mean vol | Peak |\n|---|---|---|---|---|\n| `voice-04-sample-en.mp3` | 7.86 s | 32 kb/s | -19.4 dB | -1.9 dB |\n| `voice-05-sample-en.mp3` | 9.91 s | 64 kb/s | -19.9 dB | -1.7 dB |\n\nBoth sit at a matched loudness, so switching between them needs no gain\ncorrection in a mix.\n\n## Constraints\n\n- Voice IDs are session-scoped in Arena. If a fresh session does not resolve\n  `voice-04` / `voice-05`, re-run `add_voice` with a `en` masculine trailer\n  audition and confirm the register by ear before producing.\n- No pitch control is exposed by `add_voice`. If a lower register is required\n  beyond these voices, apply a pitch shift in post: ffmpeg `asetrate` + `atempo`\n  (lowers the register while preserving tempo).\n- Samples are approved deliverables and small enough for Git. Keep\n  full-length narration in the project folder, not here.\n",
+      "filesCount": 5,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 1,
+      "totalSize": 329822,
+      "subfolders": [
+        "samples"
+      ],
+      "sampleMedia": [
+        {
+          "id": "d30835a7d638",
+          "name": "voice-05-sample-en.mp3",
+          "path": "08-AUDIO-STUDIO/voice-profiles/samples/voice-05-sample-en.mp3",
+          "type": "audio",
+          "thumbnail": ""
+        },
+        {
+          "id": "649b70203db1",
+          "name": "voice-04-sample-en.mp3",
+          "path": "08-AUDIO-STUDIO/voice-profiles/samples/voice-04-sample-en.mp3",
+          "type": "audio",
+          "thumbnail": ""
+        },
+        {
+          "id": "b3662b149abd",
+          "name": "voice-02-sample-pl.mp3",
+          "path": "08-AUDIO-STUDIO/voice-profiles/samples/voice-02-sample-pl.mp3",
+          "type": "audio",
+          "thumbnail": ""
+        },
+        {
+          "id": "d04c0779e0c2",
+          "name": "voice-01-sample-pl.mp3",
+          "path": "08-AUDIO-STUDIO/voice-profiles/samples/voice-01-sample-pl.mp3",
+          "type": "audio",
+          "thumbnail": ""
+        },
+        {
+          "id": "a0a6f62de709",
+          "name": "README.md",
+          "path": "08-AUDIO-STUDIO/voice-profiles/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [
+        {
+          "sha": "dc12393",
+          "date": "2026-12-05T19:04:54Z",
+          "message": "feat(NATAN): scena 01 odc. 1 z narracja voice-04 + miks z ambience",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/dc12393b5c5901f39c2aac7a3f8b9342228770a5"
+        }
+      ],
+      "updatedAt": "2026-12-05T19:04:54Z"
     },
     {
       "id": "59a5a1607f0c",
@@ -318,8 +474,21 @@
       "totalSize": 14620,
       "subfolders": [],
       "sampleMedia": [],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "14e73b5",
+          "date": "2026-12-04T21:08:59Z",
+          "message": "feat(pages): unify all today's NATAN STUDIO ANIME deliverables on GitHub Pages",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/14e73b5b0403f27ecead8c95dc9800b706fe9595"
+        },
+        {
+          "sha": "768e859",
+          "date": "2026-12-04T19:47:30Z",
+          "message": "feat(anime): add 50-shot collection gallery with category sliders and GitHub Pages integration",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/768e859809289bed01ff10d103035a01e80df42c"
+        }
+      ],
+      "updatedAt": "2026-12-04T21:08:59Z"
     },
     {
       "id": "39d8082d96ed",
@@ -343,11 +512,30 @@
       "videosCount": 0,
       "imagesCount": 0,
       "docsCount": 0,
-      "totalSize": 14129,
+      "totalSize": 14122,
       "subfolders": [],
       "sampleMedia": [],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "fc212e9",
+          "date": "2026-12-05T00:42:53Z",
+          "message": "feat(pages): add top-nav links to GOOGLE FLOW & IMAGE LIBRARY across site",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/fc212e9a6aa2fdb6b125a7b5f1ab6295b78fb919"
+        },
+        {
+          "sha": "14e73b5",
+          "date": "2026-12-04T21:08:59Z",
+          "message": "feat(pages): unify all today's NATAN STUDIO ANIME deliverables on GitHub Pages",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/14e73b5b0403f27ecead8c95dc9800b706fe9595"
+        },
+        {
+          "sha": "768e859",
+          "date": "2026-12-04T19:47:30Z",
+          "message": "feat(anime): add 50-shot collection gallery with category sliders and GitHub Pages integration",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/768e859809289bed01ff10d103035a01e80df42c"
+        }
+      ],
+      "updatedAt": "2026-12-05T18:24:21Z"
     },
     {
       "id": "b1a0d204c2f0",
@@ -505,8 +693,21 @@
           "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-DETAIL-EYES.jpg"
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "6bdb343",
+          "date": "2026-12-04T22:02:31Z",
+          "message": "feat(media): organize Lena reference sheet (18 assets), 9 animal companions & ENV_021 night living room",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/6bdb343ad37f45f8bc458db97ef5b78f1d4935b6"
+        },
+        {
+          "sha": "1b700cd",
+          "date": "2026-12-04T20:41:56Z",
+          "message": "Character bible repair: config-driven cast + fullscreen profile & lightbox gallery",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/1b700cd31f8f44ba41af73c61c6f51cc6b76ff52"
+        }
+      ],
+      "updatedAt": "2026-12-04T22:02:31Z"
     },
     {
       "id": "535280fa8ceb",
@@ -563,6 +764,20 @@
           "thumbnail": ""
         },
         {
+          "id": "2d3f81f28bb8",
+          "name": "preview.png",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/preview.png",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/preview.png"
+        },
+        {
+          "id": "2e239bf4b172",
+          "name": "main.png",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/main.png",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/main.png"
+        },
+        {
           "id": "c7da7a634033",
           "name": "google_flow_prompt.txt",
           "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/google_flow_prompt.txt",
@@ -575,6 +790,20 @@
           "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/description.txt",
           "type": "document",
           "thumbnail": ""
+        },
+        {
+          "id": "dc1c02d20c79",
+          "name": "preview.png",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_020_DREAM_WORLD/preview.png",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_020_DREAM_WORLD/preview.png"
+        },
+        {
+          "id": "3b163867d01a",
+          "name": "main.png",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_020_DREAM_WORLD/main.png",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_020_DREAM_WORLD/main.png"
         },
         {
           "id": "93ba9d097627",
@@ -598,6 +827,20 @@
           "thumbnail": ""
         },
         {
+          "id": "b9818321fa67",
+          "name": "preview.png",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_019_ART_STUDIO/preview.png",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_019_ART_STUDIO/preview.png"
+        },
+        {
+          "id": "1b73999f0c85",
+          "name": "main.png",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_019_ART_STUDIO/main.png",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_019_ART_STUDIO/main.png"
+        },
+        {
           "id": "f0d05d78df17",
           "name": "lighting_perspective_atmosphere.txt",
           "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_019_ART_STUDIO/lighting_perspective_atmosphere.txt",
@@ -619,71 +862,42 @@
           "thumbnail": ""
         },
         {
+          "id": "5b91b83142ae",
+          "name": "preview.png",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/preview.png",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/preview.png"
+        },
+        {
+          "id": "9ec9543dd750",
+          "name": "main.png",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/main.png",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/main.png"
+        },
+        {
           "id": "c6f06bafe34b",
           "name": "lighting_perspective_atmosphere.txt",
           "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/lighting_perspective_atmosphere.txt",
           "type": "document",
           "thumbnail": ""
-        },
-        {
-          "id": "c65c63b3e789",
-          "name": "google_flow_prompt.txt",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/google_flow_prompt.txt",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "3fda89c8f4c7",
-          "name": "description.txt",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/description.txt",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "b6f7863eea4d",
-          "name": "lighting_perspective_atmosphere.txt",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_017_NIGHT_BEDROOM/lighting_perspective_atmosphere.txt",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "07626b53c7ae",
-          "name": "google_flow_prompt.txt",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_017_NIGHT_BEDROOM/google_flow_prompt.txt",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "fb5c839a7eb6",
-          "name": "description.txt",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_017_NIGHT_BEDROOM/description.txt",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "e54b6d5b714d",
-          "name": "lighting_perspective_atmosphere.txt",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_016_RAINY_CITY/lighting_perspective_atmosphere.txt",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "20387126a87f",
-          "name": "google_flow_prompt.txt",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_016_RAINY_CITY/google_flow_prompt.txt",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "1304569327ec",
-          "name": "description.txt",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_016_RAINY_CITY/description.txt",
-          "type": "document",
-          "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "d006d1c",
+          "date": "2026-12-05T10:07:46Z",
+          "message": "refactor(anime-env): unify ENV_021 sources to Polish + guard against EN drift",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/d006d1cb728f7203301c71a5314f4c55e03c3205"
+        },
+        {
+          "sha": "a589d03",
+          "date": "2026-12-04T20:59:38Z",
+          "message": "Add 20 NATAN STUDIO ANIME environments with PL/EN/DE gallery",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/a589d03308db36cb053409179b048eab4a472e58"
+        }
+      ],
+      "updatedAt": "2026-12-05T10:07:46Z"
     },
     {
       "id": "fca45b56e565",
@@ -841,8 +1055,15 @@
           "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_28_SUBTLE_MOTION_BLUR.jpg"
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T18:16:29Z"
+      "recentCommits": [
+        {
+          "sha": "c6ed887",
+          "date": "2026-12-05T18:24:21Z",
+          "message": "refactor: usuń produkcję anime, zachowaj system i wygenerowane projekty",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/c6ed887ca24ba3a3cf00e856c436e44d3627c41c"
+        }
+      ],
+      "updatedAt": "2026-12-05T18:24:21Z"
     },
     {
       "id": "112dc6d5fb84",
@@ -874,9 +1095,58 @@
       ],
       "sampleMedia": [
         {
+          "id": "36eea275c21e",
+          "name": "README.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "0e5d98b13601",
+          "name": "PROMPT-VARIANTS.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-VARIANTS.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "f5462b12010d",
+          "name": "GOOGLE-FLOW-BRIEF.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GOOGLE-FLOW-BRIEF.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "a99855bc7e57",
+          "name": "EXAMPLE-RUN.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/EXAMPLE-RUN.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "946e9427f3c2",
+          "name": "SKILL-ROUTER.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/SKILL-ROUTER.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
           "id": "b3602e0b7608",
           "name": "README.md",
           "path": "15-DOCUMENTATION/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "826adc6786c5",
+          "name": "PROMPT-MASTER.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-MASTER.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "35eaf5521aad",
+          "name": "GUARDRAILS.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GUARDRAILS.md",
           "type": "document",
           "thumbnail": ""
         },
@@ -914,59 +1184,41 @@
           "path": "15-DOCUMENTATION/CREATED-FILES.txt",
           "type": "document",
           "thumbnail": ""
-        },
-        {
-          "id": "946e9427f3c2",
-          "name": "SKILL-ROUTER.md",
-          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/SKILL-ROUTER.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "36eea275c21e",
-          "name": "README.md",
-          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/README.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "0e5d98b13601",
-          "name": "PROMPT-VARIANTS.md",
-          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-VARIANTS.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "826adc6786c5",
-          "name": "PROMPT-MASTER.md",
-          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-MASTER.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "35eaf5521aad",
-          "name": "GUARDRAILS.md",
-          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GUARDRAILS.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "f5462b12010d",
-          "name": "GOOGLE-FLOW-BRIEF.md",
-          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GOOGLE-FLOW-BRIEF.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "a99855bc7e57",
-          "name": "EXAMPLE-RUN.md",
-          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/EXAMPLE-RUN.md",
-          "type": "document",
-          "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "d006d1c",
+          "date": "2026-12-05T10:07:46Z",
+          "message": "refactor(anime-env): unify ENV_021 sources to Polish + guard against EN drift",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/d006d1cb728f7203301c71a5314f4c55e03c3205"
+        },
+        {
+          "sha": "37ec343",
+          "date": "2026-12-05T10:05:25Z",
+          "message": "feat(anime-env): single source of truth for the 21 Flow environment prompts",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/37ec343508e7f5baf992a58e54bff50bcd58718d"
+        },
+        {
+          "sha": "7fba921",
+          "date": "2026-12-05T09:50:17Z",
+          "message": "docs(arena-flow): drop unsupported gov skill reference from router",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/7fba9214ec63409ac2b33b2192dd08d0ac76f449"
+        },
+        {
+          "sha": "2728276",
+          "date": "2026-12-05T09:50:02Z",
+          "message": "docs(arena-flow): add Arena AI GitHub flow prompt pack with skill router",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/27282765bd4cac644d5308617e5d06666d9bd557"
+        },
+        {
+          "sha": "9100cb8",
+          "date": "2026-12-05T02:18:38Z",
+          "message": "feat(command-center): upgrade 03N root index.html to ULTIMATE COMMAND CENTER with dense dashboard & /data/*.json indexes",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/9100cb8eff01159780e1a0a35145e3b2eeac99f7"
+        }
+      ],
+      "updatedAt": "2026-12-05T18:24:21Z"
     },
     {
       "id": "7cf11c97c749",
@@ -1001,8 +1253,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "fbba895e44e3",
@@ -1037,8 +1296,33 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "69cc5ff",
+          "date": "2026-12-05T01:32:04Z",
+          "message": "Add files via upload",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/69cc5ff4197b64f11b2a8d63df4064b1ff6f2955"
+        },
+        {
+          "sha": "2dcaad3",
+          "date": "2026-12-04T19:42:16Z",
+          "message": "Add files via upload",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/2dcaad3da6c9b532b01d3bd6c78dfb40c61eda2b"
+        },
+        {
+          "sha": "5e2c3e8",
+          "date": "2026-12-04T18:04:52Z",
+          "message": "Add files via upload",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/5e2c3e827fef76f7aae444462bc4dd9449144e7d"
+        },
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "d30e9ac0e93f",
@@ -1074,43 +1358,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
-    },
-    {
-      "id": "94ba1c65d9d8",
-      "name": "Audio, music and sound design",
-      "description": "NATAN STUDIO production area. No delivered projects are registered here yet. 1. Copy a suitable starter from ../10-TEMPLATES/ into a named project folder. 2. Fill out its brief, ownership, status and delivery criteria.",
-      "folder": "08-AUDIO-STUDIO",
-      "repo": "03N",
-      "kind": "workspace-area",
-      "category": "MEDIA",
-      "status": "Workspace Ready",
-      "tech": [
-        "Markdown"
-      ],
-      "thumbnail": "assets/img/mark.svg",
-      "liveUrl": "",
-      "localHref": "",
-      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/08-AUDIO-STUDIO",
-      "readmePath": "08-AUDIO-STUDIO/README.md",
-      "readmeExcerpt": "# Audio, music and sound design\n\nNATAN STUDIO production area. No delivered projects are registered here yet.\n\n## Workflow\n\n1. Copy a suitable starter from `../10-TEMPLATES/` into a named project folder.\n2. Fill out its brief, ownership, status and delivery criteria.\n3. Keep editable work in `source/` and licensed inputs in `assets/`.\n4. Store only small approved deliverables in Git; use external storage for large media.\n5. Register public projects in `assets/js/projects.js` at the repository root.\n\nDo not upload client secrets, personal information, API keys or unlicensed media.\nSee [the handbook](../15-DOCUMENTATION/README.md).\n",
-      "filesCount": 1,
-      "videosCount": 0,
-      "imagesCount": 0,
-      "docsCount": 1,
-      "totalSize": 638,
-      "subfolders": [],
-      "sampleMedia": [
-        {
-          "id": "9c650b0da4a4",
-          "name": "README.md",
-          "path": "08-AUDIO-STUDIO/README.md",
-          "type": "document",
-          "thumbnail": ""
-        }
-      ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "3a6081cddb1d",
@@ -1145,8 +1393,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "2f6b27ff7fd3",
@@ -1182,7 +1437,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "a493f8a8f7d6",
@@ -1218,7 +1473,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "1f1107dc7c9c",
@@ -1253,8 +1508,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "064de2d4ad41",
@@ -1289,8 +1551,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "2b0d4a45ba5d",
@@ -1326,7 +1595,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "9ad797f32465",
@@ -1361,8 +1630,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "06c7416353b5",
@@ -1397,8 +1673,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "1537ecf898a8",
@@ -1481,8 +1764,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "b8631912307d",
@@ -1566,7 +1856,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "0f7bfddbe6c0",
@@ -1650,7 +1940,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "8bd27feb17d2",
@@ -1734,7 +2024,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "871f3b8c11f5",
@@ -1818,7 +2108,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "8b50af38fc09",
@@ -1902,7 +2192,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "c4a9443433a1",
@@ -1986,7 +2276,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "8f69b882181c",
@@ -2070,7 +2360,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T10:11:05Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     }
   ]
 }

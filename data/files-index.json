@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T18:23:46Z",
+  "generatedAt": "2026-12-05T19:07:03Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
-  "count": 658,
+  "count": 673,
   "items": [
     {
       "path": ".gitignore",
@@ -15,7 +15,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 682,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -29,7 +29,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 0,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:29:15Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -43,7 +43,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 6725,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -57,9 +57,93 @@
       "group": "HTML",
       "category": "HTML",
       "size": 22921,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:19:57Z",
       "thumbnail": "",
       "type": "file"
+    },
+    {
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01/mix_scene01.py",
+      "name": "mix_scene01.py",
+      "ext": "py",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "repo": "03N",
+      "group": "OTHER",
+      "category": "OTHER",
+      "size": 4451,
+      "updatedAt": "2026-12-05T19:04:54Z",
+      "thumbnail": "",
+      "type": "file"
+    },
+    {
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01/morning_sfx.py",
+      "name": "morning_sfx.py",
+      "ext": "py",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "repo": "03N",
+      "group": "OTHER",
+      "category": "OTHER",
+      "size": 3754,
+      "updatedAt": "2026-12-05T19:04:54Z",
+      "thumbnail": "",
+      "type": "file"
+    },
+    {
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01/scene-01-mix.mp3",
+      "name": "scene-01-mix.mp3",
+      "ext": "mp3",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "repo": "03N",
+      "group": "OTHER",
+      "category": "AUDIO",
+      "size": 865580,
+      "updatedAt": "2026-12-05T19:04:54Z",
+      "thumbnail": "",
+      "type": "audio"
+    },
+    {
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01/scene-01-mix.report.json",
+      "name": "scene-01-mix.report.json",
+      "ext": "json",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "repo": "03N",
+      "group": "JSON",
+      "category": "JSON",
+      "size": 426,
+      "updatedAt": "2026-12-05T19:04:54Z",
+      "thumbnail": "",
+      "type": "file"
+    },
+    {
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01/scene-01-narrator.mp3",
+      "name": "scene-01-narrator.mp3",
+      "ext": "mp3",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "repo": "03N",
+      "group": "OTHER",
+      "category": "AUDIO",
+      "size": 81645,
+      "updatedAt": "2026-12-05T19:04:54Z",
+      "thumbnail": "",
+      "type": "audio"
+    },
+    {
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01/scene-01-natan.mp3",
+      "name": "scene-01-natan.mp3",
+      "ext": "mp3",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/audio/episode-01",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "repo": "03N",
+      "group": "OTHER",
+      "category": "AUDIO",
+      "size": 31155,
+      "updatedAt": "2026-12-05T19:04:54Z",
+      "thumbnail": "",
+      "type": "audio"
     },
     {
       "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/backgrounds/.gitkeep",
@@ -71,7 +155,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 0,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:21:09Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -85,7 +169,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 50569,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/animals/ANIMAL-BEAR.jpg",
       "type": "image"
     },
@@ -99,7 +183,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 36300,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/animals/ANIMAL-CAT.jpg",
       "type": "image"
     },
@@ -113,7 +197,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 280648,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/animals/ANIMAL-COMPANIONS-REFERENCE-SHEET.jpg",
       "type": "image"
     },
@@ -127,7 +211,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 58407,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/animals/ANIMAL-DOG.jpg",
       "type": "image"
     },
@@ -141,7 +225,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 48362,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/animals/ANIMAL-FOX.jpg",
       "type": "image"
     },
@@ -155,7 +239,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 69192,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/animals/ANIMAL-LION.jpg",
       "type": "image"
     },
@@ -169,7 +253,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 44113,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/animals/ANIMAL-PANDA.jpg",
       "type": "image"
     },
@@ -183,7 +267,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 36046,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/animals/ANIMAL-PENGUIN.jpg",
       "type": "image"
     },
@@ -197,7 +281,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 39854,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/animals/ANIMAL-RABBIT.jpg",
       "type": "image"
     },
@@ -211,7 +295,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 65134,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/animals/ANIMAL-WOLF.jpg",
       "type": "image"
     },
@@ -225,7 +309,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 243279,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/LENA-REFERENCE-SHEET.jpg",
       "type": "image"
     },
@@ -239,7 +323,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 27945,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/body-poses/LENA-BODY-BACK.jpg",
       "type": "image"
     },
@@ -253,7 +337,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 34188,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/body-poses/LENA-BODY-FRONT.jpg",
       "type": "image"
     },
@@ -267,7 +351,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 27291,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/body-poses/LENA-BODY-SIDE.jpg",
       "type": "image"
     },
@@ -281,7 +365,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 13551,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/details/LENA-DETAIL-EYES.jpg",
       "type": "image"
     },
@@ -295,7 +379,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 8417,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/details/LENA-DETAIL-HAIR.jpg",
       "type": "image"
     },
@@ -309,7 +393,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 6185,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/details/LENA-DETAIL-SHIRT-LOGO.jpg",
       "type": "image"
     },
@@ -323,7 +407,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 19188,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/expressions/LENA-EXPRESSION-ANGRY.jpg",
       "type": "image"
     },
@@ -337,7 +421,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 18354,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/expressions/LENA-EXPRESSION-CONFUSED.jpg",
       "type": "image"
     },
@@ -351,7 +435,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 17323,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/expressions/LENA-EXPRESSION-EMBARRASSED.jpg",
       "type": "image"
     },
@@ -365,7 +449,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 18583,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/expressions/LENA-EXPRESSION-HAPPY.jpg",
       "type": "image"
     },
@@ -379,7 +463,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 17204,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/expressions/LENA-EXPRESSION-NEUTRAL.jpg",
       "type": "image"
     },
@@ -393,7 +477,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 18165,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/expressions/LENA-EXPRESSION-SAD.jpg",
       "type": "image"
     },
@@ -407,7 +491,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 18485,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/expressions/LENA-EXPRESSION-SURPRISED.jpg",
       "type": "image"
     },
@@ -421,7 +505,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 18098,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/expressions/LENA-EXPRESSION-TIRED.jpg",
       "type": "image"
     },
@@ -435,7 +519,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 27945,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-BODY-BACK.jpg",
       "type": "image"
     },
@@ -449,7 +533,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 34188,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-BODY-FRONT.jpg",
       "type": "image"
     },
@@ -463,7 +547,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 27291,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-BODY-SIDE.jpg",
       "type": "image"
     },
@@ -477,7 +561,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 13551,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-DETAIL-EYES.jpg",
       "type": "image"
     },
@@ -491,7 +575,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 8417,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-DETAIL-HAIR.jpg",
       "type": "image"
     },
@@ -505,7 +589,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 6185,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-DETAIL-SHIRT-LOGO.jpg",
       "type": "image"
     },
@@ -519,7 +603,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 19188,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-ANGRY.jpg",
       "type": "image"
     },
@@ -533,7 +617,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 18354,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-CONFUSED.jpg",
       "type": "image"
     },
@@ -547,7 +631,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 17323,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-EMBARRASSED.jpg",
       "type": "image"
     },
@@ -561,7 +645,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 18583,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-HAPPY.jpg",
       "type": "image"
     },
@@ -575,7 +659,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 17204,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-NEUTRAL.jpg",
       "type": "image"
     },
@@ -589,7 +673,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 18165,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-SAD.jpg",
       "type": "image"
     },
@@ -603,7 +687,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 18485,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-SURPRISED.jpg",
       "type": "image"
     },
@@ -617,7 +701,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 18098,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-TIRED.jpg",
       "type": "image"
     },
@@ -631,7 +715,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 24725,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-HEAD-FRONT.jpg",
       "type": "image"
     },
@@ -645,7 +729,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 29259,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-HEAD-SIDE.jpg",
       "type": "image"
     },
@@ -659,7 +743,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 27895,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-HEAD-THREE-QUARTER.jpg",
       "type": "image"
     },
@@ -673,7 +757,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 243279,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-REFERENCE-SHEET.jpg",
       "type": "image"
     },
@@ -687,7 +771,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 24725,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/head-angles/LENA-HEAD-FRONT.jpg",
       "type": "image"
     },
@@ -701,7 +785,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 29259,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/head-angles/LENA-HEAD-SIDE.jpg",
       "type": "image"
     },
@@ -715,7 +799,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 27895,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/head-angles/LENA-HEAD-THREE-QUARTER.jpg",
       "type": "image"
     },
@@ -729,7 +813,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 19653,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/body-poses/NATAN-BODY-BACK.jpg",
       "type": "image"
     },
@@ -743,7 +827,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 19367,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/body-poses/NATAN-BODY-FRONT.jpg",
       "type": "image"
     },
@@ -757,7 +841,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 16309,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/body-poses/NATAN-BODY-SIDE.jpg",
       "type": "image"
     },
@@ -771,7 +855,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 80704,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/body-poses/NATAN-POSE-ACTION.jpg",
       "type": "image"
     },
@@ -785,7 +869,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 67448,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/body-poses/NATAN-POSE-HERO.jpg",
       "type": "image"
     },
@@ -799,7 +883,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 21407,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/body-poses/NATAN-POSE-PEACE-SIGN.jpg",
       "type": "image"
     },
@@ -813,7 +897,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 18393,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/body-poses/NATAN-POSE-RELAXED-HAND-BEHIND-HEAD.jpg",
       "type": "image"
     },
@@ -827,7 +911,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 49208,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/body-poses/NATAN-POSE-WALKING.jpg",
       "type": "image"
     },
@@ -841,7 +925,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 7777,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/details/NATAN-DETAIL-EYES.jpg",
       "type": "image"
     },
@@ -855,7 +939,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 110915,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/details/NATAN-DETAIL-FACE.jpg",
       "type": "image"
     },
@@ -869,7 +953,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 4570,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/details/NATAN-DETAIL-HAIR.jpg",
       "type": "image"
     },
@@ -883,7 +967,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 4451,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/details/NATAN-DETAIL-SHIRT-LOGO.jpg",
       "type": "image"
     },
@@ -897,7 +981,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 12604,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/expressions/NATAN-EXPRESSION-ANGRY.jpg",
       "type": "image"
     },
@@ -911,7 +995,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 12646,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/expressions/NATAN-EXPRESSION-CONFUSED.jpg",
       "type": "image"
     },
@@ -925,7 +1009,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 79922,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/expressions/NATAN-EXPRESSION-DETERMINED.jpg",
       "type": "image"
     },
@@ -939,7 +1023,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 12742,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/expressions/NATAN-EXPRESSION-EMBARRASSED.jpg",
       "type": "image"
     },
@@ -953,7 +1037,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 13445,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/expressions/NATAN-EXPRESSION-HAPPY.jpg",
       "type": "image"
     },
@@ -967,7 +1051,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 12306,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/expressions/NATAN-EXPRESSION-NEUTRAL.jpg",
       "type": "image"
     },
@@ -981,7 +1065,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 11996,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/expressions/NATAN-EXPRESSION-SAD.jpg",
       "type": "image"
     },
@@ -995,7 +1079,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 84810,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/expressions/NATAN-EXPRESSION-SCARED.jpg",
       "type": "image"
     },
@@ -1009,7 +1093,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 85246,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/expressions/NATAN-EXPRESSION-SERIOUS.jpg",
       "type": "image"
     },
@@ -1023,7 +1107,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 71861,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/expressions/NATAN-EXPRESSION-SMILING.jpg",
       "type": "image"
     },
@@ -1037,7 +1121,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 13168,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/expressions/NATAN-EXPRESSION-SURPRISED.jpg",
       "type": "image"
     },
@@ -1051,7 +1135,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 13382,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/expressions/NATAN-EXPRESSION-TIRED.jpg",
       "type": "image"
     },
@@ -1065,7 +1149,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 19653,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-BODY-BACK.jpg",
       "type": "image"
     },
@@ -1079,7 +1163,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 19367,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-BODY-FRONT.jpg",
       "type": "image"
     },
@@ -1093,7 +1177,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 16309,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-BODY-SIDE.jpg",
       "type": "image"
     },
@@ -1107,7 +1191,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 7777,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-DETAIL-EYES.jpg",
       "type": "image"
     },
@@ -1121,7 +1205,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 110915,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-DETAIL-FACE.jpg",
       "type": "image"
     },
@@ -1135,7 +1219,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 4570,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-DETAIL-HAIR.jpg",
       "type": "image"
     },
@@ -1149,7 +1233,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 4451,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-DETAIL-SHIRT-LOGO.jpg",
       "type": "image"
     },
@@ -1163,7 +1247,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 12604,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-EXPRESSION-ANGRY.jpg",
       "type": "image"
     },
@@ -1177,7 +1261,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 12646,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-EXPRESSION-CONFUSED.jpg",
       "type": "image"
     },
@@ -1191,7 +1275,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 79922,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-EXPRESSION-DETERMINED.jpg",
       "type": "image"
     },
@@ -1205,7 +1289,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 12742,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-EXPRESSION-EMBARRASSED.jpg",
       "type": "image"
     },
@@ -1219,7 +1303,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 13445,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-EXPRESSION-HAPPY.jpg",
       "type": "image"
     },
@@ -1233,7 +1317,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 12306,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-EXPRESSION-NEUTRAL.jpg",
       "type": "image"
     },
@@ -1247,7 +1331,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 11996,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-EXPRESSION-SAD.jpg",
       "type": "image"
     },
@@ -1261,7 +1345,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 84810,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-EXPRESSION-SCARED.jpg",
       "type": "image"
     },
@@ -1275,7 +1359,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 85246,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-EXPRESSION-SERIOUS.jpg",
       "type": "image"
     },
@@ -1289,7 +1373,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 71861,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-EXPRESSION-SMILING.jpg",
       "type": "image"
     },
@@ -1303,7 +1387,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 13168,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-EXPRESSION-SURPRISED.jpg",
       "type": "image"
     },
@@ -1317,7 +1401,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 13382,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-EXPRESSION-TIRED.jpg",
       "type": "image"
     },
@@ -1331,7 +1415,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 12123,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-HEAD-DOWN.jpg",
       "type": "image"
     },
@@ -1345,7 +1429,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 12601,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-HEAD-FRONT.jpg",
       "type": "image"
     },
@@ -1359,7 +1443,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 82772,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-HEAD-LOOKING-LEFT.jpg",
       "type": "image"
     },
@@ -1373,7 +1457,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 79981,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-HEAD-LOOKING-RIGHT.jpg",
       "type": "image"
     },
@@ -1387,7 +1471,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 10900,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-HEAD-SIDE.jpg",
       "type": "image"
     },
@@ -1401,7 +1485,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 11034,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-HEAD-THREE-QUARTER.jpg",
       "type": "image"
     },
@@ -1415,7 +1499,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 10393,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-HEAD-UP.jpg",
       "type": "image"
     },
@@ -1429,7 +1513,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 80704,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-POSE-ACTION.jpg",
       "type": "image"
     },
@@ -1443,7 +1527,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 67448,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-POSE-HERO.jpg",
       "type": "image"
     },
@@ -1457,7 +1541,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 21407,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-POSE-PEACE-SIGN.jpg",
       "type": "image"
     },
@@ -1471,7 +1555,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 18393,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-POSE-RELAXED-HAND-BEHIND-HEAD.jpg",
       "type": "image"
     },
@@ -1485,7 +1569,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 49208,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/gallery/NATAN-POSE-WALKING.jpg",
       "type": "image"
     },
@@ -1499,7 +1583,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 12123,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/head-angles/NATAN-HEAD-DOWN.jpg",
       "type": "image"
     },
@@ -1513,7 +1597,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 12601,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/head-angles/NATAN-HEAD-FRONT.jpg",
       "type": "image"
     },
@@ -1527,7 +1611,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 82772,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/head-angles/NATAN-HEAD-LOOKING-LEFT.jpg",
       "type": "image"
     },
@@ -1541,7 +1625,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 79981,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/head-angles/NATAN-HEAD-LOOKING-RIGHT.jpg",
       "type": "image"
     },
@@ -1555,7 +1639,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 10900,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/head-angles/NATAN-HEAD-SIDE.jpg",
       "type": "image"
     },
@@ -1569,7 +1653,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 11034,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/head-angles/NATAN-HEAD-THREE-QUARTER.jpg",
       "type": "image"
     },
@@ -1583,7 +1667,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 10393,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/natan/head-angles/NATAN-HEAD-UP.jpg",
       "type": "image"
     },
@@ -1597,7 +1681,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 266,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1611,7 +1695,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 269,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1625,7 +1709,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 392,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1639,7 +1723,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2750193,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_001_BEDROOM/main.png",
       "type": "image"
     },
@@ -1653,7 +1737,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2750193,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_001_BEDROOM/preview.png",
       "type": "image"
     },
@@ -1667,7 +1751,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 213,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1681,7 +1765,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1695,7 +1779,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 356,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1709,7 +1793,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2792333,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_002_LIVING_ROOM/main.png",
       "type": "image"
     },
@@ -1723,7 +1807,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2792333,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_002_LIVING_ROOM/preview.png",
       "type": "image"
     },
@@ -1737,7 +1821,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 210,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1751,7 +1835,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 248,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1765,7 +1849,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 286,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1779,7 +1863,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2546852,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_003_KITCHEN/main.png",
       "type": "image"
     },
@@ -1793,7 +1877,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2546852,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_003_KITCHEN/preview.png",
       "type": "image"
     },
@@ -1807,7 +1891,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 215,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1821,7 +1905,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 249,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1835,7 +1919,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 353,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1849,7 +1933,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2635322,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_004_SCHOOL_CLASS/main.png",
       "type": "image"
     },
@@ -1863,7 +1947,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2635322,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_004_SCHOOL_CLASS/preview.png",
       "type": "image"
     },
@@ -1877,7 +1961,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 225,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1891,7 +1975,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 220,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1905,7 +1989,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 303,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1919,7 +2003,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2646390,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_005_SCHOOL_CORRIDOR/main.png",
       "type": "image"
     },
@@ -1933,7 +2017,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2646390,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_005_SCHOOL_CORRIDOR/preview.png",
       "type": "image"
     },
@@ -1947,7 +2031,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 195,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1961,7 +2045,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 209,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1975,7 +2059,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 326,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -1989,7 +2073,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2668629,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_006_SCHOOL_ROOFTOP/main.png",
       "type": "image"
     },
@@ -2003,7 +2087,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2668629,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_006_SCHOOL_ROOFTOP/preview.png",
       "type": "image"
     },
@@ -2017,7 +2101,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 183,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2031,7 +2115,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 198,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2045,7 +2129,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 298,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2059,7 +2143,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2687934,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_007_LIBRARY/main.png",
       "type": "image"
     },
@@ -2073,7 +2157,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2687934,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_007_LIBRARY/preview.png",
       "type": "image"
     },
@@ -2087,7 +2171,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 214,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2101,7 +2185,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 203,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2115,7 +2199,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 314,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2129,7 +2213,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2854030,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_008_JAPANESE_STREET/main.png",
       "type": "image"
     },
@@ -2143,7 +2227,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2854030,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_008_JAPANESE_STREET/preview.png",
       "type": "image"
     },
@@ -2157,7 +2241,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 216,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2171,7 +2255,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 221,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2185,7 +2269,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 315,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2199,7 +2283,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2880612,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_009_SHOPPING_DISTRICT/main.png",
       "type": "image"
     },
@@ -2213,7 +2297,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2880612,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_009_SHOPPING_DISTRICT/preview.png",
       "type": "image"
     },
@@ -2227,7 +2311,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 194,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2241,7 +2325,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 231,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2255,7 +2339,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 291,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2269,7 +2353,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2836914,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_010_CAFE/main.png",
       "type": "image"
     },
@@ -2283,7 +2367,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2836914,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_010_CAFE/preview.png",
       "type": "image"
     },
@@ -2297,7 +2381,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 178,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2311,7 +2395,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 210,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2325,7 +2409,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 272,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2339,7 +2423,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2893796,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_011_PARK/main.png",
       "type": "image"
     },
@@ -2353,7 +2437,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2893796,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_011_PARK/preview.png",
       "type": "image"
     },
@@ -2367,7 +2451,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 216,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2381,7 +2465,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 238,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2395,7 +2479,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 307,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2409,7 +2493,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2990442,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_012_CHERRY_GARDEN/main.png",
       "type": "image"
     },
@@ -2423,7 +2507,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2990442,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_012_CHERRY_GARDEN/preview.png",
       "type": "image"
     },
@@ -2437,7 +2521,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 198,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2451,7 +2535,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 221,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2465,7 +2549,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 303,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2479,7 +2563,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2876677,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_013_TRAIN_STATION/main.png",
       "type": "image"
     },
@@ -2493,7 +2577,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2876677,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_013_TRAIN_STATION/preview.png",
       "type": "image"
     },
@@ -2507,7 +2591,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 224,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2521,7 +2605,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 219,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2535,7 +2619,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 297,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2549,7 +2633,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2745018,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_014_BEACH/main.png",
       "type": "image"
     },
@@ -2563,7 +2647,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2745018,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_014_BEACH/preview.png",
       "type": "image"
     },
@@ -2577,7 +2661,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 200,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2591,7 +2675,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 228,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2605,7 +2689,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 292,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2619,7 +2703,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2931410,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_015_SUMMER_FESTIVAL/main.png",
       "type": "image"
     },
@@ -2633,7 +2717,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2931410,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_015_SUMMER_FESTIVAL/preview.png",
       "type": "image"
     },
@@ -2647,7 +2731,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 189,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2661,7 +2745,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 205,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2675,7 +2759,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 305,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2689,7 +2773,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2965436,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_016_RAINY_CITY/main.png",
       "type": "image"
     },
@@ -2703,7 +2787,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2965436,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_016_RAINY_CITY/preview.png",
       "type": "image"
     },
@@ -2717,7 +2801,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 189,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2731,7 +2815,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 213,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2745,7 +2829,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 304,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2759,7 +2843,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2549291,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_017_NIGHT_BEDROOM/main.png",
       "type": "image"
     },
@@ -2773,7 +2857,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2549291,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_017_NIGHT_BEDROOM/preview.png",
       "type": "image"
     },
@@ -2787,7 +2871,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 150,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2801,7 +2885,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 211,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2815,7 +2899,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 300,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2829,7 +2913,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2357637,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/main.png",
       "type": "image"
     },
@@ -2843,7 +2927,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2357637,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/preview.png",
       "type": "image"
     },
@@ -2857,7 +2941,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 189,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2871,7 +2955,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 220,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2885,7 +2969,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 269,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2899,7 +2983,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2760751,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_019_ART_STUDIO/main.png",
       "type": "image"
     },
@@ -2913,7 +2997,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2760751,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_019_ART_STUDIO/preview.png",
       "type": "image"
     },
@@ -2927,7 +3011,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 203,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2941,7 +3025,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 227,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2955,7 +3039,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 287,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -2969,7 +3053,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2960806,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_020_DREAM_WORLD/main.png",
       "type": "image"
     },
@@ -2983,7 +3067,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2960806,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_020_DREAM_WORLD/preview.png",
       "type": "image"
     },
@@ -2997,7 +3081,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 526,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -3011,7 +3095,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 187,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -3025,7 +3109,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 412,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T10:07:46Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -3039,7 +3123,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 1122846,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/main.png",
       "type": "image"
     },
@@ -3053,7 +3137,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 1122846,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/preview.png",
       "type": "image"
     },
@@ -3067,7 +3151,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 339,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:59:38Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -3081,7 +3165,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 200,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:21:09Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/icons/arrow-down.svg",
       "type": "image"
     },
@@ -3095,7 +3179,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 239,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:21:09Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/icons/close.svg",
       "type": "image"
     },
@@ -3109,7 +3193,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 307,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:21:09Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/icons/fullscreen.svg",
       "type": "image"
     },
@@ -3123,7 +3207,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 237,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:21:09Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/icons/play.svg",
       "type": "image"
     },
@@ -3137,7 +3221,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 2206630,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:19:57Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/natan/reference-sheet.png",
       "type": "image"
     },
@@ -3151,7 +3235,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 1070,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:21:09Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/placeholder.svg",
       "type": "image"
     },
@@ -3165,7 +3249,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 85920,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:19:57Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/cinematic-showcase.jpg",
       "type": "image"
     },
@@ -3179,7 +3263,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 53927,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:19:57Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-bedroom.jpg",
       "type": "image"
     },
@@ -3193,7 +3277,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 61971,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:19:57Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-discovered.jpg",
       "type": "image"
     },
@@ -3207,7 +3291,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 75253,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:19:57Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
       "type": "image"
     },
@@ -3221,7 +3305,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 131972,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:19:57Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/warrior-rescue.jpg",
       "type": "image"
     },
@@ -3235,7 +3319,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 118335,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_01.jpg",
       "type": "image"
     },
@@ -3249,7 +3333,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 115295,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_02.jpg",
       "type": "image"
     },
@@ -3263,7 +3347,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 111187,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_03.jpg",
       "type": "image"
     },
@@ -3277,7 +3361,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 106051,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_04.jpg",
       "type": "image"
     },
@@ -3291,7 +3375,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 94295,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_05.jpg",
       "type": "image"
     },
@@ -3305,7 +3389,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 88190,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_06.jpg",
       "type": "image"
     },
@@ -3319,7 +3403,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 84133,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_07.jpg",
       "type": "image"
     },
@@ -3333,7 +3417,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 86288,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_08.jpg",
       "type": "image"
     },
@@ -3347,7 +3431,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 86024,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_09.jpg",
       "type": "image"
     },
@@ -3361,7 +3445,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 83081,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_10.jpg",
       "type": "image"
     },
@@ -3375,7 +3459,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 83390,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_11.jpg",
       "type": "image"
     },
@@ -3389,7 +3473,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 85874,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_12.jpg",
       "type": "image"
     },
@@ -3403,7 +3487,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 86140,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_13.jpg",
       "type": "image"
     },
@@ -3417,7 +3501,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 85731,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_14.jpg",
       "type": "image"
     },
@@ -3431,7 +3515,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 82104,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_15.jpg",
       "type": "image"
     },
@@ -3445,7 +3529,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 78366,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_16.jpg",
       "type": "image"
     },
@@ -3459,7 +3543,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 87169,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_17.jpg",
       "type": "image"
     },
@@ -3473,7 +3557,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 91061,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_18.jpg",
       "type": "image"
     },
@@ -3487,7 +3571,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 93129,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_19.jpg",
       "type": "image"
     },
@@ -3501,7 +3585,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 93068,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/cinematic-showcase_20.jpg",
       "type": "image"
     },
@@ -3515,7 +3599,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 137432,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_01.jpg",
       "type": "image"
     },
@@ -3529,7 +3613,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 137350,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_02.jpg",
       "type": "image"
     },
@@ -3543,7 +3627,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 131347,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_03.jpg",
       "type": "image"
     },
@@ -3557,7 +3641,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 121719,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_04.jpg",
       "type": "image"
     },
@@ -3571,7 +3655,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 110624,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_05.jpg",
       "type": "image"
     },
@@ -3585,7 +3669,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 100852,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_06.jpg",
       "type": "image"
     },
@@ -3599,7 +3683,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 101314,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_07.jpg",
       "type": "image"
     },
@@ -3613,7 +3697,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 92690,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_08.jpg",
       "type": "image"
     },
@@ -3627,7 +3711,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 88068,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_09.jpg",
       "type": "image"
     },
@@ -3641,7 +3725,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 81967,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_10.jpg",
       "type": "image"
     },
@@ -3655,7 +3739,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 81319,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_11.jpg",
       "type": "image"
     },
@@ -3669,7 +3753,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 77877,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_12.jpg",
       "type": "image"
     },
@@ -3683,7 +3767,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 75117,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_13.jpg",
       "type": "image"
     },
@@ -3697,7 +3781,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 75011,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_14.jpg",
       "type": "image"
     },
@@ -3711,7 +3795,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 73228,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_15.jpg",
       "type": "image"
     },
@@ -3725,7 +3809,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 76415,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_16.jpg",
       "type": "image"
     },
@@ -3739,7 +3823,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 76554,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_17.jpg",
       "type": "image"
     },
@@ -3753,7 +3837,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 76765,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_18.jpg",
       "type": "image"
     },
@@ -3767,7 +3851,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 76577,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_19.jpg",
       "type": "image"
     },
@@ -3781,7 +3865,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 74334,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/masked-warrior_20.jpg",
       "type": "image"
     },
@@ -3795,7 +3879,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 47824,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_01.jpg",
       "type": "image"
     },
@@ -3809,7 +3893,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 51799,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_02.jpg",
       "type": "image"
     },
@@ -3823,7 +3907,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 53422,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_03.jpg",
       "type": "image"
     },
@@ -3837,7 +3921,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 53097,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_04.jpg",
       "type": "image"
     },
@@ -3851,7 +3935,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 56070,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_05.jpg",
       "type": "image"
     },
@@ -3865,7 +3949,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 55691,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_06.jpg",
       "type": "image"
     },
@@ -3879,7 +3963,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 56131,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_07.jpg",
       "type": "image"
     },
@@ -3893,7 +3977,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 55663,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_08.jpg",
       "type": "image"
     },
@@ -3907,7 +3991,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 56128,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_09.jpg",
       "type": "image"
     },
@@ -3921,7 +4005,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 55502,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_10.jpg",
       "type": "image"
     },
@@ -3935,7 +4019,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 53694,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_11.jpg",
       "type": "image"
     },
@@ -3949,7 +4033,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 52867,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_12.jpg",
       "type": "image"
     },
@@ -3963,7 +4047,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 53450,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_13.jpg",
       "type": "image"
     },
@@ -3977,7 +4061,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 53927,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_14.jpg",
       "type": "image"
     },
@@ -3991,7 +4075,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 47889,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_15.jpg",
       "type": "image"
     },
@@ -4005,7 +4089,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 55974,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_16.jpg",
       "type": "image"
     },
@@ -4019,7 +4103,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 64353,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_17.jpg",
       "type": "image"
     },
@@ -4033,7 +4117,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 72159,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_18.jpg",
       "type": "image"
     },
@@ -4047,7 +4131,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 71628,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_19.jpg",
       "type": "image"
     },
@@ -4061,7 +4145,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 65385,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-bedroom_20.jpg",
       "type": "image"
     },
@@ -4075,7 +4159,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 87118,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_01.jpg",
       "type": "image"
     },
@@ -4089,7 +4173,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 87730,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_02.jpg",
       "type": "image"
     },
@@ -4103,7 +4187,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 88769,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_03.jpg",
       "type": "image"
     },
@@ -4117,7 +4201,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 90997,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_04.jpg",
       "type": "image"
     },
@@ -4131,7 +4215,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 94357,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_05.jpg",
       "type": "image"
     },
@@ -4145,7 +4229,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 89517,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_06.jpg",
       "type": "image"
     },
@@ -4159,7 +4243,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 80072,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_07.jpg",
       "type": "image"
     },
@@ -4173,7 +4257,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 82579,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_08.jpg",
       "type": "image"
     },
@@ -4187,7 +4271,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 82598,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_09.jpg",
       "type": "image"
     },
@@ -4201,7 +4285,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 82719,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_10.jpg",
       "type": "image"
     },
@@ -4215,7 +4299,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 13900,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_11.jpg",
       "type": "image"
     },
@@ -4229,7 +4313,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 19408,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_12.jpg",
       "type": "image"
     },
@@ -4243,7 +4327,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 32767,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_13.jpg",
       "type": "image"
     },
@@ -4257,7 +4341,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 40755,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_14.jpg",
       "type": "image"
     },
@@ -4271,7 +4355,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 47230,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_15.jpg",
       "type": "image"
     },
@@ -4285,7 +4369,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 52827,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_16.jpg",
       "type": "image"
     },
@@ -4299,7 +4383,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 57697,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_17.jpg",
       "type": "image"
     },
@@ -4313,7 +4397,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 61657,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_18.jpg",
       "type": "image"
     },
@@ -4327,7 +4411,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 61971,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_19.jpg",
       "type": "image"
     },
@@ -4341,7 +4425,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 62364,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/natan-discovered_20.jpg",
       "type": "image"
     },
@@ -4354,8 +4438,8 @@
       "repo": "03N",
       "group": "JSON",
       "category": "JSON",
-      "size": 26032,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "size": 26026,
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -4369,7 +4453,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 129488,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_01.jpg",
       "type": "image"
     },
@@ -4383,7 +4467,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 129035,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_02.jpg",
       "type": "image"
     },
@@ -4397,7 +4481,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 129922,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_03.jpg",
       "type": "image"
     },
@@ -4411,7 +4495,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 133654,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_04.jpg",
       "type": "image"
     },
@@ -4425,7 +4509,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 130952,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_05.jpg",
       "type": "image"
     },
@@ -4439,7 +4523,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 117637,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_06.jpg",
       "type": "image"
     },
@@ -4453,7 +4537,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 112861,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_07.jpg",
       "type": "image"
     },
@@ -4467,7 +4551,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 105088,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_08.jpg",
       "type": "image"
     },
@@ -4481,7 +4565,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 100498,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_09.jpg",
       "type": "image"
     },
@@ -4495,7 +4579,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 97858,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_10.jpg",
       "type": "image"
     },
@@ -4509,7 +4593,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 97061,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_11.jpg",
       "type": "image"
     },
@@ -4523,7 +4607,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 96271,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_12.jpg",
       "type": "image"
     },
@@ -4537,7 +4621,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 85758,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_13.jpg",
       "type": "image"
     },
@@ -4551,7 +4635,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 94649,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_14.jpg",
       "type": "image"
     },
@@ -4565,7 +4649,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 97385,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_15.jpg",
       "type": "image"
     },
@@ -4579,7 +4663,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 98519,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_16.jpg",
       "type": "image"
     },
@@ -4593,7 +4677,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 95785,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_17.jpg",
       "type": "image"
     },
@@ -4607,7 +4691,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 97505,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_18.jpg",
       "type": "image"
     },
@@ -4621,7 +4705,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 106716,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_19.jpg",
       "type": "image"
     },
@@ -4635,7 +4719,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 112868,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/screenshots/warrior-rescue_20.jpg",
       "type": "image"
     },
@@ -4649,7 +4733,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 228798,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/series/ancient-room.jpg",
       "type": "image"
     },
@@ -4663,7 +4747,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 182298,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/series/industrial-building.jpg",
       "type": "image"
     },
@@ -4677,7 +4761,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 253806,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/series/key-visual.jpg",
       "type": "image"
     },
@@ -4691,7 +4775,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 205917,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/series/school.jpg",
       "type": "image"
     },
@@ -4705,7 +4789,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 600,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:21:09Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/logos/logo.svg",
       "type": "image"
     },
@@ -4719,7 +4803,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 0,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -4732,8 +4816,8 @@
       "repo": "03N",
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
-      "size": 764,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "size": 713,
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -4747,7 +4831,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 767,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -4761,7 +4845,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 285963,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/posters/anime-opening.jpg",
       "type": "image"
     },
@@ -4775,7 +4859,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 145214,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/posters/dark-cinematic.jpg",
       "type": "image"
     },
@@ -4789,7 +4873,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 166137,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/posters/emotional-story.jpg",
       "type": "image"
     },
@@ -4803,7 +4887,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 230958,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/posters/epic-action.jpg",
       "type": "image"
     },
@@ -4817,7 +4901,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 208844,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/posters/official-season.jpg",
       "type": "image"
     },
@@ -4831,7 +4915,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 161289,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/posters/social-promo.jpg",
       "type": "image"
     },
@@ -4845,7 +4929,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 59407,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/thumbnails/anime-opening.jpg",
       "type": "image"
     },
@@ -4859,7 +4943,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 30806,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/thumbnails/dark-cinematic.jpg",
       "type": "image"
     },
@@ -4873,7 +4957,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 34416,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/thumbnails/emotional-story.jpg",
       "type": "image"
     },
@@ -4887,7 +4971,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 49246,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/thumbnails/epic-action.jpg",
       "type": "image"
     },
@@ -4901,7 +4985,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 43039,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/thumbnails/official-season.jpg",
       "type": "image"
     },
@@ -4915,7 +4999,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 80489,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/thumbnails/social-promo.jpg",
       "type": "image"
     },
@@ -4929,7 +5013,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 9303414,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/posters/anime-opening.jpg",
       "type": "video"
     },
@@ -4943,7 +5027,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 7748699,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/posters/dark-cinematic.jpg",
       "type": "video"
     },
@@ -4957,7 +5041,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 11951623,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/posters/emotional-story.jpg",
       "type": "video"
     },
@@ -4971,7 +5055,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 11013794,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/posters/epic-action.jpg",
       "type": "video"
     },
@@ -4985,7 +5069,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 13950880,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/posters/official-season.jpg",
       "type": "video"
     },
@@ -4999,7 +5083,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 3827278,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/posters/social-promo.jpg",
       "type": "video"
     },
@@ -5013,7 +5097,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1750053,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_01_EYES.jpg",
       "type": "video"
     },
@@ -5027,7 +5111,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1726607,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_02_FULL_FACE.jpg",
       "type": "video"
     },
@@ -5041,7 +5125,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1034989,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_03_EYE_MOVEMENT.jpg",
       "type": "video"
     },
@@ -5055,7 +5139,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1303466,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_04_FACIAL_EXPRESSION.jpg",
       "type": "video"
     },
@@ -5069,7 +5153,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1330552,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_05_SMILE.jpg",
       "type": "video"
     },
@@ -5083,7 +5167,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1583019,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_06_SINGING_LIPS.jpg",
       "type": "video"
     },
@@ -5097,7 +5181,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2682212,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_07_SLOW_PUSH_IN.jpg",
       "type": "video"
     },
@@ -5111,7 +5195,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1893596,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_08_FACE_PROFILE.jpg",
       "type": "video"
     },
@@ -5125,7 +5209,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1049993,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_09_KEY_ACTION_MOMENT.jpg",
       "type": "video"
     },
@@ -5139,7 +5223,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2231888,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_10_FULL_BODY_MOTION.jpg",
       "type": "video"
     },
@@ -5153,7 +5237,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 978444,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_11_SPEED_UP.jpg",
       "type": "video"
     },
@@ -5167,7 +5251,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2537948,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_12_SLOW_MOTION.jpg",
       "type": "video"
     },
@@ -5181,7 +5265,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1203685,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_13_REACTION.jpg",
       "type": "video"
     },
@@ -5195,7 +5279,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2915717,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_14_ALTERNATIVE_ANGLE.jpg",
       "type": "video"
     },
@@ -5209,7 +5293,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 511316,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_15_QUICK_ACTION_BURST.jpg",
       "type": "video"
     },
@@ -5223,7 +5307,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1908634,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_16_BUILD_UP.jpg",
       "type": "video"
     },
@@ -5237,7 +5321,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1711542,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_17_SHALLOW_DOF.jpg",
       "type": "video"
     },
@@ -5251,7 +5335,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 3720776,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_18_MASTER_WIDE.jpg",
       "type": "video"
     },
@@ -5265,7 +5349,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2005826,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_19_LOW_ANGLE.jpg",
       "type": "video"
     },
@@ -5279,7 +5363,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2092215,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_20_HIGH_ANGLE.jpg",
       "type": "video"
     },
@@ -5293,7 +5377,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2014464,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_21_TILT_UP_TO_FACE.jpg",
       "type": "video"
     },
@@ -5307,7 +5391,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 796725,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_22_HIGH_CONTRAST.jpg",
       "type": "video"
     },
@@ -5321,7 +5405,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1821241,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_23_CHARACTER_SILHOUETTE.jpg",
       "type": "video"
     },
@@ -5335,7 +5419,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2448539,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_24_SPEED_RAMP.jpg",
       "type": "video"
     },
@@ -5349,7 +5433,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1724446,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_25_FREEZE_FRAME.jpg",
       "type": "video"
     },
@@ -5363,7 +5447,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2435900,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_26_MATCH_CUT.jpg",
       "type": "video"
     },
@@ -5377,7 +5461,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1800523,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_27_WHIP_TRANSITION.jpg",
       "type": "video"
     },
@@ -5391,7 +5475,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2356566,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_28_SUBTLE_MOTION_BLUR.jpg",
       "type": "video"
     },
@@ -5405,7 +5489,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1990946,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_29_DARKNESS_TRANSITION.jpg",
       "type": "video"
     },
@@ -5419,7 +5503,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2480025,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_30_FINAL_PULL_BACK.jpg",
       "type": "video"
     },
@@ -5433,7 +5517,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2020804,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
       "type": "video"
     },
@@ -5447,7 +5531,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 968053,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_34_ACTION_IMPACT.jpg",
       "type": "video"
     },
@@ -5461,7 +5545,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1848561,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_35_OVER_THE_SHOULDER.jpg",
       "type": "video"
     },
@@ -5475,7 +5559,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1875182,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_38_DUTCH_ANGLE.jpg",
       "type": "video"
     },
@@ -5489,7 +5573,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2117903,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_39_BACKLIGHT.jpg",
       "type": "video"
     },
@@ -5503,7 +5587,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2259285,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_40_FOREGROUND_DEPTH.jpg",
       "type": "video"
     },
@@ -5517,7 +5601,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2564165,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_41_SILENT_WIDE_FRAME.jpg",
       "type": "video"
     },
@@ -5531,7 +5615,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 985576,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_43_FLASH_CUT.jpg",
       "type": "video"
     },
@@ -5545,7 +5629,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1744158,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_44_LIGHT_LEAK.jpg",
       "type": "video"
     },
@@ -5559,7 +5643,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 976575,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_45_GLITCH_MOMENT.jpg",
       "type": "video"
     },
@@ -5573,7 +5657,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2205355,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_46_DOUBLE_EXPOSURE.jpg",
       "type": "video"
     },
@@ -5587,7 +5671,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1770782,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_47_RADIAL_ZOOM.jpg",
       "type": "video"
     },
@@ -5601,7 +5685,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1955581,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_48_CINEMATIC_FLASHBACK.jpg",
       "type": "video"
     },
@@ -5615,7 +5699,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1911562,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_49_LIGHT_TO_DARK.jpg",
       "type": "video"
     },
@@ -5629,7 +5713,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2446890,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg",
       "type": "video"
     },
@@ -5643,7 +5727,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 53747,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_01_EYES.jpg",
       "type": "image"
     },
@@ -5657,7 +5741,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 82882,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_02_FULL_FACE.jpg",
       "type": "image"
     },
@@ -5671,7 +5755,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 74884,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_03_EYE_MOVEMENT.jpg",
       "type": "image"
     },
@@ -5685,7 +5769,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 63997,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_04_FACIAL_EXPRESSION.jpg",
       "type": "image"
     },
@@ -5699,7 +5783,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 77240,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_05_SMILE.jpg",
       "type": "image"
     },
@@ -5713,7 +5797,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 63149,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_06_SINGING_LIPS.jpg",
       "type": "image"
     },
@@ -5727,7 +5811,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 62215,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_07_SLOW_PUSH_IN.jpg",
       "type": "image"
     },
@@ -5741,7 +5825,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 41076,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_08_FACE_PROFILE.jpg",
       "type": "image"
     },
@@ -5755,7 +5839,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 93602,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_09_KEY_ACTION_MOMENT.jpg",
       "type": "image"
     },
@@ -5769,7 +5853,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 112680,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_10_FULL_BODY_MOTION.jpg",
       "type": "image"
     },
@@ -5783,7 +5867,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 74084,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_11_SPEED_UP.jpg",
       "type": "image"
     },
@@ -5797,7 +5881,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 76873,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_12_SLOW_MOTION.jpg",
       "type": "image"
     },
@@ -5811,7 +5895,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 66695,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_13_REACTION.jpg",
       "type": "image"
     },
@@ -5825,7 +5909,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 78668,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_14_ALTERNATIVE_ANGLE.jpg",
       "type": "image"
     },
@@ -5839,7 +5923,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 93634,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_15_QUICK_ACTION_BURST.jpg",
       "type": "image"
     },
@@ -5853,7 +5937,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 111329,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_16_BUILD_UP.jpg",
       "type": "image"
     },
@@ -5867,7 +5951,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 62745,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_17_SHALLOW_DOF.jpg",
       "type": "image"
     },
@@ -5881,7 +5965,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 94487,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_18_MASTER_WIDE.jpg",
       "type": "image"
     },
@@ -5895,7 +5979,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 78111,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_19_LOW_ANGLE.jpg",
       "type": "image"
     },
@@ -5909,7 +5993,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 71215,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_20_HIGH_ANGLE.jpg",
       "type": "image"
     },
@@ -5923,7 +6007,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 63092,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_21_TILT_UP_TO_FACE.jpg",
       "type": "image"
     },
@@ -5937,7 +6021,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 52648,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_22_HIGH_CONTRAST.jpg",
       "type": "image"
     },
@@ -5951,7 +6035,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 106125,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_23_CHARACTER_SILHOUETTE.jpg",
       "type": "image"
     },
@@ -5965,7 +6049,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 112583,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_24_SPEED_RAMP.jpg",
       "type": "image"
     },
@@ -5979,7 +6063,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 112635,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_25_FREEZE_FRAME.jpg",
       "type": "image"
     },
@@ -5993,7 +6077,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 145846,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_26_MATCH_CUT.jpg",
       "type": "image"
     },
@@ -6007,7 +6091,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 111701,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_27_WHIP_TRANSITION.jpg",
       "type": "image"
     },
@@ -6021,7 +6105,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 66505,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_28_SUBTLE_MOTION_BLUR.jpg",
       "type": "image"
     },
@@ -6035,7 +6119,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 37603,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_29_DARKNESS_TRANSITION.jpg",
       "type": "image"
     },
@@ -6049,7 +6133,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 65938,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_30_FINAL_PULL_BACK.jpg",
       "type": "image"
     },
@@ -6063,7 +6147,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 66632,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
       "type": "image"
     },
@@ -6077,7 +6161,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 96782,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_34_ACTION_IMPACT.jpg",
       "type": "image"
     },
@@ -6091,7 +6175,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 77267,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_35_OVER_THE_SHOULDER.jpg",
       "type": "image"
     },
@@ -6105,7 +6189,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 55648,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_38_DUTCH_ANGLE.jpg",
       "type": "image"
     },
@@ -6119,7 +6203,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 69172,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_39_BACKLIGHT.jpg",
       "type": "image"
     },
@@ -6133,7 +6217,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 46138,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_40_FOREGROUND_DEPTH.jpg",
       "type": "image"
     },
@@ -6147,7 +6231,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 76162,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_41_SILENT_WIDE_FRAME.jpg",
       "type": "image"
     },
@@ -6161,7 +6245,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 115184,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_43_FLASH_CUT.jpg",
       "type": "image"
     },
@@ -6175,7 +6259,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 75277,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_44_LIGHT_LEAK.jpg",
       "type": "image"
     },
@@ -6189,7 +6273,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 73984,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_45_GLITCH_MOMENT.jpg",
       "type": "image"
     },
@@ -6203,7 +6287,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 88995,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_46_DOUBLE_EXPOSURE.jpg",
       "type": "image"
     },
@@ -6217,7 +6301,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 52706,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_47_RADIAL_ZOOM.jpg",
       "type": "image"
     },
@@ -6231,7 +6315,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 57541,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_48_CINEMATIC_FLASHBACK.jpg",
       "type": "image"
     },
@@ -6245,7 +6329,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 39475,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_49_LIGHT_TO_DARK.jpg",
       "type": "image"
     },
@@ -6259,7 +6343,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 79503,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg",
       "type": "image"
     },
@@ -6273,8 +6357,8 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 7044099,
-      "updatedAt": "2026-12-05T18:16:29Z",
-      "thumbnail": "",
+      "updatedAt": "2026-12-05T19:06:46Z",
+      "thumbnail": "assets/media-thumbs/0549ae45d497.jpg",
       "type": "video"
     },
     {
@@ -6287,8 +6371,8 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1949278,
-      "updatedAt": "2026-12-05T18:16:29Z",
-      "thumbnail": "",
+      "updatedAt": "2026-12-05T18:24:21Z",
+      "thumbnail": "assets/media-thumbs/d155e00eec08.jpg",
       "type": "video"
     },
     {
@@ -6301,8 +6385,8 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2191096,
-      "updatedAt": "2026-12-05T18:16:29Z",
-      "thumbnail": "",
+      "updatedAt": "2026-12-05T18:24:21Z",
+      "thumbnail": "assets/media-thumbs/57139857b93c.jpg",
       "type": "video"
     },
     {
@@ -6315,8 +6399,8 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2921965,
-      "updatedAt": "2026-12-05T18:16:29Z",
-      "thumbnail": "",
+      "updatedAt": "2026-12-05T18:24:21Z",
+      "thumbnail": "assets/media-thumbs/5afd87ef1e14.jpg",
       "type": "video"
     },
     {
@@ -6329,7 +6413,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 0,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:21:09Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6343,7 +6427,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2415074,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:20:07Z",
       "thumbnail": "assets/media-thumbs/eaaa6b2c749c.jpg",
       "type": "video"
     },
@@ -6357,7 +6441,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 2068270,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:20:07Z",
       "thumbnail": "assets/media-thumbs/12f16f2f21a6.jpg",
       "type": "video"
     },
@@ -6371,7 +6455,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 1701585,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:20:07Z",
       "thumbnail": "assets/media-thumbs/ba078c40c66e.jpg",
       "type": "video"
     },
@@ -6385,7 +6469,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 3147551,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:20:07Z",
       "thumbnail": "assets/media-thumbs/0161458b6cad.jpg",
       "type": "video"
     },
@@ -6399,7 +6483,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 4128396,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:20:07Z",
       "thumbnail": "assets/media-thumbs/51ea1fd497ec.jpg",
       "type": "video"
     },
@@ -6412,8 +6496,8 @@
       "repo": "03N",
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
-      "size": 8463,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "size": 8365,
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6427,7 +6511,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 15594,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6441,7 +6525,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 15784,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:43:55Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6455,7 +6539,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 2655,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:21:09Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6469,7 +6553,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 44009,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6483,7 +6567,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 5701,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6496,8 +6580,8 @@
       "repo": "03N",
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
-      "size": 2474,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "size": 2467,
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6510,8 +6594,8 @@
       "repo": "03N",
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
-      "size": 5856,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "size": 5830,
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6525,7 +6609,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 2662,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6539,7 +6623,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 3482,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6553,7 +6637,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 12912,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6567,7 +6651,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 14059,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6581,7 +6665,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 2676,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6595,7 +6679,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 11777,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6609,7 +6693,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 11886,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6623,7 +6707,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 2184,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6637,7 +6721,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 10415,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6651,7 +6735,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 10535,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6665,7 +6749,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 2248,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6679,7 +6763,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 11826,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6693,7 +6777,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 12358,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6707,7 +6791,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 2292,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6721,7 +6805,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 12031,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6735,7 +6819,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 12548,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6749,7 +6833,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 6730,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6763,7 +6847,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1734,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6777,7 +6861,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1973,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6791,7 +6875,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 11425,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T22:02:31Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6805,7 +6889,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 4879,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6819,7 +6903,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 3065,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6833,7 +6917,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 2984,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -6847,7 +6931,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 63246,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6861,7 +6945,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 2119,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:21:09Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6875,7 +6959,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 13286,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:21:09Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6889,7 +6973,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 3217,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:21:09Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6903,7 +6987,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 7112,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6917,7 +7001,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 10453,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:31:27Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6931,7 +7015,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 19235,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:47:30Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6944,8 +7028,8 @@
       "repo": "03N",
       "group": "CSS",
       "category": "CSS",
-      "size": 58526,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "size": 60829,
+      "updatedAt": "2026-12-05T19:04:54Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6959,7 +7043,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 9984,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6973,7 +7057,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 74431,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6987,7 +7071,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 11646,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7001,7 +7085,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 14,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7015,7 +7099,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 1835,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7029,7 +7113,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 407,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7043,7 +7127,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 658,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7057,7 +7141,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 645,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7071,7 +7155,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 1998,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7085,7 +7169,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 941,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7099,7 +7183,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 5152,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7113,7 +7197,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 4066,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7127,7 +7211,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 4850,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7141,7 +7225,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 770,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7155,7 +7239,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 5085,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7169,7 +7253,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 4239,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7183,7 +7267,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 16451,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7196,8 +7280,8 @@
       "repo": "03N",
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
-      "size": 18565,
-      "updatedAt": "2026-12-05T18:16:29Z",
+      "size": 18581,
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7211,7 +7295,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 8303,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T10:05:25Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7224,8 +7308,8 @@
       "repo": "03N",
       "group": "HTML",
       "category": "HTML",
-      "size": 19904,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "size": 23213,
+      "updatedAt": "2026-12-05T19:04:54Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7239,7 +7323,7 @@
       "group": "JS",
       "category": "JS",
       "size": 13003,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7252,8 +7336,8 @@
       "repo": "03N",
       "group": "JS",
       "category": "JS",
-      "size": 11551,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "size": 11599,
+      "updatedAt": "2026-12-05T19:04:54Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7267,7 +7351,7 @@
       "group": "JS",
       "category": "JS",
       "size": 6913,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:21:09Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7280,8 +7364,8 @@
       "repo": "03N",
       "group": "JS",
       "category": "JS",
-      "size": 14674,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "size": 14668,
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7295,7 +7379,7 @@
       "group": "JS",
       "category": "JS",
       "size": 4605,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:19:57Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7309,7 +7393,7 @@
       "group": "JS",
       "category": "JS",
       "size": 20444,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:41:56Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7323,7 +7407,7 @@
       "group": "JS",
       "category": "JS",
       "size": 8757,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:36:54Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7337,7 +7421,7 @@
       "group": "JS",
       "category": "JS",
       "size": 13848,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7351,7 +7435,7 @@
       "group": "JS",
       "category": "JS",
       "size": 12537,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T20:19:57Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7365,7 +7449,7 @@
       "group": "JS",
       "category": "JS",
       "size": 55296,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7379,7 +7463,7 @@
       "group": "JS",
       "category": "JS",
       "size": 19783,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:47:30Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7393,7 +7477,7 @@
       "group": "JS",
       "category": "JS",
       "size": 2492,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T18:21:09Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7407,7 +7491,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 11212,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:08:59Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7421,7 +7505,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 3408,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:14:43Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7434,8 +7518,8 @@
       "repo": "03N",
       "group": "HTML",
       "category": "HTML",
-      "size": 14129,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "size": 14122,
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7449,7 +7533,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 635,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7463,7 +7547,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 637,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7477,7 +7561,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 636,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7491,7 +7575,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 637,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7505,7 +7589,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 644,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7519,7 +7603,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 622,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7533,7 +7617,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 643,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7547,9 +7631,79 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 638,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
+    },
+    {
+      "path": "08-AUDIO-STUDIO/voice-profiles/README.md",
+      "name": "README.md",
+      "ext": "md",
+      "folder": "08-AUDIO-STUDIO/voice-profiles",
+      "project": "08-AUDIO-STUDIO/voice-profiles",
+      "repo": "03N",
+      "group": "DOCUMENTS",
+      "category": "DOCUMENTS",
+      "size": 2355,
+      "updatedAt": "2026-12-05T19:04:54Z",
+      "thumbnail": "",
+      "type": "document"
+    },
+    {
+      "path": "08-AUDIO-STUDIO/voice-profiles/samples/voice-01-sample-pl.mp3",
+      "name": "voice-01-sample-pl.mp3",
+      "ext": "mp3",
+      "folder": "08-AUDIO-STUDIO/voice-profiles/samples",
+      "project": "08-AUDIO-STUDIO/voice-profiles",
+      "repo": "03N",
+      "group": "OTHER",
+      "category": "AUDIO",
+      "size": 137526,
+      "updatedAt": "2026-12-05T19:04:54Z",
+      "thumbnail": "",
+      "type": "audio"
+    },
+    {
+      "path": "08-AUDIO-STUDIO/voice-profiles/samples/voice-02-sample-pl.mp3",
+      "name": "voice-02-sample-pl.mp3",
+      "ext": "mp3",
+      "folder": "08-AUDIO-STUDIO/voice-profiles/samples",
+      "project": "08-AUDIO-STUDIO/voice-profiles",
+      "repo": "03N",
+      "group": "OTHER",
+      "category": "AUDIO",
+      "size": 78176,
+      "updatedAt": "2026-12-05T19:04:54Z",
+      "thumbnail": "",
+      "type": "audio"
+    },
+    {
+      "path": "08-AUDIO-STUDIO/voice-profiles/samples/voice-04-sample-en.mp3",
+      "name": "voice-04-sample-en.mp3",
+      "ext": "mp3",
+      "folder": "08-AUDIO-STUDIO/voice-profiles/samples",
+      "project": "08-AUDIO-STUDIO/voice-profiles",
+      "repo": "03N",
+      "group": "OTHER",
+      "category": "AUDIO",
+      "size": 31917,
+      "updatedAt": "2026-12-05T19:04:54Z",
+      "thumbnail": "",
+      "type": "audio"
+    },
+    {
+      "path": "08-AUDIO-STUDIO/voice-profiles/samples/voice-05-sample-en.mp3",
+      "name": "voice-05-sample-en.mp3",
+      "ext": "mp3",
+      "folder": "08-AUDIO-STUDIO/voice-profiles/samples",
+      "project": "08-AUDIO-STUDIO/voice-profiles",
+      "repo": "03N",
+      "group": "OTHER",
+      "category": "AUDIO",
+      "size": 79848,
+      "updatedAt": "2026-12-05T19:04:54Z",
+      "thumbnail": "",
+      "type": "audio"
     },
     {
       "path": "09-TOOLS-AND-SOFTWARE/README.md",
@@ -7561,7 +7715,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 634,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7575,7 +7729,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 777,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7589,7 +7743,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1213,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7603,7 +7757,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 141,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7617,7 +7771,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7631,7 +7785,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 169,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7645,7 +7799,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 147,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7659,7 +7813,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 157,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7673,7 +7827,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 159,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7687,7 +7841,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1196,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7701,7 +7855,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 155,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7715,7 +7869,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7729,7 +7883,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 154,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7743,7 +7897,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 162,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7757,7 +7911,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 151,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7771,7 +7925,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 154,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7785,7 +7939,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1163,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7799,7 +7953,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 142,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7813,7 +7967,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7827,7 +7981,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 164,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7841,7 +7995,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 144,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7855,7 +8009,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 146,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7869,7 +8023,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 137,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7883,7 +8037,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1205,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7897,7 +8051,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 133,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7911,7 +8065,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7925,7 +8079,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 167,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7939,7 +8093,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 161,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7953,7 +8107,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 146,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7967,7 +8121,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 147,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7981,7 +8135,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1182,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7995,7 +8149,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 149,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8009,7 +8163,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8023,7 +8177,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 162,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8037,7 +8191,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 143,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8051,7 +8205,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 149,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8065,7 +8219,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 136,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8079,7 +8233,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1218,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8093,7 +8247,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 172,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8107,7 +8261,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8121,7 +8275,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 163,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8135,7 +8289,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 142,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8149,7 +8303,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 142,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8163,7 +8317,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 150,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8177,7 +8331,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1118,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8191,7 +8345,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 143,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8205,7 +8359,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8219,7 +8373,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 148,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8233,7 +8387,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 136,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8247,7 +8401,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 139,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8261,7 +8415,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 129,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8275,7 +8429,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1144,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8289,7 +8443,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 142,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8303,7 +8457,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8317,7 +8471,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 158,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8331,7 +8485,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 147,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8345,7 +8499,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 150,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8359,7 +8513,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 124,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8373,7 +8527,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 631,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8387,7 +8541,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 636,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8401,7 +8555,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 644,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8415,7 +8569,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 637,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8429,7 +8583,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 6253,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8443,7 +8597,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 5358,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8457,7 +8611,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 3113,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T09:50:02Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8471,7 +8625,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 5439,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T09:50:02Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8485,7 +8639,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 5178,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8499,7 +8653,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 2473,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8513,7 +8667,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 5178,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T09:50:17Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8527,7 +8681,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 3152,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8541,7 +8695,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 4577,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8555,7 +8709,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1420,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8569,7 +8723,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1288,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8583,7 +8737,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1260,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8597,7 +8751,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1819,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T09:50:02Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8611,7 +8765,7 @@
       "group": "JS",
       "category": "JS",
       "size": 8631,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T02:18:38Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8625,7 +8779,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 6107,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:47:26Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8639,7 +8793,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 942,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:08:59Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8653,7 +8807,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 27267,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T02:18:38Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8667,7 +8821,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 24524,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:27:43Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8681,7 +8835,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 185,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:55:09Z",
       "thumbnail": "assets/img/mark.svg",
       "type": "image"
     },
@@ -8695,7 +8849,7 @@
       "group": "JS",
       "category": "JS",
       "size": 35538,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8709,7 +8863,7 @@
       "group": "JS",
       "category": "JS",
       "size": 104760,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T02:18:38Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8723,7 +8877,7 @@
       "group": "JS",
       "category": "JS",
       "size": 15452,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8737,7 +8891,7 @@
       "group": "JS",
       "category": "JS",
       "size": 60703,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8751,7 +8905,21 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 45102,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:43:55Z",
+      "thumbnail": "",
+      "type": "file"
+    },
+    {
+      "path": "assets/media-thumbs/0549ae45d497.jpg",
+      "name": "0549ae45d497.jpg",
+      "ext": "jpg",
+      "folder": "assets/media-thumbs",
+      "project": "assets",
+      "repo": "03N",
+      "group": "IMAGES",
+      "category": "IMAGES",
+      "size": 62274,
+      "updatedAt": "2026-12-05T19:07:02Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8765,7 +8933,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 36658,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:43:55Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8779,7 +8947,35 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 53586,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:43:55Z",
+      "thumbnail": "",
+      "type": "file"
+    },
+    {
+      "path": "assets/media-thumbs/57139857b93c.jpg",
+      "name": "57139857b93c.jpg",
+      "ext": "jpg",
+      "folder": "assets/media-thumbs",
+      "project": "assets",
+      "repo": "03N",
+      "group": "IMAGES",
+      "category": "IMAGES",
+      "size": 50077,
+      "updatedAt": "2026-12-05T19:07:02Z",
+      "thumbnail": "",
+      "type": "file"
+    },
+    {
+      "path": "assets/media-thumbs/5afd87ef1e14.jpg",
+      "name": "5afd87ef1e14.jpg",
+      "ext": "jpg",
+      "folder": "assets/media-thumbs",
+      "project": "assets",
+      "repo": "03N",
+      "group": "IMAGES",
+      "category": "IMAGES",
+      "size": 44989,
+      "updatedAt": "2026-12-05T19:07:03Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8793,7 +8989,21 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 38644,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:43:55Z",
+      "thumbnail": "",
+      "type": "file"
+    },
+    {
+      "path": "assets/media-thumbs/d155e00eec08.jpg",
+      "name": "d155e00eec08.jpg",
+      "ext": "jpg",
+      "folder": "assets/media-thumbs",
+      "project": "assets",
+      "repo": "03N",
+      "group": "IMAGES",
+      "category": "IMAGES",
+      "size": 52230,
+      "updatedAt": "2026-12-05T19:07:02Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8807,7 +9017,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 24114,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:43:55Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8821,7 +9031,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 1041,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:08:59Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8835,7 +9045,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 604,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:43:55Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8849,7 +9059,7 @@
       "group": "JS",
       "category": "JS",
       "size": 20619,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:49:27Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8863,7 +9073,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 10238,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:43:55Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8877,7 +9087,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 13341,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:43:55Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8891,7 +9101,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 627,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T00:26:55Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8905,7 +9115,7 @@
       "group": "JS",
       "category": "JS",
       "size": 11611,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:43:55Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8918,8 +9128,8 @@
       "repo": "03N",
       "group": "HTML",
       "category": "HTML",
-      "size": 12743,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "size": 12784,
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8933,7 +9143,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 14338,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T00:26:55Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8947,7 +9157,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 612,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T00:26:55Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8961,7 +9171,7 @@
       "group": "JS",
       "category": "JS",
       "size": 43899,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8975,7 +9185,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 14242,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:24:11Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -8989,7 +9199,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 20902,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T00:26:55Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9003,7 +9213,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 20731,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T02:18:38Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9016,8 +9226,8 @@
       "repo": "03N",
       "group": "JSON",
       "category": "JSON",
-      "size": 342347,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "size": 342482,
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9031,7 +9241,7 @@
       "group": "JS",
       "category": "JS",
       "size": 85735,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9045,7 +9255,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 19751,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:58:13Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9059,7 +9269,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 32837,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:58:13Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9073,7 +9283,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 625,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T01:24:11Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9087,7 +9297,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 46202,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9101,7 +9311,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 11971,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9115,7 +9325,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 20372,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-05T18:24:21Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9129,7 +9339,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 1053,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T21:08:59Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9143,7 +9353,7 @@
       "group": "HTML",
       "category": "HTML",
       "size": 979,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T19:47:30Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9157,7 +9367,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 23550,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:47:26Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9171,7 +9381,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 2206,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:47:26Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9185,7 +9395,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 6166,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:47:26Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9199,7 +9409,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 3082,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:47:26Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9213,7 +9423,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 4446,
-      "updatedAt": "2026-12-05T10:11:05Z",
+      "updatedAt": "2026-12-04T17:47:26Z",
       "thumbnail": "",
       "type": "file"
     }

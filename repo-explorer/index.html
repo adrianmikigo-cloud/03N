@@ -1,245 +1,282 @@
 <!doctype html>
-<html lang="pl">
+<html lang="pl" data-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#090c14" />
     <meta
       name="description"
-      content="REPOSITORY EXPLORER — wgląd na żywo do wszystkich publicznych repozytoriów GitHub konta adrianmikigo-cloud oraz gotowe linki GitHub Pages NATAN STUDIO."
+      content="GITHUB VISUAL COMMAND CENTER — centralny panel wszystkich publicznych repozytoriów GitHub konta adrianmikigo-cloud: wizualny eksplorator plików, MEDIA CENTER, WEBSITE GALLERY, PROJECT DISCOVERY, ANALIZA — na żywo przez GitHub REST API."
     />
-    <title>REPOSITORY EXPLORER — Wgląd do Repozytoriów przez GitHub Pages</title>
+    <title>REPOSITORY EXPLORER 2.0 — GitHub Visual Command Center</title>
     <link rel="icon" href="../assets/img/mark.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="style.css" />
     <script defer src="app.js"></script>
   </head>
   <body>
+    <a class="skip" href="#main">Przejdź do treści</a>
+
+    <!-- ============ TOP BAR ============ -->
     <header class="topbar">
       <div class="topbar-inner">
         <a class="brand" href="../index.html">
           <span class="brand-mark">N<span>↗</span></span>
-          <span class="brand-text">
-            <strong>REPOSITORY EXPLORER</strong>
-            <small>GITHUB PAGES · ADRIANMIKIGO-CLOUD</small>
-          </span>
+          <span class="brand-text"><strong>REPO EXPLORER <em>2.0</em></strong><small>GITHUB VISUAL COMMAND CENTER</small></span>
         </a>
-
-        <nav class="top-nav" aria-label="Nawigacja">
-          <a href="../index.html">Dashboard 03N</a>
-          <a href="../image-library/">Image Library</a>
-          <a href="../google-flow/">Google Flow Raw</a>
-          <a href="../01-WEBSITES/NATAN-STUDIO-ANIME/">Anime Studio</a>
-          <a href="../01-WEBSITES/NATAN-STUDIO-ANIME/shots/">50 Shots</a>
-          <a href="../01-WEBSITES/NATAN-STUDIO-ANIME/environments.html">21 Scenerii</a>
-          <a
-            class="gh-pill"
-            href="https://github.com/adrianmikigo-cloud?tab=repositories"
-            target="_blank"
-            rel="noopener"
-            >Profil GitHub ↗</a
-          >
-        </nav>
-      </div>
-    </header>
-
-    <main class="shell">
-      <!-- HERO -->
-      <section class="hero">
-        <div class="hero-copy">
-          <span class="eyebrow">LIVE GITHUB PAGES · REPOSITORY VIEWER</span>
-          <h1>
-            Wgląd do wszystkich repozytoriów <span class="accent">adrianmikigo-cloud</span> przez
-            Pages.
-          </h1>
-          <p class="hero-lead">
-            Centralny panel podglądu publicznych repozytoriów, ich aktywnych stron
-            <strong>GitHub Pages</strong>, pełnego drzewa folderów i plików, podglądu kodu,
-            obrazów, wideo oraz ostatnich commitów — na żywo przez publiczne
-            <strong>GitHub REST API</strong>.
-          </p>
+        <div class="quick-search" role="search">
+          <span class="qs-icon">⌕</span>
+          <input type="search" id="quick-search" placeholder="Quick search — wszystkie repozytoria… (/)" aria-label="Szybkie wyszukiwanie" autocomplete="off" spellcheck="false" />
+          <div class="qs-results" id="qs-results" hidden></div>
         </div>
-
-        <aside class="status-card" aria-live="polite">
-          <div class="status-top">
-            <span class="dot" id="api-dot"></span>
-            <strong id="api-status-title">Łączenie z GitHub API…</strong>
-          </div>
-          <p class="status-meta" id="api-status-meta">Pobieranie listy repozytoriów…</p>
-          <div class="status-btns">
-            <button type="button" class="btn btn-primary btn-sm" id="refresh-btn">↻ Odśwież dane</button>
-            <button type="button" class="btn btn-ghost btn-sm" id="token-btn">🔑 Token API</button>
-            <span class="rate-pill" id="rate-pill">API: —</span>
-          </div>
-        </aside>
-      </section>
-
-      <div class="banner" id="api-banner" hidden role="status"></div>
-
+        <div class="topbar-actions">
+          <button type="button" class="icon-btn" id="theme-toggle" aria-label="Przełącz motyw jasny/ciemny" title="Motyw jasny / ciemny">◐</button>
+          <button type="button" class="rate-pill" id="rate-pill" title="Limit GitHub API — kliknij, aby dodać token">API: —</button>
+          <button type="button" class="icon-btn" id="refresh-btn" aria-label="Odśwież dane" title="Odśwież dane">↻</button>
+          <button type="button" class="icon-btn" id="token-btn" aria-label="Token API" title="Opcjonalny token (sessionStorage)">🔑</button>
+        </div>
+      </div>
       <form class="token-box" id="token-box" hidden>
-        <label for="token-input">
-          Opcjonalny token GitHub (tylko sesja przeglądarki <code>sessionStorage</code> — zwiększa
-          limit z 60 do 5000 req/h):
-        </label>
+        <label for="token-input">Opcjonalny token GitHub — <code>sessionStorage</code> tylko, limit z 60 → 5000 req/h. Nigdy nie zapisywany w repo.</label>
         <div class="token-row">
-          <input type="password" id="token-input" placeholder="ghp_... lub github_pat_..." autocomplete="off" />
+          <input type="password" id="token-input" placeholder="ghp_... / github_pat_..." autocomplete="off" />
           <button type="submit" class="btn btn-primary btn-sm">Zapisz i odśwież</button>
           <button type="button" class="btn btn-ghost btn-sm" id="token-clear">Wyczyść</button>
         </div>
       </form>
+    </header>
 
-      <!-- SEKCJA 1: SZYBKIE LINKI NATAN STUDIO (03N) -->
-      <section class="panel" aria-labelledby="quick-title">
-        <div class="panel-head">
-          <div>
-            <span class="kicker">GOTOWE LINKI · NATAN STUDIO (03N)</span>
-            <h2 id="quick-title">Wszystkie opublikowane strony NATAN STUDIO na GitHub Pages</h2>
-          </div>
-          <a
-            class="btn btn-ghost btn-sm"
-            href="https://github.com/adrianmikigo-cloud/03N"
-            target="_blank"
-            rel="noopener"
-            >Repozytorium 03N na GitHub ↗</a
-          >
+    <div class="shell">
+      <!-- ============ SIDEBAR ============ -->
+      <aside class="sidebar" aria-label="Sekcje centrum">
+        <nav class="side-nav" id="side-nav">
+          <button type="button" class="side-link active" data-view="dashboard"><span class="side-ico">▦</span><span>Dashboard</span></button>
+          <button type="button" class="side-link" data-view="explorer"><span class="side-ico">🗂</span><span>File Explorer</span></button>
+          <button type="button" class="side-link" data-view="media"><span class="side-ico">🖼</span><span>Media Center</span></button>
+          <button type="button" class="side-link" data-view="websites"><span class="side-ico">🌐</span><span>Website Gallery</span></button>
+          <button type="button" class="side-link" data-view="projects"><span class="side-ico">🧩</span><span>Project Discovery</span></button>
+          <button type="button" class="side-link" data-view="activity"><span class="side-ico">📈</span><span>Activity</span></button>
+          <button type="button" class="side-link" data-view="tools"><span class="side-ico">🛠</span><span>Analysis Tools</span></button>
+          <button type="button" class="side-link" data-view="favorites"><span class="side-ico">⭐</span><span>Favorites &amp; Recent</span></button>
+        </nav>
+        <div class="side-foot">
+          <div class="side-status"><span class="dot" id="side-dot"></span><strong id="side-status-title">Łączenie…</strong></div>
+          <p class="side-meta" id="side-status-meta">GitHub REST API</p>
+          <label class="auto-toggle"><input type="checkbox" id="auto-refresh" /> Auto-odświeżanie co 5 min</label>
+          <a class="side-gh" href="https://github.com/adrianmikigo-cloud?tab=repositories" target="_blank" rel="noopener">github.com/adrianmikigo-cloud ↗</a>
         </div>
-        <div class="quick-grid" id="quick-links-grid"></div>
-      </section>
+      </aside>
 
-      <!-- SEKCJA 2: WSZYSTKIE PUBLICZNE REPOZYTORIA KONTA -->
-      <section class="panel" aria-labelledby="repos-title">
-        <div class="panel-head">
-          <div>
-            <span class="kicker">WSZYSTKIE REPOZYTORIA KONTA · GITHUB API</span>
-            <h2 id="repos-title">Wybierz repozytorium do przeglądania (<span id="repo-count">0</span>)</h2>
+      <main class="content" id="main">
+        <div class="banner" id="api-banner" hidden role="status"></div>
+
+        <!-- ============ VIEW: DASHBOARD ============ -->
+        <section class="view view-dashboard" id="view-dashboard" aria-labelledby="dash-title">
+          <div class="dash-hero">
+            <div>
+              <span class="kicker">GITHUB VISUAL COMMAND CENTER · LIVE</span>
+              <h1 id="dash-title">Wszystkie Twoje repozytoria,<br /><span class="accent">jednym rzutem oka.</span></h1>
+              <p class="lead">Repozytoria, strony Pages, media, projekty i kod — z publicznego GitHub API. Kliknięcie otwiera podgląd; żadne dane nie są zmyślane.</p>
+            </div>
+            <div class="dash-stats" id="dash-stats" aria-live="polite"></div>
           </div>
-          <div class="repo-filters">
-            <input
-              type="search"
-              id="repo-search"
-              placeholder="Szukaj repozytorium…"
-              aria-label="Szukaj repozytorium"
-            />
-            <button type="button" class="chip active" data-repo-filter="all">Wszystkie</button>
-            <button type="button" class="chip" data-repo-filter="pages">Tylko z Pages</button>
-          </div>
-        </div>
-        <div class="repos-grid" id="repos-grid"></div>
-      </section>
 
-      <!-- SEKCJA 3: PRZEGLĄDARKA DRZEWA PLIKÓW I PODGLĄD NA ŻYWO -->
-      <section class="panel explorer-panel" id="explorer-section" aria-labelledby="explorer-title">
-        <div class="panel-head">
-          <div>
-            <span class="kicker" id="explorer-kicker">PRZEGLĄDARKA PLIKÓW REPOZYTORIUM</span>
-            <h2 id="explorer-title">03N</h2>
-          </div>
-          <div class="explorer-head-actions">
-            <a class="btn btn-primary btn-sm" id="exp-pages-btn" href="#" target="_blank" rel="noopener" hidden>
-              🌐 Otwórz stronę Pages ↗
-            </a>
-            <a class="btn btn-ghost btn-sm" id="exp-gh-btn" href="#" target="_blank" rel="noopener">
-              GitHub Repo ↗
-            </a>
-          </div>
-        </div>
-
-        <div class="explorer-stats" id="explorer-stats"></div>
-
-        <div class="explorer-toolbar">
-          <nav class="breadcrumbs" id="breadcrumbs" aria-label="Ścieżka katalogu"></nav>
-
-          <div class="toolbar-controls">
-            <input
-              type="search"
-              id="file-search"
-              placeholder="Szukaj pliku lub ścieżki w tym repo…"
-              aria-label="Szukaj pliku w repozytorium"
-            />
-            <select id="file-type-filter" aria-label="Filtruj według typu pliku">
-              <option value="all">Wszystkie pliki</option>
-              <option value="html">Strony HTML</option>
-              <option value="image">Obrazy</option>
-              <option value="video">Wideo</option>
-              <option value="code">Kod (JS/CSS/JSON/PY)</option>
-              <option value="doc">Dokumenty (MD/TXT/CSV)</option>
-            </select>
-            <div class="view-toggle" role="group" aria-label="Tryb listy plików">
-              <button type="button" class="chip active" data-view="tree">Foldery</button>
-              <button type="button" class="chip" data-view="flat">Wszystkie pliki</button>
+          <div class="section-head">
+            <div><span class="kicker">WSZYSTKIE PUBLICZNE REPOZYTORIA</span><h2>Repository Dashboard <span class="count-pill" id="repo-count">0</span></h2></div>
+            <div class="repo-filters">
+              <input type="search" id="repo-search" placeholder="Szukaj repozytorium…" aria-label="Szukaj repozytorium" />
+              <button type="button" class="chip active" data-repo-filter="all">Wszystkie</button>
+              <button type="button" class="chip" data-repo-filter="pages">Tylko z Pages</button>
+              <button type="button" class="chip" data-repo-filter="fav">⭐ Ulubione</button>
             </div>
           </div>
-        </div>
+          <div class="repos-grid" id="repos-grid"></div>
 
-        <div class="explorer-split">
-          <!-- LEWA KOLUMNA: LISTA PLIKÓW -->
-          <div class="file-list-col">
-            <div class="file-list-head">
-              <span id="file-list-count">Ładowanie drzewa plików…</span>
-              <button type="button" class="mini-btn" id="up-dir-btn" hidden>↑ Poziom wyżej</button>
-            </div>
-            <div class="file-list" id="file-list" role="list"></div>
+          <div class="section-head" style="margin-top:2rem">
+            <div><span class="kicker">SZYBKIE LINKI · NATAN STUDIO (03N)</span><h2>Gotowe strony na GitHub Pages</h2></div>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/adrianmikigo-cloud/03N" target="_blank" rel="noopener">Repozytorium ↗</a>
           </div>
+          <div class="quick-grid" id="quick-links-grid"></div>
+        </section>
 
-          <!-- PRAWA KOLUMNA: PODGLĄD PLIKU (INSPECTOR) -->
-          <div class="preview-col" id="preview-col">
-            <div class="preview-empty" id="preview-empty">
-              <div class="preview-empty-icon">📂</div>
-              <h3>Wybierz plik z listy po lewej</h3>
-              <p>
-                Podgląd obsługuje na żywo <strong>zdjęcia</strong>, <strong>wideo MP4</strong>,
-                <strong>kod źródłowy</strong> (HTML, CSS, JS, JSON, Python) oraz dokumentację
-                <strong>Markdown / TXT / CSV</strong>. Dla plików HTML możesz jednym kliknięciem
-                otworzyć gotową stronę na GitHub Pages.
-              </p>
+        <!-- ============ VIEW: FILE EXPLORER ============ -->
+        <section class="view" id="view-explorer" hidden aria-labelledby="explorer-title">
+          <div class="section-head">
+            <div><span class="kicker" id="explorer-kicker">FILE EXPLORER</span><h2 id="explorer-title">03N</h2></div>
+            <div class="section-actions">
+              <a class="btn btn-primary btn-sm" id="exp-pages-btn" href="#" target="_blank" rel="noopener" hidden>🌐 Pages ↗</a>
+              <a class="btn btn-ghost btn-sm" id="exp-gh-btn" href="#" target="_blank" rel="noopener">GitHub ↗</a>
             </div>
-
-            <div class="preview-active" id="preview-active" hidden>
-              <div class="preview-head">
-                <div class="preview-title-wrap">
+          </div>
+          <div class="explorer-stats" id="explorer-stats"></div>
+          <div class="explorer-toolbar">
+            <nav class="breadcrumbs" id="breadcrumbs" aria-label="Ścieżka katalogu"></nav>
+            <div class="toolbar-controls">
+              <input type="search" id="file-search" placeholder="Szukaj pliku lub ścieżki…" aria-label="Szukaj pliku" />
+              <select id="file-type-filter" aria-label="Filtr typu">
+                <option value="all">Wszystkie typy</option>
+                <option value="html">Strony HTML</option>
+                <option value="image">Obrazy</option>
+                <option value="video">Wideo</option>
+                <option value="code">Kod</option>
+                <option value="doc">Dokumenty</option>
+              </select>
+              <select id="file-sort" aria-label="Sortowanie">
+                <option value="name">Sort: nazwa</option>
+                <option value="size">Sort: rozmiar</option>
+                <option value="ext">Sort: rozszerzenie</option>
+                <option value="type">Sort: typ</option>
+              </select>
+              <div class="view-toggle" role="group" aria-label="Tryb widoku">
+                <button type="button" class="chip active" data-view="grid">▦ Siatka</button>
+                <button type="button" class="chip" data-view="compact">▤ Kompakt</button>
+                <button type="button" class="chip" data-view="list">☰ Lista</button>
+              </div>
+              <label class="thumb-slider" title="Wielkość miniaturek">🖼<input type="range" id="thumb-size" min="90" max="190" step="10" value="128" aria-label="Wielkość miniaturek" /></label>
+            </div>
+          </div>
+          <div class="explorer-layout">
+            <div class="file-browser">
+              <div class="file-list-head"><span id="file-list-count">Ładowanie…</span><button type="button" class="mini-btn" id="up-dir-btn" hidden>↑ Poziom wyżej</button></div>
+              <div class="file-grid" id="file-list" role="list"></div>
+            </div>
+            <aside class="inspector" id="inspector" aria-label="Podgląd pliku">
+              <div class="preview-empty" id="preview-empty"><div class="preview-empty-icon">📂</div><h3>Wybierz plik</h3><p>Podgląd: zdjęcia, wideo, kod z podświetlaniem, Markdown, CSV. HTML otwiera się jako strona Pages.</p></div>
+              <div class="preview-active" id="preview-active" hidden>
+                <div class="preview-head">
                   <span class="preview-badge" id="pv-ext">FILE</span>
                   <strong id="pv-name">—</strong>
+                  <button type="button" class="fav-star" id="pv-fav" aria-pressed="false" title="Ulubione">☆</button>
                 </div>
-                <div class="preview-actions">
-                  <a class="btn btn-primary btn-sm" id="pv-pages" href="#" target="_blank" rel="noopener" hidden>
-                    🌐 Otwórz na Pages ↗
-                  </a>
-                  <a class="btn btn-ghost btn-sm" id="pv-raw" href="#" target="_blank" rel="noopener">
-                    RAW ↗
-                  </a>
-                  <a class="btn btn-ghost btn-sm" id="pv-github" href="#" target="_blank" rel="noopener">
-                    GitHub ↗
-                  </a>
-                  <button type="button" class="btn btn-ghost btn-sm" id="pv-copy-path">⧉ Ścieżka</button>
+                <div class="preview-sub" id="pv-meta"></div>
+                <div class="quick-actions" id="quick-actions">
+                  <button type="button" class="qa-btn" data-action="copy-path">⧉ Ścieżka</button>
+                  <button type="button" class="qa-btn" data-action="copy-raw">⧉ RAW URL</button>
+                  <button type="button" class="qa-btn" data-action="copy-img" id="qa-copy-img" hidden>⧉ URL obrazu</button>
+                  <a class="qa-btn" data-action="download" id="qa-download" href="#" download>⬇ Pobierz</a>
+                  <a class="qa-btn" id="pv-pages" href="#" target="_blank" rel="noopener" hidden>🌐 Live ↗</a>
+                  <a class="qa-btn" id="pv-raw" href="#" target="_blank" rel="noopener">RAW ↗</a>
+                  <a class="qa-btn" id="pv-github" href="#" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+                <div class="preview-stage" id="pv-stage"></div>
+                <div class="code-tools" id="code-tools" hidden>
+                  <input type="search" id="code-search" placeholder="Szukaj w pliku…" aria-label="Szukaj w pliku" />
+                  <span class="code-count" id="code-count"></span>
+                  <button type="button" class="mini-btn" id="code-copy">⧉ Kopiuj kod</button>
                 </div>
               </div>
-              <div class="preview-sub" id="pv-meta"></div>
-              <div class="preview-stage" id="pv-stage"></div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- ============ VIEW: MEDIA CENTER ============ -->
+        <section class="view" id="view-media" hidden aria-labelledby="media-title">
+          <div class="section-head">
+            <div><span class="kicker">MEDIA CENTER · WSZYSTKIE REPOZYTORIA</span><h2 id="media-title">Media Library</h2></div>
+            <div class="section-actions">
+              <select id="media-repo" aria-label="Repozytorium"><option value="__all__">Wszystkie repozytoria</option></select>
+              <select id="media-sort" aria-label="Sortowanie"><option value="name">Sort: nazwa</option><option value="size">Sort: rozmiar</option><option value="path">Sort: ścieżka</option></select>
+              <input type="search" id="media-search" placeholder="Szukaj media…" aria-label="Szukaj media" />
             </div>
           </div>
-        </div>
+          <div class="scan-bar" id="scan-bar" hidden><div class="scan-fill" id="scan-fill"></div><span class="scan-text" id="scan-text">Skanowanie…</span></div>
+          <div class="media-tabs" id="media-tabs" role="tablist"></div>
+          <div class="media-stats" id="media-stats"></div>
+          <div class="media-grid" id="media-grid"></div>
+          <div class="load-more-wrap"><button type="button" class="btn btn-ghost" id="media-more" hidden>Pokaż więcej</button></div>
+        </section>
 
-        <!-- OSTATNIE COMMITTY -->
-        <div class="commits-block">
-          <div class="commits-head">
-            <h3>Ostatnie commity w repozytorium <span id="commits-repo-name">03N</span></h3>
-            <span class="muted-sm" id="commits-meta"></span>
+        <!-- ============ VIEW: WEBSITE GALLERY ============ -->
+        <section class="view" id="view-websites" hidden aria-labelledby="web-title">
+          <div class="section-head">
+            <div><span class="kicker">WEBSITE GALLERY · AUTO-DETEKCJA</span><h2 id="web-title">Strony &amp; serwisy w repozytoriach</h2></div>
+            <div class="section-actions"><input type="search" id="web-search" placeholder="Szukaj strony…" aria-label="Szukaj strony" /></div>
           </div>
-          <div class="commits-list" id="commits-list"></div>
-        </div>
-      </section>
-    </main>
+          <div class="websites-grid" id="websites-grid"></div>
+          <p class="muted-sm">Podgląd iframe otwiera się tylko dla stron, które pozwalają na osadzanie. Strony z nagłówkiem X-Frame-Options/CSP frame-ancestors otworzą się w nowej karcie — używamy wtedy przycisku „Open live”.</p>
+        </section>
 
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <span>NATAN STUDIO · REPOSITORY EXPLORER (GitHub Pages + Public GitHub API)</span>
-        <span>
-          Konto:
-          <a href="https://github.com/adrianmikigo-cloud" target="_blank" rel="noopener"
-            >github.com/adrianmikigo-cloud ↗</a
-          >
-        </span>
-      </div>
-    </footer>
+        <!-- ============ VIEW: PROJECT DISCOVERY ============ -->
+        <section class="view" id="view-projects" hidden aria-labelledby="proj-title">
+          <div class="section-head">
+            <div><span class="kicker">PROJECT DISCOVERY · HEURYSTYKA ŚCIEŻEK</span><h2 id="proj-title">Wykryte projekty</h2></div>
+            <div class="section-actions">
+              <select id="project-kind" aria-label="Typ projektu"><option value="all">Wszystkie typy</option></select>
+              <input type="search" id="project-search" placeholder="Szukaj projektu…" aria-label="Szukaj projektu" />
+            </div>
+          </div>
+          <div class="projects-grid" id="projects-grid"></div>
+          <p class="muted-sm">Opisy pochodzą wyłącznie z opisu repozytorium i nazw folderów — nic nie jest zmyślane. Score zdrowia projektu = obecność README / index.html / CSS / JS / assety (z listy plików).</p>
+        </section>
+
+        <!-- ============ VIEW: ACTIVITY ============ -->
+        <section class="view" id="view-activity" hidden aria-labelledby="act-title">
+          <div class="section-head">
+            <div><span class="kicker">LATEST ACTIVITY</span><h2 id="act-title">Ostatnia aktywność</h2></div>
+            <div class="section-actions"><select id="activity-repo" aria-label="Repozytorium"><option value="__all__">Wszystkie repozytoria</option></select></div>
+          </div>
+          <div class="timeline-card"><h3>Commits — ostatnie 30 dni</h3><div class="timeline" id="commit-timeline"></div></div>
+          <div class="commits-list" id="activity-feed"></div>
+        </section>
+
+        <!-- ============ VIEW: TOOLS ============ -->
+        <section class="view" id="view-tools" hidden aria-labelledby="tools-title">
+          <div class="section-head"><div><span class="kicker">ANALYSIS TOOLS</span><h2 id="tools-title">Storage · Duplikaty · Porównywarka · Zdrowie projektów</h2></div></div>
+          <div class="tools-grid">
+            <div class="tool-card">
+              <h3>💾 Storage Analyzer <span class="tool-sub">(aktywne repo)</span></h3>
+              <div class="storage-body" id="storage-body"><p class="muted-sm">Wybierz repozytorium w eksplorerze — analiza folderów i największych plików pojawi się tutaj.</p></div>
+            </div>
+            <div class="tool-card">
+              <h3>🧬 Duplicate Finder <span class="tool-sub">(sha1 blobów z Tree API — dokładne)</span></h3>
+              <div id="duplicates-body"><p class="muted-sm">Wymaga skanu wszystkich repozytoriów.</p></div>
+              <button type="button" class="btn btn-primary btn-sm" id="dupes-scan-btn">Skanuj duplikaty</button>
+            </div>
+            <div class="tool-card">
+              <h3>❤️ Project Health <span class="tool-sub">(README · index · CSS · JS · assety)</span></h3>
+              <div id="health-body"><p class="muted-sm">Wymaga skanu — lista projektów z oceną.</p></div>
+              <button type="button" class="btn btn-primary btn-sm" id="health-scan-btn">Oceń projekty</button>
+            </div>
+            <div class="tool-card tool-wide">
+              <h3>🔀 File Comparison <span class="tool-sub">(tekst, line-by-line diff)</span></h3>
+              <div class="compare-controls">
+                <select id="compare-a" aria-label="Plik A"><option value="">— plik A —</option></select>
+                <select id="compare-b" aria-label="Plik B"><option value="">— plik B —</option></select>
+                <button type="button" class="btn btn-primary btn-sm" id="compare-run">Porównaj</button>
+              </div>
+              <div class="compare-out" id="compare-out"><p class="muted-sm">Wybierz dwa pliki tekstowe z aktywnego repo. Diff działa lokalnie (LCS na liniach).</p></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ VIEW: FAVORITES ============ -->
+        <section class="view" id="view-favorites" hidden aria-labelledby="fav-title">
+          <div class="section-head"><div><span class="kicker">FAVORITES &amp; RECENTLY OPENED</span><h2 id="fav-title">Twoja lista robocza</h2></div>
+            <button type="button" class="btn btn-ghost btn-sm" id="clear-recent">Wyczyść historię</button>
+          </div>
+          <div class="fav-columns">
+            <div class="fav-col"><h3>⭐ Ulubione</h3><div id="favorites-list"></div></div>
+            <div class="fav-col"><h3>🕘 Ostatnio otwarte</h3><div id="recent-list"></div></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- ============ LIGHTBOX ============ -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd media" hidden>
+      <button type="button" class="lb-close" id="lb-close" aria-label="Zamknij">✕</button>
+      <button type="button" class="lb-arrow lb-prev" id="lb-prev" aria-label="Poprzednie">‹</button>
+      <figure class="lb-stage" id="lb-stage"></figure>
+      <button type="button" class="lb-arrow lb-next" id="lb-next" aria-label="Następne">›</button>
+      <div class="lb-meta" id="lb-meta"></div>
+      <div class="lb-actions" id="lb-actions"></div>
+    </div>
+
+    <!-- ============ WEBSITE PREVIEW MODAL ============ -->
+    <div class="site-modal" id="site-modal" role="dialog" aria-modal="true" aria-label="Podgląd strony" hidden>
+      <div class="site-modal-head"><strong id="site-modal-title">Podgląd</strong><div><a class="btn btn-ghost btn-sm" id="site-modal-open" href="#" target="_blank" rel="noopener">Open live ↗</a><button type="button" class="icon-btn" id="site-modal-close" aria-label="Zamknij">✕</button></div></div>
+      <iframe class="site-modal-frame" id="site-modal-frame" title="Podgląd strony" sandbox="allow-scripts allow-same-origin allow-forms allow-popups" loading="lazy" referrerpolicy="no-referrer"></iframe>
+      <p class="site-modal-note">Jeśli strona blokuje osadzanie (X-Frame-Options / CSP), kliknij „Open live ↗” — podgląd pojawi się w nowej karcie.</p>
+    </div>
 
     <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
   </body>

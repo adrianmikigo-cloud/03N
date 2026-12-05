@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T02:17:56Z",
+  "generatedAt": "2026-12-05T02:19:12Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
   "count": 31,
@@ -543,9 +543,15 @@
           "date": "2026-12-04T19:42:16Z",
           "message": "Add files via upload",
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/2dcaad3da6c9b532b01d3bd6c78dfb40c61eda2b"
+        },
+        {
+          "sha": "5e2c3e8",
+          "date": "2026-12-04T18:04:52Z",
+          "message": "Add files via upload",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/5e2c3e827fef76f7aae444462bc4dd9449144e7d"
         }
       ],
-      "updatedAt": "2026-12-05T01:33:21Z"
+      "updatedAt": "2026-12-05T02:18:59Z"
     },
     {
       "id": "59a5a1607f0c",
@@ -823,13 +829,6 @@
       "docsCount": 3,
       "totalSize": 87332477,
       "subfolders": [
-        "01_SOURCE",
-        "02_SHOTS_16_9",
-        "03_SHOTS_9_16",
-        "04_CLOSE_UPS",
-        "05_ACTION",
-        "06_CINEMATIC",
-        "07_TRANSITIONS",
         "08_FINAL_RENDERS",
         "09_THUMBNAILS",
         "10_TRAILER_BUILD",
@@ -1226,8 +1225,21 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "recentCommits": [
+        {
+          "sha": "9100cb8",
+          "date": "2026-12-05T02:18:38Z",
+          "message": "feat(command-center): upgrade 03N root index.html to ULTIMATE COMMAND CENTER with dense dashboard & /data/*.json indexes",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/9100cb8eff01159780e1a0a35145e3b2eeac99f7"
+        },
+        {
+          "sha": "045e555",
+          "date": "2026-12-04T17:55:21Z",
+          "message": "Format studio source for maintainable modular development",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/045e5552bd932a610be8ee7bfa7b685c4805192c"
+        }
+      ],
+      "updatedAt": "2026-12-05T02:18:38Z"
     },
     {
       "id": "7cf11c97c749",
@@ -1262,8 +1274,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "d30e9ac0e93f",
@@ -1299,7 +1318,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "94ba1c65d9d8",
@@ -1334,8 +1353,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "3a6081cddb1d",
@@ -1370,8 +1396,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "2f6b27ff7fd3",
@@ -1407,7 +1440,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "a493f8a8f7d6",
@@ -1443,7 +1476,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "1f1107dc7c9c",
@@ -1478,8 +1511,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "064de2d4ad41",
@@ -1514,8 +1554,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "2b0d4a45ba5d",
@@ -1551,7 +1598,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "9ad797f32465",
@@ -1586,8 +1633,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "06c7416353b5",
@@ -1622,8 +1676,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "1537ecf898a8",
@@ -1706,8 +1767,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "recentCommits": [
+        {
+          "sha": "4b19b5b",
+          "date": "2026-12-04T17:55:09Z",
+          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+        }
+      ],
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "b8631912307d",
@@ -1791,7 +1859,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "0f7bfddbe6c0",
@@ -1875,7 +1943,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "8bd27feb17d2",
@@ -1959,7 +2027,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "871f3b8c11f5",
@@ -2043,7 +2111,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "8b50af38fc09",
@@ -2127,7 +2195,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "c4a9443433a1",
@@ -2211,7 +2279,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     },
     {
       "id": "8f69b882181c",
@@ -2295,7 +2363,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T18:29:15Z"
+      "updatedAt": "2026-12-04T17:55:09Z"
     }
   ]
 }

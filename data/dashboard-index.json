@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T02:17:56Z",
+  "generatedAt": "2026-12-05T02:19:12Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
   "branch": "main",
   "pagesBase": "https://adrianmikigo-cloud.github.io/03N",
   "githubBase": "https://github.com/adrianmikigo-cloud/03N",
   "latestCommit": {
-    "sha": "ed08188",
-    "fullSha": "ed08188be3c7db47534052d4e4421c3925f323e7",
-    "date": "2026-12-05T01:59:51Z",
+    "sha": "c8eebe3",
+    "fullSha": "c8eebe3a6482bf67c90d612add6105a3f21155aa",
+    "date": "2026-12-05T02:18:48Z",
     "author": "Miki",
-    "message": "Merge pull request #27 from adrianmikigo-cloud/arena/31a42ecc-03n",
+    "message": "Merge pull request #28 from adrianmikigo-cloud/arena/1f80e94b-03n",
     "filesCount": 0,
     "addedFiles": [],
     "modifiedFiles": [],
-    "url": "https://github.com/adrianmikigo-cloud/03N/commit/ed08188be3c7db47534052d4e4421c3925f323e7"
+    "url": "https://github.com/adrianmikigo-cloud/03N/commit/c8eebe3a6482bf67c90d612add6105a3f21155aa"
   },
   "stats": {
     "totalProjects": 31,
@@ -77,7 +77,7 @@
       "sizeKb": 232437,
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-05T01:59:51Z",
+      "pushedAt": "2026-12-05T02:18:48Z",
       "updatedAt": "2026-12-04T21:20:33Z",
       "topics": []
     },
@@ -270,6 +270,43 @@
     }
   ],
   "recentCommits": [
+    {
+      "sha": "c8eebe3",
+      "fullSha": "c8eebe3a6482bf67c90d612add6105a3f21155aa",
+      "date": "2026-12-05T02:18:48Z",
+      "author": "Miki",
+      "message": "Merge pull request #28 from adrianmikigo-cloud/arena/1f80e94b-03n",
+      "filesCount": 0,
+      "addedFiles": [],
+      "modifiedFiles": [],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/c8eebe3a6482bf67c90d612add6105a3f21155aa"
+    },
+    {
+      "sha": "9100cb8",
+      "fullSha": "9100cb8eff01159780e1a0a35145e3b2eeac99f7",
+      "date": "2026-12-05T02:18:38Z",
+      "author": "adrianmikigo-cloud",
+      "message": "feat(command-center): upgrade 03N root index.html to ULTIMATE COMMAND CENTER with dense dashboard & /data/*.json indexes",
+      "filesCount": 13,
+      "addedFiles": [
+        "assets/css/command-center.css",
+        "assets/js/command-center.js",
+        "data/dashboard-index.json",
+        "data/files-index.json",
+        "data/links-index.json",
+        "data/media-index.json",
+        "data/projects-index.json",
+        "data/websites-index.json"
+      ],
+      "modifiedFiles": [
+        ".github/workflows/pages.yml",
+        ".github/workflows/update-media-gallery.yml",
+        "15-DOCUMENTATION/tests/dashboard.cjs",
+        "index.html",
+        "scripts/build_command_center.py"
+      ],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/9100cb8eff01159780e1a0a35145e3b2eeac99f7"
+    },
     {
       "sha": "ed08188",
       "fullSha": "ed08188be3c7db47534052d4e4421c3925f323e7",
@@ -588,45 +625,27 @@
         "01-WEBSITES/NATAN-STUDIO-ANIME/shots/index.html"
       ],
       "url": "https://github.com/adrianmikigo-cloud/03N/commit/fc212e9a6aa2fdb6b125a7b5f1ab6295b78fb919"
-    },
-    {
-      "sha": "3fd6ff5",
-      "fullSha": "3fd6ff5c37b8298759c67b4aeba81bb708a71088",
-      "date": "2026-12-05T00:27:14Z",
-      "author": "Miki",
-      "message": "Merge pull request #18 from adrianmikigo-cloud/arena/1f80e94b-03n",
-      "filesCount": 0,
-      "addedFiles": [],
-      "modifiedFiles": [],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/3fd6ff5c37b8298759c67b4aeba81bb708a71088"
-    },
-    {
-      "sha": "8ac21ad",
-      "fullSha": "8ac21ad01edb79d5247ac41bd5d3b8d97fa63cfd",
-      "date": "2026-12-05T00:26:55Z",
-      "author": "adrianmikigo-cloud",
-      "message": "feat(pages): add automatic GitHub repo IMAGE LIBRARY scanner & GOOGLE FLOW RAW originals site",
-      "filesCount": 12,
-      "addedFiles": [
-        "google-flow.html",
-        "google-flow/app.js",
-        "google-flow/index.html",
-        "google-flow/style.css",
-        "image-library.html",
-        "image-library/app.js",
-        "image-library/index.html",
-        "image-library/style.css"
-      ],
-      "modifiedFiles": [
-        ".github/workflows/pages.yml",
-        "01-WEBSITES/NATAN-STUDIO-ANIME/content/content.json",
-        "assets/js/app.js",
-        "assets/js/projects.js"
-      ],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/8ac21ad01edb79d5247ac41bd5d3b8d97fa63cfd"
     }
   ],
   "recentActivity": [
+    {
+      "id": "b875b9d3ced1",
+      "type": "commit",
+      "title": "Merge pull request #28 from adrianmikigo-cloud/arena/1f80e94b-03n",
+      "detail": "Miki · 0 plików · c8eebe3",
+      "date": "2026-12-05T02:18:48Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/c8eebe3a6482bf67c90d612add6105a3f21155aa",
+      "path": ""
+    },
+    {
+      "id": "cde638b0e6b6",
+      "type": "project",
+      "title": "feat(command-center): upgrade 03N root index.html to ULTIMATE COMMAND CENTER with dense dashboard & /data/*.json indexes",
+      "detail": "adrianmikigo-cloud · 13 plików · 9100cb8",
+      "date": "2026-12-05T02:18:38Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/9100cb8eff01159780e1a0a35145e3b2eeac99f7",
+      "path": "assets/css/command-center.css"
+    },
     {
       "id": "7556746926bf",
       "type": "commit",
@@ -1022,24 +1041,6 @@
       "detail": "Miki · 0 plików · 15ea8ff",
       "date": "2026-12-04T21:09:16Z",
       "url": "https://github.com/adrianmikigo-cloud/03N/commit/15ea8ff00aad9d9cb64ce4d1fb83283889284ac6",
-      "path": ""
-    },
-    {
-      "id": "d599ae592d1e",
-      "type": "website",
-      "title": "feat(pages): unify all today's NATAN STUDIO ANIME deliverables on GitHub Pages",
-      "detail": "adrianmikigo-cloud · 12 plików · 14e73b5",
-      "date": "2026-12-04T21:08:59Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/14e73b5b0403f27ecead8c95dc9800b706fe9595",
-      "path": "anime.html"
-    },
-    {
-      "id": "0344f20084bc",
-      "type": "commit",
-      "title": "Merge pull request #13 from adrianmikigo-cloud/arena/96f55916-03n",
-      "detail": "Miki · 0 plików · 3072a94",
-      "date": "2026-12-04T21:03:01Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/3072a9474470940260f3655109ba2720d76885e2",
       "path": ""
     },
     {

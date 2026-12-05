@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T20:06:32Z",
+  "generatedAt": "2026-12-05T21:22:28Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
   "branch": "main",
   "pagesBase": "https://adrianmikigo-cloud.github.io/03N",
   "githubBase": "https://github.com/adrianmikigo-cloud/03N",
   "latestCommit": {
-    "sha": "10488d5",
-    "fullSha": "10488d5a7ac53bbcb12e0edc92d745e16438be05",
-    "date": "2026-12-05T20:06:06Z",
+    "sha": "7b7d708",
+    "fullSha": "7b7d7088e7f5a17279b30924686bb3287a21ceae",
+    "date": "2026-12-05T21:21:55Z",
     "author": "Miki",
-    "message": "Merge pull request #34 from adrianmikigo-cloud/arena/41d483c8-03n",
+    "message": "Merge pull request #35 from adrianmikigo-cloud/arena/41d483c8-03n",
     "filesCount": 0,
     "addedFiles": [],
     "modifiedFiles": [],
-    "url": "https://github.com/adrianmikigo-cloud/03N/commit/10488d5a7ac53bbcb12e0edc92d745e16438be05"
+    "url": "https://github.com/adrianmikigo-cloud/03N/commit/7b7d7088e7f5a17279b30924686bb3287a21ceae"
   },
   "stats": {
-    "totalProjects": 33,
+    "totalProjects": 34,
     "websites": 11,
     "githubPages": 20,
     "repositories": 14,
-    "videos": 62,
-    "images": 261,
+    "videos": 63,
+    "images": 262,
     "animations": 0,
     "audio": 7,
     "documents": 176,
     "googleFlow": 31,
     "games": 1,
     "tools": 12,
-    "totalFiles": 710,
-    "totalLinks": 51,
-    "totalDirectories": 535
+    "totalFiles": 715,
+    "totalLinks": 52,
+    "totalDirectories": 537
   },
   "mediaCategoryCounts": {
     "DOCUMENTS": 176,
-    "ANIME": 416,
-    "IMAGES": 261,
-    "POSTERS": 40,
-    "VIDEOS": 62,
+    "ANIME": 418,
+    "IMAGES": 262,
+    "POSTERS": 41,
+    "VIDEOS": 63,
     "CHARACTERS": 66,
     "AUDIO": 7,
     "SCENES": 284,
@@ -58,10 +58,10 @@
       "hasPages": true,
       "defaultBranch": "main",
       "language": "JavaScript",
-      "sizeKb": 0,
+      "sizeKb": 482081,
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-05T19:53:26Z",
+      "pushedAt": "2026-12-05T20:46:05Z",
       "updatedAt": "2026-12-05T19:53:32Z",
       "topics": []
     },
@@ -92,10 +92,10 @@
       "hasPages": true,
       "defaultBranch": "main",
       "language": "JavaScript",
-      "sizeKb": 259247,
+      "sizeKb": 306905,
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-05T20:06:07Z",
+      "pushedAt": "2026-12-05T21:21:56Z",
       "updatedAt": "2026-12-04T21:20:33Z",
       "topics": []
     },
@@ -288,6 +288,52 @@
     }
   ],
   "recentCommits": [
+    {
+      "sha": "7b7d708",
+      "fullSha": "7b7d7088e7f5a17279b30924686bb3287a21ceae",
+      "date": "2026-12-05T21:21:55Z",
+      "author": "Miki",
+      "message": "Merge pull request #35 from adrianmikigo-cloud/arena/41d483c8-03n",
+      "filesCount": 0,
+      "addedFiles": [],
+      "modifiedFiles": [],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/7b7d7088e7f5a17279b30924686bb3287a21ceae"
+    },
+    {
+      "sha": "fa00f09",
+      "fullSha": "fa00f09881ab156c0924fd13e822a29665fa6e2b",
+      "date": "2026-12-05T21:21:38Z",
+      "author": "adrianmikigo-cloud",
+      "message": "feat(FX): 13 efektow animacji — 39 s reel 1080p, parallax warstwowy (zweryfikowany), halftone z kropkami",
+      "filesCount": 4,
+      "addedFiles": [
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/fx-reel-13-efektow.mp4",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/fx-reel.report.json",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/poster.jpg",
+        "05-AI-GENERATION/fx-reel/build_fx_reel.py"
+      ],
+      "modifiedFiles": [],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/fa00f09881ab156c0924fd13e822a29665fa6e2b"
+    },
+    {
+      "sha": "ba9f12e",
+      "fullSha": "ba9f12e00f935ea48b63cbb0ebcfea151e59c2bf",
+      "date": "2026-12-05T20:06:33Z",
+      "author": "github-actions[bot]",
+      "message": "chore(media-index): auto-update media & command center indexes [skip ci]",
+      "filesCount": 7,
+      "addedFiles": [],
+      "modifiedFiles": [
+        "data/dashboard-index.json",
+        "data/files-index.json",
+        "data/links-index.json",
+        "data/media-index.json",
+        "data/projects-index.json",
+        "data/websites-index.json",
+        "media-index.json"
+      ],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/ba9f12e00f935ea48b63cbb0ebcfea151e59c2bf"
+    },
     {
       "sha": "10488d5",
       "fullSha": "10488d5a7ac53bbcb12e0edc92d745e16438be05",
@@ -701,48 +747,46 @@
       "addedFiles": [],
       "modifiedFiles": [],
       "url": "https://github.com/adrianmikigo-cloud/03N/commit/ed08188be3c7db47534052d4e4421c3925f323e7"
-    },
-    {
-      "sha": "bfa857e",
-      "fullSha": "bfa857e25b001119bcbfd1d7f541c68fbb1f8069",
-      "date": "2026-12-05T01:59:44Z",
-      "author": "adrianmikigo-cloud",
-      "message": "repo-explorer: folder cards show recursive file/photo/video counts",
-      "filesCount": 1,
-      "addedFiles": [],
-      "modifiedFiles": [
-        "repo-explorer/app.js"
-      ],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/bfa857e25b001119bcbfd1d7f541c68fbb1f8069"
-    },
-    {
-      "sha": "bfa7ec7",
-      "fullSha": "bfa7ec7f0d8ed2a62fbf198ef7604afed204571f",
-      "date": "2026-12-05T01:58:34Z",
-      "author": "Miki",
-      "message": "Merge pull request #26 from adrianmikigo-cloud/arena/31a42ecc-03n",
-      "filesCount": 0,
-      "addedFiles": [],
-      "modifiedFiles": [],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/bfa7ec7f0d8ed2a62fbf198ef7604afed204571f"
-    },
-    {
-      "sha": "78a3598",
-      "fullSha": "78a359843a9c417e532a191e076d4ade427ca8fc",
-      "date": "2026-12-05T01:58:13Z",
-      "author": "adrianmikigo-cloud",
-      "message": "REPO EXPLORER v2.0: GITHUB VISUAL COMMAND CENTER",
-      "filesCount": 3,
-      "addedFiles": [],
-      "modifiedFiles": [
-        "repo-explorer/app.js",
-        "repo-explorer/index.html",
-        "repo-explorer/style.css"
-      ],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/78a359843a9c417e532a191e076d4ade427ca8fc"
     }
   ],
   "recentActivity": [
+    {
+      "id": "d0894f63215a",
+      "type": "commit",
+      "title": "Merge pull request #35 from adrianmikigo-cloud/arena/41d483c8-03n",
+      "detail": "Miki · 0 plików · 7b7d708",
+      "date": "2026-12-05T21:21:55Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/7b7d7088e7f5a17279b30924686bb3287a21ceae",
+      "path": ""
+    },
+    {
+      "id": "8a2c89a17311",
+      "type": "video",
+      "title": "feat(FX): 13 efektow animacji — 39 s reel 1080p, parallax warstwowy (zweryfikowany), halftone z kropkami",
+      "detail": "adrianmikigo-cloud · 4 plików · fa00f09",
+      "date": "2026-12-05T21:21:38Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/fa00f09881ab156c0924fd13e822a29665fa6e2b",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/fx-reel-13-efektow.mp4"
+    },
+    {
+      "id": "cf00b4d91e14",
+      "type": "video",
+      "title": "Wideo: fx reel 13 efektow",
+      "detail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx · MP4 · 42.24 MB",
+      "date": "2026-12-05T21:21:38Z",
+      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/fx-reel-13-efektow.mp4",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/fx-reel-13-efektow.mp4",
+      "thumbnail": "assets/media-thumbs/c25705bcc5f5.jpg"
+    },
+    {
+      "id": "6aa83a673e20",
+      "type": "commit",
+      "title": "chore(media-index): auto-update media & command center indexes [skip ci]",
+      "detail": "github-actions[bot] · 7 plików · ba9f12e",
+      "date": "2026-12-05T20:06:33Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/ba9f12e00f935ea48b63cbb0ebcfea151e59c2bf",
+      "path": "data/dashboard-index.json"
+    },
     {
       "id": "fa7169ab878c",
       "type": "commit",
@@ -962,16 +1006,6 @@
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_46_DOUBLE_EXPOSURE.jpg"
     },
     {
-      "id": "484af223f08c",
-      "type": "video",
-      "title": "Wideo: SHOT 45 GLITCH MOMENT",
-      "detail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/renders · MP4 · 0.93 MB",
-      "date": "2026-12-05T18:22:14Z",
-      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/renders/SHOT_45_GLITCH_MOMENT.mp4",
-      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/renders/SHOT_45_GLITCH_MOMENT.mp4",
-      "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_45_GLITCH_MOMENT.jpg"
-    },
-    {
       "id": "faca96a1c698",
       "type": "commit",
       "title": "chore(media-index): auto-update media & command center indexes [skip ci]",
@@ -1150,33 +1184,6 @@
       "date": "2026-12-05T01:45:36Z",
       "url": "https://github.com/adrianmikigo-cloud/03N/commit/65a0ac24d95dd93ed37ccde5818836a4d2126bac",
       "path": "assets/media-thumbs/d639f5be74d4.jpg"
-    },
-    {
-      "id": "3e03bf588ab0",
-      "type": "commit",
-      "title": "Merge pull request #23 from adrianmikigo-cloud/arena/1f80e94b-03n",
-      "detail": "Miki · 0 plików · 517f83a",
-      "date": "2026-12-05T01:45:08Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/517f83a9194f9e64a72e62234ae67fd1c74b17c3",
-      "path": ""
-    },
-    {
-      "id": "06bc6b9c9bab",
-      "type": "video",
-      "title": "test(auto-media): add FLOW_SCENE_051_TEST.mp4 in new GOOGLE-FLOW/AUTO-TEST folder (no manual index edit)",
-      "detail": "adrianmikigo-cloud · 1 plików · 9bd4322",
-      "date": "2026-12-05T01:44:59Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/9bd43227602189db63ce7240c68ac29ab1e2f873",
-      "path": "GOOGLE-FLOW/AUTO-TEST/FLOW_SCENE_051_TEST.mp4"
-    },
-    {
-      "id": "612408352f31",
-      "type": "commit",
-      "title": "chore(media-index): auto-update media gallery index [skip ci]",
-      "detail": "github-actions[bot] · 1 plików · 36c7d04",
-      "date": "2026-12-05T01:44:34Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/36c7d0401c2be060e773abb40554a9d39680aba6",
-      "path": "media-index.json"
     }
   ]
 }

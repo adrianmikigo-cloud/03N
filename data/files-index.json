@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T20:06:32Z",
+  "generatedAt": "2026-12-05T21:22:28Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
-  "count": 710,
+  "count": 715,
   "items": [
     {
       "path": ".gitignore",
@@ -29,7 +29,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 0,
-      "updatedAt": "2026-12-04T18:29:15Z",
+      "updatedAt": "2026-12-05T21:22:11Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -197,7 +197,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 0,
-      "updatedAt": "2026-12-04T18:21:09Z",
+      "updatedAt": "2026-12-05T21:22:11Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -3240,6 +3240,48 @@
       "type": "file"
     },
     {
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/fx-reel-13-efektow.mp4",
+      "name": "fx-reel-13-efektow.mp4",
+      "ext": "mp4",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "repo": "03N",
+      "group": "VIDEOS",
+      "category": "VIDEOS",
+      "size": 44293083,
+      "updatedAt": "2026-12-05T21:21:38Z",
+      "thumbnail": "assets/media-thumbs/c25705bcc5f5.jpg",
+      "type": "video"
+    },
+    {
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/fx-reel.report.json",
+      "name": "fx-reel.report.json",
+      "ext": "json",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "repo": "03N",
+      "group": "JSON",
+      "category": "JSON",
+      "size": 410,
+      "updatedAt": "2026-12-05T21:21:38Z",
+      "thumbnail": "",
+      "type": "file"
+    },
+    {
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/poster.jpg",
+      "name": "poster.jpg",
+      "ext": "jpg",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx",
+      "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "repo": "03N",
+      "group": "IMAGES",
+      "category": "IMAGES",
+      "size": 111055,
+      "updatedAt": "2026-12-05T21:21:38Z",
+      "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/poster.jpg",
+      "type": "image"
+    },
+    {
       "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/icons/arrow-down.svg",
       "name": "arrow-down.svg",
       "ext": "svg",
@@ -3249,7 +3291,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 200,
-      "updatedAt": "2026-12-04T18:21:09Z",
+      "updatedAt": "2026-12-05T21:22:11Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/icons/arrow-down.svg",
       "type": "image"
     },
@@ -3263,7 +3305,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 239,
-      "updatedAt": "2026-12-04T18:21:09Z",
+      "updatedAt": "2026-12-05T21:22:11Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/icons/close.svg",
       "type": "image"
     },
@@ -3277,7 +3319,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 307,
-      "updatedAt": "2026-12-04T18:21:09Z",
+      "updatedAt": "2026-12-05T21:22:11Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/icons/fullscreen.svg",
       "type": "image"
     },
@@ -3291,7 +3333,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 237,
-      "updatedAt": "2026-12-04T18:21:09Z",
+      "updatedAt": "2026-12-05T21:22:11Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/icons/play.svg",
       "type": "image"
     },
@@ -3319,7 +3361,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 1070,
-      "updatedAt": "2026-12-04T18:21:09Z",
+      "updatedAt": "2026-12-05T21:22:11Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/placeholder.svg",
       "type": "image"
     },
@@ -4873,7 +4915,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 600,
-      "updatedAt": "2026-12-04T18:21:09Z",
+      "updatedAt": "2026-12-05T21:22:11Z",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/logos/logo.svg",
       "type": "image"
     },
@@ -6441,7 +6483,7 @@
       "group": "VIDEOS",
       "category": "VIDEOS",
       "size": 7044099,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "assets/media-thumbs/0549ae45d497.jpg",
       "type": "video"
     },
@@ -6497,7 +6539,7 @@
       "group": "OTHER",
       "category": "OTHER",
       "size": 0,
-      "updatedAt": "2026-12-04T18:21:09Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -6623,7 +6665,7 @@
       "group": "JSON",
       "category": "JSON",
       "size": 2655,
-      "updatedAt": "2026-12-04T18:21:09Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7029,7 +7071,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 2119,
-      "updatedAt": "2026-12-04T18:21:09Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7043,7 +7085,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 13286,
-      "updatedAt": "2026-12-04T18:21:09Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7057,7 +7099,7 @@
       "group": "CSS",
       "category": "CSS",
       "size": 3217,
-      "updatedAt": "2026-12-04T18:21:09Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7435,7 +7477,7 @@
       "group": "JS",
       "category": "JS",
       "size": 6913,
-      "updatedAt": "2026-12-04T18:21:09Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7561,7 +7603,7 @@
       "group": "JS",
       "category": "JS",
       "size": 2492,
-      "updatedAt": "2026-12-04T18:21:09Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -7617,7 +7659,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 635,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7631,7 +7673,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 637,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7645,7 +7687,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 636,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7659,7 +7701,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 637,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7673,7 +7715,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 644,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -7986,6 +8028,20 @@
       "type": "file"
     },
     {
+      "path": "05-AI-GENERATION/fx-reel/build_fx_reel.py",
+      "name": "build_fx_reel.py",
+      "ext": "py",
+      "folder": "05-AI-GENERATION/fx-reel",
+      "project": "05-AI-GENERATION/fx-reel",
+      "repo": "03N",
+      "group": "OTHER",
+      "category": "OTHER",
+      "size": 14508,
+      "updatedAt": "2026-12-05T21:21:38Z",
+      "thumbnail": "",
+      "type": "file"
+    },
+    {
       "path": "05-AI-GENERATION/natan-25d/build_parallax.py",
       "name": "build_parallax.py",
       "ext": "py",
@@ -8093,7 +8149,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 622,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8107,7 +8163,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 643,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8121,7 +8177,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 638,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8205,7 +8261,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 634,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8219,7 +8275,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 777,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8233,7 +8289,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1213,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8247,7 +8303,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 141,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8261,7 +8317,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8275,7 +8331,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 169,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8289,7 +8345,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 147,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8303,7 +8359,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 157,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8317,7 +8373,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 159,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8331,7 +8387,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1196,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8345,7 +8401,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 155,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8359,7 +8415,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8373,7 +8429,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 154,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8387,7 +8443,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 162,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8401,7 +8457,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 151,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8415,7 +8471,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 154,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8429,7 +8485,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1163,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8443,7 +8499,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 142,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8457,7 +8513,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8471,7 +8527,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 164,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8485,7 +8541,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 144,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8499,7 +8555,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 146,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8513,7 +8569,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 137,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8527,7 +8583,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1205,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8541,7 +8597,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 133,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8555,7 +8611,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8569,7 +8625,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 167,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8583,7 +8639,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 161,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8597,7 +8653,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 146,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8611,7 +8667,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 147,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8625,7 +8681,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1182,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8639,7 +8695,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 149,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8653,7 +8709,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8667,7 +8723,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 162,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8681,7 +8737,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 143,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8695,7 +8751,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 149,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8709,7 +8765,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 136,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8723,7 +8779,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1218,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8737,7 +8793,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 172,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8751,7 +8807,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8765,7 +8821,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 163,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8779,7 +8835,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 142,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8793,7 +8849,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 142,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8807,7 +8863,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 150,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8821,7 +8877,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1118,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8835,7 +8891,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 143,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8849,7 +8905,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8863,7 +8919,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 148,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8877,7 +8933,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 136,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8891,7 +8947,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 139,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8905,7 +8961,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 129,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8919,7 +8975,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1144,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8933,7 +8989,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 142,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8947,7 +9003,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 240,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8961,7 +9017,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 158,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8975,7 +9031,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 147,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -8989,7 +9045,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 150,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9003,7 +9059,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 124,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9017,7 +9073,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 631,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9031,7 +9087,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 636,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9045,7 +9101,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 644,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9059,7 +9115,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 637,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9171,7 +9227,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 3152,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9185,7 +9241,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 4577,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9199,7 +9255,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1420,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9213,7 +9269,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1288,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9227,7 +9283,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 1260,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9269,7 +9325,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 6107,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "document"
     },
@@ -9325,7 +9381,7 @@
       "group": "IMAGES",
       "category": "IMAGES",
       "size": 185,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "assets/img/mark.svg",
       "type": "image"
     },
@@ -9494,6 +9550,20 @@
       "category": "IMAGES",
       "size": 38644,
       "updatedAt": "2026-12-05T01:43:55Z",
+      "thumbnail": "",
+      "type": "file"
+    },
+    {
+      "path": "assets/media-thumbs/c25705bcc5f5.jpg",
+      "name": "c25705bcc5f5.jpg",
+      "ext": "jpg",
+      "folder": "assets/media-thumbs",
+      "project": "assets",
+      "repo": "03N",
+      "group": "IMAGES",
+      "category": "IMAGES",
+      "size": 60813,
+      "updatedAt": "2026-12-05T21:22:27Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9744,8 +9814,8 @@
       "repo": "03N",
       "group": "JSON",
       "category": "JSON",
-      "size": 361039,
-      "updatedAt": "2026-12-05T19:56:42Z",
+      "size": 362669,
+      "updatedAt": "2026-12-05T20:06:33Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9899,7 +9969,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 2206,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9913,7 +9983,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 6166,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9927,7 +9997,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 3082,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "file"
     },
@@ -9941,7 +10011,7 @@
       "group": "DOCUMENTS",
       "category": "DOCUMENTS",
       "size": 4446,
-      "updatedAt": "2026-12-05T20:06:18Z",
+      "updatedAt": "2026-12-05T21:22:12Z",
       "thumbnail": "",
       "type": "file"
     }

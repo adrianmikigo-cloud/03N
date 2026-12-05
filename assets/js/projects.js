@@ -67,6 +67,18 @@ const PROJECTS = [
     githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
   },
   {
+    name: "REPOSITORY EXPLORER — Wgląd do Repozytoriów przez Pages",
+    category: "Tools & Software",
+    description:
+      "Strona WWW dająca podgląd wszystkich publicznych repozytoriów adrianmikigo-cloud przez GitHub Pages: drzewo plików, live podgląd kodu/zdjęć/wideo, commity i szybkie linki.",
+    status: "Completed",
+    preview: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/preview.png",
+    tech: ["GitHub REST API", "Live File Preview", "All Repos"],
+    folder: "repo-explorer",
+    liveUrl: "repo-explorer/",
+    githubUrl: "https://github.com/adrianmikigo-cloud/03N/tree/main/repo-explorer",
+  },
+  {
     name: "IMAGE LIBRARY — Complete 03N Repository Image Scanner",
     category: "Tools & Software",
     description:

@@ -256,6 +256,14 @@ function bindShotsGallery() {
 }
 const TODAY_RELEASES = [
   {
+    badge: "WGLĄD DO REPO · PAGES",
+    title: "REPOSITORY EXPLORER — Wszystkie Repozytoria & Linki",
+    desc: "Przeglądaj wszystkie publiczne repozytoria adrianmikigo-cloud przez Pages: drzewo folderów, podgląd kodu/obrazów/wideo, commity i centrum linków 03N.",
+    thumb: "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/preview.png",
+    href: "repo-explorer/",
+    cta: "Otwórz Repo Explorer ↗",
+  },
+  {
     badge: "GITHUB API · ALL REPO IMAGES",
     title: "IMAGE LIBRARY — Skaner Całego Repozytorium 03N",
     desc: "Automatyczny centralny katalog WSZYSTKICH zdjęć w repozytorium 03N (Git Trees API recursive=1): wszystkie foldery, projekty, formaty, ulubione i Lightbox.",

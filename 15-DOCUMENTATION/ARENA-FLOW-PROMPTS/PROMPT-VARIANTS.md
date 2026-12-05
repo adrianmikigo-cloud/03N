@@ -12,7 +12,7 @@ Pracujesz w repo adrianmikigo-cloud/03N, branch sesji.
 
 ZADANIE: Zbuduj podstronę /01-WEBSITES/NATAN-STUDIO-ANIME/flow-lab/
 — biblioteka promptów Google Flow z 21 środowisk (dane z
-01-WEBSITES/NATAN-STUDIO-ANIME/content/ oraz NATAN_STUDIO/ENVIRONMENTS/).
+01-WEBSITES/NATAN-STUDIO-ANIME/content/ oraz 01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/).
 Wymagania:
 - jedno źródło danych JSON, brak duplikacji promptów w HTML
 - karta: miniatura 16:9, nazwa ENV, opis PL/EN/DE, prompt EN, przycisk Kopiuj

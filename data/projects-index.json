@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T10:11:03Z",
+  "generatedAt": "2026-12-05T18:23:46Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
   "count": 31,
@@ -19,7 +19,7 @@
         "CSS3",
         "JavaScript"
       ],
-      "thumbnail": "assets/media-thumbs/0f9113f07c7d.jpg",
+      "thumbnail": "assets/img/mark.svg",
       "liveUrl": "https://adrianmikigo-cloud.github.io/03N/google-flow/",
       "localHref": "google-flow/",
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/google-flow",
@@ -29,24 +29,11 @@
       "videosCount": 0,
       "imagesCount": 0,
       "docsCount": 0,
-      "totalSize": 38695,
+      "totalSize": 38692,
       "subfolders": [],
       "sampleMedia": [],
-      "recentCommits": [
-        {
-          "sha": "0909a0f",
-          "date": "2026-12-05T01:24:11Z",
-          "message": "feat(pages): add REPOSITORY EXPLORER website for live multi-repo & Pages browsing",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/0909a0f794fa7774fffb9f381ec71a997b3af94f"
-        },
-        {
-          "sha": "8ac21ad",
-          "date": "2026-12-05T00:26:55Z",
-          "message": "feat(pages): add automatic GitHub repo IMAGE LIBRARY scanner & GOOGLE FLOW RAW originals site",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/8ac21ad01edb79d5247ac41bd5d3b8d97fa63cfd"
-        }
-      ],
-      "updatedAt": "2026-12-05T01:43:55Z"
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "0fe89c69ddcb",
@@ -72,24 +59,11 @@
       "videosCount": 0,
       "imagesCount": 0,
       "docsCount": 0,
-      "totalSize": 79382,
+      "totalSize": 79043,
       "subfolders": [],
       "sampleMedia": [],
-      "recentCommits": [
-        {
-          "sha": "0909a0f",
-          "date": "2026-12-05T01:24:11Z",
-          "message": "feat(pages): add REPOSITORY EXPLORER website for live multi-repo & Pages browsing",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/0909a0f794fa7774fffb9f381ec71a997b3af94f"
-        },
-        {
-          "sha": "8ac21ad",
-          "date": "2026-12-05T00:26:55Z",
-          "message": "feat(pages): add automatic GitHub repo IMAGE LIBRARY scanner & GOOGLE FLOW RAW originals site",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/8ac21ad01edb79d5247ac41bd5d3b8d97fa63cfd"
-        }
-      ],
-      "updatedAt": "2026-12-05T01:24:11Z"
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "2cf4e7418a69",
@@ -105,7 +79,7 @@
         "CSS3",
         "JavaScript"
       ],
-      "thumbnail": "assets/media-thumbs/a42094dc2640.jpg",
+      "thumbnail": "assets/img/mark.svg",
       "liveUrl": "https://adrianmikigo-cloud.github.io/03N/gallery/",
       "localHref": "gallery/",
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/gallery",
@@ -118,15 +92,8 @@
       "totalSize": 44198,
       "subfolders": [],
       "sampleMedia": [],
-      "recentCommits": [
-        {
-          "sha": "e470bb4",
-          "date": "2026-12-05T01:49:27Z",
-          "message": "fix(auto-media): normalize timestamps to UTC so newly uploaded videos always sort #1 in LATEST",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/e470bb4b76887cac27437a47c33e971bafcfc4f2"
-        }
-      ],
-      "updatedAt": "2026-12-05T01:49:27Z"
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "1fedc6701d5c",
@@ -152,30 +119,11 @@
       "videosCount": 0,
       "imagesCount": 0,
       "docsCount": 0,
-      "totalSize": 138247,
+      "totalSize": 138323,
       "subfolders": [],
       "sampleMedia": [],
-      "recentCommits": [
-        {
-          "sha": "bfa857e",
-          "date": "2026-12-05T01:59:44Z",
-          "message": "repo-explorer: folder cards show recursive file/photo/video counts",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/bfa857e25b001119bcbfd1d7f541c68fbb1f8069"
-        },
-        {
-          "sha": "78a3598",
-          "date": "2026-12-05T01:58:13Z",
-          "message": "REPO EXPLORER v2.0: GITHUB VISUAL COMMAND CENTER",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/78a359843a9c417e532a191e076d4ade427ca8fc"
-        },
-        {
-          "sha": "0909a0f",
-          "date": "2026-12-05T01:24:11Z",
-          "message": "feat(pages): add REPOSITORY EXPLORER website for live multi-repo & Pages browsing",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/0909a0f794fa7774fffb9f381ec71a997b3af94f"
-        }
-      ],
-      "updatedAt": "2026-12-05T01:59:44Z"
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "4413b3b212b8",
@@ -191,64 +139,245 @@
         "CSS3",
         "JavaScript",
         "JSON",
-        "Video MP4",
-        "Visual Assets"
+        "Python",
+        "Video MP4"
       ],
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
       "liveUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/",
       "localHref": "01-WEBSITES/NATAN-STUDIO-ANIME/",
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME",
       "readmePath": "01-WEBSITES/NATAN-STUDIO-ANIME/README.md",
-      "readmeExcerpt": "# NATAN STUDIO ANIME\n\nCinematic anime production-studio portfolio for **NATAN STUDIO ANIME** — showcasing original anime created with Google Flow, centered on the flagship series **NATAN: THE HIDDEN WARRIOR**.\n\nStatic website: HTML5 + CSS3 + vanilla JavaScript + JSON content. No build tools, no backend, no database.\n\n## Quick start\n\nThe site loads `content/content.json` with `fetch()`, so it must be served over HTTP (opening `index.html` via `file://` shows a built-in fallback copy instead).\n\nFrom the **repository root**:\n\n```bash\npython3 -m http.server 8000\n```\n\nThen open: <http://localhost:8000/01-WEBSITES/NATAN-STUDIO-ANIME/>\n\n(An equivalent local server, e.g. `npx serve`, works too.)\n\n## Features\n\n- Full-screen cinematic hero with muted background video, particles and letterbox mode\n- Featured project panel (NATAN: THE HIDDEN WARRIOR)\n- Video portfolio with 6 category filters (TRAILERS / EPISODES / ACTION SCENES / CHARACTER SCENES / CINEMATIC MOMENTS / BEHIND THE SCENES) and a cinematic modal player (keyboard: `Esc` closes, `Space` play/pause)\n- Character showcase, episodes (marked **IN PRODUCTION**), about, footer\n- **DESIGN STUDIO** (button, bottom-right): 8 genuinely different layouts × 6 color themes = **48 combinations**\n  - Live preview toggle, RESET DESIGN, SAVE MY DESIGN\n  - Selection persisted in `localStorage` (survives refresh), no page reload on switch\n  - Defaults: layout `cinematic-movie`, theme `midnight-blue`\n- All visible text editable in `content/content.json` (see `content/EDITING-GUIDE.txt`, in Polish)\n- Respects `prefers-reduced-motion`; lazy-loaded videos; no autoplay with sound; responsive down to 320 px\n\n## File structure\n\n```\n01-WEBSITES/NATAN-STUDIO-ANIME/\n├── index.html         the site itself\n├── admin.html         Studio Treści — reorder sections/lists, pick hero background, export final content.json (Polish UI)\n├── assets/video/             natan-rooftop-mask-reveal.mp4 (MAIN HERO — dash + zdejmowanie maski) · natan-cinematic-showcase · natan-discovered · natan-bedroom · warrior-rescue (MP4, 1280×720)\n├── assets/images/posters/    5 klatek-plakatów 16:9 (poster fallback + gallery thumbs)\n├── assets/images/natan/      reference-sheet.png (zatwierdzony arkusz NATANA)\n├── assets/images/screenshots/ 100 klatek z sekwencji AI + screenshots.json (BTS gallery)\n├── assets/images/series/     key-visual.jpg · school.jpg · industrial-building.jpg · ancient-room.jpg (concept arts)\n├── series/natan-the-hidden-warrior/\n│   ├── index.html         official series page (Season 1 hub, adapts to all 8 layouts × 6 themes)\n│   └── screenplay.html    interactive screenplay viewer (search, copy prompts, print)\n├── content/series/season-01/\n│   ├── series.json        all series-page copy (teaser, synopsis, episodes, characters, locations, timeline)\n│   ├── season-overview.md · teaser.md · story-bible.md · character-bible.md · location-bible.md\n│   ├── visual-style-guide.md · continuity-guide.md · production-plan.md\n│   └── episodes/episode-01…05/  screenplay.md + scene-list.json + flow-prompts.md\n├── README.md\n├── assets/\n│   ├── images/        placeholder.svg\n│   ├── thumbnails/    (reserved for video posters you add)\n│   ├── backgrounds/   (reserved for background artwork)\n│   ├── logos/         logo.svg\n│   └── icons/         play.svg, close.svg, fullscreen.svg, arrow-down.svg\n├── content/\n│   ├── content.json        all editable text & data\n│   ├── design-config.json  layouts, themes, defaults\n│   └── EDITING-GUIDE.txt   Polish editing guide\n├── css/               style.css · animations.css · layouts.css · responsive.css\n└── js/                main.js · gallery.js · video-player.js · content-loader.js · design-studio.js\n```\n\n## Asset policy\n\nLarge source videos in `03-ANIMATION/NatanAnime001/` are **referenced, not copied**, via relative paths (`../../03-ANIMATION/NatanAnime001/...`). Works when the whole repository is served (e.g. GitHub Pages from the repo root). See \"Publishing with GitHub Pages\" below.\n\nPlace",
-      "filesCount": 417,
-      "videosCount": 11,
-      "imagesCount": 278,
-      "docsCount": 86,
-      "totalSize": 202272868,
+      "readmeExcerpt": "# NATAN STUDIO ANIME\n\nCinematic anime production-studio portfolio for **NATAN STUDIO ANIME** — showcasing original anime created with Google Flow, centered on the flagship series **NATAN: THE HIDDEN WARRIOR**.\n\nStatic website: HTML5 + CSS3 + vanilla JavaScript + JSON content. No build tools, no backend, no database.\n\n## Quick start\n\nThe site loads `content/content.json` with `fetch()`, so it must be served over HTTP (opening `index.html` via `file://` shows a built-in fallback copy instead).\n\nFrom the **repository root**:\n\n```bash\npython3 -m http.server 8000\n```\n\nThen open: <http://localhost:8000/01-WEBSITES/NATAN-STUDIO-ANIME/>\n\n(An equivalent local server, e.g. `npx serve`, works too.)\n\n## Features\n\n- Full-screen cinematic hero with muted background video, particles and letterbox mode\n- Featured project panel (NATAN: THE HIDDEN WARRIOR)\n- Video portfolio with 6 category filters (TRAILERS / EPISODES / ACTION SCENES / CHARACTER SCENES / CINEMATIC MOMENTS / BEHIND THE SCENES) and a cinematic modal player (keyboard: `Esc` closes, `Space` play/pause)\n- Character showcase, episodes (marked **IN PRODUCTION**), about, footer\n- **DESIGN STUDIO** (button, bottom-right): 8 genuinely different layouts × 6 color themes = **48 combinations**\n  - Live preview toggle, RESET DESIGN, SAVE MY DESIGN\n  - Selection persisted in `localStorage` (survives refresh), no page reload on switch\n  - Defaults: layout `cinematic-movie`, theme `midnight-blue`\n- All visible text editable in `content/content.json` (see `content/EDITING-GUIDE.txt`, in Polish)\n- Respects `prefers-reduced-motion`; lazy-loaded videos; no autoplay with sound; responsive down to 320 px\n\n## File structure\n\n```\n01-WEBSITES/NATAN-STUDIO-ANIME/\n├── index.html         the site itself\n├── admin.html         Studio Treści — reorder sections/lists, pick hero background, export final content.json (Polish UI)\n├── assets/video/             natan-rooftop-mask-reveal.mp4 (MAIN HERO — dash + zdejmowanie maski) · natan-cinematic-showcase · natan-discovered · natan-bedroom · warrior-rescue (MP4, 1280×720)\n├── assets/images/posters/    5 klatek-plakatów 16:9 (poster fallback + gallery thumbs)\n├── assets/images/natan/      reference-sheet.png (zatwierdzony arkusz NATANA)\n├── assets/images/screenshots/ 100 klatek z sekwencji AI + screenshots.json (BTS gallery)\n├── assets/images/series/     key-visual.jpg · school.jpg · industrial-building.jpg · ancient-room.jpg (concept arts)\n├── series/natan-the-hidden-warrior/\n│   ├── index.html         official series page (Season 1 hub, adapts to all 8 layouts × 6 themes)\n│   └── screenplay.html    interactive screenplay viewer (search, copy prompts, print)\n├── content/series/season-01/\n│   ├── series.json        all series-page copy (teaser, synopsis, episodes, characters, locations, timeline)\n│   ├── season-overview.md · teaser.md · story-bible.md · character-bible.md · location-bible.md\n│   ├── visual-style-guide.md · continuity-guide.md · production-plan.md\n│   └── episodes/episode-01…05/  screenplay.md + scene-list.json + flow-prompts.md\n├── README.md\n├── assets/\n│   ├── images/        placeholder.svg\n│   ├── thumbnails/    (reserved for video posters you add)\n│   ├── backgrounds/   (reserved for background artwork)\n│   ├── logos/         logo.svg\n│   └── icons/         play.svg, close.svg, fullscreen.svg, arrow-down.svg\n├── content/\n│   ├── content.json        all editable text & data\n│   ├── design-config.json  layouts, themes, defaults\n│   └── EDITING-GUIDE.txt   Polish editing guide\n├── css/               style.css · animations.css · layouts.css · responsive.css\n└── js/                main.js · gallery.js · video-player.js · content-loader.js · design-studio.js\n```\n\n## Asset policy\n\nThe project is **self-contained** — it has no dependencies outside its own folder:\n\n```\nassets/shots/renders/     45 rendered Full HD shots (16:9 + 9:16)\nassets/shots/thumbs/      45 matching thumbnails\nassets/source-clips/       9 raw Google Flow source clips\nassets/characte",
+      "filesCount": 529,
+      "videosCount": 60,
+      "imagesCount": 323,
+      "docsCount": 88,
+      "totalSize": 303705559,
       "subfolders": [
         "assets",
         "content",
         "css",
+        "docs",
         "js",
         "series",
         "shots"
       ],
       "sampleMedia": [
         {
-          "id": "da73741701a3",
-          "name": "lighting_perspective_atmosphere.txt",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
-          "type": "document",
+          "id": "5afd87ef1e14",
+          "name": "Natan_the_hidden_warrior_observer_f1546876.mp4",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Natan_the_hidden_warrior_observer_f1546876.mp4",
+          "type": "video",
           "thumbnail": ""
         },
         {
-          "id": "2d3f81f28bb8",
-          "name": "preview.png",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/preview.png",
+          "id": "57139857b93c",
+          "name": "Natan_and_Laura_working_together_0c93fb25.mp4",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Natan_and_Laura_working_together_0c93fb25.mp4",
+          "type": "video",
+          "thumbnail": ""
+        },
+        {
+          "id": "d155e00eec08",
+          "name": "Natan_and_Laura_discovered_7ba37003.mp4",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Natan_and_Laura_discovered_7ba37003.mp4",
+          "type": "video",
+          "thumbnail": ""
+        },
+        {
+          "id": "0549ae45d497",
+          "name": "Characters_walking_on_Japanese_s…_24ea3d30.mp4",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/source-clips/Characters_walking_on_Japanese_s…_24ea3d30.mp4",
+          "type": "video",
+          "thumbnail": ""
+        },
+        {
+          "id": "ac1f37244e3f",
+          "name": "SHOT_50_EPIC_FINAL.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg",
           "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/preview.png"
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg"
         },
         {
-          "id": "2e239bf4b172",
-          "name": "main.png",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/main.png",
+          "id": "de3707704255",
+          "name": "SHOT_49_LIGHT_TO_DARK.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_49_LIGHT_TO_DARK.jpg",
           "type": "image",
-          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/main.png"
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_49_LIGHT_TO_DARK.jpg"
         },
         {
-          "id": "c7da7a634033",
-          "name": "google_flow_prompt.txt",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/google_flow_prompt.txt",
-          "type": "document",
-          "thumbnail": ""
+          "id": "5496d5ad0a97",
+          "name": "SHOT_48_CINEMATIC_FLASHBACK.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_48_CINEMATIC_FLASHBACK.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_48_CINEMATIC_FLASHBACK.jpg"
         },
         {
-          "id": "9a56819e030d",
-          "name": "description.txt",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/description.txt",
-          "type": "document",
-          "thumbnail": ""
+          "id": "bf897d697112",
+          "name": "SHOT_47_RADIAL_ZOOM.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_47_RADIAL_ZOOM.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_47_RADIAL_ZOOM.jpg"
         },
+        {
+          "id": "171da35d6987",
+          "name": "SHOT_46_DOUBLE_EXPOSURE.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_46_DOUBLE_EXPOSURE.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_46_DOUBLE_EXPOSURE.jpg"
+        },
+        {
+          "id": "839582ca4a19",
+          "name": "SHOT_45_GLITCH_MOMENT.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_45_GLITCH_MOMENT.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_45_GLITCH_MOMENT.jpg"
+        },
+        {
+          "id": "5354449f4e5c",
+          "name": "SHOT_44_LIGHT_LEAK.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_44_LIGHT_LEAK.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_44_LIGHT_LEAK.jpg"
+        },
+        {
+          "id": "2d085e918310",
+          "name": "SHOT_43_FLASH_CUT.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_43_FLASH_CUT.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_43_FLASH_CUT.jpg"
+        },
+        {
+          "id": "6f604d77aa28",
+          "name": "SHOT_41_SILENT_WIDE_FRAME.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_41_SILENT_WIDE_FRAME.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_41_SILENT_WIDE_FRAME.jpg"
+        },
+        {
+          "id": "80fc7f6ad7d6",
+          "name": "SHOT_40_FOREGROUND_DEPTH.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_40_FOREGROUND_DEPTH.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_40_FOREGROUND_DEPTH.jpg"
+        },
+        {
+          "id": "9e18ce00b2db",
+          "name": "SHOT_39_BACKLIGHT.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_39_BACKLIGHT.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_39_BACKLIGHT.jpg"
+        },
+        {
+          "id": "a869e804e713",
+          "name": "SHOT_38_DUTCH_ANGLE.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_38_DUTCH_ANGLE.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_38_DUTCH_ANGLE.jpg"
+        },
+        {
+          "id": "c8aba514bb56",
+          "name": "SHOT_35_OVER_THE_SHOULDER.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_35_OVER_THE_SHOULDER.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_35_OVER_THE_SHOULDER.jpg"
+        },
+        {
+          "id": "902112755909",
+          "name": "SHOT_34_ACTION_IMPACT.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_34_ACTION_IMPACT.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_34_ACTION_IMPACT.jpg"
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T18:16:29Z"
+    },
+    {
+      "id": "59a5a1607f0c",
+      "name": "NATAN: THE HIDDEN WARRIOR — Season 1 · NATAN STUDIO ANIME",
+      "description": "NATAN: THE HIDDEN WARRIOR — oficjalne centrum produkcji Sezonu 1. Pięć odcinków, kompletny screenplay, bible postaci i lokacji. Tworzone w Google Flow.",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior",
+      "repo": "03N",
+      "kind": "subproject",
+      "category": "ANIME",
+      "status": "LIVE · GitHub Pages",
+      "tech": [
+        "HTML5"
+      ],
+      "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/warrior-rescue.jpg",
+      "liveUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior/",
+      "localHref": "01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior/",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 2,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 0,
+      "totalSize": 14620,
+      "subfolders": [],
+      "sampleMedia": [],
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
+    },
+    {
+      "id": "39d8082d96ed",
+      "name": "50 Shot Collection — Galeria Filmowa · NATAN STUDIO ANIME",
+      "description": "NATAN STUDIO ANIME — 50 Shot Cinematic Collection. Interaktywna galeria 45 ujęć Full HD w 4 kategoriach ze sliderami, opisami reżyserskimi i raportem produkcyjnym.",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/shots",
+      "repo": "03N",
+      "kind": "subproject",
+      "category": "ANIME",
+      "status": "LIVE · GitHub Pages",
+      "tech": [
+        "HTML5"
+      ],
+      "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_01_EYES.jpg",
+      "liveUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/shots/",
+      "localHref": "01-WEBSITES/NATAN-STUDIO-ANIME/shots/",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/shots",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 1,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 0,
+      "totalSize": 14129,
+      "subfolders": [],
+      "sampleMedia": [],
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
+    },
+    {
+      "id": "b1a0d204c2f0",
+      "name": "characters",
+      "description": "Katalog 01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters (108 plików).",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters",
+      "repo": "03N",
+      "kind": "media-library",
+      "category": "ANIME",
+      "status": "Active Media",
+      "tech": [
+        "Visual Assets"
+      ],
+      "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/natan/reference-sheet.png",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 108,
+      "videosCount": 0,
+      "imagesCount": 108,
+      "docsCount": 0,
+      "totalSize": 4033163,
+      "subfolders": [
+        "animals",
+        "lena",
+        "natan"
+      ],
+      "sampleMedia": [
         {
           "id": "ed85582fbc7e",
           "name": "LENA-HEAD-THREE-QUARTER.jpg",
@@ -339,668 +468,70 @@
           "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-EMBARRASSED.jpg",
           "type": "image",
           "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-EMBARRASSED.jpg"
-        }
-      ],
-      "recentCommits": [
-        {
-          "sha": "d006d1c",
-          "date": "2026-12-05T10:07:46Z",
-          "message": "refactor(anime-env): unify ENV_021 sources to Polish + guard against EN drift",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/d006d1cb728f7203301c71a5314f4c55e03c3205"
         },
         {
-          "sha": "37ec343",
-          "date": "2026-12-05T10:05:25Z",
-          "message": "feat(anime-env): single source of truth for the 21 Flow environment prompts",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/37ec343508e7f5baf992a58e54bff50bcd58718d"
-        },
-        {
-          "sha": "24a0e08",
-          "date": "2026-12-05T01:43:55Z",
-          "message": "feat(auto-media): add GitHub Actions automatic video detection, media-index.json & MASTER MEDIA GALLERY",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/24a0e0881173b38228b9313d94be277e14e26990"
-        },
-        {
-          "sha": "0909a0f",
-          "date": "2026-12-05T01:24:11Z",
-          "message": "feat(pages): add REPOSITORY EXPLORER website for live multi-repo & Pages browsing",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/0909a0f794fa7774fffb9f381ec71a997b3af94f"
-        },
-        {
-          "sha": "fc212e9",
-          "date": "2026-12-05T00:42:53Z",
-          "message": "feat(pages): add top-nav links to GOOGLE FLOW & IMAGE LIBRARY across site",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/fc212e9a6aa2fdb6b125a7b5f1ab6295b78fb919"
-        }
-      ],
-      "updatedAt": "2026-12-05T10:07:46Z"
-    },
-    {
-      "id": "e680a6186cca",
-      "name": "NatanAnime001",
-      "description": "Katalog 03-ANIMATION/NatanAnime001 (119 plików).",
-      "folder": "03-ANIMATION/NatanAnime001",
-      "repo": "03N",
-      "kind": "project",
-      "category": "ANIME",
-      "status": "Active Media",
-      "tech": [
-        "Video MP4",
-        "Visual Assets",
-        "Markdown"
-      ],
-      "thumbnail": "assets/media-thumbs/a42094dc2640.jpg",
-      "liveUrl": "",
-      "localHref": "",
-      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/03-ANIMATION/NatanAnime001",
-      "readmePath": "",
-      "readmeExcerpt": "",
-      "filesCount": 119,
-      "videosCount": 9,
-      "imagesCount": 109,
-      "docsCount": 1,
-      "totalSize": 33809808,
-      "subfolders": [
-        "20-CHARACTER-ASSETS"
-      ],
-      "sampleMedia": [
-        {
-          "id": "0f9113f07c7d",
-          "name": "Natan_the_hidden_warrior_observer_f1546876.mp4",
-          "path": "03-ANIMATION/NatanAnime001/Natan_the_hidden_warrior_observer_f1546876.mp4",
-          "type": "video",
-          "thumbnail": "assets/media-thumbs/0f9113f07c7d.jpg"
-        },
-        {
-          "id": "60c47f0334e7",
-          "name": "Natan_and_Laura_working_together_0c93fb25.mp4",
-          "path": "03-ANIMATION/NatanAnime001/Natan_and_Laura_working_together_0c93fb25.mp4",
-          "type": "video",
-          "thumbnail": "assets/media-thumbs/60c47f0334e7.jpg"
-        },
-        {
-          "id": "5ae5026be0ec",
-          "name": "Natan_and_Laura_discovered_7ba37003.mp4",
-          "path": "03-ANIMATION/NatanAnime001/Natan_and_Laura_discovered_7ba37003.mp4",
-          "type": "video",
-          "thumbnail": "assets/media-thumbs/5ae5026be0ec.jpg"
-        },
-        {
-          "id": "a42094dc2640",
-          "name": "Characters_walking_on_Japanese_s…_24ea3d30.mp4",
-          "path": "03-ANIMATION/NatanAnime001/Characters_walking_on_Japanese_s…_24ea3d30.mp4",
-          "type": "video",
-          "thumbnail": "assets/media-thumbs/a42094dc2640.jpg"
-        },
-        {
-          "id": "d3bd91256e51",
-          "name": "README.md",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/README.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "426ed32bbd1b",
-          "name": "LENA-REFERENCE-SHEET.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/LENA-REFERENCE-SHEET.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/LENA-REFERENCE-SHEET.jpg"
-        },
-        {
-          "id": "5fcc192fe113",
-          "name": "LENA-REFERENCE-SHEET.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-REFERENCE-SHEET.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-REFERENCE-SHEET.jpg"
-        },
-        {
-          "id": "86797f5e1cfa",
-          "name": "LENA-HEAD-THREE-QUARTER.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-THREE-QUARTER.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-THREE-QUARTER.jpg"
-        },
-        {
-          "id": "f58e703c5aef",
-          "name": "LENA-HEAD-SIDE.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-SIDE.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-SIDE.jpg"
-        },
-        {
-          "id": "d069235ccff1",
-          "name": "LENA-HEAD-FRONT.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-FRONT.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-FRONT.jpg"
-        },
-        {
-          "id": "1521868aac26",
-          "name": "LENA-EXPRESSION-TIRED.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-TIRED.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-TIRED.jpg"
-        },
-        {
-          "id": "204c7813489a",
-          "name": "LENA-EXPRESSION-SURPRISED.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SURPRISED.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SURPRISED.jpg"
-        },
-        {
-          "id": "76cdacb82f7a",
-          "name": "LENA-EXPRESSION-SAD.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SAD.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SAD.jpg"
-        },
-        {
-          "id": "e9f0617a406b",
-          "name": "LENA-EXPRESSION-NEUTRAL.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-NEUTRAL.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-NEUTRAL.jpg"
-        },
-        {
-          "id": "5f3fef66c28e",
-          "name": "LENA-EXPRESSION-HAPPY.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-HAPPY.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-HAPPY.jpg"
-        },
-        {
-          "id": "7f5ce316ed34",
-          "name": "LENA-EXPRESSION-EMBARRASSED.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-EMBARRASSED.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-EMBARRASSED.jpg"
-        },
-        {
-          "id": "2ec2ce2c9315",
+          "id": "78c3b0d61985",
           "name": "LENA-EXPRESSION-CONFUSED.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-CONFUSED.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-CONFUSED.jpg",
           "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-CONFUSED.jpg"
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-CONFUSED.jpg"
         },
         {
-          "id": "5c7eb6719e21",
+          "id": "cf7fe43e4372",
           "name": "LENA-EXPRESSION-ANGRY.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-ANGRY.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-ANGRY.jpg",
           "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-ANGRY.jpg"
-        }
-      ],
-      "recentCommits": [
-        {
-          "sha": "69cc5ff",
-          "date": "2026-12-05T01:32:04Z",
-          "message": "Add files via upload",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/69cc5ff4197b64f11b2a8d63df4064b1ff6f2955"
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-EXPRESSION-ANGRY.jpg"
         },
         {
-          "sha": "2dcaad3",
-          "date": "2026-12-04T19:42:16Z",
-          "message": "Add files via upload",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/2dcaad3da6c9b532b01d3bd6c78dfb40c61eda2b"
-        },
-        {
-          "sha": "5e2c3e8",
-          "date": "2026-12-04T18:04:52Z",
-          "message": "Add files via upload",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/5e2c3e827fef76f7aae444462bc4dd9449144e7d"
-        }
-      ],
-      "updatedAt": "2026-12-05T10:10:45Z"
-    },
-    {
-      "id": "59a5a1607f0c",
-      "name": "NATAN: THE HIDDEN WARRIOR — Season 1 · NATAN STUDIO ANIME",
-      "description": "NATAN: THE HIDDEN WARRIOR — oficjalne centrum produkcji Sezonu 1. Pięć odcinków, kompletny screenplay, bible postaci i lokacji. Tworzone w Google Flow.",
-      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior",
-      "repo": "03N",
-      "kind": "subproject",
-      "category": "ANIME",
-      "status": "LIVE · GitHub Pages",
-      "tech": [
-        "HTML5"
-      ],
-      "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/warrior-rescue.jpg",
-      "liveUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior/",
-      "localHref": "01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior/",
-      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/series/natan-the-hidden-warrior",
-      "readmePath": "",
-      "readmeExcerpt": "",
-      "filesCount": 2,
-      "videosCount": 0,
-      "imagesCount": 0,
-      "docsCount": 0,
-      "totalSize": 14620,
-      "subfolders": [],
-      "sampleMedia": [],
-      "recentCommits": [
-        {
-          "sha": "14e73b5",
-          "date": "2026-12-04T21:08:59Z",
-          "message": "feat(pages): unify all today's NATAN STUDIO ANIME deliverables on GitHub Pages",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/14e73b5b0403f27ecead8c95dc9800b706fe9595"
-        },
-        {
-          "sha": "768e859",
-          "date": "2026-12-04T19:47:30Z",
-          "message": "feat(anime): add 50-shot collection gallery with category sliders and GitHub Pages integration",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/768e859809289bed01ff10d103035a01e80df42c"
-        }
-      ],
-      "updatedAt": "2026-12-04T21:08:59Z"
-    },
-    {
-      "id": "39d8082d96ed",
-      "name": "50 Shot Collection — Galeria Filmowa · NATAN STUDIO ANIME",
-      "description": "NATAN STUDIO ANIME — 50 Shot Cinematic Collection. Interaktywna galeria 45 ujęć Full HD w 4 kategoriach ze sliderami, opisami reżyserskimi i raportem produkcyjnym.",
-      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/shots",
-      "repo": "03N",
-      "kind": "subproject",
-      "category": "ANIME",
-      "status": "LIVE · GitHub Pages",
-      "tech": [
-        "HTML5"
-      ],
-      "thumbnail": "assets/img/mark.svg",
-      "liveUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/shots/",
-      "localHref": "01-WEBSITES/NATAN-STUDIO-ANIME/shots/",
-      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/shots",
-      "readmePath": "",
-      "readmeExcerpt": "",
-      "filesCount": 1,
-      "videosCount": 0,
-      "imagesCount": 0,
-      "docsCount": 0,
-      "totalSize": 14263,
-      "subfolders": [],
-      "sampleMedia": [],
-      "recentCommits": [
-        {
-          "sha": "fc212e9",
-          "date": "2026-12-05T00:42:53Z",
-          "message": "feat(pages): add top-nav links to GOOGLE FLOW & IMAGE LIBRARY across site",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/fc212e9a6aa2fdb6b125a7b5f1ab6295b78fb919"
-        },
-        {
-          "sha": "14e73b5",
-          "date": "2026-12-04T21:08:59Z",
-          "message": "feat(pages): unify all today's NATAN STUDIO ANIME deliverables on GitHub Pages",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/14e73b5b0403f27ecead8c95dc9800b706fe9595"
-        },
-        {
-          "sha": "768e859",
-          "date": "2026-12-04T19:47:30Z",
-          "message": "feat(anime): add 50-shot collection gallery with category sliders and GitHub Pages integration",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/768e859809289bed01ff10d103035a01e80df42c"
-        }
-      ],
-      "updatedAt": "2026-12-05T00:42:53Z"
-    },
-    {
-      "id": "fa680820118d",
-      "name": "20-CHARACTER-ASSETS — NATAN STUDIO ANIME Master Character Library",
-      "description": "Master, high-quality character library for NATAN: THE HIDDEN WARRIOR. Web-ready copies live inside the site (01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/) and are consumed by content/characters.json — never referenced cross-repo at run",
-      "folder": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
-      "repo": "03N",
-      "kind": "media-library",
-      "category": "ANIME",
-      "status": "Active Media",
-      "tech": [
-        "Visual Assets",
-        "Markdown"
-      ],
-      "thumbnail": "03-ANIMATION/NatanAnime001/Anime Character Reference Sheet(1).png",
-      "liveUrl": "",
-      "localHref": "",
-      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS",
-      "readmePath": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/README.md",
-      "readmeExcerpt": "# 20-CHARACTER-ASSETS — NATAN STUDIO ANIME Master Character Library\n\nMaster, high-quality character library for **NATAN: THE HIDDEN WARRIOR**.\nWeb-ready copies live inside the site (`01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/`) and are\nconsumed by `content/characters.json` — never referenced cross-repo at runtime.\n\n## Status per character / asset group\n| Character / Group | Status | Count |\n|---|---|---|\n| **NATAN** | ✅ Reference sheet approved → extracted + generated | **31** (12 expressions · 7 head angles · 8 body poses · 4 details) |\n| **LENA** | ✅ Reference sheet approved → extracted cleanly from official sheet | **18** (8 expressions · 3 head angles · 3 full-body poses · 3 details · full sheet) |\n| **ANIMALS** | ✅ 9-Species Reference Sheet approved → extracted cleanly | **10** (Dog, Cat, Wolf, Fox, Panda, Rabbit, Bear, Penguin, Lion + master sheet) |\n| **KAEL** | ⏳ Pending approved reference sheet (honest placeholder on site) | 0 |\n| **NOAH** | ⏳ Pending approved reference sheet (honest placeholder on site) | 0 |\n\n## Sources & Cleanup Log (`2026-12-04`)\n- **NATAN**: 21 cells cropped 1:1 from `../Anime Character Reference Sheet(1).png` (original untouched) + 10 identity-matched generated cells.\n- **LENA**: Extracted cleanly from the uploaded official sheet (`WhatsApp Image 2026-12-04 at 18.58.58555.jpeg`), archived cleanly as `LENA/LENA-REFERENCE-SHEET.jpg` (1312×1199) and mirrored to `01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/`.\n- **ANIMALS**: Extracted cleanly from the uploaded 9-species sheet (`WhatsApp Image 2026-12-04 at 18.58.58.jpeg`), archived as `ANIMALS/ANIMAL-COMPANIONS-REFERENCE-SHEET.jpg` (1536×1024) + 9 individual species cards, mirrored to `01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/animals/`.\n- **ENV_021_NIGHT_LIVING_ROOM**: Moved the uploaded night living room artwork (`WhatsApp Image 2026-12-04 at 18.58.57.jpeg`, 1600×900) out of `03-ANIMATION/NatanAnime001/` into `NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/` and `01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/`.\n\n## Folder layout (per character)\n`01-EXPRESSIONS/` · `02-HEAD-ANGLES/` · `03-BODY-POSES/` · `04-DETAILS/` · `05-CHARACTER-GALLERY/` (flat)\n\n## Naming\n`<CHAR>-<CATEGORY>-<ITEM>.jpg` — e.g. `NATAN-EXPRESSION-NEUTRAL.jpg`, `LENA-EXPRESSION-HAPPY.jpg`, `ANIMAL-WOLF.jpg`.\nFile names match web copies in `01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/<id>/` 1:1.\n\n## Rules\n- Never overwrite original MP4 clips or reference sheets.\n- Any new Kael/Noah artwork requires an approved reference sheet first; then it goes to `<CHAR>/0N-…` + `characters.json` + a README status update.\n",
-      "filesCount": 109,
-      "videosCount": 0,
-      "imagesCount": 108,
-      "docsCount": 1,
-      "totalSize": 4035864,
-      "subfolders": [
-        "ANIMALS",
-        "LENA",
-        "NATAN"
-      ],
-      "sampleMedia": [
-        {
-          "id": "d3bd91256e51",
-          "name": "README.md",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/README.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "426ed32bbd1b",
-          "name": "LENA-REFERENCE-SHEET.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/LENA-REFERENCE-SHEET.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/LENA-REFERENCE-SHEET.jpg"
-        },
-        {
-          "id": "5fcc192fe113",
-          "name": "LENA-REFERENCE-SHEET.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-REFERENCE-SHEET.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-REFERENCE-SHEET.jpg"
-        },
-        {
-          "id": "86797f5e1cfa",
-          "name": "LENA-HEAD-THREE-QUARTER.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-THREE-QUARTER.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-THREE-QUARTER.jpg"
-        },
-        {
-          "id": "f58e703c5aef",
-          "name": "LENA-HEAD-SIDE.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-SIDE.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-SIDE.jpg"
-        },
-        {
-          "id": "d069235ccff1",
-          "name": "LENA-HEAD-FRONT.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-FRONT.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-HEAD-FRONT.jpg"
-        },
-        {
-          "id": "1521868aac26",
-          "name": "LENA-EXPRESSION-TIRED.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-TIRED.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-TIRED.jpg"
-        },
-        {
-          "id": "204c7813489a",
-          "name": "LENA-EXPRESSION-SURPRISED.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SURPRISED.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SURPRISED.jpg"
-        },
-        {
-          "id": "76cdacb82f7a",
-          "name": "LENA-EXPRESSION-SAD.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SAD.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-SAD.jpg"
-        },
-        {
-          "id": "e9f0617a406b",
-          "name": "LENA-EXPRESSION-NEUTRAL.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-NEUTRAL.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-NEUTRAL.jpg"
-        },
-        {
-          "id": "5f3fef66c28e",
-          "name": "LENA-EXPRESSION-HAPPY.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-HAPPY.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-HAPPY.jpg"
-        },
-        {
-          "id": "7f5ce316ed34",
-          "name": "LENA-EXPRESSION-EMBARRASSED.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-EMBARRASSED.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-EMBARRASSED.jpg"
-        },
-        {
-          "id": "2ec2ce2c9315",
-          "name": "LENA-EXPRESSION-CONFUSED.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-CONFUSED.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-CONFUSED.jpg"
-        },
-        {
-          "id": "5c7eb6719e21",
-          "name": "LENA-EXPRESSION-ANGRY.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-ANGRY.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-EXPRESSION-ANGRY.jpg"
-        },
-        {
-          "id": "0de6b9c03980",
+          "id": "06c9630a3a0b",
           "name": "LENA-DETAIL-SHIRT-LOGO.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-DETAIL-SHIRT-LOGO.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-DETAIL-SHIRT-LOGO.jpg",
           "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-DETAIL-SHIRT-LOGO.jpg"
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-DETAIL-SHIRT-LOGO.jpg"
         },
         {
-          "id": "1e31937f96c1",
+          "id": "e7429a566e7c",
           "name": "LENA-DETAIL-HAIR.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-DETAIL-HAIR.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-DETAIL-HAIR.jpg",
           "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-DETAIL-HAIR.jpg"
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-DETAIL-HAIR.jpg"
         },
         {
-          "id": "c7d90b36a301",
+          "id": "d58d0a33f7c4",
           "name": "LENA-DETAIL-EYES.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-DETAIL-EYES.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-DETAIL-EYES.jpg",
           "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-DETAIL-EYES.jpg"
-        },
-        {
-          "id": "068fb231ea58",
-          "name": "LENA-BODY-SIDE.jpg",
-          "path": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-BODY-SIDE.jpg",
-          "type": "image",
-          "thumbnail": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/LENA/05-CHARACTER-GALLERY/LENA-BODY-SIDE.jpg"
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/lena/gallery/LENA-DETAIL-EYES.jpg"
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T22:02:31Z"
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
-      "id": "de7131dda5c8",
-      "name": "NATAN STUDIO ANIME",
-      "description": "Katalog NATAN_STUDIO_ANIME (108 plików).",
-      "folder": "NATAN_STUDIO_ANIME",
+      "id": "535280fa8ceb",
+      "name": "Redirecting to NATAN STUDIO ANIME – Environments",
+      "description": "Katalog 01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments (106 plików).",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments",
       "repo": "03N",
       "kind": "media-library",
       "category": "ANIME",
-      "status": "Active Media",
+      "status": "LIVE · GitHub Pages",
       "tech": [
-        "JSON",
-        "Python",
-        "Video MP4",
-        "Visual Assets",
-        "Markdown"
-      ],
-      "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg",
-      "liveUrl": "",
-      "localHref": "",
-      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/NATAN_STUDIO_ANIME",
-      "readmePath": "",
-      "readmeExcerpt": "",
-      "filesCount": 108,
-      "videosCount": 45,
-      "imagesCount": 45,
-      "docsCount": 3,
-      "totalSize": 87332477,
-      "subfolders": [
-        "08_FINAL_RENDERS",
-        "09_THUMBNAILS",
-        "10_TRAILER_BUILD",
-        "scripts"
-      ],
-      "sampleMedia": [
-        {
-          "id": "8a6054d7c709",
-          "name": "TRAILER_REPORT.md",
-          "path": "NATAN_STUDIO_ANIME/TRAILER_REPORT.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "4c47cb67159a",
-          "name": "SHOT_REPORT.md",
-          "path": "NATAN_STUDIO_ANIME/SHOT_REPORT.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "54e989b1583c",
-          "name": "SHOT_LIST.csv",
-          "path": "NATAN_STUDIO_ANIME/SHOT_LIST.csv",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "139af0b19b80",
-          "name": "SHOT_50_EPIC_FINAL.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg"
-        },
-        {
-          "id": "e736254d5bf2",
-          "name": "SHOT_49_LIGHT_TO_DARK.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_49_LIGHT_TO_DARK.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_49_LIGHT_TO_DARK.jpg"
-        },
-        {
-          "id": "c3583222a603",
-          "name": "SHOT_48_CINEMATIC_FLASHBACK.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_48_CINEMATIC_FLASHBACK.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_48_CINEMATIC_FLASHBACK.jpg"
-        },
-        {
-          "id": "63a64e0a7499",
-          "name": "SHOT_47_RADIAL_ZOOM.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_47_RADIAL_ZOOM.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_47_RADIAL_ZOOM.jpg"
-        },
-        {
-          "id": "e36f5292e109",
-          "name": "SHOT_46_DOUBLE_EXPOSURE.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_46_DOUBLE_EXPOSURE.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_46_DOUBLE_EXPOSURE.jpg"
-        },
-        {
-          "id": "d442493e1469",
-          "name": "SHOT_45_GLITCH_MOMENT.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_45_GLITCH_MOMENT.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_45_GLITCH_MOMENT.jpg"
-        },
-        {
-          "id": "b84a52c58967",
-          "name": "SHOT_44_LIGHT_LEAK.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_44_LIGHT_LEAK.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_44_LIGHT_LEAK.jpg"
-        },
-        {
-          "id": "c5346affa233",
-          "name": "SHOT_43_FLASH_CUT.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_43_FLASH_CUT.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_43_FLASH_CUT.jpg"
-        },
-        {
-          "id": "74b35626325b",
-          "name": "SHOT_41_SILENT_WIDE_FRAME.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_41_SILENT_WIDE_FRAME.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_41_SILENT_WIDE_FRAME.jpg"
-        },
-        {
-          "id": "b6c00d580647",
-          "name": "SHOT_40_FOREGROUND_DEPTH.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_40_FOREGROUND_DEPTH.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_40_FOREGROUND_DEPTH.jpg"
-        },
-        {
-          "id": "27bc7085622c",
-          "name": "SHOT_39_BACKLIGHT.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_39_BACKLIGHT.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_39_BACKLIGHT.jpg"
-        },
-        {
-          "id": "fc4af95a27bd",
-          "name": "SHOT_38_DUTCH_ANGLE.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_38_DUTCH_ANGLE.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_38_DUTCH_ANGLE.jpg"
-        },
-        {
-          "id": "c4e3d1afefc8",
-          "name": "SHOT_35_OVER_THE_SHOULDER.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_35_OVER_THE_SHOULDER.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_35_OVER_THE_SHOULDER.jpg"
-        },
-        {
-          "id": "345c4770d38e",
-          "name": "SHOT_34_ACTION_IMPACT.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_34_ACTION_IMPACT.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_34_ACTION_IMPACT.jpg"
-        },
-        {
-          "id": "d0de6c867572",
-          "name": "SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
-          "path": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_32_EMOTIONAL_CLOSE_UP.jpg"
-        }
-      ],
-      "recentCommits": [
-        {
-          "sha": "a2a5f9e",
-          "date": "2026-12-04T21:38:16Z",
-          "message": "TRAILER_REPORT: record PR #15 merge + Pages build status",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/a2a5f9e94ff1fd36d4989eda9d186bc73823edf4"
-        },
-        {
-          "sha": "768e859",
-          "date": "2026-12-04T19:47:30Z",
-          "message": "feat(anime): add 50-shot collection gallery with category sliders and GitHub Pages integration",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/768e859809289bed01ff10d103035a01e80df42c"
-        }
-      ],
-      "updatedAt": "2026-12-04T21:38:16Z"
-    },
-    {
-      "id": "8059f42b9653",
-      "name": "ENVIRONMENTS",
-      "description": "Katalog NATAN_STUDIO/ENVIRONMENTS (105 plików).",
-      "folder": "NATAN_STUDIO/ENVIRONMENTS",
-      "repo": "03N",
-      "kind": "media-library",
-      "category": "ANIME",
-      "status": "Active Media",
-      "tech": [
+        "HTML5",
         "Visual Assets"
       ],
-      "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_001_BEDROOM/preview.png",
-      "liveUrl": "",
-      "localHref": "",
-      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/NATAN_STUDIO/ENVIRONMENTS",
+      "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_001_BEDROOM/main.png",
+      "liveUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/",
+      "localHref": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments",
       "readmePath": "",
       "readmeExcerpt": "",
-      "filesCount": 105,
+      "filesCount": 106,
       "videosCount": 0,
       "imagesCount": 42,
       "docsCount": 63,
-      "totalSize": 112922480,
+      "totalSize": 112922819,
       "subfolders": [
         "ENV_001_BEDROOM",
         "ENV_002_LIVING_ROOM",
@@ -1025,141 +556,293 @@
       ],
       "sampleMedia": [
         {
-          "id": "14f096866f52",
+          "id": "da73741701a3",
           "name": "lighting_perspective_atmosphere.txt",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
           "type": "document",
           "thumbnail": ""
         },
         {
-          "id": "ff41343bb0a0",
-          "name": "preview.png",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/preview.png",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/preview.png"
-        },
-        {
-          "id": "ad852b43d546",
-          "name": "main.png",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/main.png",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/main.png"
-        },
-        {
-          "id": "70a4f793b79d",
+          "id": "c7da7a634033",
           "name": "google_flow_prompt.txt",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/google_flow_prompt.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/google_flow_prompt.txt",
           "type": "document",
           "thumbnail": ""
         },
         {
-          "id": "d05569f753a4",
+          "id": "9a56819e030d",
           "name": "description.txt",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/description.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/description.txt",
           "type": "document",
           "thumbnail": ""
         },
         {
-          "id": "0f930dcd8085",
-          "name": "preview.png",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_020_DREAM_WORLD/preview.png",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_020_DREAM_WORLD/preview.png"
-        },
-        {
-          "id": "64ccafd3d5c2",
-          "name": "main.png",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_020_DREAM_WORLD/main.png",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_020_DREAM_WORLD/main.png"
-        },
-        {
-          "id": "acd084bf42ac",
+          "id": "93ba9d097627",
           "name": "lighting_perspective_atmosphere.txt",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_020_DREAM_WORLD/lighting_perspective_atmosphere.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_020_DREAM_WORLD/lighting_perspective_atmosphere.txt",
           "type": "document",
           "thumbnail": ""
         },
         {
-          "id": "49d14a698be9",
+          "id": "8aa2e49a351f",
           "name": "google_flow_prompt.txt",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_020_DREAM_WORLD/google_flow_prompt.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_020_DREAM_WORLD/google_flow_prompt.txt",
           "type": "document",
           "thumbnail": ""
         },
         {
-          "id": "08e0d3bfd0cc",
+          "id": "17dcf39613a0",
           "name": "description.txt",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_020_DREAM_WORLD/description.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_020_DREAM_WORLD/description.txt",
           "type": "document",
           "thumbnail": ""
         },
         {
-          "id": "54d45d38aa11",
-          "name": "preview.png",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_019_ART_STUDIO/preview.png",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_019_ART_STUDIO/preview.png"
-        },
-        {
-          "id": "4699c141ad5b",
-          "name": "main.png",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_019_ART_STUDIO/main.png",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_019_ART_STUDIO/main.png"
-        },
-        {
-          "id": "f84271ddb032",
+          "id": "f0d05d78df17",
           "name": "lighting_perspective_atmosphere.txt",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_019_ART_STUDIO/lighting_perspective_atmosphere.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_019_ART_STUDIO/lighting_perspective_atmosphere.txt",
           "type": "document",
           "thumbnail": ""
         },
         {
-          "id": "cd544d29bf26",
+          "id": "1dc0aad88c0d",
           "name": "google_flow_prompt.txt",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_019_ART_STUDIO/google_flow_prompt.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_019_ART_STUDIO/google_flow_prompt.txt",
           "type": "document",
           "thumbnail": ""
         },
         {
-          "id": "6ec5cfa5c9f6",
+          "id": "018a7027779f",
           "name": "description.txt",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_019_ART_STUDIO/description.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_019_ART_STUDIO/description.txt",
           "type": "document",
           "thumbnail": ""
         },
         {
-          "id": "040d511d6ad1",
-          "name": "preview.png",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_018_CITY_ROOFTOP/preview.png",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_018_CITY_ROOFTOP/preview.png"
-        },
-        {
-          "id": "61813babce28",
-          "name": "main.png",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_018_CITY_ROOFTOP/main.png",
-          "type": "image",
-          "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_018_CITY_ROOFTOP/main.png"
-        },
-        {
-          "id": "f9d1148ae550",
+          "id": "c6f06bafe34b",
           "name": "lighting_perspective_atmosphere.txt",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_018_CITY_ROOFTOP/lighting_perspective_atmosphere.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/lighting_perspective_atmosphere.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "c65c63b3e789",
+          "name": "google_flow_prompt.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/google_flow_prompt.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "3fda89c8f4c7",
+          "name": "description.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_018_CITY_ROOFTOP/description.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "b6f7863eea4d",
+          "name": "lighting_perspective_atmosphere.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_017_NIGHT_BEDROOM/lighting_perspective_atmosphere.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "07626b53c7ae",
+          "name": "google_flow_prompt.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_017_NIGHT_BEDROOM/google_flow_prompt.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "fb5c839a7eb6",
+          "name": "description.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_017_NIGHT_BEDROOM/description.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "e54b6d5b714d",
+          "name": "lighting_perspective_atmosphere.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_016_RAINY_CITY/lighting_perspective_atmosphere.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "20387126a87f",
+          "name": "google_flow_prompt.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_016_RAINY_CITY/google_flow_prompt.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "1304569327ec",
+          "name": "description.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_016_RAINY_CITY/description.txt",
           "type": "document",
           "thumbnail": ""
         }
       ],
-      "recentCommits": [
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
+    },
+    {
+      "id": "fca45b56e565",
+      "name": "shots",
+      "description": "Katalog 01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots (90 plików).",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots",
+      "repo": "03N",
+      "kind": "media-library",
+      "category": "ANIME",
+      "status": "Active Media",
+      "tech": [
+        "Video MP4",
+        "Visual Assets"
+      ],
+      "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 90,
+      "videosCount": 45,
+      "imagesCount": 45,
+      "docsCount": 0,
+      "totalSize": 87170740,
+      "subfolders": [
+        "renders",
+        "thumbs"
+      ],
+      "sampleMedia": [
         {
-          "sha": "d006d1c",
-          "date": "2026-12-05T10:07:46Z",
-          "message": "refactor(anime-env): unify ENV_021 sources to Polish + guard against EN drift",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/d006d1cb728f7203301c71a5314f4c55e03c3205"
+          "id": "ac1f37244e3f",
+          "name": "SHOT_50_EPIC_FINAL.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg"
+        },
+        {
+          "id": "de3707704255",
+          "name": "SHOT_49_LIGHT_TO_DARK.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_49_LIGHT_TO_DARK.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_49_LIGHT_TO_DARK.jpg"
+        },
+        {
+          "id": "5496d5ad0a97",
+          "name": "SHOT_48_CINEMATIC_FLASHBACK.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_48_CINEMATIC_FLASHBACK.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_48_CINEMATIC_FLASHBACK.jpg"
+        },
+        {
+          "id": "bf897d697112",
+          "name": "SHOT_47_RADIAL_ZOOM.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_47_RADIAL_ZOOM.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_47_RADIAL_ZOOM.jpg"
+        },
+        {
+          "id": "171da35d6987",
+          "name": "SHOT_46_DOUBLE_EXPOSURE.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_46_DOUBLE_EXPOSURE.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_46_DOUBLE_EXPOSURE.jpg"
+        },
+        {
+          "id": "839582ca4a19",
+          "name": "SHOT_45_GLITCH_MOMENT.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_45_GLITCH_MOMENT.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_45_GLITCH_MOMENT.jpg"
+        },
+        {
+          "id": "5354449f4e5c",
+          "name": "SHOT_44_LIGHT_LEAK.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_44_LIGHT_LEAK.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_44_LIGHT_LEAK.jpg"
+        },
+        {
+          "id": "2d085e918310",
+          "name": "SHOT_43_FLASH_CUT.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_43_FLASH_CUT.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_43_FLASH_CUT.jpg"
+        },
+        {
+          "id": "6f604d77aa28",
+          "name": "SHOT_41_SILENT_WIDE_FRAME.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_41_SILENT_WIDE_FRAME.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_41_SILENT_WIDE_FRAME.jpg"
+        },
+        {
+          "id": "80fc7f6ad7d6",
+          "name": "SHOT_40_FOREGROUND_DEPTH.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_40_FOREGROUND_DEPTH.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_40_FOREGROUND_DEPTH.jpg"
+        },
+        {
+          "id": "9e18ce00b2db",
+          "name": "SHOT_39_BACKLIGHT.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_39_BACKLIGHT.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_39_BACKLIGHT.jpg"
+        },
+        {
+          "id": "a869e804e713",
+          "name": "SHOT_38_DUTCH_ANGLE.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_38_DUTCH_ANGLE.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_38_DUTCH_ANGLE.jpg"
+        },
+        {
+          "id": "c8aba514bb56",
+          "name": "SHOT_35_OVER_THE_SHOULDER.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_35_OVER_THE_SHOULDER.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_35_OVER_THE_SHOULDER.jpg"
+        },
+        {
+          "id": "902112755909",
+          "name": "SHOT_34_ACTION_IMPACT.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_34_ACTION_IMPACT.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_34_ACTION_IMPACT.jpg"
+        },
+        {
+          "id": "c61a922bf0c9",
+          "name": "SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_32_EMOTIONAL_CLOSE_UP.jpg"
+        },
+        {
+          "id": "f21902b20a58",
+          "name": "SHOT_30_FINAL_PULL_BACK.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_30_FINAL_PULL_BACK.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_30_FINAL_PULL_BACK.jpg"
+        },
+        {
+          "id": "f3c998452d95",
+          "name": "SHOT_29_DARKNESS_TRANSITION.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_29_DARKNESS_TRANSITION.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_29_DARKNESS_TRANSITION.jpg"
+        },
+        {
+          "id": "347f5bffbf5d",
+          "name": "SHOT_28_SUBTLE_MOTION_BLUR.jpg",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_28_SUBTLE_MOTION_BLUR.jpg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/shots/thumbs/SHOT_28_SUBTLE_MOTION_BLUR.jpg"
         }
       ],
-      "updatedAt": "2026-12-05T10:07:46Z"
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T18:16:29Z"
     },
     {
       "id": "112dc6d5fb84",
@@ -1184,65 +867,16 @@
       "videosCount": 0,
       "imagesCount": 0,
       "docsCount": 13,
-      "totalSize": 54866,
+      "totalSize": 55139,
       "subfolders": [
         "ARENA-FLOW-PROMPTS",
         "tests"
       ],
       "sampleMedia": [
         {
-          "id": "a99855bc7e57",
-          "name": "EXAMPLE-RUN.md",
-          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/EXAMPLE-RUN.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "36eea275c21e",
-          "name": "README.md",
-          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/README.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "946e9427f3c2",
-          "name": "SKILL-ROUTER.md",
-          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/SKILL-ROUTER.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
           "id": "b3602e0b7608",
           "name": "README.md",
           "path": "15-DOCUMENTATION/README.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "0e5d98b13601",
-          "name": "PROMPT-VARIANTS.md",
-          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-VARIANTS.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "826adc6786c5",
-          "name": "PROMPT-MASTER.md",
-          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-MASTER.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "35eaf5521aad",
-          "name": "GUARDRAILS.md",
-          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GUARDRAILS.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "f5462b12010d",
-          "name": "GOOGLE-FLOW-BRIEF.md",
-          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GOOGLE-FLOW-BRIEF.md",
           "type": "document",
           "thumbnail": ""
         },
@@ -1280,41 +914,59 @@
           "path": "15-DOCUMENTATION/CREATED-FILES.txt",
           "type": "document",
           "thumbnail": ""
+        },
+        {
+          "id": "946e9427f3c2",
+          "name": "SKILL-ROUTER.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/SKILL-ROUTER.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "36eea275c21e",
+          "name": "README.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "0e5d98b13601",
+          "name": "PROMPT-VARIANTS.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-VARIANTS.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "826adc6786c5",
+          "name": "PROMPT-MASTER.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-MASTER.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "35eaf5521aad",
+          "name": "GUARDRAILS.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GUARDRAILS.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "f5462b12010d",
+          "name": "GOOGLE-FLOW-BRIEF.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GOOGLE-FLOW-BRIEF.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "a99855bc7e57",
+          "name": "EXAMPLE-RUN.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/EXAMPLE-RUN.md",
+          "type": "document",
+          "thumbnail": ""
         }
       ],
-      "recentCommits": [
-        {
-          "sha": "d006d1c",
-          "date": "2026-12-05T10:07:46Z",
-          "message": "refactor(anime-env): unify ENV_021 sources to Polish + guard against EN drift",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/d006d1cb728f7203301c71a5314f4c55e03c3205"
-        },
-        {
-          "sha": "37ec343",
-          "date": "2026-12-05T10:05:25Z",
-          "message": "feat(anime-env): single source of truth for the 21 Flow environment prompts",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/37ec343508e7f5baf992a58e54bff50bcd58718d"
-        },
-        {
-          "sha": "7fba921",
-          "date": "2026-12-05T09:50:17Z",
-          "message": "docs(arena-flow): drop unsupported gov skill reference from router",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/7fba9214ec63409ac2b33b2192dd08d0ac76f449"
-        },
-        {
-          "sha": "2728276",
-          "date": "2026-12-05T09:50:02Z",
-          "message": "docs(arena-flow): add Arena AI GitHub flow prompt pack with skill router",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/27282765bd4cac644d5308617e5d06666d9bd557"
-        },
-        {
-          "sha": "9100cb8",
-          "date": "2026-12-05T02:18:38Z",
-          "message": "feat(command-center): upgrade 03N root index.html to ULTIMATE COMMAND CENTER with dense dashboard & /data/*.json indexes",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/9100cb8eff01159780e1a0a35145e3b2eeac99f7"
-        }
-      ],
-      "updatedAt": "2026-12-05T10:07:46Z"
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "7cf11c97c749",
@@ -1349,15 +1001,44 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
+    },
+    {
+      "id": "fbba895e44e3",
+      "name": "Anime, motion and animation",
+      "description": "NATAN STUDIO production area. No delivered projects are registered here yet. 1. Copy a suitable starter from ../10-TEMPLATES/ into a named project folder. 2. Fill out its brief, ownership, status and delivery criteria.",
+      "folder": "03-ANIMATION",
+      "repo": "03N",
+      "kind": "workspace-area",
+      "category": "ANIME",
+      "status": "Workspace Ready",
+      "tech": [
+        "Markdown"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/03-ANIMATION",
+      "readmePath": "03-ANIMATION/README.md",
+      "readmeExcerpt": "# Anime, motion and animation\n\nNATAN STUDIO production area. No delivered projects are registered here yet.\n\n## Workflow\n\n1. Copy a suitable starter from `../10-TEMPLATES/` into a named project folder.\n2. Fill out its brief, ownership, status and delivery criteria.\n3. Keep editable work in `source/` and licensed inputs in `assets/`.\n4. Store only small approved deliverables in Git; use external storage for large media.\n5. Register public projects in `assets/js/projects.js` at the repository root.\n\nDo not upload client secrets, personal information, API keys or unlicensed media.\nSee [the handbook](../15-DOCUMENTATION/README.md).\n",
+      "filesCount": 1,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 1,
+      "totalSize": 636,
+      "subfolders": [],
+      "sampleMedia": [
         {
-          "sha": "4b19b5b",
-          "date": "2026-12-04T17:55:09Z",
-          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
+          "id": "20ce7f0c20a5",
+          "name": "README.md",
+          "path": "03-ANIMATION/README.md",
+          "type": "document",
+          "thumbnail": ""
         }
       ],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "d30e9ac0e93f",
@@ -1393,7 +1074,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "94ba1c65d9d8",
@@ -1428,15 +1109,8 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [
-        {
-          "sha": "4b19b5b",
-          "date": "2026-12-04T17:55:09Z",
-          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
-        }
-      ],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "3a6081cddb1d",
@@ -1471,15 +1145,8 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [
-        {
-          "sha": "4b19b5b",
-          "date": "2026-12-04T17:55:09Z",
-          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
-        }
-      ],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "2f6b27ff7fd3",
@@ -1515,7 +1182,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "a493f8a8f7d6",
@@ -1551,7 +1218,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "1f1107dc7c9c",
@@ -1586,15 +1253,8 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [
-        {
-          "sha": "4b19b5b",
-          "date": "2026-12-04T17:55:09Z",
-          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
-        }
-      ],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "064de2d4ad41",
@@ -1629,15 +1289,8 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [
-        {
-          "sha": "4b19b5b",
-          "date": "2026-12-04T17:55:09Z",
-          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
-        }
-      ],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "2b0d4a45ba5d",
@@ -1673,7 +1326,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "9ad797f32465",
@@ -1708,15 +1361,8 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [
-        {
-          "sha": "4b19b5b",
-          "date": "2026-12-04T17:55:09Z",
-          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
-        }
-      ],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "06c7416353b5",
@@ -1751,15 +1397,8 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [
-        {
-          "sha": "4b19b5b",
-          "date": "2026-12-04T17:55:09Z",
-          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
-        }
-      ],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "1537ecf898a8",
@@ -1842,15 +1481,8 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [
-        {
-          "sha": "4b19b5b",
-          "date": "2026-12-04T17:55:09Z",
-          "message": "Create NATAN STUDIO workspace, dashboard, templates and documentation",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/4b19b5b1e7e1c84db36caa39d6b94d1857b2c6f0"
-        }
-      ],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "recentCommits": [],
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "b8631912307d",
@@ -1934,7 +1566,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "0f7bfddbe6c0",
@@ -2018,7 +1650,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "8bd27feb17d2",
@@ -2102,7 +1734,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "871f3b8c11f5",
@@ -2186,7 +1818,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "8b50af38fc09",
@@ -2270,7 +1902,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "c4a9443433a1",
@@ -2354,7 +1986,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "updatedAt": "2026-12-05T10:11:05Z"
     },
     {
       "id": "8f69b882181c",
@@ -2438,7 +2070,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-04T17:55:09Z"
+      "updatedAt": "2026-12-05T10:11:05Z"
     }
   ]
 }

@@ -348,6 +348,6 @@
     "lena": "18 grafik (17 kadrów: 8 ekspresji, 3 kąty głowy, 3 pozy ciała, 3 detale + pełny Reference Sheet) z zatwierdzonego arkusza Leny.",
     "animals": "10 grafik (9 gatunków zwierząt + zbiorczy Reference Sheet).",
     "pending": "Oficjalne arkusze KAELA i NOAHA nadal oczekują na wgranie do repo (oznaczone jako artworkPending).",
-    "source": "03-ANIMATION/NatanAnime001/20-CHARACTER-ASSETS/ (master); web: assets/characters/<id>/"
+    "source": "assets/characters/<id>/ (master)"
   }
 }

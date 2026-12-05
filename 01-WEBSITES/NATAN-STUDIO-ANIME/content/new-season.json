@@ -69,80 +69,80 @@
       "id": "SHOT_01",
       "title": "Eyes Extreme Close-Up",
       "desc": "Extreme close-up on NATAN's eyes — burnt brown, unmoving, as the mask comes off.",
-      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_01_EYES.jpg",
-      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_01_EYES.jpg",
+      "thumb": "assets/shots/thumbs/SHOT_01_EYES.jpg",
+      "full": "assets/shots/thumbs/SHOT_01_EYES.jpg",
       "aspect": "16:9"
     },
     {
       "id": "SHOT_23",
       "title": "Character Silhouette",
       "desc": "The silhouette: black coat, rooftop edge, a thousand city lights below.",
-      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_23_CHARACTER_SILHOUETTE.jpg",
-      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_23_CHARACTER_SILHOUETTE.jpg",
+      "thumb": "assets/shots/thumbs/SHOT_23_CHARACTER_SILHOUETTE.jpg",
+      "full": "assets/shots/thumbs/SHOT_23_CHARACTER_SILHOUETTE.jpg",
       "aspect": "16:9"
     },
     {
       "id": "SHOT_39",
       "title": "Backlight",
       "desc": "Backlit profile — the night panorama carved around the hidden warrior.",
-      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_39_BACKLIGHT.jpg",
-      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_39_BACKLIGHT.jpg",
+      "thumb": "assets/shots/thumbs/SHOT_39_BACKLIGHT.jpg",
+      "full": "assets/shots/thumbs/SHOT_39_BACKLIGHT.jpg",
       "aspect": "16:9"
     },
     {
       "id": "SHOT_09",
       "title": "Key Action Moment",
       "desc": "The key action moment — the flash of the rescue in 1.5 seconds.",
-      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_09_KEY_ACTION_MOMENT.jpg",
-      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_09_KEY_ACTION_MOMENT.jpg",
+      "thumb": "assets/shots/thumbs/SHOT_09_KEY_ACTION_MOMENT.jpg",
+      "full": "assets/shots/thumbs/SHOT_09_KEY_ACTION_MOMENT.jpg",
       "aspect": "16:9"
     },
     {
       "id": "SHOT_34",
       "title": "Action Impact",
       "desc": "Impact frame — the strike frozen for a fraction of a second.",
-      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_34_ACTION_IMPACT.jpg",
-      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_34_ACTION_IMPACT.jpg",
+      "thumb": "assets/shots/thumbs/SHOT_34_ACTION_IMPACT.jpg",
+      "full": "assets/shots/thumbs/SHOT_34_ACTION_IMPACT.jpg",
       "aspect": "16:9"
     },
     {
       "id": "SHOT_32",
       "title": "Emotional Close-Up",
       "desc": "Intimate close-up right after the mask comes off.",
-      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
-      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
+      "thumb": "assets/shots/thumbs/SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
+      "full": "assets/shots/thumbs/SHOT_32_EMOTIONAL_CLOSE_UP.jpg",
       "aspect": "9:16"
     },
     {
       "id": "SHOT_07",
       "title": "Slow Push-In",
       "desc": "Slow push-in as NATAN turns on the rooftop.",
-      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_07_SLOW_PUSH_IN.jpg",
-      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_07_SLOW_PUSH_IN.jpg",
+      "thumb": "assets/shots/thumbs/SHOT_07_SLOW_PUSH_IN.jpg",
+      "full": "assets/shots/thumbs/SHOT_07_SLOW_PUSH_IN.jpg",
       "aspect": "9:16"
     },
     {
       "id": "SHOT_47",
       "title": "Radial Zoom",
       "desc": "Radial zoom pulling perspective toward the eyes.",
-      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_47_RADIAL_ZOOM.jpg",
-      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_47_RADIAL_ZOOM.jpg",
+      "thumb": "assets/shots/thumbs/SHOT_47_RADIAL_ZOOM.jpg",
+      "full": "assets/shots/thumbs/SHOT_47_RADIAL_ZOOM.jpg",
       "aspect": "9:16"
     },
     {
       "id": "SHOT_30",
       "title": "Final Pull Back",
       "desc": "Final pull back — the city swallows the lone figure.",
-      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_30_FINAL_PULL_BACK.jpg",
-      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_30_FINAL_PULL_BACK.jpg",
+      "thumb": "assets/shots/thumbs/SHOT_30_FINAL_PULL_BACK.jpg",
+      "full": "assets/shots/thumbs/SHOT_30_FINAL_PULL_BACK.jpg",
       "aspect": "9:16"
     },
     {
       "id": "SHOT_50",
       "title": "Epic Final Shot",
       "desc": "Epic final shot — the warrior, waiting.",
-      "thumb": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg",
-      "full": "../../NATAN_STUDIO_ANIME/09_THUMBNAILS/SHOT_50_EPIC_FINAL.jpg",
+      "thumb": "assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg",
+      "full": "assets/shots/thumbs/SHOT_50_EPIC_FINAL.jpg",
       "aspect": "16:9"
     }
   ]

@@ -1,7 +1,7 @@
 /* ============================================================
    NATAN STUDIO ANIME — 21 Cinematic Environments (Google Flow)
    Single source of truth: content/environments.json
-   (generated from NATAN_STUDIO/ENVIRONMENTS/*.txt by
+   (generated from assets/environments/*.txt by
    scripts/build_environments.py).
 
    The page used to hardcode all 21 prompts in environments.html and

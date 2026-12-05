@@ -1,6 +1,12 @@
 # Browser games
 
-NATAN STUDIO production area. No delivered projects are registered here yet.
+NATAN STUDIO production area.
+
+## Delivered
+
+- [`KAWAII-DOLLHOUSE-PACK/`](KAWAII-DOLLHOUSE-PACK/) — 348-asset 2D game art pack
+  (14 categories, 14 atlases @ 3840×2160, transparent PNGs, JSON manifest, asset browser).
+  Generated from code in `KAWAII-DOLLHOUSE-PACK/source/`.
 
 ## Workflow
 

@@ -1,0 +1,24 @@
+{
+  "output": "/home/user/03N/05-AI-GENERATION/fx-reel/out/fx-reel-12.mp4",
+  "effects": [
+    "ken-burns-in",
+    "ken-burns-out",
+    "pan",
+    "parallax",
+    "dutch",
+    "dolly",
+    "speed-lines",
+    "impact",
+    "glitch",
+    "light-leak",
+    "shake",
+    "radial-blur",
+    "halftone"
+  ],
+  "clip_seconds": 3.0,
+  "total_seconds": 39.0,
+  "w": 1920,
+  "h": 1080,
+  "fps": 25,
+  "bytes": 44293083
+}

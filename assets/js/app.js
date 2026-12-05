@@ -373,7 +373,7 @@ const SHOWCASE_CHARACTER_ASSETS = [
 function todayShowcaseSection() {
   return (
     `<section class="today-hub" aria-label="Wszystkie publikacje NATAN STUDIO ANIME na GitHub Pages">` +
-    `${heading("NATAN STUDIO ANIME · Wszystko na GitHub Pages <span>6 modułów LIVE</span>", "01-WEBSITES/NATAN-STUDIO-ANIME/", "Otwórz portfolio ↗")}` +
+    `${heading(`NATAN STUDIO · Wszystko na GitHub Pages <span>${TODAY_RELEASES.length} modułów LIVE</span>`, "repo-explorer/", "Otwórz Repo Explorer ↗")}` +
     `<div class="today-grid">${TODAY_RELEASES.map(
       (item) =>
         `<a class="today-card" href="${esc(item.href)}">` +
@@ -490,7 +490,7 @@ function dashboard() {
     ["Start with a template", "8 reusable starters. No blank-page problem."],
     [
       "GitHub Pages LIVE",
-      "Portfolio, 50 Shot Gallery, 20 Environments (PL/EN/DE), Character Bible (31 grafik), Season 1 (100 klatek) i Studio Treści opublikowane na Pages.",
+      "Repository Explorer (wszystkie repozytoria), Image Library (504 zdjęcia), Google Flow Raw (5 MP4), Portfolio + 6 zwiastunów, 50 Shot Gallery, 21 Environments, Character Bible (NATAN 31 · LENA 18 · Zwierzęta 10) i Sezon 1.",
     ],
   ]
     .map(

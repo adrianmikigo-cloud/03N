@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "project": "Manga Project",
+  "assets": {
+    "main-characters": {
+      "natan": {
+        "name": "NATAN",
+        "description": "16-17 lat, ciemnobrazowe wlosy, czarna koszulka; ukryty wojownik",
+        "versions": {
+          "base": {
+            "version_type": "base",
+            "path": "assets/main-characters/natan/versions/base",
+            "description": "16-17 lat, ciemnobrazowe wlosy, czarna koszulka; ukryty wojownik",
+            "updated_at": "2026-12-05T19:25:53.307832+00:00"
+          }
+        },
+        "updated_at": "2026-12-05T19:25:53.306807+00:00"
+      },
+      "lena": {
+        "name": "LENA",
+        "description": "16-17 lat, przyjaciolka Natana, zolty sweter",
+        "versions": {
+          "base": {
+            "version_type": "base",
+            "path": "assets/main-characters/lena/versions/base",
+            "description": "16-17 lat, przyjaciolka Natana, zolty sweter",
+            "updated_at": "2026-12-05T19:25:55.834342+00:00"
+          }
+        },
+        "updated_at": "2026-12-05T19:25:55.833719+00:00"
+      }
+    }
+  },
+  "pages": [
+    "page-01",
+    "page-02"
+  ],
+  "updated_at": "2026-12-05T19:33:36.542041+00:00"
+}

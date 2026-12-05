@@ -1,0 +1,23 @@
+{
+  "name": "NATAN",
+  "slug": "natan",
+  "asset_group": "main-characters",
+  "description": "16-17 lat, ciemnobrazowe wlosy, czarna koszulka; ukryty wojownik",
+  "identity_markers": [
+    "ciemnobrazowe wlosy",
+    "brazowe oczy",
+    "czarna maska bojowa ze szczelina na oczy",
+    "smukla sylwetka"
+  ],
+  "versions": {
+    "base": {
+      "version_type": "base",
+      "path": "assets/main-characters/natan/versions/base",
+      "description": "16-17 lat, ciemnobrazowe wlosy, czarna koszulka; ukryty wojownik",
+      "updated_at": "2026-12-05T19:25:53.307832+00:00"
+    }
+  },
+  "notes": [],
+  "created_at": "2026-12-05T19:25:41.122650+00:00",
+  "updated_at": "2026-12-05T19:25:53.306807+00:00"
+}

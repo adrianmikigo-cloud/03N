@@ -1,0 +1,19 @@
+{
+  "page_id": "page-02",
+  "characters": [
+    {
+      "asset_group": "main-characters",
+      "character": "natan",
+      "version": "base"
+    },
+    {
+      "asset_group": "main-characters",
+      "character": "lena",
+      "version": "base"
+    }
+  ],
+  "scene_state": "EP01 strona 2 — radial zoom, light leak, motion blur, double exposure, glitch",
+  "output_image": "out/comic-page-02.png",
+  "memory_images_used": [],
+  "created_at": "2026-12-05T19:33:36.541741+00:00"
+}

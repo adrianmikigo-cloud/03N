@@ -1,0 +1,23 @@
+{
+  "page_id": "page-01",
+  "characters": [
+    {
+      "asset_group": "main-characters",
+      "character": "natan",
+      "version": "base"
+    },
+    {
+      "asset_group": "main-characters",
+      "character": "lena",
+      "version": "base"
+    }
+  ],
+  "scene_state": "EP01 SC01 — sypialnia/poddasze, poranek; 5 paneli, 5 efektow",
+  "output_image": "out/comic-page-01.png",
+  "memory_images_used": [
+    "natan/versions/base:portrait-front.png",
+    "full-body-front.png",
+    "pose-sheet.png;lena/versions/base:full-body-front.png"
+  ],
+  "created_at": "2026-12-05T19:26:47.060605+00:00"
+}

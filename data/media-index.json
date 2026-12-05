@@ -1,23 +1,229 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T02:19:12Z",
+  "generatedAt": "2026-12-05T10:11:03Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
-  "count": 770,
-  "uniqueCount": 543,
+  "count": 777,
+  "uniqueCount": 550,
   "categoryCounts": {
-    "VIDEOS": 60,
-    "GOOGLE FLOW": 52,
+    "DOCUMENTS": 237,
     "ANIME": 472,
     "SCENES": 308,
+    "GOOGLE FLOW": 53,
+    "VIDEOS": 60,
     "POSTERS": 84,
     "CHARACTERS": 65,
-    "DOCUMENTS": 230,
     "IMAGES": 253,
     "LOGOS": 8,
     "PROMOTIONAL": 10
   },
   "items": [
+    {
+      "id": "14f096866f52",
+      "name": "lighting_perspective_atmosphere.txt",
+      "title": "lighting perspective atmosphere",
+      "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
+      "folder": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM",
+      "repo": "03N",
+      "type": "document",
+      "format": "TXT",
+      "ext": "txt",
+      "categories": [
+        "DOCUMENTS",
+        "ANIME",
+        "SCENES"
+      ],
+      "size": 412,
+      "updatedAt": "2026-12-05T10:07:46Z",
+      "thumbnail": "",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt"
+    },
+    {
+      "id": "a99855bc7e57",
+      "name": "EXAMPLE-RUN.md",
+      "title": "EXAMPLE RUN",
+      "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/EXAMPLE-RUN.md",
+      "folder": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS",
+      "repo": "03N",
+      "type": "document",
+      "format": "MD",
+      "ext": "md",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "size": 6103,
+      "updatedAt": "2026-12-05T10:07:46Z",
+      "thumbnail": "",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/15-DOCUMENTATION/ARENA-FLOW-PROMPTS/EXAMPLE-RUN.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/15-DOCUMENTATION/ARENA-FLOW-PROMPTS/EXAMPLE-RUN.md"
+    },
+    {
+      "id": "da73741701a3",
+      "name": "lighting_perspective_atmosphere.txt",
+      "title": "lighting perspective atmosphere",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM",
+      "repo": "03N",
+      "type": "document",
+      "format": "TXT",
+      "ext": "txt",
+      "categories": [
+        "DOCUMENTS",
+        "ANIME",
+        "SCENES"
+      ],
+      "size": 412,
+      "updatedAt": "2026-12-05T10:07:46Z",
+      "thumbnail": "",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt"
+    },
+    {
+      "id": "36eea275c21e",
+      "name": "README.md",
+      "title": "README",
+      "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/README.md",
+      "folder": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS",
+      "repo": "03N",
+      "type": "document",
+      "format": "MD",
+      "ext": "md",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "size": 2448,
+      "updatedAt": "2026-12-05T10:05:25Z",
+      "thumbnail": "",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/15-DOCUMENTATION/ARENA-FLOW-PROMPTS/README.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/15-DOCUMENTATION/ARENA-FLOW-PROMPTS/README.md"
+    },
+    {
+      "id": "946e9427f3c2",
+      "name": "SKILL-ROUTER.md",
+      "title": "SKILL ROUTER",
+      "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/SKILL-ROUTER.md",
+      "folder": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS",
+      "repo": "03N",
+      "type": "document",
+      "format": "MD",
+      "ext": "md",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "size": 5178,
+      "updatedAt": "2026-12-05T09:50:17Z",
+      "thumbnail": "",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/15-DOCUMENTATION/ARENA-FLOW-PROMPTS/SKILL-ROUTER.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/15-DOCUMENTATION/ARENA-FLOW-PROMPTS/SKILL-ROUTER.md"
+    },
+    {
+      "id": "b3602e0b7608",
+      "name": "README.md",
+      "title": "README",
+      "path": "15-DOCUMENTATION/README.md",
+      "folder": "15-DOCUMENTATION",
+      "repo": "03N",
+      "type": "document",
+      "format": "MD",
+      "ext": "md",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "size": 1819,
+      "updatedAt": "2026-12-05T09:50:02Z",
+      "thumbnail": "",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/15-DOCUMENTATION/README.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/15-DOCUMENTATION/README.md"
+    },
+    {
+      "id": "0e5d98b13601",
+      "name": "PROMPT-VARIANTS.md",
+      "title": "PROMPT VARIANTS",
+      "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-VARIANTS.md",
+      "folder": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS",
+      "repo": "03N",
+      "type": "document",
+      "format": "MD",
+      "ext": "md",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "size": 5153,
+      "updatedAt": "2026-12-05T09:50:02Z",
+      "thumbnail": "",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-VARIANTS.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-VARIANTS.md"
+    },
+    {
+      "id": "826adc6786c5",
+      "name": "PROMPT-MASTER.md",
+      "title": "PROMPT MASTER",
+      "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-MASTER.md",
+      "folder": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS",
+      "repo": "03N",
+      "type": "document",
+      "format": "MD",
+      "ext": "md",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "size": 5439,
+      "updatedAt": "2026-12-05T09:50:02Z",
+      "thumbnail": "",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-MASTER.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-MASTER.md"
+    },
+    {
+      "id": "35eaf5521aad",
+      "name": "GUARDRAILS.md",
+      "title": "GUARDRAILS",
+      "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GUARDRAILS.md",
+      "folder": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS",
+      "repo": "03N",
+      "type": "document",
+      "format": "MD",
+      "ext": "md",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "size": 3113,
+      "updatedAt": "2026-12-05T09:50:02Z",
+      "thumbnail": "",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GUARDRAILS.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GUARDRAILS.md"
+    },
+    {
+      "id": "f5462b12010d",
+      "name": "GOOGLE-FLOW-BRIEF.md",
+      "title": "GOOGLE FLOW BRIEF",
+      "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GOOGLE-FLOW-BRIEF.md",
+      "folder": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS",
+      "repo": "03N",
+      "type": "document",
+      "format": "MD",
+      "ext": "md",
+      "categories": [
+        "DOCUMENTS",
+        "GOOGLE FLOW"
+      ],
+      "size": 5285,
+      "updatedAt": "2026-12-05T09:50:02Z",
+      "thumbnail": "",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GOOGLE-FLOW-BRIEF.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GOOGLE-FLOW-BRIEF.md",
+      "googleFlowKind": "Materiał referencyjny"
+    },
     {
       "id": "0f9113f07c7d",
       "name": "Natan_the_hidden_warrior_observer_f1546876.mp4",
@@ -191,28 +397,6 @@
       "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/main.png",
       "width": 1600,
       "height": 900
-    },
-    {
-      "id": "14f096866f52",
-      "name": "lighting_perspective_atmosphere.txt",
-      "title": "lighting perspective atmosphere",
-      "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
-      "folder": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM",
-      "repo": "03N",
-      "type": "document",
-      "format": "TXT",
-      "ext": "txt",
-      "categories": [
-        "DOCUMENTS",
-        "ANIME",
-        "SCENES"
-      ],
-      "size": 283,
-      "updatedAt": "2026-12-04T22:02:31Z",
-      "thumbnail": "",
-      "duplicateOf": null,
-      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt"
     },
     {
       "id": "70a4f793b79d",
@@ -1576,28 +1760,6 @@
       "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/main.png",
       "width": 1600,
       "height": 900
-    },
-    {
-      "id": "da73741701a3",
-      "name": "lighting_perspective_atmosphere.txt",
-      "title": "lighting perspective atmosphere",
-      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
-      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM",
-      "repo": "03N",
-      "type": "document",
-      "format": "TXT",
-      "ext": "txt",
-      "categories": [
-        "DOCUMENTS",
-        "ANIME",
-        "SCENES"
-      ],
-      "size": 283,
-      "updatedAt": "2026-12-04T22:02:31Z",
-      "thumbnail": "",
-      "duplicateOf": null,
-      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt"
     },
     {
       "id": "c7da7a634033",
@@ -17050,26 +17212,6 @@
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/icons/arrow-down.svg",
       "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/icons/arrow-down.svg"
-    },
-    {
-      "id": "b3602e0b7608",
-      "name": "README.md",
-      "title": "README",
-      "path": "15-DOCUMENTATION/README.md",
-      "folder": "15-DOCUMENTATION",
-      "repo": "03N",
-      "type": "document",
-      "format": "MD",
-      "ext": "md",
-      "categories": [
-        "DOCUMENTS"
-      ],
-      "size": 1743,
-      "updatedAt": "2026-12-04T17:55:09Z",
-      "thumbnail": "",
-      "duplicateOf": null,
-      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/15-DOCUMENTATION/README.md",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/15-DOCUMENTATION/README.md"
     },
     {
       "id": "8f93611677d0",

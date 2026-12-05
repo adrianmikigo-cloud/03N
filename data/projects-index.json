@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T02:19:12Z",
+  "generatedAt": "2026-12-05T10:11:03Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
   "count": 31,
@@ -200,11 +200,11 @@
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME",
       "readmePath": "01-WEBSITES/NATAN-STUDIO-ANIME/README.md",
       "readmeExcerpt": "# NATAN STUDIO ANIME\n\nCinematic anime production-studio portfolio for **NATAN STUDIO ANIME** — showcasing original anime created with Google Flow, centered on the flagship series **NATAN: THE HIDDEN WARRIOR**.\n\nStatic website: HTML5 + CSS3 + vanilla JavaScript + JSON content. No build tools, no backend, no database.\n\n## Quick start\n\nThe site loads `content/content.json` with `fetch()`, so it must be served over HTTP (opening `index.html` via `file://` shows a built-in fallback copy instead).\n\nFrom the **repository root**:\n\n```bash\npython3 -m http.server 8000\n```\n\nThen open: <http://localhost:8000/01-WEBSITES/NATAN-STUDIO-ANIME/>\n\n(An equivalent local server, e.g. `npx serve`, works too.)\n\n## Features\n\n- Full-screen cinematic hero with muted background video, particles and letterbox mode\n- Featured project panel (NATAN: THE HIDDEN WARRIOR)\n- Video portfolio with 6 category filters (TRAILERS / EPISODES / ACTION SCENES / CHARACTER SCENES / CINEMATIC MOMENTS / BEHIND THE SCENES) and a cinematic modal player (keyboard: `Esc` closes, `Space` play/pause)\n- Character showcase, episodes (marked **IN PRODUCTION**), about, footer\n- **DESIGN STUDIO** (button, bottom-right): 8 genuinely different layouts × 6 color themes = **48 combinations**\n  - Live preview toggle, RESET DESIGN, SAVE MY DESIGN\n  - Selection persisted in `localStorage` (survives refresh), no page reload on switch\n  - Defaults: layout `cinematic-movie`, theme `midnight-blue`\n- All visible text editable in `content/content.json` (see `content/EDITING-GUIDE.txt`, in Polish)\n- Respects `prefers-reduced-motion`; lazy-loaded videos; no autoplay with sound; responsive down to 320 px\n\n## File structure\n\n```\n01-WEBSITES/NATAN-STUDIO-ANIME/\n├── index.html         the site itself\n├── admin.html         Studio Treści — reorder sections/lists, pick hero background, export final content.json (Polish UI)\n├── assets/video/             natan-rooftop-mask-reveal.mp4 (MAIN HERO — dash + zdejmowanie maski) · natan-cinematic-showcase · natan-discovered · natan-bedroom · warrior-rescue (MP4, 1280×720)\n├── assets/images/posters/    5 klatek-plakatów 16:9 (poster fallback + gallery thumbs)\n├── assets/images/natan/      reference-sheet.png (zatwierdzony arkusz NATANA)\n├── assets/images/screenshots/ 100 klatek z sekwencji AI + screenshots.json (BTS gallery)\n├── assets/images/series/     key-visual.jpg · school.jpg · industrial-building.jpg · ancient-room.jpg (concept arts)\n├── series/natan-the-hidden-warrior/\n│   ├── index.html         official series page (Season 1 hub, adapts to all 8 layouts × 6 themes)\n│   └── screenplay.html    interactive screenplay viewer (search, copy prompts, print)\n├── content/series/season-01/\n│   ├── series.json        all series-page copy (teaser, synopsis, episodes, characters, locations, timeline)\n│   ├── season-overview.md · teaser.md · story-bible.md · character-bible.md · location-bible.md\n│   ├── visual-style-guide.md · continuity-guide.md · production-plan.md\n│   └── episodes/episode-01…05/  screenplay.md + scene-list.json + flow-prompts.md\n├── README.md\n├── assets/\n│   ├── images/        placeholder.svg\n│   ├── thumbnails/    (reserved for video posters you add)\n│   ├── backgrounds/   (reserved for background artwork)\n│   ├── logos/         logo.svg\n│   └── icons/         play.svg, close.svg, fullscreen.svg, arrow-down.svg\n├── content/\n│   ├── content.json        all editable text & data\n│   ├── design-config.json  layouts, themes, defaults\n│   └── EDITING-GUIDE.txt   Polish editing guide\n├── css/               style.css · animations.css · layouts.css · responsive.css\n└── js/                main.js · gallery.js · video-player.js · content-loader.js · design-studio.js\n```\n\n## Asset policy\n\nLarge source videos in `03-ANIMATION/NatanAnime001/` are **referenced, not copied**, via relative paths (`../../03-ANIMATION/NatanAnime001/...`). Works when the whole repository is served (e.g. GitHub Pages from the repo root). See \"Publishing with GitHub Pages\" below.\n\nPlace",
-      "filesCount": 415,
+      "filesCount": 417,
       "videosCount": 11,
       "imagesCount": 278,
       "docsCount": 86,
-      "totalSize": 202234785,
+      "totalSize": 202272868,
       "subfolders": [
         "assets",
         "content",
@@ -214,6 +214,13 @@
         "shots"
       ],
       "sampleMedia": [
+        {
+          "id": "da73741701a3",
+          "name": "lighting_perspective_atmosphere.txt",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
         {
           "id": "2d3f81f28bb8",
           "name": "preview.png",
@@ -227,13 +234,6 @@
           "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/main.png",
           "type": "image",
           "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/main.png"
-        },
-        {
-          "id": "da73741701a3",
-          "name": "lighting_perspective_atmosphere.txt",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
-          "type": "document",
-          "thumbnail": ""
         },
         {
           "id": "c7da7a634033",
@@ -343,6 +343,18 @@
       ],
       "recentCommits": [
         {
+          "sha": "d006d1c",
+          "date": "2026-12-05T10:07:46Z",
+          "message": "refactor(anime-env): unify ENV_021 sources to Polish + guard against EN drift",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/d006d1cb728f7203301c71a5314f4c55e03c3205"
+        },
+        {
+          "sha": "37ec343",
+          "date": "2026-12-05T10:05:25Z",
+          "message": "feat(anime-env): single source of truth for the 21 Flow environment prompts",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/37ec343508e7f5baf992a58e54bff50bcd58718d"
+        },
+        {
           "sha": "24a0e08",
           "date": "2026-12-05T01:43:55Z",
           "message": "feat(auto-media): add GitHub Actions automatic video detection, media-index.json & MASTER MEDIA GALLERY",
@@ -359,21 +371,9 @@
           "date": "2026-12-05T00:42:53Z",
           "message": "feat(pages): add top-nav links to GOOGLE FLOW & IMAGE LIBRARY across site",
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/fc212e9a6aa2fdb6b125a7b5f1ab6295b78fb919"
-        },
-        {
-          "sha": "8ac21ad",
-          "date": "2026-12-05T00:26:55Z",
-          "message": "feat(pages): add automatic GitHub repo IMAGE LIBRARY scanner & GOOGLE FLOW RAW originals site",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/8ac21ad01edb79d5247ac41bd5d3b8d97fa63cfd"
-        },
-        {
-          "sha": "6bdb343",
-          "date": "2026-12-04T22:02:31Z",
-          "message": "feat(media): organize Lena reference sheet (18 assets), 9 animal companions & ENV_021 night living room",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/6bdb343ad37f45f8bc458db97ef5b78f1d4935b6"
         }
       ],
-      "updatedAt": "2026-12-05T01:43:55Z"
+      "updatedAt": "2026-12-05T10:07:46Z"
     },
     {
       "id": "e680a6186cca",
@@ -551,7 +551,7 @@
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/5e2c3e827fef76f7aae444462bc4dd9449144e7d"
         }
       ],
-      "updatedAt": "2026-12-05T02:18:59Z"
+      "updatedAt": "2026-12-05T10:10:45Z"
     },
     {
       "id": "59a5a1607f0c",
@@ -1000,7 +1000,7 @@
       "videosCount": 0,
       "imagesCount": 42,
       "docsCount": 63,
-      "totalSize": 112922351,
+      "totalSize": 112922480,
       "subfolders": [
         "ENV_001_BEDROOM",
         "ENV_002_LIVING_ROOM",
@@ -1025,6 +1025,13 @@
       ],
       "sampleMedia": [
         {
+          "id": "14f096866f52",
+          "name": "lighting_perspective_atmosphere.txt",
+          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
           "id": "ff41343bb0a0",
           "name": "preview.png",
           "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/preview.png",
@@ -1037,13 +1044,6 @@
           "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/main.png",
           "type": "image",
           "thumbnail": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/main.png"
-        },
-        {
-          "id": "14f096866f52",
-          "name": "lighting_perspective_atmosphere.txt",
-          "path": "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
-          "type": "document",
-          "thumbnail": ""
         },
         {
           "id": "70a4f793b79d",
@@ -1151,8 +1151,15 @@
           "thumbnail": ""
         }
       ],
-      "recentCommits": [],
-      "updatedAt": "2026-12-04T22:02:31Z"
+      "recentCommits": [
+        {
+          "sha": "d006d1c",
+          "date": "2026-12-05T10:07:46Z",
+          "message": "refactor(anime-env): unify ENV_021 sources to Polish + guard against EN drift",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/d006d1cb728f7203301c71a5314f4c55e03c3205"
+        }
+      ],
+      "updatedAt": "2026-12-05T10:07:46Z"
     },
     {
       "id": "112dc6d5fb84",
@@ -1172,20 +1179,70 @@
       "localHref": "",
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/15-DOCUMENTATION",
       "readmePath": "15-DOCUMENTATION/README.md",
-      "readmeExcerpt": "# NATAN STUDIO handbook\n\nA static creative workspace in the existing 03N root repository. Existing README,\nskills, lockfile and symlinks remain unchanged. All 15 numbered areas are documented.\n\n## Navigation\n\n- [Project registry](PROJECTS.md)\n- [GitHub Pages deployment](DEPLOYMENT.md)\n- [Media and security](MEDIA-AND-SECURITY.md)\n- [Delivery report](DELIVERY-REPORT.md)\n- [Reusable starters](../10-TEMPLATES/README.md)\n\n## Run locally\n\n```sh\npython3 -m http.server 8080 --bind 0.0.0.0\n```\n\nOpen the server URL. No build, npm dependencies, API account or paid service is needed.\nThe application uses relative assets and hash routes, including under `/03N/`.\n\n## Public website architecture\n\n- `index.html`: semantic shell, navigation and starter dialog.\n- `assets/css/studio.css`: design tokens, layout, components and responsive rules.\n- `assets/js/projects.js`: curated project registry, 15 categories and 77 skill references.\n- `assets/js/app.js`: hash routing, reusable cards, filters and clipboard starter helper.\n- `assets/img/mark.svg`: local vector studio favicon.\n\nDashboard, Websites, Animation Studio, Video Production, AI Lab, Game Studio,\nGraphic Design, Software Lab (including audio), Asset Library, Portfolio and\nDocumentation are functional views. The GitHub links refer to the current work branch;\nafter merging, update `BRANCH` in `app.js` to the actual deployment branch.\n\n## Production workflow\n\nBrief → copy starter → create source → review → export → register → publish.\nOnly real projects belong in the registry. Completed status requires actual delivery.\nThe project list is curated source data, not a backend or automatic repository scan.\nUse the repository's normal Git review process to persist edits.\n",
-      "filesCount": 7,
+      "readmeExcerpt": "# NATAN STUDIO handbook\n\nA static creative workspace in the existing 03N root repository. Existing README,\nskills, lockfile and symlinks remain unchanged. All 15 numbered areas are documented.\n\n## Navigation\n\n- [Project registry](PROJECTS.md)\n- [GitHub Pages deployment](DEPLOYMENT.md)\n- [Media and security](MEDIA-AND-SECURITY.md)\n- [Delivery report](DELIVERY-REPORT.md)\n- [Arena AI flow prompts × GitHub × skills](ARENA-FLOW-PROMPTS/README.md)\n- [Reusable starters](../10-TEMPLATES/README.md)\n\n## Run locally\n\n```sh\npython3 -m http.server 8080 --bind 0.0.0.0\n```\n\nOpen the server URL. No build, npm dependencies, API account or paid service is needed.\nThe application uses relative assets and hash routes, including under `/03N/`.\n\n## Public website architecture\n\n- `index.html`: semantic shell, navigation and starter dialog.\n- `assets/css/studio.css`: design tokens, layout, components and responsive rules.\n- `assets/js/projects.js`: curated project registry, 15 categories and 77 skill references.\n- `assets/js/app.js`: hash routing, reusable cards, filters and clipboard starter helper.\n- `assets/img/mark.svg`: local vector studio favicon.\n\nDashboard, Websites, Animation Studio, Video Production, AI Lab, Game Studio,\nGraphic Design, Software Lab (including audio), Asset Library, Portfolio and\nDocumentation are functional views. The GitHub links refer to the current work branch;\nafter merging, update `BRANCH` in `app.js` to the actual deployment branch.\n\n## Production workflow\n\nBrief → copy starter → create source → review → export → register → publish.\nOnly real projects belong in the registry. Completed status requires actual delivery.\nThe project list is curated source data, not a backend or automatic repository scan.\nUse the repository's normal Git review process to persist edits.\n",
+      "filesCount": 14,
       "videosCount": 0,
       "imagesCount": 0,
-      "docsCount": 6,
-      "totalSize": 22071,
+      "docsCount": 13,
+      "totalSize": 54866,
       "subfolders": [
+        "ARENA-FLOW-PROMPTS",
         "tests"
       ],
       "sampleMedia": [
         {
+          "id": "a99855bc7e57",
+          "name": "EXAMPLE-RUN.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/EXAMPLE-RUN.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "36eea275c21e",
+          "name": "README.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "946e9427f3c2",
+          "name": "SKILL-ROUTER.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/SKILL-ROUTER.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
           "id": "b3602e0b7608",
           "name": "README.md",
           "path": "15-DOCUMENTATION/README.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "0e5d98b13601",
+          "name": "PROMPT-VARIANTS.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-VARIANTS.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "826adc6786c5",
+          "name": "PROMPT-MASTER.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-MASTER.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "35eaf5521aad",
+          "name": "GUARDRAILS.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GUARDRAILS.md",
+          "type": "document",
+          "thumbnail": ""
+        },
+        {
+          "id": "f5462b12010d",
+          "name": "GOOGLE-FLOW-BRIEF.md",
+          "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GOOGLE-FLOW-BRIEF.md",
           "type": "document",
           "thumbnail": ""
         },
@@ -1227,19 +1284,37 @@
       ],
       "recentCommits": [
         {
+          "sha": "d006d1c",
+          "date": "2026-12-05T10:07:46Z",
+          "message": "refactor(anime-env): unify ENV_021 sources to Polish + guard against EN drift",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/d006d1cb728f7203301c71a5314f4c55e03c3205"
+        },
+        {
+          "sha": "37ec343",
+          "date": "2026-12-05T10:05:25Z",
+          "message": "feat(anime-env): single source of truth for the 21 Flow environment prompts",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/37ec343508e7f5baf992a58e54bff50bcd58718d"
+        },
+        {
+          "sha": "7fba921",
+          "date": "2026-12-05T09:50:17Z",
+          "message": "docs(arena-flow): drop unsupported gov skill reference from router",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/7fba9214ec63409ac2b33b2192dd08d0ac76f449"
+        },
+        {
+          "sha": "2728276",
+          "date": "2026-12-05T09:50:02Z",
+          "message": "docs(arena-flow): add Arena AI GitHub flow prompt pack with skill router",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/27282765bd4cac644d5308617e5d06666d9bd557"
+        },
+        {
           "sha": "9100cb8",
           "date": "2026-12-05T02:18:38Z",
           "message": "feat(command-center): upgrade 03N root index.html to ULTIMATE COMMAND CENTER with dense dashboard & /data/*.json indexes",
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/9100cb8eff01159780e1a0a35145e3b2eeac99f7"
-        },
-        {
-          "sha": "045e555",
-          "date": "2026-12-04T17:55:21Z",
-          "message": "Format studio source for maintainable modular development",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/045e5552bd932a610be8ee7bfa7b685c4805192c"
         }
       ],
-      "updatedAt": "2026-12-05T02:18:38Z"
+      "updatedAt": "2026-12-05T10:07:46Z"
     },
     {
       "id": "7cf11c97c749",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T02:19:12Z",
+  "generatedAt": "2026-12-05T10:11:03Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
   "count": 28,
@@ -155,7 +155,7 @@
     {
       "id": "ef5bc52927d6",
       "name": "NATAN STUDIO ANIME – 21 Cinematic Environments",
-      "description": "Cinematic anime production-studio portfolio for NATAN STUDIO ANIME — showcasing original anime created with Google Flow, centered on the flagship series NATAN: THE HIDDEN WARRIOR.",
+      "description": "21 filmowych scenerii anime 16:9 z promptami Google Flow (PL/EN/DE) — NATAN STUDIO ANIME.",
       "path": "01-WEBSITES/NATAN-STUDIO-ANIME/environments.html",
       "folder": "01-WEBSITES/NATAN-STUDIO-ANIME",
       "repo": "03N",
@@ -168,7 +168,7 @@
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME",
       "sourceUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/environments.html",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/images/posters/natan-rooftop-mask-reveal.jpg",
-      "updatedAt": "2026-12-04T22:02:31Z",
+      "updatedAt": "2026-12-05T10:05:25Z",
       "status": "LIVE · GitHub Pages",
       "isRedirect": false,
       "redirectTarget": ""

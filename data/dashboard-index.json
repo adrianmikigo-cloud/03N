@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T02:19:12Z",
+  "generatedAt": "2026-12-05T10:11:03Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
   "branch": "main",
   "pagesBase": "https://adrianmikigo-cloud.github.io/03N",
   "githubBase": "https://github.com/adrianmikigo-cloud/03N",
   "latestCommit": {
-    "sha": "c8eebe3",
-    "fullSha": "c8eebe3a6482bf67c90d612add6105a3f21155aa",
-    "date": "2026-12-05T02:18:48Z",
+    "sha": "43354be",
+    "fullSha": "43354be20345891b3280d48d88d48c4573d9ab9c",
+    "date": "2026-12-05T10:10:33Z",
     "author": "Miki",
-    "message": "Merge pull request #28 from adrianmikigo-cloud/arena/1f80e94b-03n",
+    "message": "Merge pull request #29 from adrianmikigo-cloud/arena/de540e61-03n",
     "filesCount": 0,
     "addedFiles": [],
     "modifiedFiles": [],
-    "url": "https://github.com/adrianmikigo-cloud/03N/commit/c8eebe3a6482bf67c90d612add6105a3f21155aa"
+    "url": "https://github.com/adrianmikigo-cloud/03N/commit/43354be20345891b3280d48d88d48c4573d9ab9c"
   },
   "stats": {
     "totalProjects": 31,
@@ -26,22 +26,22 @@
     "images": 253,
     "animations": 0,
     "audio": 0,
-    "documents": 230,
-    "googleFlow": 52,
+    "documents": 237,
+    "googleFlow": 53,
     "games": 1,
     "tools": 12,
-    "totalFiles": 877,
+    "totalFiles": 887,
     "totalLinks": 46,
-    "totalDirectories": 522
+    "totalDirectories": 523
   },
   "mediaCategoryCounts": {
-    "VIDEOS": 60,
-    "GOOGLE FLOW": 52,
+    "DOCUMENTS": 237,
     "ANIME": 472,
     "SCENES": 308,
+    "GOOGLE FLOW": 53,
+    "VIDEOS": 60,
     "POSTERS": 84,
     "CHARACTERS": 65,
-    "DOCUMENTS": 230,
     "IMAGES": 253,
     "LOGOS": 8,
     "PROMOTIONAL": 10
@@ -74,10 +74,10 @@
       "hasPages": true,
       "defaultBranch": "main",
       "language": "JavaScript",
-      "sizeKb": 232437,
+      "sizeKb": 247463,
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-05T02:18:48Z",
+      "pushedAt": "2026-12-05T10:10:33Z",
       "updatedAt": "2026-12-04T21:20:33Z",
       "topics": []
     },
@@ -270,6 +270,108 @@
     }
   ],
   "recentCommits": [
+    {
+      "sha": "43354be",
+      "fullSha": "43354be20345891b3280d48d88d48c4573d9ab9c",
+      "date": "2026-12-05T10:10:33Z",
+      "author": "Miki",
+      "message": "Merge pull request #29 from adrianmikigo-cloud/arena/de540e61-03n",
+      "filesCount": 0,
+      "addedFiles": [],
+      "modifiedFiles": [],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/43354be20345891b3280d48d88d48c4573d9ab9c"
+    },
+    {
+      "sha": "d006d1c",
+      "fullSha": "d006d1cb728f7203301c71a5314f4c55e03c3205",
+      "date": "2026-12-05T10:07:46Z",
+      "author": "adrianmikigo-cloud",
+      "message": "refactor(anime-env): unify ENV_021 sources to Polish + guard against EN drift",
+      "filesCount": 6,
+      "addedFiles": [],
+      "modifiedFiles": [
+        "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/content/environments.json",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/js/environments.js",
+        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/EXAMPLE-RUN.md",
+        "NATAN_STUDIO/ENVIRONMENTS/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt",
+        "scripts/build_environments.py"
+      ],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/d006d1cb728f7203301c71a5314f4c55e03c3205"
+    },
+    {
+      "sha": "37ec343",
+      "fullSha": "37ec343508e7f5baf992a58e54bff50bcd58718d",
+      "date": "2026-12-05T10:05:25Z",
+      "author": "adrianmikigo-cloud",
+      "message": "feat(anime-env): single source of truth for the 21 Flow environment prompts",
+      "filesCount": 8,
+      "addedFiles": [
+        "01-WEBSITES/NATAN-STUDIO-ANIME/content/environments.json",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/js/environments.js",
+        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/EXAMPLE-RUN.md",
+        "scripts/build_environments.py"
+      ],
+      "modifiedFiles": [
+        ".github/workflows/update-media-gallery.yml",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/environments.html",
+        "01-WEBSITES/NATAN-STUDIO-ANIME/js/content-loader.js",
+        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/README.md"
+      ],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/37ec343508e7f5baf992a58e54bff50bcd58718d"
+    },
+    {
+      "sha": "7fba921",
+      "fullSha": "7fba9214ec63409ac2b33b2192dd08d0ac76f449",
+      "date": "2026-12-05T09:50:17Z",
+      "author": "adrianmikigo-cloud",
+      "message": "docs(arena-flow): drop unsupported gov skill reference from router",
+      "filesCount": 1,
+      "addedFiles": [],
+      "modifiedFiles": [
+        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/SKILL-ROUTER.md"
+      ],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/7fba9214ec63409ac2b33b2192dd08d0ac76f449"
+    },
+    {
+      "sha": "2728276",
+      "fullSha": "27282765bd4cac644d5308617e5d06666d9bd557",
+      "date": "2026-12-05T09:50:02Z",
+      "author": "adrianmikigo-cloud",
+      "message": "docs(arena-flow): add Arena AI GitHub flow prompt pack with skill router",
+      "filesCount": 7,
+      "addedFiles": [
+        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GOOGLE-FLOW-BRIEF.md",
+        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GUARDRAILS.md",
+        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-MASTER.md",
+        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/PROMPT-VARIANTS.md",
+        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/README.md",
+        "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/SKILL-ROUTER.md"
+      ],
+      "modifiedFiles": [
+        "15-DOCUMENTATION/README.md"
+      ],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/27282765bd4cac644d5308617e5d06666d9bd557"
+    },
+    {
+      "sha": "3233dd8",
+      "fullSha": "3233dd8a7931e47ff71e59fe466c2ef9381d435e",
+      "date": "2026-12-05T02:19:14Z",
+      "author": "github-actions[bot]",
+      "message": "chore(media-index): auto-update media & command center indexes [skip ci]",
+      "filesCount": 7,
+      "addedFiles": [],
+      "modifiedFiles": [
+        "data/dashboard-index.json",
+        "data/files-index.json",
+        "data/links-index.json",
+        "data/media-index.json",
+        "data/projects-index.json",
+        "data/websites-index.json",
+        "media-index.json"
+      ],
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/3233dd8a7931e47ff71e59fe466c2ef9381d435e"
+    },
     {
       "sha": "c8eebe3",
       "fullSha": "c8eebe3a6482bf67c90d612add6105a3f21155aa",
@@ -540,94 +642,63 @@
       ],
       "modifiedFiles": [],
       "url": "https://github.com/adrianmikigo-cloud/03N/commit/69cc5ff4197b64f11b2a8d63df4064b1ff6f2955"
-    },
-    {
-      "sha": "5632adc",
-      "fullSha": "5632adcf1c55ccb0039e2d4a5ae8322e7f629c25",
-      "date": "2026-12-05T01:27:54Z",
-      "author": "Miki",
-      "message": "Merge pull request #21 from adrianmikigo-cloud/arena/1f80e94b-03n",
-      "filesCount": 0,
-      "addedFiles": [],
-      "modifiedFiles": [],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/5632adcf1c55ccb0039e2d4a5ae8322e7f629c25"
-    },
-    {
-      "sha": "cfe5e25",
-      "fullSha": "cfe5e25ceb60ec92cfb521ea54f965eec48c078b",
-      "date": "2026-12-05T01:27:43Z",
-      "author": "adrianmikigo-cloud",
-      "message": "feat(pages): add Repo Explorer, Image Library & Google Flow quick links to root Pages topbar/sidebar",
-      "filesCount": 3,
-      "addedFiles": [],
-      "modifiedFiles": [
-        "assets/css/studio.css",
-        "assets/js/app.js",
-        "index.html"
-      ],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/cfe5e25ceb60ec92cfb521ea54f965eec48c078b"
-    },
-    {
-      "sha": "1e5e93f",
-      "fullSha": "1e5e93fec9bc2866bf6ab4ab8f490c8dcc8d77f3",
-      "date": "2026-12-05T01:24:20Z",
-      "author": "Miki",
-      "message": "Merge pull request #20 from adrianmikigo-cloud/arena/1f80e94b-03n",
-      "filesCount": 0,
-      "addedFiles": [],
-      "modifiedFiles": [],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/1e5e93fec9bc2866bf6ab4ab8f490c8dcc8d77f3"
-    },
-    {
-      "sha": "0909a0f",
-      "fullSha": "0909a0f794fa7774fffb9f381ec71a997b3af94f",
-      "date": "2026-12-05T01:24:11Z",
-      "author": "adrianmikigo-cloud",
-      "message": "feat(pages): add REPOSITORY EXPLORER website for live multi-repo & Pages browsing",
-      "filesCount": 10,
-      "addedFiles": [
-        "repo-explorer/app.js",
-        "repo-explorer/index.html",
-        "repo-explorer/style.css",
-        "repo.html"
-      ],
-      "modifiedFiles": [
-        ".github/workflows/pages.yml",
-        "01-WEBSITES/NATAN-STUDIO-ANIME/content/content.json",
-        "assets/js/app.js",
-        "assets/js/projects.js",
-        "google-flow/index.html",
-        "image-library/index.html"
-      ],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/0909a0f794fa7774fffb9f381ec71a997b3af94f"
-    },
-    {
-      "sha": "6d1ab1e",
-      "fullSha": "6d1ab1ea7ff32f2dcccdfaf4e1688ed20d69a2d1",
-      "date": "2026-12-05T00:43:00Z",
-      "author": "Miki",
-      "message": "Merge pull request #19 from adrianmikigo-cloud/arena/1f80e94b-03n",
-      "filesCount": 0,
-      "addedFiles": [],
-      "modifiedFiles": [],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/6d1ab1ea7ff32f2dcccdfaf4e1688ed20d69a2d1"
-    },
-    {
-      "sha": "fc212e9",
-      "fullSha": "fc212e9a6aa2fdb6b125a7b5f1ab6295b78fb919",
-      "date": "2026-12-05T00:42:53Z",
-      "author": "adrianmikigo-cloud",
-      "message": "feat(pages): add top-nav links to GOOGLE FLOW & IMAGE LIBRARY across site",
-      "filesCount": 2,
-      "addedFiles": [],
-      "modifiedFiles": [
-        "01-WEBSITES/NATAN-STUDIO-ANIME/content/content.json",
-        "01-WEBSITES/NATAN-STUDIO-ANIME/shots/index.html"
-      ],
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/fc212e9a6aa2fdb6b125a7b5f1ab6295b78fb919"
     }
   ],
   "recentActivity": [
+    {
+      "id": "f244162f4bf6",
+      "type": "commit",
+      "title": "Merge pull request #29 from adrianmikigo-cloud/arena/de540e61-03n",
+      "detail": "Miki · 0 plików · 43354be",
+      "date": "2026-12-05T10:10:33Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/43354be20345891b3280d48d88d48c4573d9ab9c",
+      "path": ""
+    },
+    {
+      "id": "a21434173504",
+      "type": "commit",
+      "title": "refactor(anime-env): unify ENV_021 sources to Polish + guard against EN drift",
+      "detail": "adrianmikigo-cloud · 6 plików · d006d1c",
+      "date": "2026-12-05T10:07:46Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/d006d1cb728f7203301c71a5314f4c55e03c3205",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/environments/ENV_021_NIGHT_LIVING_ROOM/lighting_perspective_atmosphere.txt"
+    },
+    {
+      "id": "aeab520e1649",
+      "type": "project",
+      "title": "feat(anime-env): single source of truth for the 21 Flow environment prompts",
+      "detail": "adrianmikigo-cloud · 8 plików · 37ec343",
+      "date": "2026-12-05T10:05:25Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/37ec343508e7f5baf992a58e54bff50bcd58718d",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/content/environments.json"
+    },
+    {
+      "id": "bb3b5a4158c3",
+      "type": "commit",
+      "title": "docs(arena-flow): drop unsupported gov skill reference from router",
+      "detail": "adrianmikigo-cloud · 1 plików · 7fba921",
+      "date": "2026-12-05T09:50:17Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/7fba9214ec63409ac2b33b2192dd08d0ac76f449",
+      "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/SKILL-ROUTER.md"
+    },
+    {
+      "id": "99a1dd42ed54",
+      "type": "commit",
+      "title": "docs(arena-flow): add Arena AI GitHub flow prompt pack with skill router",
+      "detail": "adrianmikigo-cloud · 7 plików · 2728276",
+      "date": "2026-12-05T09:50:02Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/27282765bd4cac644d5308617e5d06666d9bd557",
+      "path": "15-DOCUMENTATION/ARENA-FLOW-PROMPTS/GOOGLE-FLOW-BRIEF.md"
+    },
+    {
+      "id": "d160a6f31b21",
+      "type": "commit",
+      "title": "chore(media-index): auto-update media & command center indexes [skip ci]",
+      "detail": "github-actions[bot] · 7 plików · 3233dd8",
+      "date": "2026-12-05T02:19:14Z",
+      "url": "https://github.com/adrianmikigo-cloud/03N/commit/3233dd8a7931e47ff71e59fe466c2ef9381d435e",
+      "path": "data/dashboard-index.json"
+    },
     {
       "id": "b875b9d3ced1",
       "type": "commit",
@@ -930,42 +1001,6 @@
       "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/characters/animals/ANIMAL-BEAR.jpg"
     },
     {
-      "id": "8ce6bd468193",
-      "type": "commit",
-      "title": "Merge pull request #16 from adrianmikigo-cloud/arena/31a42ecc-03n",
-      "detail": "Miki · 0 plików · 97f57b4",
-      "date": "2026-12-04T21:39:28Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/97f57b4f1ebd5fc3082e4da77b89dbafce6fea06",
-      "path": ""
-    },
-    {
-      "id": "996cd57afbb1",
-      "type": "commit",
-      "title": "TRAILER_REPORT: record PR #15 merge + Pages build status",
-      "detail": "adrianmikigo-cloud · 1 plików · a2a5f9e",
-      "date": "2026-12-04T21:38:16Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/a2a5f9e94ff1fd36d4989eda9d186bc73823edf4",
-      "path": "NATAN_STUDIO_ANIME/TRAILER_REPORT.md"
-    },
-    {
-      "id": "1567f2a5ac62",
-      "type": "commit",
-      "title": "Merge pull request #15 from adrianmikigo-cloud/arena/31a42ecc-03n",
-      "detail": "Miki · 0 plików · 5c1dd06",
-      "date": "2026-12-04T21:37:18Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/5c1dd065811637b61b5fcc87e3f59fc1a6c7ba06",
-      "path": ""
-    },
-    {
-      "id": "c54b67986da3",
-      "type": "image",
-      "title": "NEW SEASON campaign: 6 trailers + site redesign + TRAILER_REPORT",
-      "detail": "adrianmikigo-cloud · 41 plików · 383a67f",
-      "date": "2026-12-04T21:36:54Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/383a67ff2761bb9b73a537090187070c8afef36d",
-      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/audio/.gitkeep"
-    },
-    {
       "id": "59af39dc32d3",
       "type": "video",
       "title": "Wideo: social promo",
@@ -1024,24 +1059,6 @@
       "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/trailers/anime-opening.mp4",
       "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/trailers/anime-opening.mp4",
       "thumbnail": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/posters/anime-opening.jpg"
-    },
-    {
-      "id": "021b678b06a2",
-      "type": "commit",
-      "title": "Merge remote-tracking branch 'origin/main' into arena/31a42ecc-03n Co-authored-by: arena-agent <297053741+arena-agent@users.noreply.github.com>",
-      "detail": "adrianmikigo-cloud · 0 plików · a9085db",
-      "date": "2026-12-04T21:09:33Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/a9085db1c64db7ec2ca79df1d335ddd2c167db2c",
-      "path": ""
-    },
-    {
-      "id": "f6d020b182e4",
-      "type": "commit",
-      "title": "Merge pull request #14 from adrianmikigo-cloud/arena/1f80e94b-03n",
-      "detail": "Miki · 0 plików · 15ea8ff",
-      "date": "2026-12-04T21:09:16Z",
-      "url": "https://github.com/adrianmikigo-cloud/03N/commit/15ea8ff00aad9d9cb64ce4d1fb83283889284ac6",
-      "path": ""
     },
     {
       "id": "e0b2a41d25ef",

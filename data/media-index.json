@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T22:34:36Z",
+  "generatedAt": "2026-12-05T23:48:51Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
-  "count": 598,
-  "uniqueCount": 517,
+  "count": 605,
+  "uniqueCount": 524,
   "categoryCounts": {
     "DOCUMENTS": 176,
-    "ANIME": 427,
+    "ANIME": 434,
     "PROMOTIONAL": 9,
-    "VIDEOS": 72,
+    "VIDEOS": 79,
     "IMAGES": 262,
     "POSTERS": 41,
     "CHARACTERS": 66,
@@ -33,7 +33,7 @@
         "DOCUMENTS"
       ],
       "size": 6107,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/README.md",
@@ -53,7 +53,7 @@
         "DOCUMENTS"
       ],
       "size": 1260,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/15-DOCUMENTATION/PROJECTS.md",
@@ -73,7 +73,7 @@
         "DOCUMENTS"
       ],
       "size": 1288,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/15-DOCUMENTATION/MEDIA-AND-SECURITY.md",
@@ -93,7 +93,7 @@
         "DOCUMENTS"
       ],
       "size": 1420,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/15-DOCUMENTATION/DEPLOYMENT.md",
@@ -113,7 +113,7 @@
         "DOCUMENTS"
       ],
       "size": 4577,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/15-DOCUMENTATION/DELIVERY-REPORT.md",
@@ -133,7 +133,7 @@
         "DOCUMENTS"
       ],
       "size": 3152,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/15-DOCUMENTATION/CREATED-FILES.txt",
@@ -153,7 +153,7 @@
         "DOCUMENTS"
       ],
       "size": 637,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/14-PORTFOLIO/README.md",
@@ -173,7 +173,7 @@
         "DOCUMENTS"
       ],
       "size": 644,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/13-EXPERIMENTS/README.md",
@@ -193,7 +193,7 @@
         "DOCUMENTS"
       ],
       "size": 636,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/12-CLIENT-PROJECTS/README.md",
@@ -213,7 +213,7 @@
         "DOCUMENTS"
       ],
       "size": 631,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/11-ASSETS-LIBRARY/README.md",
@@ -233,7 +233,7 @@
         "DOCUMENTS"
       ],
       "size": 124,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/website/source/README.md",
@@ -253,7 +253,7 @@
         "DOCUMENTS"
       ],
       "size": 150,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/website/prompts/README.md",
@@ -273,7 +273,7 @@
         "DOCUMENTS"
       ],
       "size": 147,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/website/exports/README.md",
@@ -293,7 +293,7 @@
         "DOCUMENTS"
       ],
       "size": 158,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/website/documentation/README.md",
@@ -313,7 +313,7 @@
         "DOCUMENTS"
       ],
       "size": 240,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/website/documentation/BRIEF.md",
@@ -333,7 +333,7 @@
         "DOCUMENTS"
       ],
       "size": 142,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/website/assets/README.md",
@@ -353,7 +353,7 @@
         "DOCUMENTS"
       ],
       "size": 1144,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/website/README.md",
@@ -373,7 +373,7 @@
         "DOCUMENTS"
       ],
       "size": 129,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/web-app/source/README.md",
@@ -393,7 +393,7 @@
         "DOCUMENTS"
       ],
       "size": 139,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/web-app/prompts/README.md",
@@ -413,7 +413,7 @@
         "DOCUMENTS"
       ],
       "size": 136,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/web-app/exports/README.md",
@@ -433,7 +433,7 @@
         "DOCUMENTS"
       ],
       "size": 148,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/web-app/documentation/README.md",
@@ -453,7 +453,7 @@
         "DOCUMENTS"
       ],
       "size": 240,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/web-app/documentation/BRIEF.md",
@@ -473,7 +473,7 @@
         "DOCUMENTS"
       ],
       "size": 143,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/web-app/assets/README.md",
@@ -493,7 +493,7 @@
         "DOCUMENTS"
       ],
       "size": 1118,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/web-app/README.md",
@@ -513,7 +513,7 @@
         "DOCUMENTS"
       ],
       "size": 150,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/video-production/source/README.md",
@@ -533,7 +533,7 @@
         "DOCUMENTS"
       ],
       "size": 142,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/video-production/prompts/README.md",
@@ -553,7 +553,7 @@
         "DOCUMENTS"
       ],
       "size": 142,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/video-production/exports/README.md",
@@ -573,7 +573,7 @@
         "DOCUMENTS"
       ],
       "size": 163,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/video-production/documentation/README.md",
@@ -593,7 +593,7 @@
         "DOCUMENTS"
       ],
       "size": 240,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/video-production/documentation/BRIEF.md",
@@ -613,7 +613,7 @@
         "DOCUMENTS"
       ],
       "size": 172,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/video-production/assets/README.md",
@@ -633,7 +633,7 @@
         "DOCUMENTS"
       ],
       "size": 1218,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/video-production/README.md",
@@ -653,7 +653,7 @@
         "DOCUMENTS"
       ],
       "size": 136,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/graphic-design/source/README.md",
@@ -673,7 +673,7 @@
         "DOCUMENTS"
       ],
       "size": 149,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/graphic-design/prompts/README.md",
@@ -693,7 +693,7 @@
         "DOCUMENTS"
       ],
       "size": 143,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/graphic-design/exports/README.md",
@@ -713,7 +713,7 @@
         "DOCUMENTS"
       ],
       "size": 162,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/graphic-design/documentation/README.md",
@@ -733,7 +733,7 @@
         "DOCUMENTS"
       ],
       "size": 240,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/graphic-design/documentation/BRIEF.md",
@@ -753,7 +753,7 @@
         "DOCUMENTS"
       ],
       "size": 149,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/graphic-design/assets/README.md",
@@ -773,7 +773,7 @@
         "DOCUMENTS"
       ],
       "size": 1182,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/graphic-design/README.md",
@@ -793,7 +793,7 @@
         "DOCUMENTS"
       ],
       "size": 147,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/desktop-software/source/README.md",
@@ -813,7 +813,7 @@
         "DOCUMENTS"
       ],
       "size": 146,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/desktop-software/prompts/README.md",
@@ -833,7 +833,7 @@
         "DOCUMENTS"
       ],
       "size": 161,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/desktop-software/exports/README.md",
@@ -853,7 +853,7 @@
         "DOCUMENTS"
       ],
       "size": 167,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/desktop-software/documentation/README.md",
@@ -873,7 +873,7 @@
         "DOCUMENTS"
       ],
       "size": 240,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/desktop-software/documentation/BRIEF.md",
@@ -893,7 +893,7 @@
         "DOCUMENTS"
       ],
       "size": 133,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/desktop-software/assets/README.md",
@@ -913,7 +913,7 @@
         "DOCUMENTS"
       ],
       "size": 1205,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/desktop-software/README.md",
@@ -933,7 +933,7 @@
         "DOCUMENTS"
       ],
       "size": 137,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/browser-game/source/README.md",
@@ -953,7 +953,7 @@
         "DOCUMENTS"
       ],
       "size": 146,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/browser-game/prompts/README.md",
@@ -973,7 +973,7 @@
         "DOCUMENTS"
       ],
       "size": 144,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/browser-game/exports/README.md",
@@ -993,7 +993,7 @@
         "DOCUMENTS"
       ],
       "size": 164,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/browser-game/documentation/README.md",
@@ -1013,7 +1013,7 @@
         "DOCUMENTS"
       ],
       "size": 240,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/browser-game/documentation/BRIEF.md",
@@ -1033,7 +1033,7 @@
         "DOCUMENTS"
       ],
       "size": 142,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/browser-game/assets/README.md",
@@ -1053,7 +1053,7 @@
         "DOCUMENTS"
       ],
       "size": 1163,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/browser-game/README.md",
@@ -1074,7 +1074,7 @@
         "ANIME"
       ],
       "size": 154,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/anime/source/README.md",
@@ -1095,7 +1095,7 @@
         "ANIME"
       ],
       "size": 151,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/anime/prompts/README.md",
@@ -1116,7 +1116,7 @@
         "ANIME"
       ],
       "size": 162,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/anime/exports/README.md",
@@ -1137,7 +1137,7 @@
         "ANIME"
       ],
       "size": 154,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/anime/documentation/README.md",
@@ -1158,7 +1158,7 @@
         "ANIME"
       ],
       "size": 240,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/anime/documentation/BRIEF.md",
@@ -1179,7 +1179,7 @@
         "ANIME"
       ],
       "size": 155,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/anime/assets/README.md",
@@ -1200,7 +1200,7 @@
         "ANIME"
       ],
       "size": 1196,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/anime/README.md",
@@ -1220,7 +1220,7 @@
         "DOCUMENTS"
       ],
       "size": 159,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/ai-generation/source/README.md",
@@ -1240,7 +1240,7 @@
         "DOCUMENTS"
       ],
       "size": 157,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/ai-generation/prompts/README.md",
@@ -1260,7 +1260,7 @@
         "DOCUMENTS"
       ],
       "size": 147,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/ai-generation/exports/README.md",
@@ -1280,7 +1280,7 @@
         "DOCUMENTS"
       ],
       "size": 169,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/ai-generation/documentation/README.md",
@@ -1300,7 +1300,7 @@
         "DOCUMENTS"
       ],
       "size": 240,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/ai-generation/documentation/BRIEF.md",
@@ -1320,7 +1320,7 @@
         "DOCUMENTS"
       ],
       "size": 141,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/ai-generation/assets/README.md",
@@ -1340,7 +1340,7 @@
         "DOCUMENTS"
       ],
       "size": 1213,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/ai-generation/README.md",
@@ -1360,7 +1360,7 @@
         "DOCUMENTS"
       ],
       "size": 777,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/10-TEMPLATES/README.md",
@@ -1380,7 +1380,7 @@
         "DOCUMENTS"
       ],
       "size": 634,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/09-TOOLS-AND-SOFTWARE/README.md",
@@ -1400,7 +1400,7 @@
         "DOCUMENTS"
       ],
       "size": 638,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/08-AUDIO-STUDIO/README.md",
@@ -1420,7 +1420,7 @@
         "DOCUMENTS"
       ],
       "size": 643,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/07-GRAPHIC-DESIGN/README.md",
@@ -1440,7 +1440,7 @@
         "DOCUMENTS"
       ],
       "size": 622,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/06-GAMES/README.md",
@@ -1460,7 +1460,7 @@
         "DOCUMENTS"
       ],
       "size": 644,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/05-AI-GENERATION/README.md",
@@ -1480,7 +1480,7 @@
         "DOCUMENTS"
       ],
       "size": 637,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/04-VIDEO-PRODUCTION/README.md",
@@ -1500,7 +1500,7 @@
         "DOCUMENTS"
       ],
       "size": 636,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/03-ANIMATION/README.md",
@@ -1520,7 +1520,7 @@
         "DOCUMENTS"
       ],
       "size": 637,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/02-WEB-APPS/README.md",
@@ -1540,7 +1540,7 @@
         "DOCUMENTS"
       ],
       "size": 635,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/README.md",
@@ -1561,7 +1561,7 @@
         "ANIME"
       ],
       "size": 2984,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/visual-style-guide.md",
@@ -1583,7 +1583,7 @@
         "PROMOTIONAL"
       ],
       "size": 3065,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/teaser.md",
@@ -1604,7 +1604,7 @@
         "ANIME"
       ],
       "size": 4879,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/story-bible.md",
@@ -1625,7 +1625,7 @@
         "ANIME"
       ],
       "size": 1973,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/season-overview.md",
@@ -1646,7 +1646,7 @@
         "ANIME"
       ],
       "size": 1734,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/production-plan.md",
@@ -1667,7 +1667,7 @@
         "ANIME"
       ],
       "size": 6730,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/location-bible.md",
@@ -1688,7 +1688,7 @@
         "ANIME"
       ],
       "size": 12548,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/episodes/episode-05/screenplay.md",
@@ -1709,7 +1709,7 @@
         "ANIME"
       ],
       "size": 2292,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/episodes/episode-05/flow-prompts.md",
@@ -1730,7 +1730,7 @@
         "ANIME"
       ],
       "size": 12358,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/episodes/episode-04/screenplay.md",
@@ -1751,7 +1751,7 @@
         "ANIME"
       ],
       "size": 2248,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/episodes/episode-04/flow-prompts.md",
@@ -1772,7 +1772,7 @@
         "ANIME"
       ],
       "size": 10535,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/episodes/episode-03/screenplay.md",
@@ -1793,7 +1793,7 @@
         "ANIME"
       ],
       "size": 2184,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/episodes/episode-03/flow-prompts.md",
@@ -1814,7 +1814,7 @@
         "ANIME"
       ],
       "size": 11886,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/episodes/episode-02/screenplay.md",
@@ -1835,7 +1835,7 @@
         "ANIME"
       ],
       "size": 2676,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/episodes/episode-02/flow-prompts.md",
@@ -1856,7 +1856,7 @@
         "ANIME"
       ],
       "size": 14059,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/episodes/episode-01/screenplay.md",
@@ -1877,7 +1877,7 @@
         "ANIME"
       ],
       "size": 3482,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/episodes/episode-01/flow-prompts.md",
@@ -1898,11 +1898,200 @@
         "ANIME"
       ],
       "size": 2662,
-      "updatedAt": "2026-12-05T22:34:14Z",
+      "updatedAt": "2026-12-05T23:48:36Z",
       "thumbnail": "",
       "duplicateOf": null,
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/continuity-guide.md",
       "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/continuity-guide.md"
+    },
+    {
+      "id": "17cffdbf845c",
+      "name": "fx-mix-6-ujec.mp4",
+      "title": "fx mix 6 ujec",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/fx-mix-6-ujec.mp4",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx",
+      "repo": "03N",
+      "type": "video",
+      "format": "MP4",
+      "ext": "mp4",
+      "categories": [
+        "VIDEOS",
+        "ANIME"
+      ],
+      "size": 11648568,
+      "updatedAt": "2026-12-05T23:48:05Z",
+      "thumbnail": "assets/media-thumbs/17cffdbf845c.jpg",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/fx-mix-6-ujec.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/fx-mix-6-ujec.mp4",
+      "width": 960,
+      "height": 540,
+      "duration": 21.6,
+      "fps": 50,
+      "codec": "h264",
+      "encoder": "Lavf63.1.102"
+    },
+    {
+      "id": "33b8fb4a05fd",
+      "name": "06-neon-glitch.mp4",
+      "title": "06 neon glitch",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/06-neon-glitch.mp4",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx",
+      "repo": "03N",
+      "type": "video",
+      "format": "MP4",
+      "ext": "mp4",
+      "categories": [
+        "VIDEOS",
+        "ANIME"
+      ],
+      "size": 2538583,
+      "updatedAt": "2026-12-05T23:48:05Z",
+      "thumbnail": "assets/media-thumbs/33b8fb4a05fd.jpg",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/06-neon-glitch.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/06-neon-glitch.mp4",
+      "width": 960,
+      "height": 540,
+      "duration": 2.94,
+      "fps": 50,
+      "codec": "h264",
+      "encoder": "Lavf63.1.102"
+    },
+    {
+      "id": "3f50b3a2c766",
+      "name": "05-sen.mp4",
+      "title": "05 sen",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/05-sen.mp4",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx",
+      "repo": "03N",
+      "type": "video",
+      "format": "MP4",
+      "ext": "mp4",
+      "categories": [
+        "VIDEOS",
+        "ANIME"
+      ],
+      "size": 990492,
+      "updatedAt": "2026-12-05T23:48:05Z",
+      "thumbnail": "assets/media-thumbs/3f50b3a2c766.jpg",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/05-sen.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/05-sen.mp4",
+      "width": 960,
+      "height": 540,
+      "duration": 4.42,
+      "fps": 50,
+      "codec": "h264",
+      "encoder": "Lavf63.1.102"
+    },
+    {
+      "id": "c19dd2efb001",
+      "name": "04-burza-na-dachu.mp4",
+      "title": "04 burza na dachu",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/04-burza-na-dachu.mp4",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx",
+      "repo": "03N",
+      "type": "video",
+      "format": "MP4",
+      "ext": "mp4",
+      "categories": [
+        "VIDEOS",
+        "ANIME"
+      ],
+      "size": 2332022,
+      "updatedAt": "2026-12-05T23:48:05Z",
+      "thumbnail": "assets/media-thumbs/c19dd2efb001.jpg",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/04-burza-na-dachu.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/04-burza-na-dachu.mp4",
+      "width": 960,
+      "height": 540,
+      "duration": 2.94,
+      "fps": 50,
+      "codec": "h264",
+      "encoder": "Lavf63.1.102"
+    },
+    {
+      "id": "0eec49a848cb",
+      "name": "03-wiatr-w-sadzie.mp4",
+      "title": "03 wiatr w sadzie",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/03-wiatr-w-sadzie.mp4",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx",
+      "repo": "03N",
+      "type": "video",
+      "format": "MP4",
+      "ext": "mp4",
+      "categories": [
+        "VIDEOS",
+        "ANIME"
+      ],
+      "size": 1331152,
+      "updatedAt": "2026-12-05T23:48:05Z",
+      "thumbnail": "assets/media-thumbs/0eec49a848cb.jpg",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/03-wiatr-w-sadzie.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/03-wiatr-w-sadzie.mp4",
+      "width": 960,
+      "height": 540,
+      "duration": 3.94,
+      "fps": 50,
+      "codec": "h264",
+      "encoder": "Lavf63.1.102"
+    },
+    {
+      "id": "dbe78c9b4fd4",
+      "name": "02-deszcz-w-neonach.mp4",
+      "title": "02 deszcz w neonach",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/02-deszcz-w-neonach.mp4",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx",
+      "repo": "03N",
+      "type": "video",
+      "format": "MP4",
+      "ext": "mp4",
+      "categories": [
+        "VIDEOS",
+        "ANIME"
+      ],
+      "size": 3067715,
+      "updatedAt": "2026-12-05T23:48:05Z",
+      "thumbnail": "assets/media-thumbs/dbe78c9b4fd4.jpg",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/02-deszcz-w-neonach.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/02-deszcz-w-neonach.mp4",
+      "width": 960,
+      "height": 540,
+      "duration": 3.42,
+      "fps": 50,
+      "codec": "h264",
+      "encoder": "Lavf63.1.102"
+    },
+    {
+      "id": "2f835fa302fc",
+      "name": "01-lot-nad-miastem.mp4",
+      "title": "01 lot nad miastem",
+      "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/01-lot-nad-miastem.mp4",
+      "folder": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx",
+      "repo": "03N",
+      "type": "video",
+      "format": "MP4",
+      "ext": "mp4",
+      "categories": [
+        "VIDEOS",
+        "ANIME"
+      ],
+      "size": 1392565,
+      "updatedAt": "2026-12-05T23:48:05Z",
+      "thumbnail": "assets/media-thumbs/2f835fa302fc.jpg",
+      "duplicateOf": null,
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/blob/main/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/01-lot-nad-miastem.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/01-lot-nad-miastem.mp4",
+      "width": 960,
+      "height": 540,
+      "duration": 3.94,
+      "fps": 50,
+      "codec": "h264",
+      "encoder": "Lavf63.1.102"
     },
     {
       "id": "446494bf00e9",

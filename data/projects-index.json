@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T21:22:28Z",
+  "generatedAt": "2026-12-05T21:53:35Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
   "count": 34,
@@ -200,11 +200,11 @@
       "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME",
       "readmePath": "01-WEBSITES/NATAN-STUDIO-ANIME/README.md",
       "readmeExcerpt": "# NATAN STUDIO ANIME\n\nCinematic anime production-studio portfolio for **NATAN STUDIO ANIME** — showcasing original anime created with Google Flow, centered on the flagship series **NATAN: THE HIDDEN WARRIOR**.\n\nStatic website: HTML5 + CSS3 + vanilla JavaScript + JSON content. No build tools, no backend, no database.\n\n## Quick start\n\nThe site loads `content/content.json` with `fetch()`, so it must be served over HTTP (opening `index.html` via `file://` shows a built-in fallback copy instead).\n\nFrom the **repository root**:\n\n```bash\npython3 -m http.server 8000\n```\n\nThen open: <http://localhost:8000/01-WEBSITES/NATAN-STUDIO-ANIME/>\n\n(An equivalent local server, e.g. `npx serve`, works too.)\n\n## Features\n\n- Full-screen cinematic hero with muted background video, particles and letterbox mode\n- Featured project panel (NATAN: THE HIDDEN WARRIOR)\n- Video portfolio with 6 category filters (TRAILERS / EPISODES / ACTION SCENES / CHARACTER SCENES / CINEMATIC MOMENTS / BEHIND THE SCENES) and a cinematic modal player (keyboard: `Esc` closes, `Space` play/pause)\n- Character showcase, episodes (marked **IN PRODUCTION**), about, footer\n- **DESIGN STUDIO** (button, bottom-right): 8 genuinely different layouts × 6 color themes = **48 combinations**\n  - Live preview toggle, RESET DESIGN, SAVE MY DESIGN\n  - Selection persisted in `localStorage` (survives refresh), no page reload on switch\n  - Defaults: layout `cinematic-movie`, theme `midnight-blue`\n- All visible text editable in `content/content.json` (see `content/EDITING-GUIDE.txt`, in Polish)\n- Respects `prefers-reduced-motion`; lazy-loaded videos; no autoplay with sound; responsive down to 320 px\n\n## File structure\n\n```\n01-WEBSITES/NATAN-STUDIO-ANIME/\n├── index.html         the site itself\n├── admin.html         Studio Treści — reorder sections/lists, pick hero background, export final content.json (Polish UI)\n├── assets/video/             natan-rooftop-mask-reveal.mp4 (MAIN HERO — dash + zdejmowanie maski) · natan-cinematic-showcase · natan-discovered · natan-bedroom · warrior-rescue (MP4, 1280×720)\n├── assets/images/posters/    5 klatek-plakatów 16:9 (poster fallback + gallery thumbs)\n├── assets/images/natan/      reference-sheet.png (zatwierdzony arkusz NATANA)\n├── assets/images/screenshots/ 100 klatek z sekwencji AI + screenshots.json (BTS gallery)\n├── assets/images/series/     key-visual.jpg · school.jpg · industrial-building.jpg · ancient-room.jpg (concept arts)\n├── series/natan-the-hidden-warrior/\n│   ├── index.html         official series page (Season 1 hub, adapts to all 8 layouts × 6 themes)\n│   └── screenplay.html    interactive screenplay viewer (search, copy prompts, print)\n├── content/series/season-01/\n│   ├── series.json        all series-page copy (teaser, synopsis, episodes, characters, locations, timeline)\n│   ├── season-overview.md · teaser.md · story-bible.md · character-bible.md · location-bible.md\n│   ├── visual-style-guide.md · continuity-guide.md · production-plan.md\n│   └── episodes/episode-01…05/  screenplay.md + scene-list.json + flow-prompts.md\n├── README.md\n├── assets/\n│   ├── images/        placeholder.svg\n│   ├── thumbnails/    (reserved for video posters you add)\n│   ├── backgrounds/   (reserved for background artwork)\n│   ├── logos/         logo.svg\n│   └── icons/         play.svg, close.svg, fullscreen.svg, arrow-down.svg\n├── content/\n│   ├── content.json        all editable text & data\n│   ├── design-config.json  layouts, themes, defaults\n│   └── EDITING-GUIDE.txt   Polish editing guide\n├── css/               style.css · animations.css · layouts.css · responsive.css\n└── js/                main.js · gallery.js · video-player.js · content-loader.js · design-studio.js\n```\n\n## Asset policy\n\nThe project is **self-contained** — it has no dependencies outside its own folder:\n\n```\nassets/shots/renders/     45 rendered Full HD shots (16:9 + 9:16)\nassets/shots/thumbs/      45 matching thumbnails\nassets/source-clips/       9 raw Google Flow source clips\nassets/characte",
-      "filesCount": 544,
-      "videosCount": 63,
+      "filesCount": 550,
+      "videosCount": 68,
       "imagesCount": 328,
       "docsCount": 88,
-      "totalSize": 389789620,
+      "totalSize": 407231980,
       "subfolders": [
         "assets",
         "content",
@@ -215,6 +215,41 @@
         "shots"
       ],
       "sampleMedia": [
+        {
+          "id": "5d04d3a846dd",
+          "name": "020_dream_world-13-efektow.mp4",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/020_dream_world-13-efektow.mp4",
+          "type": "video",
+          "thumbnail": "assets/media-thumbs/5d04d3a846dd.jpg"
+        },
+        {
+          "id": "563de87d72f2",
+          "name": "018_city_rooftop-13-efektow.mp4",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/018_city_rooftop-13-efektow.mp4",
+          "type": "video",
+          "thumbnail": "assets/media-thumbs/563de87d72f2.jpg"
+        },
+        {
+          "id": "5231e01e680c",
+          "name": "016_rainy_city-13-efektow.mp4",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/016_rainy_city-13-efektow.mp4",
+          "type": "video",
+          "thumbnail": "assets/media-thumbs/5231e01e680c.jpg"
+        },
+        {
+          "id": "40ee3bda945d",
+          "name": "014_beach-13-efektow.mp4",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/014_beach-13-efektow.mp4",
+          "type": "video",
+          "thumbnail": "assets/media-thumbs/40ee3bda945d.jpg"
+        },
+        {
+          "id": "8a9c515a642f",
+          "name": "011_park-13-efektow.mp4",
+          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/fx/011_park-13-efektow.mp4",
+          "type": "video",
+          "thumbnail": "assets/media-thumbs/8a9c515a642f.jpg"
+        },
         {
           "id": "b6188b3957c4",
           "name": "poster.jpg",
@@ -305,44 +340,15 @@
           "path": "01-WEBSITES/NATAN-STUDIO-ANIME/docs/shots/SHOT_LIST.csv",
           "type": "document",
           "thumbnail": ""
-        },
-        {
-          "id": "70de6de615f4",
-          "name": "character-bible.md",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/character-bible.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "1624829ab52e",
-          "name": "README.md",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/content/series/season-01/README.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "c0e926403796",
-          "name": "EDITING-GUIDE.txt",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/content/EDITING-GUIDE.txt",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "ed3bad75a93b",
-          "name": "README.md",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/assets/new-season/audio/README.md",
-          "type": "document",
-          "thumbnail": ""
-        },
-        {
-          "id": "988d257e2198",
-          "name": "README.md",
-          "path": "01-WEBSITES/NATAN-STUDIO-ANIME/README.md",
-          "type": "document",
-          "thumbnail": ""
         }
       ],
       "recentCommits": [
+        {
+          "sha": "e70e6a4",
+          "date": "2026-12-05T21:52:50Z",
+          "message": "feat(FX): test 13 efektow na 5 innych sceneriach — 960x540, 19.5 s kazda, parallax z overscanem",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/e70e6a423fe3b203ef081de9bbe3eeac0804f860"
+        },
         {
           "sha": "fa00f09",
           "date": "2026-12-05T21:21:38Z",
@@ -366,15 +372,9 @@
           "date": "2026-12-05T19:04:54Z",
           "message": "feat(NATAN): scena 01 odc. 1 z narracja voice-04 + miks z ambience",
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/dc12393b5c5901f39c2aac7a3f8b9342228770a5"
-        },
-        {
-          "sha": "c6ed887",
-          "date": "2026-12-05T18:24:21Z",
-          "message": "refactor: usuń produkcję anime, zachowaj system i wygenerowane projekty",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/c6ed887ca24ba3a3cf00e856c436e44d3627c41c"
         }
       ],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "988e02121901",
@@ -642,6 +642,47 @@
       "updatedAt": "2026-12-05T19:04:54Z"
     },
     {
+      "id": "3fcbc204c69f",
+      "name": "fx reel",
+      "description": "Katalog 05-AI-GENERATION/fx-reel (2 plików).",
+      "folder": "05-AI-GENERATION/fx-reel",
+      "repo": "03N",
+      "kind": "project",
+      "category": "AI PROJECTS",
+      "status": "Active",
+      "tech": [
+        "Python"
+      ],
+      "thumbnail": "assets/img/mark.svg",
+      "liveUrl": "",
+      "localHref": "",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/05-AI-GENERATION/fx-reel",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 2,
+      "videosCount": 0,
+      "imagesCount": 0,
+      "docsCount": 0,
+      "totalSize": 30326,
+      "subfolders": [],
+      "sampleMedia": [],
+      "recentCommits": [
+        {
+          "sha": "e70e6a4",
+          "date": "2026-12-05T21:52:50Z",
+          "message": "feat(FX): test 13 efektow na 5 innych sceneriach — 960x540, 19.5 s kazda, parallax z overscanem",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/e70e6a423fe3b203ef081de9bbe3eeac0804f860"
+        },
+        {
+          "sha": "fa00f09",
+          "date": "2026-12-05T21:21:38Z",
+          "message": "feat(FX): 13 efektow animacji — 39 s reel 1080p, parallax warstwowy (zweryfikowany), halftone z kropkami",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/fa00f09881ab156c0924fd13e822a29665fa6e2b"
+        }
+      ],
+      "updatedAt": "2026-12-05T21:52:50Z"
+    },
+    {
       "id": "93be300e9374",
       "name": "natan 25d",
       "description": "Katalog 05-AI-GENERATION/natan-25d (2 plików).",
@@ -675,41 +716,6 @@
         }
       ],
       "updatedAt": "2026-12-05T19:55:36Z"
-    },
-    {
-      "id": "3fcbc204c69f",
-      "name": "fx reel",
-      "description": "Katalog 05-AI-GENERATION/fx-reel (1 plików).",
-      "folder": "05-AI-GENERATION/fx-reel",
-      "repo": "03N",
-      "kind": "project",
-      "category": "AI PROJECTS",
-      "status": "Active",
-      "tech": [
-        "Python"
-      ],
-      "thumbnail": "assets/img/mark.svg",
-      "liveUrl": "",
-      "localHref": "",
-      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/05-AI-GENERATION/fx-reel",
-      "readmePath": "",
-      "readmeExcerpt": "",
-      "filesCount": 1,
-      "videosCount": 0,
-      "imagesCount": 0,
-      "docsCount": 0,
-      "totalSize": 14508,
-      "subfolders": [],
-      "sampleMedia": [],
-      "recentCommits": [
-        {
-          "sha": "fa00f09",
-          "date": "2026-12-05T21:21:38Z",
-          "message": "feat(FX): 13 efektow animacji — 39 s reel 1080p, parallax warstwowy (zweryfikowany), halftone z kropkami",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/fa00f09881ab156c0924fd13e822a29665fa6e2b"
-        }
-      ],
-      "updatedAt": "2026-12-05T21:21:38Z"
     },
     {
       "id": "59a5a1607f0c",
@@ -1480,7 +1486,7 @@
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/9100cb8eff01159780e1a0a35145e3b2eeac99f7"
         }
       ],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "fbba895e44e3",
@@ -1529,7 +1535,7 @@
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/2dcaad3da6c9b532b01d3bd6c78dfb40c61eda2b"
         }
       ],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "d30e9ac0e93f",
@@ -1565,7 +1571,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "3a6081cddb1d",
@@ -1601,7 +1607,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "2f6b27ff7fd3",
@@ -1637,7 +1643,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "a493f8a8f7d6",
@@ -1673,7 +1679,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "1f1107dc7c9c",
@@ -1709,7 +1715,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "064de2d4ad41",
@@ -1745,7 +1751,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "2b0d4a45ba5d",
@@ -1781,7 +1787,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "9ad797f32465",
@@ -1817,7 +1823,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "06c7416353b5",
@@ -1853,7 +1859,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "1537ecf898a8",
@@ -1937,7 +1943,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "b8631912307d",
@@ -2021,7 +2027,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "0f7bfddbe6c0",
@@ -2105,7 +2111,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "8bd27feb17d2",
@@ -2189,7 +2195,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "871f3b8c11f5",
@@ -2273,7 +2279,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "8b50af38fc09",
@@ -2357,7 +2363,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "c4a9443433a1",
@@ -2441,7 +2447,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     },
     {
       "id": "8f69b882181c",
@@ -2525,7 +2531,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T21:22:12Z"
+      "updatedAt": "2026-12-05T21:53:18Z"
     }
   ]
 }

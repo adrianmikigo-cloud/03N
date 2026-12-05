@@ -86,6 +86,16 @@ def extract_flow_id(filename: str) -> str:
     return m.group(1).lower() if m else ""
 
 
+def to_utc_iso(iso_str: str | None) -> str:
+    if not iso_str:
+        return ""
+    try:
+        dt = datetime.fromisoformat(iso_str.replace("Z", "+00:00"))
+        return dt.astimezone(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+    except Exception:
+        return iso_str
+
+
 def git_commit_dates() -> dict[str, str]:
     """Build a map of repo-relative path -> latest commit ISO date in one fast git pass."""
     dates: dict[str, str] = {}
@@ -106,7 +116,7 @@ def git_commit_dates() -> dict[str, str]:
             if not line:
                 continue
             if line.startswith("COMMIT:"):
-                current_date = line[len("COMMIT:") :].strip()
+                current_date = to_utc_iso(line[len("COMMIT:") :].strip())
             elif current_date:
                 # Decode git quoted octal paths if present
                 path_str = line
@@ -502,8 +512,8 @@ def scan() -> dict[str, Any]:
             dup["duplicateOf"] = canonical["path"]
             dup["mirrors"] = []
 
-    # Sort newest first (updatedAt desc, then path asc)
-    items.sort(key=lambda x: (x.get("updatedAt") or "", x["path"]), reverse=True)
+    # Sort newest first (normalized UTC timestamp desc, then path asc)
+    items.sort(key=lambda x: (to_utc_iso(x.get("updatedAt")), x["path"]), reverse=True)
 
     videos = [i for i in items if i["type"] == "video"]
     images = [i for i in items if i["type"] == "image"]

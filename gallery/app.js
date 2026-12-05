@@ -284,10 +284,12 @@
     });
 
     list = [...list].sort((a, b) => {
+      const ta = Date.parse(a.updatedAt || "") || 0;
+      const tb = Date.parse(b.updatedAt || "") || 0;
       switch (state.sort) {
         case "videos-first":
           if (a.type !== b.type) return a.type === "video" ? -1 : 1;
-          return (b.updatedAt || "").localeCompare(a.updatedAt || "") || a.path.localeCompare(b.path);
+          return tb - ta || a.path.localeCompare(b.path);
         case "size-desc":
           return (b.size || 0) - (a.size || 0);
         case "name-asc":
@@ -296,7 +298,7 @@
           return a.path.localeCompare(b.path);
         case "latest":
         default:
-          return (b.updatedAt || "").localeCompare(a.updatedAt || "") || a.path.localeCompare(b.path);
+          return tb - ta || a.path.localeCompare(b.path);
       }
     });
 

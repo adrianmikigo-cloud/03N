@@ -1,0 +1,183 @@
+/* =========================================================
+   GSAP LAB VOL. 2 — 8 Distinct Layout Variants
+   ========================================================= */
+
+/* 1. Blueprint Grid */
+html[data-layout='blueprint-grid'] .demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.2rem;
+}
+
+/* 2. Feature Hero — first card full-width spotlight */
+html[data-layout='feature-hero'] .demo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+html[data-layout='feature-hero'] .demo-card:first-child {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(300px, 50%) minmax(0, 1fr);
+}
+html[data-layout='feature-hero'] .demo-card:first-child .demo-stage {
+  height: 100%;
+  min-height: 280px;
+}
+html[data-layout='feature-hero'] .demo-card:first-child .demo-code-preview {
+  display: block;
+}
+@media (max-width: 760px) {
+  html[data-layout='feature-hero'] .demo-grid,
+  html[data-layout='feature-hero'] .demo-card:first-child {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 3. Wide Lab Deck */
+html[data-layout='deck-rows'] .demo-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+html[data-layout='deck-rows'] .demo-card {
+  display: grid;
+  grid-template-columns: minmax(270px, 42%) minmax(0, 1fr);
+}
+html[data-layout='deck-rows'] .demo-stage {
+  height: 100%;
+  min-height: 215px;
+}
+html[data-layout='deck-rows'] .demo-code-preview {
+  display: block;
+}
+@media (max-width: 820px) {
+  html[data-layout='deck-rows'] .demo-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 4. Micro Atlas */
+html[data-layout='micro-atlas'] .demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.78rem;
+}
+html[data-layout='micro-atlas'] .demo-stage {
+  height: 142px;
+}
+html[data-layout='micro-atlas'] .demo-card__desc {
+  display: none;
+}
+
+/* 5. Lab Workbench — master-detail sticky preview */
+html[data-layout='lab-workbench'] .catalog-workspace {
+  display: grid;
+  grid-template-columns: minmax(280px, 36%) minmax(0, 1fr);
+  gap: 1.4rem;
+  align-items: start;
+}
+html[data-layout='lab-workbench'] .demo-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-height: 78vh;
+  overflow-y: auto;
+  padding-right: 0.35rem;
+}
+html[data-layout='lab-workbench'] .demo-card {
+  padding: 0.7rem 0.85rem;
+  cursor: pointer;
+}
+html[data-layout='lab-workbench'] .demo-card .demo-stage,
+html[data-layout='lab-workbench'] .demo-card .demo-card__desc,
+html[data-layout='lab-workbench'] .demo-card .demo-card__tags {
+  display: none;
+}
+html[data-layout='lab-workbench'] .demo-card__body {
+  padding: 0;
+}
+html[data-layout='lab-workbench'] .demo-card.is-selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+html[data-layout='lab-workbench'] .workbench-panel {
+  display: flex !important;
+  flex-direction: column;
+  gap: 0.9rem;
+  position: sticky;
+  top: 84px;
+}
+@media (max-width: 960px) {
+  html[data-layout='lab-workbench'] .catalog-workspace {
+    grid-template-columns: 1fr;
+  }
+  html[data-layout='lab-workbench'] .demo-grid {
+    max-height: 300px;
+  }
+  html[data-layout='lab-workbench'] .workbench-panel {
+    position: static;
+  }
+}
+
+/* 6. Conveyor Strip — horizontal snap carousel */
+html[data-layout='conveyor-strip'] .demo-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 1.1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 0.4rem 0.25rem 1.25rem;
+}
+html[data-layout='conveyor-strip'] .demo-card {
+  flex: 0 0 min(350px, 84vw);
+  scroll-snap-align: start;
+}
+
+/* 7. Checker Editorial — alternating 2-col emphasis */
+html[data-layout='checker-editorial'] .demo-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+html[data-layout='checker-editorial'] .demo-card {
+  grid-column: span 6;
+}
+html[data-layout='checker-editorial'] .demo-card:nth-child(4n + 1),
+html[data-layout='checker-editorial'] .demo-card:nth-child(4n + 4) {
+  grid-column: span 7;
+}
+html[data-layout='checker-editorial'] .demo-card:nth-child(4n + 2),
+html[data-layout='checker-editorial'] .demo-card:nth-child(4n + 3) {
+  grid-column: span 5;
+}
+@media (max-width: 820px) {
+  html[data-layout='checker-editorial'] .demo-card,
+  html[data-layout='checker-editorial'] .demo-card:nth-child(n) {
+    grid-column: span 12;
+  }
+}
+
+/* 8. Waterfall Masonry */
+html[data-layout='waterfall-cols'] .demo-grid {
+  display: block;
+  column-count: 3;
+  column-gap: 1.15rem;
+}
+html[data-layout='waterfall-cols'] .demo-card {
+  break-inside: avoid;
+  margin-bottom: 1.15rem;
+}
+html[data-layout='waterfall-cols'] .demo-card:nth-child(3n + 1) .demo-stage {
+  height: 235px;
+}
+@media (max-width: 1080px) {
+  html[data-layout='waterfall-cols'] .demo-grid {
+    column-count: 2;
+  }
+}
+@media (max-width: 660px) {
+  html[data-layout='waterfall-cols'] .demo-grid {
+    column-count: 1;
+  }
+}

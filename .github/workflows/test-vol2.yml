@@ -1,0 +1,61 @@
+name: GSAP LAB VOL.2 - Test & Verify
+
+on:
+  pull_request:
+    paths:
+      - '01-WEBSITES/GSAP-LAB-VOL2/**'
+      - 'gsap-lab-vol2/**'
+      - '.github/workflows/test-vol2.yml'
+      - '.github/workflows/deploy-vol2.yml'
+  push:
+    branches:
+      - 'arena/**'
+      - 'main'
+    paths:
+      - '01-WEBSITES/GSAP-LAB-VOL2/**'
+      - 'gsap-lab-vol2/**'
+      - '.github/workflows/test-vol2.yml'
+      - '.github/workflows/deploy-vol2.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Build & Verify 45 VOL.2 Demos
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 01-WEBSITES/GSAP-LAB-VOL2
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: 01-WEBSITES/GSAP-LAB-VOL2/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build production bundle to gsap-lab-vol2/
+        run: npm run build
+
+      - name: Run full test & cross-volume collision suite
+        run: npm test
+
+      - name: Smoke test built site over HTTP
+        working-directory: .
+        run: |
+          python3 -m http.server 4174 --directory gsap-lab-vol2 >/tmp/http-v2.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill $SERVER_PID 2>/dev/null || true' EXIT
+          sleep 1
+          curl -fsS http://127.0.0.1:4174/ | grep -q "GSAP LAB VOL. 2"
+          curl -fsSI http://127.0.0.1:4174/favicon.svg | grep -q "200"
+          echo "HTTP smoke test passed for gsap-lab-vol2/"

@@ -1,0 +1,20 @@
+{
+  "name": "gsap-lab-vol2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GSAP LAB VOL. 2 — 45 interaktywnych demonstracji pluginów GSAP 3.15: Draggable, Inertia, Observer, Physics2D, PhysicsProps, CustomEase, EasePack, ScrollTo.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4174",
+    "test": "node tests/verify.mjs"
+  },
+  "dependencies": {
+    "gsap": "3.15.1"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "vite": "^6.3.5"
+  }
+}

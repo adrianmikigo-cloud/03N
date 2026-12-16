@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pl" data-theme="graphite-cyan" data-layout="blueprint-grid">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GSAP LAB VOL. 2 — 45 Demonstracji Draggable, Inertia, Observer &amp; Physics</title>
+    <meta
+      name="description"
+      content="Druga część laboratorium GSAP 3.15: 45 unikalnych animacji Draggable, InertiaPlugin, Observer, Physics2DPlugin, PhysicsPropsPlugin, CustomEase, EasePack i ScrollToPlugin. 8 layoutów × 8 motywów."
+    />
+    <meta name="theme-color" content="#090d12" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#catalog">Przejdź do katalogu efektów</a>
+
+    <!-- Cinematic Intro V2 -->
+    <div id="intro-curtain" class="intro-curtain" role="dialog" aria-modal="true" aria-label="Intro GSAP LAB VOL. 2" hidden>
+      <div class="intro-bars" id="intro-bars" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="intro-curtain__inner">
+        <span class="intro-curtain__eyebrow">GSAP 3.15 · PHYSICS &amp; GESTURES LAB</span>
+        <div id="intro-title" class="intro-curtain__title" aria-label="PHYSICS ENGINE V2"></div>
+        <div class="intro-curtain__meta">
+          <span>Draggable · Inertia · Observer · Physics2D</span>
+          <span id="intro-counter">000%</span>
+        </div>
+        <div class="intro-curtain__track"><div id="intro-fill" class="intro-curtain__fill"></div></div>
+      </div>
+      <button id="btn-skip-intro" type="button" class="btn btn--ghost intro-curtain__skip">Pomiń <kbd>Esc</kbd></button>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="#top" aria-label="GSAP LAB VOL. 2">
+          <svg width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="var(--surface-3)" />
+            <path d="M16 21L26 43L36 21" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M38 25.5C38 22.5 40.5 21 44 21C47.5 21 49.5 23 49.5 26C49.5 31 38 34 38 41H50" stroke="var(--text)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span class="brand__text"><strong>GSAP LAB</strong><span class="brand__vol">VOL.2</span></span>
+        </a>
+
+        <nav class="header-nav" aria-label="Nawigacja">
+          <a href="#sandbox">Piaskownica</a>
+          <a href="#catalog">Efekty <span id="nav-demo-count" class="pill-mini">45</span></a>
+          <a href="#plugins">Pluginy</a>
+          <a href="../gsap-lab-2027/">VOL. 1 ↗</a>
+          <a href="../">03N Hub ↗</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="control-menu">
+            <button id="btn-layout-menu" type="button" class="btn btn--surface btn--sm" aria-haspopup="true" aria-expanded="false">
+              <span>Layout</span>
+              <span id="active-layout-label" class="pill-mini hide-sm">Blueprint</span>
+            </button>
+            <div id="panel-layout" class="popover-panel" hidden>
+              <div class="popover-panel__title">Wybierz layout (8)</div>
+              <div id="layout-options" class="option-grid"></div>
+            </div>
+          </div>
+
+          <div class="control-menu">
+            <button id="btn-theme-menu" type="button" class="btn btn--surface btn--sm" aria-haspopup="true" aria-expanded="false">
+              <span id="active-theme-dot" class="swatch-dot"></span>
+              <span>Motyw</span>
+              <span id="active-theme-label" class="pill-mini hide-sm">Graphite</span>
+            </button>
+            <div id="panel-theme" class="popover-panel" hidden>
+              <div class="popover-panel__title">Wybierz motyw (8)</div>
+              <div id="theme-options" class="option-grid"></div>
+            </div>
+          </div>
+
+          <button id="btn-replay-intro" type="button" class="btn btn--ghost btn--sm hide-md">Intro</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container hero__content">
+          <div class="hero__badge">
+            <span class="dot-live"></span>
+            <span>GSAP <span id="gsap-version">3.15.1</span> · Draggable · Inertia · Observer · Physics2D · PhysicsProps · CustomEase · EasePack · ScrollTo</span>
+          </div>
+          <h1 class="hero__title">Fizyka, gesty i <span class="text-accent">45 nowych</span> efektów.</h1>
+          <p class="hero__lead">
+            Druga część serii bez powtórek z VOL. 1. Chwytaj, rzucaj, przewijaj gestem i testuj silniki fizyczne w izolowanym
+            <code>gsap.context()</code> — z 8 nowymi layoutami, 8 nowymi motywami i kopiowalnym kodem.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--accent btn--lg" href="#catalog">Otwórz katalog 45 dem</a>
+            <button id="btn-random-demo" type="button" class="btn btn--surface btn--lg">Losowy efekt ✦</button>
+            <button id="btn-play-all" type="button" class="btn btn--ghost btn--lg">Uruchom widoczne ▶</button>
+            <a class="btn btn--ghost btn--lg" href="../gsap-lab-2027/">Porównaj z VOL. 1 →</a>
+          </div>
+          <dl class="hero__stats">
+            <div><dt>Nowych dem</dt><dd id="stat-demos">45</dd></div>
+            <div><dt>Nowych pluginów</dt><dd>8</dd></div>
+            <div><dt>Layoutów</dt><dd>8</dd></div>
+            <div><dt>Motywów</dt><dd>8</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- Live Interactive Physics Sandbox -->
+      <section id="sandbox" class="sandbox-section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">PIASKOWNICA NA ŻYWO</p>
+              <h2>Chwyć, rzuć lub obróć — Draggable + Inertia</h2>
+            </div>
+            <button id="btn-sandbox-blast" type="button" class="btn btn--accent btn--sm">Impulse Blast ⚡</button>
+          </div>
+          <div id="hero-arena" class="hero-arena">
+            <div class="hero-arena__grid" aria-hidden="true"></div>
+            <div class="arena-orb is-a" data-orb>DRAG</div>
+            <div class="arena-orb is-b" data-orb>THROW</div>
+            <div class="arena-orb is-c" data-orb>SNAP</div>
+            <div class="arena-dial" id="hero-dial" title="Obróć koło"><span>SPIN</span></div>
+            <span class="hero-arena__caption">Interaktywna arena z InertiaPlugin · spróbuj rzucić dowolny dysk o ściankę</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Catalog -->
+      <section id="catalog" class="catalog-section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">KATALOG VOL. 2</p>
+              <h2>Wszystkie efekty fizyczne i gestowe</h2>
+            </div>
+            <p id="results-summary" class="catalog-meta">Ładowanie demonstracji…</p>
+          </div>
+
+          <div class="toolbar">
+            <div class="search-box">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input id="search-input" type="search" placeholder="Szukaj efektu, pluginu lub tagu (np. Draggable, fire, slowmo)…" aria-label="Szukaj animacji" />
+              <kbd>/</kbd>
+              <button id="search-clear" type="button" class="search-clear" aria-label="Wyczyść wyszukiwanie" hidden>×</button>
+            </div>
+            <div class="toolbar__selectors">
+              <label class="select-wrap"><span>Layout</span><select id="select-layout" aria-label="Wybierz layout"></select></label>
+              <label class="select-wrap"><span>Motyw</span><select id="select-theme" aria-label="Wybierz motyw"></select></label>
+              <button id="btn-reset-filters" type="button" class="btn btn--ghost btn--sm">Resetuj</button>
+            </div>
+          </div>
+
+          <div id="category-bar" class="category-bar" role="tablist" aria-label="Kategorie animacji"></div>
+
+          <div class="catalog-workspace">
+            <div id="demo-grid" class="demo-grid"></div>
+            <aside id="workbench-panel" class="workbench-panel" hidden aria-label="Warsztat podglądu na żywo">
+              <div class="workbench-panel__head">
+                <div>
+                  <span id="wb-badge" class="badge badge--accent">Plugin</span>
+                  <h3 id="wb-title">Efekt</h3>
+                </div>
+                <button id="wb-expand" type="button" class="btn btn--surface btn--sm">Pełny ekran ⤢</button>
+              </div>
+              <div id="wb-stage" class="demo-stage demo-stage--large"></div>
+              <div class="workbench-panel__controls">
+                <button id="wb-play" type="button" class="btn btn--accent btn--sm">▶ Play</button>
+                <button id="wb-replay" type="button" class="btn btn--surface btn--sm">↻ Replay</button>
+                <button id="wb-copy" type="button" class="btn btn--ghost btn--sm">Kopiuj kod</button>
+              </div>
+              <p id="wb-desc" class="wb-desc"></p>
+              <pre class="code-box"><code id="wb-code"></code></pre>
+            </aside>
+          </div>
+
+          <div id="empty-state" class="empty-state" hidden>
+            <h3>Brak wyników</h3>
+            <p>Żaden z 45 efektów VOL. 2 nie pasuje do filtra.</p>
+            <button id="btn-empty-reset" type="button" class="btn btn--accent">Pokaż wszystkie</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Plugin Matrix -->
+      <section id="plugins" class="plugins-section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">SILNIK VOL. 2</p>
+              <h2>8 pluginów GSAP bez powtórek z VOL. 1</h2>
+            </div>
+          </div>
+          <div class="plugin-grid">
+            <article class="plugin-card"><h3>Draggable</h3><p>Swobodne przesuwanie, obrót, przyciąganie do siatki (liveSnap), hitTest i suwaki porównawcze.</p></article>
+            <article class="plugin-card"><h3>InertiaPlugin</h3><p>Naturalne wytracanie pędu po rzucie, karuzele typu flick, koła zamachowe i zapadki detent.</p></article>
+            <article class="plugin-card"><h3>Observer</h3><p>Wspólne API gestów wheel, touch i pointer dla slajdów, zoomu soczewki i paralaksy.</p></article>
+            <article class="plugin-card"><h3>Physics2D &amp; PhysicsProps</h3><p>Grawitacja, kąt wystrzału, wiatr, tarcie, moment obrotowy i symulacje cząsteczek bez pętli rAF.</p></article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span>GSAP LAB <strong>VOL. 2</strong> · © <span id="footer-year">2026</span> · Vite + GSAP 3.15.1</span>
+        <div class="site-footer__links">
+          <a href="#top">Góra ↑</a>
+          <a href="#catalog">Katalog</a>
+          <a href="../gsap-lab-2027/">VOL. 1</a>
+          <a href="../">03N Hub</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="demo-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="modal-dialog">
+        <div class="modal-head">
+          <div>
+            <div class="modal-meta">
+              <span id="modal-category" class="badge">Kat</span>
+              <span id="modal-plugin" class="badge badge--accent">Plugin</span>
+              <span id="modal-duration" class="modal-duration"></span>
+            </div>
+            <h2 id="modal-title">Tytuł efektu</h2>
+          </div>
+          <div class="modal-nav-actions">
+            <button id="modal-prev" type="button" class="icon-btn" aria-label="Poprzedni efekt">←</button>
+            <button id="modal-next" type="button" class="icon-btn" aria-label="Następny efekt">→</button>
+            <button id="modal-close" type="button" class="icon-btn" aria-label="Zamknij">×</button>
+          </div>
+        </div>
+        <div id="modal-stage" class="demo-stage demo-stage--modal"></div>
+        <div class="modal-controls">
+          <div class="modal-controls__left">
+            <button id="modal-play" type="button" class="btn btn--accent btn--sm">▶ Play</button>
+            <button id="modal-pause" type="button" class="btn btn--surface btn--sm">⏸ Pauza</button>
+            <button id="modal-replay" type="button" class="btn btn--surface btn--sm">↻ Replay</button>
+            <button id="modal-copy" type="button" class="btn btn--ghost btn--sm">Kopiuj kod</button>
+          </div>
+          <label class="speed-control">
+            <span>Prędkość</span>
+            <input id="modal-speed" type="range" min="0.25" max="2" step="0.25" value="1" />
+            <output id="modal-speed-value">1.00×</output>
+          </label>
+        </div>
+        <p id="modal-desc" class="modal-desc"></p>
+        <div id="modal-tags" class="modal-tags"></div>
+        <div class="modal-code-head">
+          <span>Kod demonstracji (JavaScript)</span>
+          <button id="modal-copy-code" type="button" class="btn btn--ghost btn--sm">Kopiuj</button>
+        </div>
+        <pre class="code-box code-box--modal"><code id="modal-code"></code></pre>
+      </div>
+    </div>
+
+    <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,148 @@
+/* =========================================================
+   GSAP LAB 2027 — 8 Color Themes (WCAG-conscious contrast)
+   ========================================================= */
+
+:root,
+html[data-theme='obsidian-pulse'] {
+  --bg: #07080b;
+  --surface: #0f1117;
+  --surface-2: #161922;
+  --surface-3: #1f2431;
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --text: #f3f5f8;
+  --text-muted: #9ca3b4;
+  --accent: #b8ff2c;
+  --accent-ink: #0a0f02;
+  --accent-2: #22d3ee;
+  --accent-soft: rgba(184, 255, 44, 0.13);
+  --shadow: 0 18px 46px rgba(0, 0, 0, 0.45);
+  --header-bg: rgba(7, 8, 11, 0.82);
+  --code-bg: #080a0f;
+}
+
+html[data-theme='cobalt-studio'] {
+  --bg: #060b18;
+  --surface: #0c1426;
+  --surface-2: #131f38;
+  --surface-3: #1c2d4f;
+  --border: rgba(148, 197, 255, 0.12);
+  --border-strong: rgba(148, 197, 255, 0.24);
+  --text: #eef6ff;
+  --text-muted: #9cb2cf;
+  --accent: #38bdf8;
+  --accent-ink: #04131f;
+  --accent-2: #818cf8;
+  --accent-soft: rgba(56, 189, 248, 0.14);
+  --shadow: 0 18px 46px rgba(2, 8, 24, 0.52);
+  --header-bg: rgba(6, 11, 24, 0.84);
+  --code-bg: #050a14;
+}
+
+html[data-theme='paper-ink'] {
+  --bg: #f6f2ea;
+  --surface: #fffdf8;
+  --surface-2: #eee8dc;
+  --surface-3: #e1d8c8;
+  --border: rgba(20, 20, 19, 0.11);
+  --border-strong: rgba(20, 20, 19, 0.22);
+  --text: #161513;
+  --text-muted: #575249;
+  --accent: #c93d08;
+  --accent-ink: #fffdf8;
+  --accent-2: #1d4ed8;
+  --accent-soft: rgba(201, 61, 8, 0.1);
+  --shadow: 0 14px 36px rgba(28, 22, 12, 0.08);
+  --header-bg: rgba(246, 242, 234, 0.88);
+  --code-bg: #16161a;
+}
+
+html[data-theme='nordic-frost'] {
+  --bg: #eef3f7;
+  --surface: #ffffff;
+  --surface-2: #e3ebf2;
+  --surface-3: #d2dfe9;
+  --border: rgba(15, 23, 42, 0.1);
+  --border-strong: rgba(15, 23, 42, 0.22);
+  --text: #0f172a;
+  --text-muted: #475569;
+  --accent: #0f766e;
+  --accent-ink: #f8fafc;
+  --accent-2: #0284c7;
+  --accent-soft: rgba(15, 118, 110, 0.11);
+  --shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+  --header-bg: rgba(238, 243, 247, 0.88);
+  --code-bg: #0f172a;
+}
+
+html[data-theme='amber-terminal'] {
+  --bg: #0b0907;
+  --surface: #14100c;
+  --surface-2: #1e1812;
+  --surface-3: #2a2219;
+  --border: rgba(255, 176, 32, 0.13);
+  --border-strong: rgba(255, 176, 32, 0.28);
+  --text: #f7f1e7;
+  --text-muted: #b6aa98;
+  --accent: #ffb020;
+  --accent-ink: #170e02;
+  --accent-2: #fb7185;
+  --accent-soft: rgba(255, 176, 32, 0.13);
+  --shadow: 0 18px 46px rgba(0, 0, 0, 0.5);
+  --header-bg: rgba(11, 9, 7, 0.85);
+  --code-bg: #090705;
+}
+
+html[data-theme='crimson-noir'] {
+  --bg: #0b0709;
+  --surface: #150e12;
+  --surface-2: #20151b;
+  --surface-3: #2d1e26;
+  --border: rgba(255, 77, 109, 0.14);
+  --border-strong: rgba(255, 77, 109, 0.28);
+  --text: #f8eff2;
+  --text-muted: #b6a3aa;
+  --accent: #ff4d6d;
+  --accent-ink: #1c0309;
+  --accent-2: #fbbf24;
+  --accent-soft: rgba(255, 77, 109, 0.14);
+  --shadow: 0 18px 46px rgba(0, 0, 0, 0.52);
+  --header-bg: rgba(11, 7, 9, 0.85);
+  --code-bg: #090507;
+}
+
+html[data-theme='forest-synth'] {
+  --bg: #06100c;
+  --surface: #0d1a14;
+  --surface-2: #14261e;
+  --surface-3: #1d352a;
+  --border: rgba(52, 211, 153, 0.13);
+  --border-strong: rgba(52, 211, 153, 0.27);
+  --text: #edf7f2;
+  --text-muted: #98b4a7;
+  --accent: #34d399;
+  --accent-ink: #03150e;
+  --accent-2: #fde047;
+  --accent-soft: rgba(52, 211, 153, 0.13);
+  --shadow: 0 18px 46px rgba(0, 0, 0, 0.48);
+  --header-bg: rgba(6, 16, 12, 0.85);
+  --code-bg: #050c09;
+}
+
+html[data-theme='ultra-violet'] {
+  --bg: #090714;
+  --surface: #120e24;
+  --surface-2: #1b1534;
+  --surface-3: #261e47;
+  --border: rgba(167, 139, 250, 0.15);
+  --border-strong: rgba(167, 139, 250, 0.3);
+  --text: #f3f0ff;
+  --text-muted: #aea6cb;
+  --accent: #a78bfa;
+  --accent-ink: #0c061d;
+  --accent-2: #22d3ee;
+  --accent-soft: rgba(167, 139, 250, 0.15);
+  --shadow: 0 18px 46px rgba(3, 1, 14, 0.56);
+  --header-bg: rgba(9, 7, 20, 0.85);
+  --code-bg: #070510;
+}

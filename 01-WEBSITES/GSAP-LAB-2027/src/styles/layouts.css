@@ -1,0 +1,206 @@
+/* =========================================================
+   GSAP LAB 2027 — 8 Distinct Responsive Layout Variants
+   ========================================================= */
+
+/* 1. Editorial Grid (default) */
+html[data-layout='editorial-grid'] .demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.25rem;
+}
+
+/* 2. Bento Lab — asymmetric spans */
+html[data-layout='bento-lab'] .demo-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+html[data-layout='bento-lab'] .demo-card {
+  grid-column: span 4;
+}
+html[data-layout='bento-lab'] .demo-card:nth-child(5n + 1) {
+  grid-column: span 8;
+}
+html[data-layout='bento-lab'] .demo-card:nth-child(5n + 1) .demo-stage {
+  height: 250px;
+}
+@media (max-width: 1120px) {
+  html[data-layout='bento-lab'] .demo-card,
+  html[data-layout='bento-lab'] .demo-card:nth-child(5n + 1) {
+    grid-column: span 6;
+  }
+}
+@media (max-width: 720px) {
+  html[data-layout='bento-lab'] .demo-card,
+  html[data-layout='bento-lab'] .demo-card:nth-child(5n + 1) {
+    grid-column: span 12;
+  }
+}
+
+/* 3. Cinema Stack — horizontal widescreen rows */
+html[data-layout='cinema-stack'] .demo-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+html[data-layout='cinema-stack'] .demo-card {
+  display: grid;
+  grid-template-columns: minmax(280px, 44%) minmax(0, 1fr);
+  align-items: stretch;
+}
+html[data-layout='cinema-stack'] .demo-stage {
+  height: 100%;
+  min-height: 230px;
+  border-radius: 12px;
+}
+html[data-layout='cinema-stack'] .demo-card__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.1rem 1.25rem;
+}
+html[data-layout='cinema-stack'] .demo-code-preview {
+  display: block;
+}
+@media (max-width: 820px) {
+  html[data-layout='cinema-stack'] .demo-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 4. Compact Matrix — dense 4-col overview */
+html[data-layout='compact-matrix'] .demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(238px, 1fr));
+  gap: 0.85rem;
+}
+html[data-layout='compact-matrix'] .demo-stage {
+  height: 146px;
+}
+html[data-layout='compact-matrix'] .demo-card__desc {
+  display: none;
+}
+html[data-layout='compact-matrix'] .demo-card__body {
+  padding: 0.7rem 0.8rem 0.8rem;
+}
+
+/* 5. Split Studio — master-detail sticky inspector */
+html[data-layout='split-studio'] .catalog-workspace {
+  display: grid;
+  grid-template-columns: minmax(290px, 38%) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+html[data-layout='split-studio'] .demo-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  max-height: 78vh;
+  overflow-y: auto;
+  padding-right: 0.35rem;
+}
+html[data-layout='split-studio'] .demo-card {
+  padding: 0.75rem 0.85rem;
+  cursor: pointer;
+}
+html[data-layout='split-studio'] .demo-card .demo-stage,
+html[data-layout='split-studio'] .demo-card .demo-card__desc,
+html[data-layout='split-studio'] .demo-card .demo-card__tags {
+  display: none;
+}
+html[data-layout='split-studio'] .demo-card__body {
+  padding: 0;
+}
+html[data-layout='split-studio'] .demo-card.is-selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+html[data-layout='split-studio'] .studio-inspector {
+  display: flex !important;
+  flex-direction: column;
+  gap: 0.9rem;
+  position: sticky;
+  top: 84px;
+}
+@media (max-width: 960px) {
+  html[data-layout='split-studio'] .catalog-workspace {
+    grid-template-columns: 1fr;
+  }
+  html[data-layout='split-studio'] .demo-grid {
+    max-height: 320px;
+  }
+  html[data-layout='split-studio'] .studio-inspector {
+    position: static;
+  }
+}
+
+/* 6. Timeline Rail — horizontal filmstrip scroll */
+html[data-layout='timeline-rail'] .demo-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 1.15rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 0.5rem 0.25rem 1.25rem;
+}
+html[data-layout='timeline-rail'] .demo-card {
+  flex: 0 0 min(350px, 84vw);
+  scroll-snap-align: start;
+}
+html[data-layout='timeline-rail'] .demo-stage {
+  height: 220px;
+}
+
+/* 7. Magazine Spread — spotlight every 3rd card */
+html[data-layout='magazine-spread'] .demo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+html[data-layout='magazine-spread'] .demo-card:nth-child(3n + 1) {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(280px, 52%) minmax(0, 1fr);
+}
+html[data-layout='magazine-spread'] .demo-card:nth-child(3n + 1) .demo-stage {
+  height: 100%;
+  min-height: 270px;
+}
+html[data-layout='magazine-spread'] .demo-card:nth-child(3n + 1) .demo-code-preview {
+  display: block;
+}
+@media (max-width: 780px) {
+  html[data-layout='magazine-spread'] .demo-grid {
+    grid-template-columns: 1fr;
+  }
+  html[data-layout='magazine-spread'] .demo-card:nth-child(3n + 1) {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 8. Masonry Wall — multi-column stagger */
+html[data-layout='masonry-wall'] .demo-grid {
+  column-count: 3;
+  column-gap: 1.15rem;
+  display: block;
+}
+html[data-layout='masonry-wall'] .demo-card {
+  break-inside: avoid;
+  margin-bottom: 1.15rem;
+}
+html[data-layout='masonry-wall'] .demo-card:nth-child(3n + 2) .demo-stage {
+  height: 245px;
+}
+html[data-layout='masonry-wall'] .demo-card:nth-child(4n + 3) .demo-stage {
+  height: 170px;
+}
+@media (max-width: 1080px) {
+  html[data-layout='masonry-wall'] .demo-grid {
+    column-count: 2;
+  }
+}
+@media (max-width: 660px) {
+  html[data-layout='masonry-wall'] .demo-grid {
+    column-count: 1;
+  }
+}

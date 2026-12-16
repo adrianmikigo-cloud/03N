@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T23:48:51Z",
+  "generatedAt": "2026-12-16T21:28:49Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
-  "count": 52,
+  "count": 34,
   "items": [
     {
       "id": "35212f26c3d4",
@@ -24,6 +24,16 @@
       "project": "google-flow",
       "source": "GitHub Pages",
       "pinned": true
+    },
+    {
+      "id": "737a79f023a6",
+      "name": "GSAP LAB 2027 — Laboratorium 45 Demonstracji GSAP + ScrollTrigger",
+      "description": "Interaktywne laboratorium 45 działających demonstracji GSAP 3.15 i ScrollTrigger: 8 wariantów layoutu, 8 motywów kolorystycznych, wyszukiwarka, podgląd na żywo i kopiowanie kodu.",
+      "url": "https://adrianmikigo-cloud.github.io/03N/gsap-lab-2027/",
+      "category": "OTHER",
+      "project": "gsap-lab-2027",
+      "source": "GitHub Pages",
+      "pinned": false
     },
     {
       "id": "727535a2f7fd",
@@ -76,6 +86,16 @@
       "pinned": false
     },
     {
+      "id": "644d5b776ce3",
+      "name": "GSAP LAB 2027 — Laboratorium 45 Demonstracji GSAP + ScrollTrigger",
+      "description": "Interaktywne laboratorium 45 działających demonstracji GSAP 3.15 i ScrollTrigger: 8 wariantów layoutu, 8 motywów kolorystycznych, wyszukiwarka, podgląd na żywo i kopiowanie kodu.",
+      "url": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/GSAP-LAB-2027/",
+      "category": "OTHER",
+      "project": "01-WEBSITES/GSAP-LAB-2027",
+      "source": "GitHub Pages",
+      "pinned": false
+    },
+    {
       "id": "10bcbebca90a",
       "name": "NATAN STUDIO ANIME – 21 Cinematic Environments",
       "description": "21 filmowych scenerii anime 16:9 z promptami Google Flow (PL/EN/DE) — NATAN STUDIO ANIME.",
@@ -116,96 +136,6 @@
       "pinned": false
     },
     {
-      "id": "47d05fbe66e8",
-      "name": "01 — GitHub Pages",
-      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/01 (HTML).",
-      "url": "https://adrianmikigo-cloud.github.io/01/",
-      "category": "OTHER",
-      "project": "01",
-      "source": "GitHub Pages (01)",
-      "pinned": false
-    },
-    {
-      "id": "f3ce402d467c",
-      "name": "02Bielon — GitHub Pages",
-      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/02Bielon (JavaScript).",
-      "url": "https://adrianmikigo-cloud.github.io/02Bielon/",
-      "category": "OTHER",
-      "project": "02Bielon",
-      "source": "GitHub Pages (02Bielon)",
-      "pinned": false
-    },
-    {
-      "id": "8b1289882ea0",
-      "name": "04 — GitHub Pages",
-      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/04 (JavaScript).",
-      "url": "https://adrianmikigo-cloud.github.io/04/",
-      "category": "OTHER",
-      "project": "04",
-      "source": "GitHub Pages (04)",
-      "pinned": false
-    },
-    {
-      "id": "42d0147b6580",
-      "name": "AKBAU — GitHub Pages",
-      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/AKBAU (HTML).",
-      "url": "https://adrianmikigo-cloud.github.io/AKBAU/",
-      "category": "BUSINESS",
-      "project": "AKBAU",
-      "source": "GitHub Pages (AKBAU)",
-      "pinned": false
-    },
-    {
-      "id": "f3b696fbc9d9",
-      "name": "akbau-group — GitHub Pages",
-      "description": "akbau-group",
-      "url": "https://adrianmikigo-cloud.github.io/akbau-group/",
-      "category": "BUSINESS",
-      "project": "akbau-group",
-      "source": "GitHub Pages (akbau-group)",
-      "pinned": false
-    },
-    {
-      "id": "7e97a8363eb4",
-      "name": "akbau-projekt — GitHub Pages",
-      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/akbau-projekt (HTML).",
-      "url": "https://adrianmikigo-cloud.github.io/akbau-projekt/",
-      "category": "BUSINESS",
-      "project": "akbau-projekt",
-      "source": "GitHub Pages (akbau-projekt)",
-      "pinned": false
-    },
-    {
-      "id": "b09b240be9d4",
-      "name": "AKSOS — GitHub Pages",
-      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/AKSOS (HTML).",
-      "url": "https://adrianmikigo-cloud.github.io/AKSOS/",
-      "category": "BUSINESS",
-      "project": "AKSOS",
-      "source": "GitHub Pages (AKSOS)",
-      "pinned": false
-    },
-    {
-      "id": "6c0fe4876644",
-      "name": "NumiPro — GitHub Pages",
-      "description": "Opublikowana strona GitHub Pages z repozytorium adrianmikigo-cloud/NumiPro (HTML).",
-      "url": "https://adrianmikigo-cloud.github.io/NumiPro/",
-      "category": "BUSINESS",
-      "project": "NumiPro",
-      "source": "GitHub Pages (NumiPro)",
-      "pinned": false
-    },
-    {
-      "id": "d84df451b56c",
-      "name": "SecureChat — GitHub Pages",
-      "description": "SecureChat",
-      "url": "https://adrianmikigo-cloud.github.io/SecureChat/",
-      "category": "TOOLS",
-      "project": "SecureChat",
-      "source": "GitHub Pages (SecureChat)",
-      "pinned": false
-    },
-    {
       "id": "442754209263",
       "name": "03N — GitHub Repository",
       "description": "Główne repozytorium NATAN STUDIO / 03N Command Center.",
@@ -236,133 +166,13 @@
       "pinned": false
     },
     {
-      "id": "9de2948e0c4a",
-      "name": "Repo: 04",
-      "description": "Repozytorium GitHub (JavaScript)",
-      "url": "https://github.com/adrianmikigo-cloud/04",
+      "id": "a3af6458e0d4",
+      "name": "GSAP LAB 2027 — Laboratorium 45 Demonstracji GSAP + ScrollTrigger (GitHub Folder)",
+      "description": "Interaktywne laboratorium 45 działających demonstracji GSAP 3.15 i ScrollTrigger: 8 wariantów layoutu, 8 motywów kolorystycznych, wyszukiwarka, podgląd na żywo i kopiowanie kodu.",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/gsap-lab-2027",
       "category": "OTHER",
-      "project": "04",
-      "source": "GitHub API",
-      "pinned": false
-    },
-    {
-      "id": "26be7df4e482",
-      "name": "Repo: 01",
-      "description": "Repozytorium GitHub (HTML)",
-      "url": "https://github.com/adrianmikigo-cloud/01",
-      "category": "OTHER",
-      "project": "01",
-      "source": "GitHub API",
-      "pinned": false
-    },
-    {
-      "id": "693d34405b95",
-      "name": "Repo: 02Bielon",
-      "description": "Repozytorium GitHub (JavaScript)",
-      "url": "https://github.com/adrianmikigo-cloud/02Bielon",
-      "category": "OTHER",
-      "project": "02Bielon",
-      "source": "GitHub API",
-      "pinned": false
-    },
-    {
-      "id": "c5854ba1bde4",
-      "name": "Repo: register",
-      "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
-      "url": "https://github.com/adrianmikigo-cloud/register",
-      "category": "OTHER",
-      "project": "register",
-      "source": "GitHub API",
-      "pinned": false
-    },
-    {
-      "id": "047b64385007",
-      "name": "Repo: HypeZone",
-      "description": "HypeZone",
-      "url": "https://github.com/adrianmikigo-cloud/HypeZone",
-      "category": "OTHER",
-      "project": "HypeZone",
-      "source": "GitHub API",
-      "pinned": false
-    },
-    {
-      "id": "87bafa24d888",
-      "name": "Repo: erp",
-      "description": "Repozytorium GitHub (Multi)",
-      "url": "https://github.com/adrianmikigo-cloud/erp",
-      "category": "BUSINESS",
-      "project": "erp",
-      "source": "GitHub API",
-      "pinned": false
-    },
-    {
-      "id": "d5e6aa8c3f16",
-      "name": "Repo: akbau-group",
-      "description": "akbau-group",
-      "url": "https://github.com/adrianmikigo-cloud/akbau-group",
-      "category": "BUSINESS",
-      "project": "akbau-group",
-      "source": "GitHub API",
-      "pinned": false
-    },
-    {
-      "id": "ff1eb51ccb51",
-      "name": "Repo: NumiPro",
-      "description": "Repozytorium GitHub (HTML)",
-      "url": "https://github.com/adrianmikigo-cloud/NumiPro",
-      "category": "BUSINESS",
-      "project": "NumiPro",
-      "source": "GitHub API",
-      "pinned": false
-    },
-    {
-      "id": "59e2570ba244",
-      "name": "Repo: AKSOS",
-      "description": "Repozytorium GitHub (HTML)",
-      "url": "https://github.com/adrianmikigo-cloud/AKSOS",
-      "category": "BUSINESS",
-      "project": "AKSOS",
-      "source": "GitHub API",
-      "pinned": false
-    },
-    {
-      "id": "594fc6764591",
-      "name": "Repo: 1",
-      "description": "Repozytorium GitHub (Multi)",
-      "url": "https://github.com/adrianmikigo-cloud/1",
-      "category": "OTHER",
-      "project": "1",
-      "source": "GitHub API",
-      "pinned": false
-    },
-    {
-      "id": "531a5b8c29de",
-      "name": "Repo: AKBAU",
-      "description": "Repozytorium GitHub (HTML)",
-      "url": "https://github.com/adrianmikigo-cloud/AKBAU",
-      "category": "BUSINESS",
-      "project": "AKBAU",
-      "source": "GitHub API",
-      "pinned": false
-    },
-    {
-      "id": "c4305f4caabf",
-      "name": "Repo: akbau-projekt",
-      "description": "Repozytorium GitHub (HTML)",
-      "url": "https://github.com/adrianmikigo-cloud/akbau-projekt",
-      "category": "BUSINESS",
-      "project": "akbau-projekt",
-      "source": "GitHub API",
-      "pinned": false
-    },
-    {
-      "id": "d94bc9a23adf",
-      "name": "Repo: SecureChat",
-      "description": "SecureChat",
-      "url": "https://github.com/adrianmikigo-cloud/SecureChat",
-      "category": "TOOLS",
-      "project": "SecureChat",
-      "source": "GitHub API",
+      "project": "gsap-lab-2027",
+      "source": "Project Directory",
       "pinned": false
     },
     {
@@ -412,6 +222,16 @@
       "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/NATAN-STUDIO-ANIME",
       "category": "ANIME",
       "project": "01-WEBSITES/NATAN-STUDIO-ANIME",
+      "source": "Project Directory",
+      "pinned": false
+    },
+    {
+      "id": "7c6b0778d3a6",
+      "name": "GSAP LAB 2027 (GitHub Folder)",
+      "description": "Interaktywne laboratorium 45 działających demonstracji GSAP 3.15 + ScrollTrigger, zbudowane na Vite jako modułowa aplikacja statyczna gotowa na GitHub Pages (w repozytorium adrianmikigo-cloud/03N).",
+      "url": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/GSAP-LAB-2027",
+      "category": "OTHER",
+      "project": "01-WEBSITES/GSAP-LAB-2027",
       "source": "Project Directory",
       "pinned": false
     },

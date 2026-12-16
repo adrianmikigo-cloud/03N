@@ -1,10 +1,51 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T23:48:51Z",
+  "generatedAt": "2026-12-16T21:28:49Z",
   "owner": "adrianmikigo-cloud",
   "repo": "03N",
-  "count": 34,
+  "count": 36,
   "items": [
+    {
+      "id": "4cf12932c1af",
+      "name": "GSAP LAB 2027 — Laboratorium 45 Demonstracji GSAP + ScrollTrigger",
+      "description": "Interaktywne laboratorium 45 działających demonstracji GSAP 3.15 i ScrollTrigger: 8 wariantów layoutu, 8 motywów kolorystycznych, wyszukiwarka, podgląd na żywo i kopiowanie kodu.",
+      "folder": "gsap-lab-2027",
+      "repo": "03N",
+      "kind": "app",
+      "category": "OTHER",
+      "status": "LIVE · GitHub Pages",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Visual Assets"
+      ],
+      "thumbnail": "gsap-lab-2027/favicon.svg",
+      "liveUrl": "https://adrianmikigo-cloud.github.io/03N/gsap-lab-2027/",
+      "localHref": "gsap-lab-2027/",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/gsap-lab-2027",
+      "readmePath": "",
+      "readmeExcerpt": "",
+      "filesCount": 5,
+      "videosCount": 0,
+      "imagesCount": 1,
+      "docsCount": 0,
+      "totalSize": 345371,
+      "subfolders": [
+        "assets"
+      ],
+      "sampleMedia": [
+        {
+          "id": "0b3df098a546",
+          "name": "favicon.svg",
+          "path": "gsap-lab-2027/favicon.svg",
+          "type": "image",
+          "thumbnail": "gsap-lab-2027/favicon.svg"
+        }
+      ],
+      "recentCommits": [],
+      "updatedAt": "2026-12-16T21:25:51Z"
+    },
     {
       "id": "c3ff1517cb10",
       "name": "GOOGLE FLOW ORIGINALS — Surowe Wideo Bez Obróbki · NATAN STUDIO",
@@ -374,7 +415,66 @@
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/d1d1a6fa6a8002ffe8a7aaf6010006ab2aa6da34"
         }
       ],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
+    },
+    {
+      "id": "0eb3e60fbcb3",
+      "name": "GSAP LAB 2027",
+      "description": "Interaktywne laboratorium 45 działających demonstracji GSAP 3.15 + ScrollTrigger, zbudowane na Vite jako modułowa aplikacja statyczna gotowa na GitHub Pages (w repozytorium adrianmikigo-cloud/03N).",
+      "folder": "01-WEBSITES/GSAP-LAB-2027",
+      "repo": "03N",
+      "kind": "project",
+      "category": "OTHER",
+      "status": "LIVE · GitHub Pages",
+      "tech": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "JSON",
+        "Visual Assets",
+        "Markdown"
+      ],
+      "thumbnail": "01-WEBSITES/GSAP-LAB-2027/public/favicon.svg",
+      "liveUrl": "https://adrianmikigo-cloud.github.io/03N/01-WEBSITES/GSAP-LAB-2027/",
+      "localHref": "01-WEBSITES/GSAP-LAB-2027/",
+      "githubUrl": "https://github.com/adrianmikigo-cloud/03N/tree/main/01-WEBSITES/GSAP-LAB-2027",
+      "readmePath": "01-WEBSITES/GSAP-LAB-2027/README.md",
+      "readmeExcerpt": "# GSAP LAB 2027\n\nInteraktywne laboratorium **45 działających demonstracji GSAP 3.15 + ScrollTrigger**, zbudowane na **Vite** jako modułowa aplikacja statyczna gotowa na GitHub Pages (w repozytorium `adrianmikigo-cloud/03N`).\n\n## Lokalizacja w repozytorium\n\n- Kod źródłowy (Vite): `01-WEBSITES/GSAP-LAB-2027/`\n- Gotowy build statyczny dla GitHub Pages: `gsap-lab-2027/` (`base: './'`)\n- Workflowy GitHub Actions:\n  - `.github/workflows/test.yml`\n  - `.github/workflows/deploy.yml`\n\n## Co zawiera projekt\n\n- **45 unikalnych animacji GSAP** (0 atrap, każda w osobnym `gsap.context()`):\n  - **Text & Type (6):** Mask Wipe, SplitText 3D Characters, SplitText Words Spring, ScrambleText Decode, Typewriter & Cursor, Letter Tracking Wave\n  - **Scroll & Parallax (6):** Multi-Layer Parallax, Horizontal Scroll Track, Pinned Section Story, Scroll Progress Ring, Scroll Velocity Skew, Scrubbed Card Assembly (wszystkie na realnym `ScrollTrigger` z wewnętrznym `scroller` + automatycznym przewijaniem na Play!)\n  - **Motion & Layout (6):** 3D Flip Card, FLIP Grid Shuffle (`Flip`), Morphing Accordion, Sliding Pill Indicator, Orbital Float System, Perspective Card Deck\n  - **SVG & Morph (6):** SVG Stroke Draw (`DrawSVGPlugin`), SVG Shape Morph (`MorphSVGPlugin`), SVG Motion Path (`MotionPathPlugin`), Animated Wave Curve, Radial Telemetry Gauge, Organic Liquid Blob\n  - **Buttons & Cursor (6):** Magnetic Button (`quickTo`), Cursor Spotlight Card, Cursor Comet Trail, Liquid Ripple CTA, Targeting Reticle Button, Elastic Dock Magnifier\n  - **Image & Mask (5):** Circular Iris Mask Reveal, Diagonal Curtain Split, SVG Displacement Distortion (`feTurbulence` + `feDisplacementMap`), Venetian Blinds Slices, Chromatic Split Glitch\n  - **Stagger & Timeline (5):** 2D Grid Ripple Stagger, Domino Chain Reaction, Mini Cinematic Intro, Master/Sub Timeline Sequencer, Audio Spectrum Bars\n  - **Physics & FX (5):** Kinetic Particle Burst, Damped Spring Pendulum, Telemetry KPI Odometer, Canvas Hyperspace Warp, 3D Glass Card Tilt\n- **8 wariantów layoutu:** Editorial Grid, Bento Lab, Cinema Stack, Compact Matrix, Split Studio, Timeline Rail, Magazine Spread, Masonry Wall\n- **8 motywów kolorystycznych:** Obsidian Pulse, Cobalt Studio, Paper Ink, Nordic Frost, Amber Terminal, Crimson Noir, Forest Synth, Ultra Violet\n- **Cinematic Intro** z przyciskami Pomiń (`Esc`) i Odtwórz intro (oraz wsparciem `prefers-reduced-motion`)\n- **Live ScrollTrigger Lab** na samej stronie (pasek postępu, paralaksa hero, przypięty tor poziomy `pin: true`)\n- **Wyszukiwarka**, filtry kategorii z licznikami, **Play / Replay / Pauza / Speed slider**, **Copy Code** oraz **Modal podglądu na żywo** (`← / → / Esc`).\n\n## Komendy\n\n```bash\ncd 01-WEBSITES/GSAP-LAB-2027\nnpm ci\nnpm run dev      # serwer deweloperski\nnpm run build    # buduje statyczny wynik do ../../gsap-lab-2027/\nnpm test         # uruchamia weryfikację wszystkich 45 efektów, linków, CSS i buildu\n```\n",
+      "filesCount": 25,
+      "videosCount": 0,
+      "imagesCount": 1,
+      "docsCount": 1,
+      "totalSize": 259582,
+      "subfolders": [
+        "public",
+        "src",
+        "tests"
+      ],
+      "sampleMedia": [
+        {
+          "id": "961a0e0c0330",
+          "name": "favicon.svg",
+          "path": "01-WEBSITES/GSAP-LAB-2027/public/favicon.svg",
+          "type": "image",
+          "thumbnail": "01-WEBSITES/GSAP-LAB-2027/public/favicon.svg"
+        },
+        {
+          "id": "07bf5e42e8a7",
+          "name": "README.md",
+          "path": "01-WEBSITES/GSAP-LAB-2027/README.md",
+          "type": "document",
+          "thumbnail": ""
+        }
+      ],
+      "recentCommits": [
+        {
+          "sha": "81bbb96",
+          "date": "2026-12-16T21:25:51Z",
+          "message": "feat(gsap-lab-2027): add GSAP LAB 2027 with 45 live demos, 8 layouts, 8 themes, tests & CI",
+          "url": "https://github.com/adrianmikigo-cloud/03N/commit/81bbb961f23242fad35836371e540ef92e36900d"
+        }
+      ],
+      "updatedAt": "2026-12-16T21:25:51Z"
     },
     {
       "id": "988e02121901",
@@ -754,15 +854,9 @@
           "date": "2026-12-04T21:08:59Z",
           "message": "feat(pages): unify all today's NATAN STUDIO ANIME deliverables on GitHub Pages",
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/14e73b5b0403f27ecead8c95dc9800b706fe9595"
-        },
-        {
-          "sha": "768e859",
-          "date": "2026-12-04T19:47:30Z",
-          "message": "feat(anime): add 50-shot collection gallery with category sliders and GitHub Pages integration",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/768e859809289bed01ff10d103035a01e80df42c"
         }
       ],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "39d8082d96ed",
@@ -801,12 +895,6 @@
           "date": "2026-12-04T21:08:59Z",
           "message": "feat(pages): unify all today's NATAN STUDIO ANIME deliverables on GitHub Pages",
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/14e73b5b0403f27ecead8c95dc9800b706fe9595"
-        },
-        {
-          "sha": "768e859",
-          "date": "2026-12-04T19:47:30Z",
-          "message": "feat(anime): add 50-shot collection gallery with category sliders and GitHub Pages integration",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/768e859809289bed01ff10d103035a01e80df42c"
         }
       ],
       "updatedAt": "2026-12-05T18:24:21Z"
@@ -1492,7 +1580,7 @@
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/9100cb8eff01159780e1a0a35145e3b2eeac99f7"
         }
       ],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "fbba895e44e3",
@@ -1533,15 +1621,9 @@
           "date": "2026-12-05T01:32:04Z",
           "message": "Add files via upload",
           "url": "https://github.com/adrianmikigo-cloud/03N/commit/69cc5ff4197b64f11b2a8d63df4064b1ff6f2955"
-        },
-        {
-          "sha": "2dcaad3",
-          "date": "2026-12-04T19:42:16Z",
-          "message": "Add files via upload",
-          "url": "https://github.com/adrianmikigo-cloud/03N/commit/2dcaad3da6c9b532b01d3bd6c78dfb40c61eda2b"
         }
       ],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "d30e9ac0e93f",
@@ -1577,7 +1659,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "3a6081cddb1d",
@@ -1613,7 +1695,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "2f6b27ff7fd3",
@@ -1649,7 +1731,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "a493f8a8f7d6",
@@ -1685,7 +1767,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "1f1107dc7c9c",
@@ -1721,7 +1803,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "064de2d4ad41",
@@ -1757,7 +1839,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "2b0d4a45ba5d",
@@ -1793,7 +1875,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "9ad797f32465",
@@ -1829,7 +1911,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "06c7416353b5",
@@ -1865,7 +1947,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "1537ecf898a8",
@@ -1949,7 +2031,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "b8631912307d",
@@ -2033,7 +2115,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "0f7bfddbe6c0",
@@ -2117,7 +2199,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "8bd27feb17d2",
@@ -2201,7 +2283,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "871f3b8c11f5",
@@ -2285,7 +2367,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "8b50af38fc09",
@@ -2369,7 +2451,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "c4a9443433a1",
@@ -2453,7 +2535,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     },
     {
       "id": "8f69b882181c",
@@ -2537,7 +2619,7 @@
         }
       ],
       "recentCommits": [],
-      "updatedAt": "2026-12-05T23:48:36Z"
+      "updatedAt": "2026-12-16T21:28:17Z"
     }
   ]
 }
